@@ -1,7 +1,7 @@
 import json,os,urllib.request,urllib.parse,time,datetime as D
 os.makedirs('data',exist_ok=True)
 # Transitous demande un contact dans le User-Agent : définir CONTACT (URL du dépôt ou du site).
-UA={'User-Agent':'ter-lyon-communes/1.0 ('+os.environ.get('CONTACT','contact non renseigne')+')'}
+UA={'User-Agent':'pied-a-ter/1.0 ('+os.environ.get('CONTACT','contact non renseigne')+')'}
 def get(u,n=5):
     for i in range(n):
         try: return json.load(urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=120))
