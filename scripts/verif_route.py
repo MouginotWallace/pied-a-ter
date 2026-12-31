@@ -1,7 +1,8 @@
+"""Compare des temps de route avec un second moteur IGN. Usage : python scripts/verif_route.py [ville] [nombre]"""
+import sys,random
 from lib import *
-import random
-G=json.load(open('data/sel.json',encoding='utf8'));C=json.load(open('data/result.json',encoding='utf8'));random.seed(7)
-bad=0;N=36
+v=(sys.argv[1:] or ['lyon'])[0];G=lire(dossier(v)+'sel.json');C=lire(dossier(v)+'result.json');random.seed(7)
+bad=0;N=int((sys.argv[2:] or [36])[0])
 for c in random.sample(C,N):
     k,m=c['opts'][0];g=G[k]['position_geographique'];x,y=c['xy']
     r=get(f"https://data.geopf.fr/navigation/itineraire?resource=bdtopo-osrm&start={x},{y}&end={g['lon']},{g['lat']}&profile=car&optimization=fastest&timeUnit=minute&getSteps=false",2)

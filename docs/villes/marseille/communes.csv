@@ -1,0 +1,89 @@
+﻿Commune;Code postal;Département;Habitants;Gare conseillée;Voiture (min max);Gare vers Marseille Saint-Charles (min);Voiture + train (min max);Trajet;Départs utiles le matin;Autres gares à 20 min ou moins
+Aubagne;13400;13;47529;Aubagne;5;15;20;direct;9;La Penne-sur-Huveaune (15 min), La Barasse (20 min), Cassis (20 min)
+Rognac;13340;13;12576;Rognac;5;20;25;direct;9;Vitrolles Aéroport Marseille Provence (15 min)
+Gignac-la-Nerthe;13180;13;10343;Pas des Lanciers;10;16;26;direct;6;Niolon (20 min), Carry-le-Rouet (20 min)
+La Penne-sur-Huveaune;13821;13;6605;La Penne-sur-Huveaune;5;21;26;direct;8;Aubagne (10 min), La Barasse (10 min), Cassis (20 min)
+Saint-Victoret;13730;13;6730;Pas des Lanciers;10;16;26;direct;6;Vitrolles Aéroport Marseille Provence (15 min), Rognac (20 min)
+Septèmes-les-Vallons;13240;13;11995;Septèmes-les-Vallons;5;22;27;direct;5;Simiane-Collongue (15 min)
+Simiane-Collongue;13109;13;5780;Simiane-Collongue;5;22;27;direct;9;Gardanne (15 min), Septèmes-les-Vallons (20 min)
+Vitrolles;13127;13;36758;Vitrolles Aéroport Marseille Provence;15;13;28;direct;9;Rognac (15 min), Pas des Lanciers (20 min)
+Roquefort-la-Bédoule;13830;13;5798;Aubagne;15;15;30;direct;9;La Penne-sur-Huveaune (15 min), La Barasse (20 min), Cassis (15 min), La Ciotat - Ceyreste (20 min), Saint-Cyr Les Lecques - La Cadière (20 min)
+Marignane;13700;13;33692;Pas des Lanciers;15;16;31;direct;6;Vitrolles Aéroport Marseille Provence (20 min)
+Bouc-Bel-Air;13320;13;15381;Simiane-Collongue;10;22;32;direct;9;Gardanne (15 min), Septèmes-les-Vallons (20 min), Aix-en-Provence (20 min)
+Gardanne;13120;13;21597;Gardanne;5;28;33;direct;9;Simiane-Collongue (15 min)
+Auriol;13390;13;13037;Aubagne;20;15;35;direct;9;La Penne-sur-Huveaune (20 min)
+Cassis;13260;13;6661;Cassis;10;25;35;direct;5;
+Gémenos;13420;13;6579;Aubagne;20;15;35;direct;9;
+La Bouilladisse;13720;13;6547;Aubagne;20;15;35;direct;9;
+La Destrousse;13112;13;4133;Aubagne;20;15;35;direct;9;
+Roquevaire;13360;13;8915;Aubagne;20;15;35;direct;9;
+Velaux;13880;13;8941;Rognac;15;20;35;direct;9;
+Carnoux-en-Provence;13470;13;6873;La Penne-sur-Huveaune;15;21;36;direct;8;Aubagne (20 min)
+Cabriès;13480;13;10240;Septèmes-les-Vallons;15;22;37;direct;5;Simiane-Collongue (15 min), Gardanne (20 min)
+Les Pennes-Mirabeau;13170;13;22537;Septèmes-les-Vallons;15;22;37;direct;5;Pas des Lanciers (20 min), Simiane-Collongue (20 min)
+Ceyreste;13600;13;4863;La Ciotat - Ceyreste;10;28;38;direct;8;
+Berre-l'Étang;13130;13;13832;Rognac;20;20;40;direct;9;
+La Fare-les-Oliviers;13580;13;9039;Rognac;20;20;40;direct;9;
+Miramas;13140;13;26203;Miramas;5;35;40;direct;9;Saint-Chamas (15 min), Istres (20 min), Rassuen (20 min)
+Châteauneuf-le-Rouge;13790;13;2376;Simiane-Collongue;20;22;42;direct;9;Gardanne (20 min), Aix-en-Provence (20 min)
+Ensuès-la-Redonne;13820;13;5757;Niolon;10;32;42;direct;4;La Redonne Ensuès (10 min), Carry-le-Rouet (10 min), Sausset-les-Pins (20 min), La Couronne Carro (20 min)
+Le Rove;13740;13;5246;Niolon;10;32;42;direct;4;La Redonne Ensuès (20 min), Carry-le-Rouet (20 min)
+Mimet;13105;13;4241;Simiane-Collongue;20;22;42;direct;9;Gardanne (20 min)
+La Ciotat;13600;13;38477;La Ciotat - Ceyreste;15;28;43;direct;8;
+Meyreuil;13590;13;6747;Gardanne;15;28;43;direct;9;Simiane-Collongue (20 min), Aix-en-Provence (20 min)
+Saint-Chamas;13250;13;8676;Saint-Chamas;5;39;44;direct;6;Miramas (15 min)
+Saint-Cyr-sur-Mer;83270;83;11658;Saint-Cyr Les Lecques - La Cadière;5;40;45;direct;5;La Ciotat - Ceyreste (20 min), Bandol (15 min)
+Aix-en-Provence;13080;13;149695;Aix-en-Provence;10;37;47;direct;9;
+Beaurecueil;13100;13;585;Gardanne;20;28;48;direct;9;
+Carry-le-Rouet;13620;13;5702;Carry-le-Rouet;5;43;48;direct;4;Niolon (20 min), Sausset-les-Pins (15 min), La Couronne Carro (20 min)
+Fuveau;13710;13;10337;Gardanne;20;28;48;direct;9;
+Gréasque;13850;13;4554;Gardanne;20;28;48;direct;9;
+Le Tholonet;13100;13;2391;Gardanne;20;28;48;direct;9;Aix-en-Provence (20 min)
+Rousset;13790;13;5425;Gardanne;20;28;48;direct;9;
+Saint-Savournin;13119;13;3397;Gardanne;20;28;48;direct;9;
+Toulon;83000;83;179116;Toulon;5;44;49;direct;10;Ollioules - Sanary-sur-Mer (20 min), La Seyne - Six-Fours (15 min), Toulon Sainte-Musse (15 min)
+Bandol;83150;83;8267;Bandol;5;46;51;direct;8;Ollioules - Sanary-sur-Mer (15 min), Saint-Cyr Les Lecques - La Cadière (20 min), La Seyne - Six-Fours (20 min)
+Châteauneuf-les-Martigues;13220;13;18455;Niolon;20;32;52;direct;4;Carry-le-Rouet (15 min)
+Ollioules;83190;83;14568;Ollioules - Sanary-sur-Mer;10;43;53;direct;8;Toulon (20 min), La Seyne - Six-Fours (15 min)
+Sanary-sur-Mer;83110;83;18538;Ollioules - Sanary-sur-Mer;10;43;53;direct;8;Toulon (20 min), Bandol (20 min), La Seyne - Six-Fours (20 min)
+Sausset-les-Pins;13960;13;7574;Sausset-les-Pins;5;48;53;direct;4;Carry-le-Rouet (15 min), La Couronne Carro (15 min)
+Cornillon-Confoux;13250;13;1667;Saint-Chamas;15;39;54;direct;6;Miramas (20 min), Salon-de-Provence (20 min)
+Grans;13450;13;5489;Saint-Chamas;15;39;54;direct;6;Miramas (20 min), Salon-de-Provence (15 min)
+La Cadière-d'Azur;83740;83;5739;Saint-Cyr Les Lecques - La Cadière;15;40;55;direct;5;Ollioules - Sanary-sur-Mer (15 min), Bandol (20 min)
+Saint-Martin-de-Crau;13310;13;14145;Saint-Martin-de-Crau;10;48;58;direct;5;
+La Seyne-sur-Mer;83500;83;63732;Toulon;15;44;59;direct;10;La Seyne - Six-Fours (10 min), Ollioules - Sanary-sur-Mer (20 min), Toulon Sainte-Musse (20 min)
+La Valette-du-Var;83160;83;23719;Toulon;15;44;59;direct;10;Ollioules - Sanary-sur-Mer (20 min), Toulon Sainte-Musse (10 min), La Seyne - Six-Fours (20 min)
+Lançon-Provence;13680;13;9915;Saint-Chamas;20;39;59;direct;6;Salon-de-Provence (20 min)
+Istres;13118;13;44292;Istres;5;55;60;1 correspondance;2;Miramas (20 min), Rassuen (10 min)
+Le Beausset;83330;83;10219;Saint-Cyr Les Lecques - La Cadière;20;40;60;direct;5;Ollioules - Sanary-sur-Mer (20 min)
+Le Castellet;83330;83;6040;Saint-Cyr Les Lecques - La Cadière;20;40;60;direct;5;Ollioules - Sanary-sur-Mer (20 min), Bandol (20 min)
+Arles;13104;13;51811;Arles;5;58;63;direct;5;Saint-Martin-de-Crau (20 min)
+Meyrargues;13650;13;3847;Meyrargues;5;58;63;direct;5;
+Six-Fours-les-Plages;83140;83;37109;Ollioules - Sanary-sur-Mer;20;43;63;direct;8;Toulon (20 min), La Seyne - Six-Fours (15 min)
+Évenos;83330;83;2406;Ollioules - Sanary-sur-Mer;20;43;63;direct;8;
+La Farlède;83210;83;10014;Toulon;20;44;64;direct;10;Toulon Sainte-Musse (15 min), La Seyne - Six-Fours (20 min)
+La Garde;83130;83;26476;Toulon;20;44;64;direct;10;Toulon Sainte-Musse (15 min)
+Le Revest-les-Eaux;83200;83;4074;Toulon;20;44;64;direct;10;
+Salon-de-Provence;13300;13;44194;Salon-de-Provence;10;55;65;direct;5;
+Fourques;30300;30;2680;Saint-Martin-de-Crau;20;48;68;direct;5;Arles (15 min)
+Mouriès;13890;13;3527;Saint-Martin-de-Crau;20;48;68;direct;5;
+Peyrolles-en-Provence;13860;13;5409;Meyrargues;10;58;68;direct;5;
+Fos-sur-Mer;13270;13;15862;Rassuen;10;59;69;1 correspondance;2;Istres (20 min)
+Jouques;13490;13;4547;Meyrargues;15;58;73;direct;5;
+Le Puy-Sainte-Réparade;13610;13;5935;Meyrargues;15;58;73;direct;5;
+Venelles;13770;13;8418;Meyrargues;15;58;73;direct;5;
+Saint-Mitre-les-Remparts;13920;13;6175;Rassuen;15;59;74;1 correspondance;2;Istres (20 min)
+Martigues;13117;13;48298;La Couronne Carro;20;55;75;direct;4;
+Pélissanne;13330;13;11085;Salon-de-Provence;20;55;75;direct;5;
+Fontvieille;13990;13;3571;Arles;20;58;78;direct;5;
+Mirabeau;84120;84;1450;Meyrargues;20;58;78;direct;5;
+Pertuis;84120;84;19548;Meyrargues;20;58;78;direct;5;
+Saint-Estève-Janson;13610;13;357;Meyrargues;20;58;78;direct;5;
+Saint-Paul-lès-Durance;13115;13;885;Meyrargues;20;58;78;direct;5;
+Villelaure;84530;84;3398;Meyrargues;20;58;78;direct;5;
+Hyères;83400;83;55858;Toulon Sainte-Musse;20;60;80;direct;9;
+La Crau;83260;83;19556;Toulon Sainte-Musse;20;60;80;direct;9;
+Le Pradet;83220;83;10933;Toulon Sainte-Musse;20;60;80;direct;9;
+Solliès-Pont;83210;83;12521;Toulon Sainte-Musse;20;60;80;direct;9;
+Solliès-Toucas;83210;83;6269;Toulon Sainte-Musse;20;60;80;direct;9;
+Solliès-Ville;83210;83;2504;Toulon Sainte-Musse;20;60;80;direct;9;

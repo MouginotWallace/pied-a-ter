@@ -1,12 +1,15 @@
+"""Méthode précise, une requête par gare (environ 230) : utilisée pour Lyon seulement."""
 from lib import *
+def plan(v,lat,lon,day='2027-01-12',start='05:00',window=12600,modes='REGIONAL_RAIL,REGIONAL_FAST_RAIL,SUBURBAN,LONG_DISTANCE,SUBWAY,TRAM,FUNICULAR'):
+    q=urllib.parse.urlencode({'fromPlace':f'{lat},{lon}','toPlace':'%s,%s'%VILLES[v][2:4],'time':f'{day}T{start}:00Z','searchWindow':window,'transitModes':modes,'numItineraries':3,'maxPreTransitTime':600,'maxTravelTime':150,'directModes':''})
+    return get('https://api.transitous.org/api/v5/plan?'+q)
 import math,statistics as S
 from concurrent.futures import ThreadPoolExecutor
-g=json.load(open('data/gares.json',encoding='utf8'))
 RAIL={'REGIONAL_RAIL','REGIONAL_FAST_RAIL','SUBURBAN','LONG_DISTANCE'}
 def dist(a,b,c,d): return math.hypot((a-c)*111.2,(b-d)*77.6)
 def one(x):
     p=x['position_geographique']
-    try: r=plan(p['lat'],p['lon'],start='05:00',window=12600)
+    try: r=plan('lyon',p['lat'],p['lon'])
     except Exception as e: return x['nom'],{'err':str(e)}
     T=[]
     for i in r['itineraries']:
@@ -18,10 +21,7 @@ def one(x):
         if not '05:00'<=L[0]['startTime'][11:16]<='08:30':continue
         T.append({'dep':(dep+D.timedelta(hours=1)).strftime('%H:%M'),'min':round((arr-dep).total_seconds()/60),'corr':len(L)-1,'legs':[(l['mode'],l.get('routeShortName'),l['to']['name']) for l in L]})
     return x['nom'],{'lat':p['lat'],'lon':p['lon'],'uic':x['codes_uic'],'insee':x['codeinsee'],'trips':T}
-with ThreadPoolExecutor(3) as ex: R=dict(ex.map(one,g))
-json.dump(R,open('data/trains.json','w',encoding='utf8'),ensure_ascii=False)
-print('erreurs',[k for k,v in R.items() if 'err' in v])
-for k,v in sorted(R.items(),key=lambda t:min([a['min'] for a in t[1].get('trips',[])] or [999])):
-    T=v.get('trips',[])
-    if T: print(f"{k:34}{v['insee']} n={len(T):2} best={min(t['min'] for t in T)} med={S.median(t['min'] for t in T)} corr={min(t['corr'] for t in T)} via={sorted({t['legs'][0][2] for t in T})[:4]}")
-print('SANS TRAIN:',[k for k,v in R.items() if not v.get('trips')])
+if __name__=='__main__':
+    g=[x for x in lire('data/gares.json') if x['position_geographique'] and dist(x['position_geographique']['lat'],x['position_geographique']['lon'],45.7606,4.8599)<=110]
+    with ThreadPoolExecutor(3) as ex: R=dict(ex.map(one,g))
+    ecrire('data/trains.json',R);print(len(R),'gares, erreurs',[k for k,v in R.items() if 'err' in v])

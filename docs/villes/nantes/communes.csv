@@ -1,0 +1,235 @@
+﻿Commune;Code postal;Département;Habitants;Gare conseillée;Voiture (min max);Gare vers Nantes (min);Voiture + train (min max);Trajet;Départs utiles le matin;Autres gares à 20 min ou moins
+Saint-Sébastien-sur-Loire;44230;44;28596;Saint-Sébastien Pas Enchantés;5;7;12;direct;5;Saint-Sébastien Frêne Rond (10 min), Vertou (15 min), Thouaré-sur-Loire (20 min), Rezé Pont Rousseau (20 min), La Haie-Fouassière (20 min)
+Thouaré-sur-Loire;44470;44;11004;Thouaré-sur-Loire;5;8;13;direct;5;Mauves-sur-Loire (15 min), Saint-Sébastien Frêne Rond (20 min), Le Cellier (20 min)
+Indre;44610;44;4160;La Basse Indre - Saint-Herblain;5;12;17;direct;5;Couëron (15 min)
+Rezé;44400;44;43556;Rezé Pont Rousseau;5;12;17;direct;20;Saint-Sébastien Pas Enchantés (20 min), Saint-Sébastien Frêne Rond (20 min), La Basse Indre - Saint-Herblain (20 min)
+Mauves-sur-Loire;44470;44;3409;Mauves-sur-Loire;5;13;18;direct;5;Thouaré-sur-Loire (15 min), Le Cellier (10 min), Oudon (20 min)
+Saint-Julien-de-Concelles;44450;44;7883;Thouaré-sur-Loire;10;8;18;direct;5;Saint-Sébastien Frêne Rond (20 min), Vertou (20 min), Mauves-sur-Loire (20 min), La Haie-Fouassière (20 min)
+Basse-Goulaine;44115;44;9679;Saint-Sébastien Frêne Rond;10;10;20;direct;5;Vertou (10 min), Saint-Sébastien Pas Enchantés (15 min), Thouaré-sur-Loire (20 min), La Haie-Fouassière (15 min), Le Pallet (20 min)
+Couëron;44220;44;24103;Couëron;5;15;20;direct;5;La Basse Indre - Saint-Herblain (15 min), Saint-Étienne-de-Montluc (20 min)
+Ancenis-Saint-Géréon;44150;44;11600;Ancenis;5;17;22;direct;11;Oudon (20 min), Varades - Saint-Florent le Vieil (20 min)
+Le Cellier;44850;44;4051;Le Cellier;5;17;22;direct;5;Mauves-sur-Loire (15 min), Oudon (15 min)
+Saint-Herblain;44800;44;50973;La Basse Indre - Saint-Herblain;10;12;22;direct;5;Rezé Pont Rousseau (20 min), Couëron (20 min)
+Vertou;44120;44;26227;Vertou;10;12;22;direct;5;Saint-Sébastien Frêne Rond (15 min), Saint-Sébastien Pas Enchantés (20 min), La Haie-Fouassière (20 min)
+Clisson;44190;44;7452;Clisson;5;18;23;direct;10;Cugand (10 min), Gorges (10 min), Le Pallet (15 min), Boussay - La Bruffière (15 min)
+La Haie-Fouassière;44690;44;4775;La Haie-Fouassière;5;18;23;direct;5;Le Pallet (10 min), Saint-Sébastien Frêne Rond (20 min), Vertou (20 min), Gorges (20 min)
+Sainte-Luce-sur-Loire;44980;44;16400;Thouaré-sur-Loire;15;8;23;direct;5;Saint-Sébastien Frêne Rond (15 min), Saint-Sébastien Pas Enchantés (20 min), Vertou (20 min), Mauves-sur-Loire (20 min), La Haie-Fouassière (20 min)
+Haute-Goulaine;44115;44;6095;Saint-Sébastien Frêne Rond;15;10;25;direct;5;Vertou (15 min), Saint-Sébastien Pas Enchantés (20 min), Thouaré-sur-Loire (20 min), La Haie-Fouassière (15 min), Le Pallet (20 min)
+Les Sorinières;44840;44;9275;Saint-Sébastien Frêne Rond;15;10;25;direct;5;Vertou (15 min), Saint-Sébastien Pas Enchantés (20 min), Rezé Pont Rousseau (20 min)
+Saint-Étienne-de-Montluc;44360;44;7780;Saint-Étienne-de-Montluc;5;21;26;direct;6;Couëron (15 min), Cordemais (10 min), Savenay (20 min)
+Bouguenais;44340;44;20530;Rezé Pont Rousseau;15;12;27;direct;20;Saint-Sébastien Frêne Rond (20 min), La Basse Indre - Saint-Herblain (20 min), Vertou (20 min), Bouaye (20 min), Port-Saint-Père - Saint-Mars (20 min)
+Le Pallet;44330;44;3413;Le Pallet;5;22;27;direct;6;Clisson (15 min), La Haie-Fouassière (15 min), Gorges (15 min)
+Monnières;44690;44;2388;Le Pallet;5;22;27;direct;6;Gorges (10 min), Clisson (15 min), La Haie-Fouassière (15 min)
+Oudon;44521;44;3904;Oudon;5;22;27;direct;5;Le Cellier (15 min), Mauves-sur-Loire (20 min), Ancenis (20 min)
+Carquefou;44470;44;20921;Thouaré-sur-Loire;20;8;28;direct;5;Mauves-sur-Loire (20 min)
+Cugand-la-Bernardière;85610;85;5711;Cugand;5;23;28;direct;3;Clisson (10 min), Gorges (15 min), Boussay - La Bruffière (15 min), Montaigu (20 min)
+Divatte-sur-Loire;44450;44;7252;Mauves-sur-Loire;15;13;28;direct;5;Thouaré-sur-Loire (20 min)
+Gétigné;44190;44;3883;Clisson;10;18;28;direct;10;Cugand (10 min), Gorges (15 min), Boussay - La Bruffière (15 min), Le Pallet (20 min), Montaigu (20 min)
+Le Loroux-Bottereau;44430;44;8552;Thouaré-sur-Loire;20;8;28;direct;5;La Haie-Fouassière (20 min), Le Pallet (20 min)
+Saint-Fiacre-sur-Maine;44690;44;1251;La Haie-Fouassière;10;18;28;direct;5;Vertou (20 min), Le Pallet (15 min), Gorges (15 min), Clisson (20 min)
+Saint-Hilaire-de-Clisson;44190;44;2423;Clisson;10;18;28;direct;10;Cugand (10 min), Gorges (10 min), Le Pallet (20 min), Montaigu (20 min)
+Saint-Lumine-de-Clisson;44190;44;2100;Clisson;10;18;28;direct;10;Gorges (10 min), Le Pallet (15 min), Cugand (15 min), La Haie-Fouassière (20 min), Montaigu (20 min)
+Saint-Mars-du-Désert;44850;44;5523;Thouaré-sur-Loire;20;8;28;direct;5;Le Cellier (15 min), Mauves-sur-Loire (20 min), Oudon (15 min)
+Savenay;44260;44;9543;Savenay;5;24;29;direct;9;Saint-Étienne-de-Montluc (20 min), Cordemais (15 min), Donges (20 min), Montoir-de-Bretagne (20 min)
+Gorges;44190;44;5203;Gorges;5;25;30;direct;6;Clisson (10 min), Le Pallet (15 min), La Haie-Fouassière (20 min), Cugand (20 min)
+Le Bignon;44140;44;3976;Saint-Sébastien Frêne Rond;20;10;30;direct;5;Vertou (20 min)
+Brains;44830;44;2709;Rezé Pont Rousseau;20;12;32;direct;20;Port-Saint-Père - Saint-Mars (15 min), Bouaye (20 min), Sainte-Pazanne (20 min)
+Couffé;44521;44;2535;Le Cellier;15;17;32;direct;5;Oudon (15 min), Ancenis (20 min)
+La Chapelle-Heulin;44330;44;3467;Le Pallet;10;22;32;direct;6;La Haie-Fouassière (15 min), Vertou (20 min), Clisson (20 min), Gorges (20 min)
+La Montagne;44620;44;6505;La Basse Indre - Saint-Herblain;20;12;32;direct;5;
+Orvault;44700;44;28534;La Basse Indre - Saint-Herblain;20;12;32;direct;5;
+Orée d'Anjou;49270;49;17162;Ancenis;15;17;32;direct;11;Oudon (15 min)
+Saint-Aignan-Grandlieu;44860;44;3996;Rezé Pont Rousseau;20;12;32;direct;20;Bouaye (15 min)
+Saint-Léger-les-Vignes;44710;44;2171;Rezé Pont Rousseau;20;12;32;direct;20;Port-Saint-Père - Saint-Mars (10 min), Bouaye (15 min), Sainte-Pazanne (15 min), Saint-Hilaire-de-Chaléons (20 min)
+Sautron;44880;44;8555;La Basse Indre - Saint-Herblain;20;12;32;direct;5;Couëron (20 min), Saint-Étienne-de-Montluc (20 min)
+Vair-sur-Loire;44150;44;4944;Ancenis;15;17;32;direct;11;Varades - Saint-Florent le Vieil (15 min)
+Bouaye;44830;44;8343;Bouaye;10;23;33;direct;6;Port-Saint-Père - Saint-Mars (10 min), Sainte-Pazanne (20 min), Saint-Hilaire-de-Chaléons (20 min)
+Boussay;44190;44;2884;Boussay - La Bruffière;5;28;33;direct;3;Cugand (15 min), Clisson (20 min), Montaigu (20 min)
+Château-Thébaud;44690;44;3129;La Haie-Fouassière;15;18;33;direct;5;Gorges (15 min), Le Pallet (20 min)
+La Bruffière;85530;85;3987;Cugand;10;23;33;direct;3;Boussay - La Bruffière (10 min), Clisson (20 min), Montaigu (20 min)
+Port-Saint-Père;44710;44;3059;Port-Saint-Père - Saint-Mars;5;28;33;direct;6;Bouaye (20 min), Sainte-Pazanne (15 min), Saint-Hilaire-de-Chaléons (15 min)
+Saint-Mars-de-Coutais;44680;44;2698;Port-Saint-Père - Saint-Mars;5;28;33;direct;6;Bouaye (15 min), Sainte-Pazanne (15 min), Saint-Hilaire-de-Chaléons (20 min)
+Vallet;44330;44;9495;La Haie-Fouassière;15;18;33;direct;5;Le Pallet (15 min), Clisson (20 min), Gorges (20 min)
+Bouée;44260;44;1097;Savenay;10;24;34;direct;9;Saint-Étienne-de-Montluc (15 min), Cordemais (10 min)
+Cordemais;44360;44;4012;Cordemais;5;29;34;direct;4;Saint-Étienne-de-Montluc (15 min), Savenay (20 min)
+La Chapelle-Launay;44260;44;3270;Savenay;10;24;34;direct;9;Cordemais (20 min), Pontchâteau (20 min), Donges (20 min), Drefféac (20 min), Montoir-de-Bretagne (20 min)
+Lavau-sur-Loire;44260;44;773;Savenay;10;24;34;direct;9;Cordemais (15 min), Donges (15 min)
+Prinquiau;44260;44;3591;Savenay;10;24;34;direct;9;Cordemais (20 min), Donges (15 min), Pontchâteau (20 min), Montoir-de-Bretagne (15 min)
+Le Pellerin;44640;44;5319;Couëron;20;15;35;direct;5;Port-Saint-Père - Saint-Mars (20 min), Sainte-Pazanne (20 min)
+Maisdon-sur-Sèvre;44690;44;3095;Gorges;10;25;35;direct;6;La Haie-Fouassière (15 min), Le Pallet (15 min), Clisson (20 min)
+Mouzillon;44330;44;2893;Gorges;10;25;35;direct;6;Clisson (15 min), Le Pallet (15 min), La Haie-Fouassière (20 min), Cugand (20 min)
+Le Temple-de-Bretagne;44360;44;1975;Saint-Étienne-de-Montluc;15;21;36;direct;6;Cordemais (10 min), Savenay (20 min)
+La Roche-Blanche;44522;44;1261;Ancenis;20;17;37;direct;11;
+Ligné;44850;44;5693;Le Cellier;20;17;37;direct;5;Oudon (20 min)
+Mésanger;44522;44;4724;Ancenis;20;17;37;direct;11;Oudon (20 min)
+Petit-Mars;44390;44;3888;Le Cellier;20;17;37;direct;5;
+Le Landreau;44430;44;3267;La Haie-Fouassière;20;18;38;direct;5;Le Pallet (20 min)
+Montaigu-Vendée;85600;85;21134;Montaigu;10;28;38;direct;4;Cugand (20 min), L'Herbergement - Les Brouzils (15 min)
+Treize-Septiers;85600;85;3416;Montaigu;10;28;38;direct;4;Cugand (15 min), Clisson (20 min), Boussay - La Bruffière (20 min)
+Bouvron;44130;44;3153;Savenay;15;24;39;direct;9;Cordemais (20 min)
+Campbon;44750;44;4058;Savenay;15;24;39;direct;9;Cordemais (20 min), Drefféac (15 min), Pontchâteau (20 min)
+Malville;44260;44;3752;Cordemais;10;29;39;direct;4;Savenay (15 min), Saint-Étienne-de-Montluc (20 min)
+Pontchâteau;44160;44;11474;Pontchâteau;5;34;39;direct;3;Savenay (20 min), Drefféac (15 min), Saint-Gildas-des-Bois (20 min), Sévérac (20 min)
+Sainte-Pazanne;44680;44;7201;Sainte-Pazanne;5;34;39;direct;6;Port-Saint-Père - Saint-Mars (15 min), Saint-Hilaire-de-Chaléons (10 min), Bourgneuf-en-Retz (15 min), Machecoul (20 min)
+Aigrefeuille-sur-Maine;44140;44;4156;Gorges;15;25;40;direct;6;Clisson (20 min), Le Pallet (20 min), Montaigu (20 min)
+L'Herbergement;85260;85;3482;L'Herbergement - Les Brouzils;5;35;40;direct;4;Montaigu (20 min), Bellevigny (15 min)
+Loireauxence;44370;44;7587;Varades - Saint-Florent le Vieil;10;30;40;direct;3;Ancenis (20 min), Ingrandes-Le Fresne-sur-Loire (20 min), Champtocé-sur-Loire (20 min)
+Remouillé;44140;44;1932;Gorges;15;25;40;direct;6;Clisson (20 min), Le Pallet (20 min), Cugand (20 min), Montaigu (20 min)
+Ingrandes-le-Fresne-sur-Loire;49123;49;3071;Ingrandes-Le Fresne-sur-Loire;5;36;41;direct;3;Champtocé-sur-Loire (10 min), Varades - Saint-Florent le Vieil (20 min)
+Vigneux-de-Bretagne;44360;44;6692;Saint-Étienne-de-Montluc;20;21;41;direct;6;Cordemais (20 min)
+Champtocé-sur-Loire;49123;49;1829;Champtocé-sur-Loire;5;38;43;direct;2;Ingrandes-Le Fresne-sur-Loire (10 min)
+Les Landes-Genusson;85130;85;2638;Cugand;20;23;43;direct;3;
+Saint-Lumine-de-Coutais;44310;44;2396;Port-Saint-Père - Saint-Mars;15;28;43;direct;6;Sainte-Pazanne (20 min), Saint-Hilaire-de-Chaléons (20 min), Machecoul (20 min)
+Tiffauges;85130;85;1544;Cugand;20;23;43;direct;3;Boussay - La Bruffière (20 min)
+Donges;44480;44;8219;Donges;5;39;44;direct;3;Savenay (20 min), Montoir-de-Bretagne (20 min)
+Fay-de-Bretagne;44130;44;4023;Savenay;20;24;44;direct;9;Cordemais (20 min)
+Montoir-de-Bretagne;44550;44;7282;Savenay;20;24;44;direct;9;Montoir-de-Bretagne (10 min), Donges (20 min), La Croix de Méan (15 min), Penhoët (15 min), Saint-Nazaire (20 min)
+Quilly;44750;44;1565;Savenay;20;24;44;direct;9;Drefféac (15 min), Saint-Gildas-des-Bois (15 min)
+Trignac;44570;44;8397;Savenay;20;24;44;direct;9;Montoir-de-Bretagne (10 min), La Croix de Méan (10 min), Penhoët (10 min), Saint-Nazaire (15 min), Donges (20 min), Pornichet (20 min)
+Les Brouzils;85260;85;2938;L'Herbergement - Les Brouzils;10;35;45;direct;4;
+Montréverd;85260;85;3857;L'Herbergement - Les Brouzils;10;35;45;direct;4;Montaigu (20 min), Bellevigny (20 min)
+Saint-Hilaire-de-Chaléons;44680;44;2422;Saint-Hilaire-de-Chaléons;5;40;45;direct;3;Sainte-Pazanne (10 min), Port-Saint-Père - Saint-Mars (20 min), Bourgneuf-en-Retz (15 min)
+Angers;49000;49;159022;Angers Saint-Laud;5;41;46;direct;7;Trélazé (20 min)
+Drefféac;44530;44;2288;Drefféac;5;41;46;direct;2;Pontchâteau (15 min), Saint-Gildas-des-Bois (10 min), Sévérac (20 min)
+Montrelais;44370;44;859;Ingrandes-Le Fresne-sur-Loire;10;36;46;direct;3;Varades - Saint-Florent le Vieil (15 min), Champtocé-sur-Loire (15 min)
+La Boissière-de-Montaigu;85600;85;2311;Montaigu;20;28;48;direct;4;
+La Marne;44270;44;1586;Port-Saint-Père - Saint-Mars;20;28;48;direct;6;Machecoul (15 min)
+La Planche;44140;44;2810;Montaigu;20;28;48;direct;4;
+La Romagne;49740;49;2028;Boussay - La Bruffière;20;28;48;direct;3;
+Saint-Germain-des-Prés;49170;49;1388;Champtocé-sur-Loire;10;38;48;direct;2;Ingrandes-Le Fresne-sur-Loire (15 min), La Possonnière (20 min)
+Saint-Jean-de-Boiseau;44640;44;6067;Port-Saint-Père - Saint-Mars;20;28;48;direct;6;Sainte-Pazanne (20 min)
+Besné;44160;44;3322;Pontchâteau;15;34;49;direct;3;Donges (20 min), Drefféac (20 min), Montoir-de-Bretagne (20 min)
+Cheix-en-Retz;44640;44;1182;Sainte-Pazanne;15;34;49;direct;6;Port-Saint-Père - Saint-Mars (20 min), Saint-Hilaire-de-Chaléons (15 min)
+Crossac;44160;44;2974;Pontchâteau;15;34;49;direct;3;Montoir-de-Bretagne (20 min)
+Missillac;44780;44;5709;Pontchâteau;15;34;49;direct;3;Saint-Gildas-des-Bois (15 min), Drefféac (20 min), Sévérac (15 min)
+Notre-Dame-des-Landes;44130;44;2360;Cordemais;20;29;49;direct;4;
+Rouans;44640;44;3301;Sainte-Pazanne;15;34;49;direct;6;Port-Saint-Père - Saint-Mars (20 min), Saint-Hilaire-de-Chaléons (15 min)
+Bellevigny;85170;85;6240;Bellevigny;5;45;50;direct;4;L'Herbergement - Les Brouzils (20 min)
+Chauché;85140;85;2613;L'Herbergement - Les Brouzils;15;35;50;direct;4;
+Chavagnes-en-Paillers;85250;85;3726;L'Herbergement - Les Brouzils;15;35;50;direct;4;
+La Copechagnière;85260;85;1046;L'Herbergement - Les Brouzils;15;35;50;direct;4;Bellevigny (20 min)
+La Rabatelière;85250;85;1024;L'Herbergement - Les Brouzils;15;35;50;direct;4;
+Machecoul-Saint-Même;44270;44;7689;Machecoul;5;45;50;direct;3;
+Saint-Denis-la-Chevasse;85170;85;2419;L'Herbergement - Les Brouzils;15;35;50;direct;4;Bellevigny (15 min)
+Vieillevigne;44116;44;4150;L'Herbergement - Les Brouzils;15;35;50;direct;4;Montaigu (20 min)
+Mauges-sur-Loire;49110;49;18695;Ingrandes-Le Fresne-sur-Loire;15;36;51;direct;3;Champtocé-sur-Loire (20 min)
+Saint-Gildas-des-Bois;44530;44;3860;Saint-Gildas-des-Bois;5;46;51;direct;2;Drefféac (10 min), Sévérac (10 min)
+Sainte-Anne-sur-Brivet;44160;44;3063;Drefféac;10;41;51;direct;2;Pontchâteau (20 min), Saint-Gildas-des-Bois (15 min)
+Villeneuve-en-Retz;44580;44;5120;Bourgneuf-en-Retz;5;47;52;direct;3;Saint-Hilaire-de-Chaléons (15 min), Sainte-Pazanne (20 min), Les Moutiers-en-Retz (15 min), La Bernerie-en-Retz (15 min)
+Chalonnes-sur-Loire;49290;49;6659;Champtocé-sur-Loire;15;38;53;direct;2;La Possonnière (15 min), Savennières - Béhuard (20 min)
+Saint-Augustin-des-Bois;49170;49;1295;Champtocé-sur-Loire;15;38;53;direct;2;Ingrandes-Le Fresne-sur-Loire (20 min), La Possonnière (20 min)
+Saint-Georges-sur-Loire;49170;49;3836;Champtocé-sur-Loire;15;38;53;direct;2;Ingrandes-Le Fresne-sur-Loire (20 min), La Possonnière (15 min), Savennières - Béhuard (15 min)
+La Possonnière;49170;49;2501;La Possonnière;5;49;54;direct;4;Savennières - Béhuard (10 min)
+La Roche-Bernard;56130;56;746;Pontchâteau;20;34;54;direct;3;
+Sainte-Reine-de-Bretagne;44160;44;2484;Pontchâteau;20;34;54;direct;3;Drefféac (20 min)
+Vue;44640;44;1753;Sainte-Pazanne;20;34;54;direct;6;Saint-Hilaire-de-Chaléons (20 min)
+Chaumes-en-Retz;44320;44;7440;Saint-Hilaire-de-Chaléons;15;40;55;direct;3;Sainte-Pazanne (20 min), Bourgneuf-en-Retz (15 min), Les Moutiers-en-Retz (15 min), La Bernerie-en-Retz (15 min)
+Les Lucs-sur-Boulogne;85170;85;3701;L'Herbergement - Les Brouzils;20;35;55;direct;4;Bellevigny (15 min)
+Redon;35600;35;9542;Redon;5;50;55;direct;4;
+Rocheservière;85620;85;3594;L'Herbergement - Les Brouzils;20;35;55;direct;4;
+Beaucouzé;49070;49;5732;Angers Saint-Laud;15;41;56;direct;7;Savennières - Béhuard (20 min)
+Bouchemaine;49080;49;6580;Angers Saint-Laud;15;41;56;direct;7;La Possonnière (20 min), Savennières - Béhuard (15 min)
+Guenrouet;44530;44;3673;Drefféac;15;41;56;direct;2;Saint-Gildas-des-Bois (15 min), Sévérac (15 min)
+Saint-Malo-de-Guersac;44550;44;3203;Montoir-de-Bretagne;10;46;56;direct;3;Saint-Nazaire (20 min), La Croix de Méan (20 min), Penhoët (20 min)
+Saint-Nazaire;44600;44;74568;Saint-Nazaire;10;46;56;direct;5;Penhoët (10 min), La Croix de Méan (15 min), Montoir-de-Bretagne (20 min)
+Sainte-Gemmes-sur-Loire;49130;49;3685;Angers Saint-Laud;15;41;56;direct;7;Trélazé (20 min), Savennières - Béhuard (20 min)
+Val d'Erdre-Auxence;49370;49;4981;Ingrandes-Le Fresne-sur-Loire;20;36;56;direct;3;Champtocé-sur-Loire (20 min)
+Les Moutiers-en-Retz;44760;44;1939;Les Moutiers-en-Retz;5;52;57;direct;3;Bourgneuf-en-Retz (10 min), La Bernerie-en-Retz (10 min)
+Sévérac;44530;44;1690;Sévérac;5;52;57;direct;4;Saint-Gildas-des-Bois (10 min), Pontchâteau (20 min), Drefféac (20 min)
+Bécon-les-Granits;49370;49;2811;Champtocé-sur-Loire;20;38;58;direct;2;
+Saint-Martin-du-Fouilloux;49170;49;1705;Champtocé-sur-Loire;20;38;58;direct;2;Angers Saint-Laud (20 min), La Possonnière (15 min), Savennières - Béhuard (15 min)
+Béhuard;49170;49;115;La Possonnière;10;49;59;direct;4;Savennières - Béhuard (5 min)
+La Roche-sur-Yon;85000;85;54849;La Roche-sur-Yon;5;54;59;direct;5;
+Savennières;49170;49;1349;La Possonnière;10;49;59;direct;4;Savennières - Béhuard (5 min)
+Beaufou;85170;85;1683;Bellevigny;15;45;60;direct;4;
+Chauvé;44320;44;3070;Saint-Hilaire-de-Chaléons;20;40;60;direct;3;Bourgneuf-en-Retz (20 min), La Bernerie-en-Retz (15 min), Les Moutiers-en-Retz (20 min)
+Le Poiré-sur-Vie;85170;85;8649;Bellevigny;15;45;60;direct;4;
+Paulx;44270;44;2054;Machecoul;15;45;60;direct;3;
+Pornichet;44380;44;12800;Pornichet;5;55;60;direct;2;Montoir-de-Bretagne (20 min), Saint-Nazaire (20 min), La Croix de Méan (20 min), La Baule Les Pins (15 min), Penhoët (20 min)
+Saint-Nicolas-de-Redon;44460;44;3311;Redon;10;50;60;direct;4;Sévérac (20 min)
+Saint-Perreux;56350;56;1086;Redon;10;50;60;direct;4;
+Avrillé;49240;49;15251;Angers Saint-Laud;20;41;61;direct;7;
+Briollay;49125;49;3225;Angers Saint-Laud;20;41;61;direct;7;
+Cantenay-Épinard;49460;49;2415;Angers Saint-Laud;20;41;61;direct;7;
+Corzé;49140;49;1991;Angers Saint-Laud;20;41;61;direct;7;
+Fégréac;44460;44;2243;Saint-Gildas-des-Bois;15;46;61;direct;2;Sévérac (15 min), Redon (20 min)
+La Bernerie-en-Retz;44760;44;3536;La Bernerie-en-Retz;5;56;61;direct;3;Les Moutiers-en-Retz (10 min), Bourgneuf-en-Retz (15 min)
+Le Plessis-Grammoire;49124;49;2664;Angers Saint-Laud;20;41;61;direct;7;Trélazé (15 min)
+Longuenée-en-Anjou;49220;49;6571;Angers Saint-Laud;20;41;61;direct;7;
+Montreuil-Juigné;49460;49;7808;Angers Saint-Laud;20;41;61;direct;7;
+Saint-Barthélemy-d'Anjou;49124;49;9720;Angers Saint-Laud;20;41;61;direct;7;Trélazé (10 min)
+Saint-Lambert-la-Potherie;49070;49;2974;Angers Saint-Laud;20;41;61;direct;7;
+Saint-Léger-de-Linières;49070;49;3866;Angers Saint-Laud;20;41;61;direct;7;La Possonnière (20 min), Savennières - Béhuard (20 min)
+Verrières-en-Anjou;49112;49;8116;Angers Saint-Laud;20;41;61;direct;7;Trélazé (20 min)
+Écouflant;49000;49;4749;Angers Saint-Laud;20;41;61;direct;7;
+Bouin;85230;85;2205;Bourgneuf-en-Retz;15;47;62;direct;3;Machecoul (20 min), Les Moutiers-en-Retz (20 min)
+Challans;85300;85;22943;Challans;5;57;62;direct;2;
+Cholet;49300;49;54404;Cholet;5;57;62;direct;3;
+Saint-Dolay;56130;56;2645;Sévérac;10;52;62;direct;4;Drefféac (20 min), Saint-Gildas-des-Bois (20 min)
+Théhillac;56130;56;611;Sévérac;10;52;62;direct;4;Saint-Gildas-des-Bois (15 min)
+Trélazé;49800;49;16333;Trélazé;5;58;63;direct;3;
+Rochefort-sur-Loire;49190;49;2333;La Possonnière;15;49;64;direct;4;Savennières - Béhuard (10 min)
+Allaire;56350;56;3955;Redon;15;50;65;direct;4;
+Bains-sur-Oust;35600;35;3535;Redon;15;50;65;direct;4;
+Bois-de-Céné;85710;85;2256;Machecoul;20;45;65;direct;3;Bourgneuf-en-Retz (20 min), Challans (20 min)
+Dompierre-sur-Yon;85170;85;4625;Bellevigny;20;45;65;direct;4;
+La Garnache;85710;85;5515;Machecoul;20;45;65;direct;3;Challans (15 min)
+La Genétouze;85190;85;2011;Bellevigny;20;45;65;direct;4;La Roche-sur-Yon (20 min)
+La Merlatière;85140;85;1009;Bellevigny;20;45;65;direct;4;
+Legé;44650;44;4817;Bellevigny;20;45;65;direct;4;
+Mouilleron-le-Captif;85000;85;5273;Bellevigny;20;45;65;direct;4;La Roche-sur-Yon (15 min)
+Palluau;85670;85;1128;Bellevigny;20;45;65;direct;4;
+Saint-Jean-la-Poterie;56350;56;1429;Redon;15;50;65;direct;4;
+Saint-Vincent-sur-Oust;56350;56;1679;Redon;15;50;65;direct;4;
+Saint-Étienne-de-Mer-Morte;44270;44;1782;Machecoul;20;45;65;direct;3;
+Saint-André-des-Eaux;44117;44;7013;Saint-Nazaire;20;46;66;direct;5;Pornichet (15 min), La Baule Les Pins (15 min)
+Saint-Brevin-les-Pins;44250;44;14541;Montoir-de-Bretagne;20;46;66;direct;3;La Croix de Méan (20 min)
+Saint-Joachim;44720;44;4112;Montoir-de-Bretagne;20;46;66;direct;3;
+Denée;49190;49;1449;La Possonnière;20;49;69;direct;4;Savennières - Béhuard (15 min)
+La Baule-Escoublac;44500;44;16912;La Baule Les Pins;10;59;69;direct;2;Pornichet (15 min)
+Venansault;85190;85;4757;La Roche-sur-Yon;15;54;69;direct;5;
+Avessac;44460;44;2452;Redon;20;50;70;direct;4;Sévérac (20 min)
+Corsept;44560;44;2594;La Croix de Méan;20;50;70;direct;3;
+Cournon;56200;56;812;Redon;20;50;70;direct;4;
+Peillac;56220;56;1873;Redon;20;50;70;direct;4;
+Renac;35660;35;1027;Redon;20;50;70;direct;4;
+Rieux;56350;56;2856;Redon;20;50;70;direct;4;Sévérac (20 min)
+Saint-Jacut-les-Pins;56220;56;1745;Redon;20;50;70;direct;4;
+Sainte-Marie;35600;35;2247;Redon;20;50;70;direct;4;
+Pornic;44210;44;18745;La Bernerie-en-Retz;15;56;71;direct;3;Les Moutiers-en-Retz (20 min)
+Mazières-en-Mauges;49280;49;1240;Cholet;15;57;72;direct;3;
+Nuaillé;49340;49;1459;Cholet;15;57;72;direct;3;
+Saint-Christophe-du-Ligneron;85670;85;2727;Challans;15;57;72;direct;2;
+Saint-Léger-sous-Cholet;49280;49;3106;Cholet;15;57;72;direct;3;
+Soullans;85300;85;4654;Challans;15;57;72;direct;2;
+Aizenay;85190;85;10365;La Roche-sur-Yon;20;54;74;direct;5;
+Aubigny-Les Clouzeaux;85430;85;7191;La Roche-sur-Yon;20;54;74;direct;5;
+La Chaize-le-Vicomte;85310;85;3948;La Roche-sur-Yon;20;54;74;direct;5;
+Nesmy;85310;85;3100;La Roche-sur-Yon;20;54;74;direct;5;
+Chaudefonds-sur-Layon;49290;49;949;Savennières - Béhuard;15;60;75;1 correspondance;3;
+Guérande;44350;44;16804;Pornichet;20;55;75;direct;2;La Baule Les Pins (20 min)
+Saint-Père-en-Retz;44320;44;4894;La Bernerie-en-Retz;20;56;76;direct;3;
+Bégrolles-en-Mauges;49122;49;2110;Cholet;20;57;77;direct;3;
+Châteauneuf;85710;85;1140;Challans;20;57;77;direct;2;
+Commequiers;85220;85;3735;Challans;20;57;77;direct;2;
+Froidfond;85300;85;2208;Challans;20;57;77;direct;2;
+La Séguinière;49280;49;4248;Cholet;20;57;77;direct;3;
+La Tessoualle;49280;49;3167;Cholet;20;57;77;direct;3;
+Le May-sur-Èvre;49122;49;3920;Cholet;20;57;77;direct;3;
+Le Perrier;85300;85;2280;Challans;20;57;77;direct;2;
+Maché;85190;85;1831;Challans;20;57;77;direct;2;
+Maulévrier;49360;49;3172;Cholet;20;57;77;direct;3;
+Saint-Paul-Mont-Penit;85670;85;880;Challans;20;57;77;direct;2;
+Sallertaine;85300;85;3518;Challans;20;57;77;direct;2;
+Toutlemonde;49360;49;1305;Cholet;20;57;77;direct;3;
+Trémentines;49340;49;3101;Cholet;20;57;77;direct;3;
+Les Garennes sur Loire;49320;49;4663;Trélazé;20;58;78;direct;3;
+Les Ponts-de-Cé;49130;49;13149;Trélazé;20;58;78;direct;3;
+Mûrs-Erigné;49610;49;6408;Trélazé;20;58;78;direct;3;
+Saint-Melaine-sur-Aubance;49610;49;2216;Trélazé;20;58;78;direct;3;
+Sarrigné;49800;49;935;Trélazé;20;58;78;direct;3;
+Soulaines-sur-Aubance;49610;49;1329;Trélazé;20;58;78;direct;3;
+Beaulieu-sur-Layon;49750;49;1345;Savennières - Béhuard;20;60;80;1 correspondance;3;
+Mozé-sur-Louet;49610;49;2031;Savennières - Béhuard;20;60;80;1 correspondance;3;
+Saint-Jean-de-la-Croix;49130;49;232;Savennières - Béhuard;20;60;80;1 correspondance;3;
+Val-du-Layon;49190;49;3510;Savennières - Béhuard;20;60;80;1 correspondance;3;
