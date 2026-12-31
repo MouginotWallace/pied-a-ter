@@ -1,14 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="Pied-à-TER">
-<title>Pied-à-TER</title>
-<rect width="1024" height="1024" rx="230" fill="#123B36"/>
-  <mask id="voie" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024"><rect width="1024" height="1024" fill="#fff"/>
-  <path fill="#000" d="M465.4 494 L344 812 H408 L483.2 494 Z"/>
-  <path fill="#000" d="M558.6 494 L680 812 H616 L540.8 494 Z"/>
-  <rect fill="#000" x="425.5" y="534" width="173.0" height="22" rx="4.8"/>
-  <rect fill="#000" x="381.8" y="616" width="260.5" height="33" rx="7.3"/>
-  <rect fill="#000" x="323.5" y="726" width="377.0" height="46" rx="10.1"/>
-  </mask>
-  <path fill="#F6F5EC" mask="url(#voie)" d="M512 372 L748 582 V788 Q748 812 724 812 H300 Q276 812 276 788 V582 Z"/>
-  <path fill="none" stroke="#F2603C" stroke-width="84" stroke-linecap="round" stroke-linejoin="round" d="M206 530 L512 258 L818 530"/>
-  <path fill="none" stroke="#F2603C" stroke-width="76" stroke-linecap="round" d="M250 226 L306 289"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192" role="img" aria-label="Pied-à-TER"><title>Pied-à-TER</title><defs><clipPath id="i"><rect width="192" height="192" rx="43"/></clipPath></defs><g clip-path="url(#i)"><path fill="#B9D9E3" d="M0 0h192v192H0z"/><path fill="#5F9C93" d="M0 108C50 84 120 86 192 112V192H0z"/><g transform="translate(7 20)"><path fill="#D9DDCB" d="M88 44h48v44H88z"/><path fill="#F6F5EC" d="M32 46L61 15L92 47V88H32z"/><path fill="#F2603C" d="M61 12h50l33 35H92z"/><path fill="#C6452A" d="M21 47L61 12l8 8.5L32 54z"/><rect x="50" y="48" width="18" height="22" rx="3" fill="#123B36"/><rect x="104" y="54" width="17" height="16" rx="3" fill="#123B36"/><path fill="#F2603C" d="M12 80H128q26 0 37 28l9 18q3 12-8 12H4V88q0-8 8-8z"/><path fill="#F6F5EC" d="M4 119H171l3.4 7H4z"/><rect x="16.0" y="92" width="51.0" height="19" rx="3" fill="#123B36"/><rect x="75.0" y="92" width="51.0" height="19" rx="3" fill="#123B36"/><path fill="#123B36" d="M134 92h2q13 1 20 19h-22z"/></g><path fill="#123B36" d="M0 158h192v34H0z"/></g></svg>
