@@ -1,4 +1,4 @@
-# Pied-à-TER
+# <img src="docs/logo.svg" alt="Pied-à-TER" width="368">
 
 **Trouver où habiter près d'une gare quand on travaille dans une grande ville.**
 
@@ -51,6 +51,12 @@ Les tableaux utilisent le point-virgule comme séparateur. Une commune entre deu
 4. Touchez une commune pour voir ses gares, le temps de train et le nombre de départs le matin.
 5. Copiez la liste des communes et utilisez-la sur votre site d'annonces.
 
+## Accessibilité
+
+La page a été conçue en suivant le [RGAA 4.1](https://accessibilite.numerique.gouv.fr/) : utilisation complète au clavier, liens d'évitement, contrastes, tableau et formulaire balisés, messages pour les lecteurs d'écran, affichage sans défilement horizontal à 320 pixels de large, texte agrandi à 200 %.
+
+Elle n'a pas été auditée : aucun taux de conformité n'est annoncé. La carte n'est pas lisible par un lecteur d'écran ; la liste et les fiches des communes donnent les mêmes temps et les mêmes gares.
+
 ## Ce que les temps comptent, ou pas
 
 | | Méthode |
@@ -82,6 +88,8 @@ python -m http.server 8000 --directory docs
 ```
 
 Puis ouvrir http://localhost:8000. Chaque ville a son adresse, par exemple http://localhost:8000/#lille, et chaque gare d'arrivée aussi : http://localhost:8000/#lyon-perrache.
+
+La page tient en trois fichiers : `docs/index.html`, `docs/style.css` et `docs/app.js`. Après avoir changé une couleur, lancez `python scripts/verif_contrastes.py`.
 
 ### Recalculer une ville
 
