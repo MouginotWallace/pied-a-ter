@@ -2,7 +2,8 @@
    Chaque paire texte/fond est contrôlée par scripts/verif_contrastes.py (RGAA 3.2 et 3.3). */
 @font-face{font-family:Outfit;src:url(polices/outfit.woff2) format("woff2");font-weight:600;font-display:swap}
 @font-face{font-family:"Hanken Grotesk";src:url(polices/hanken-grotesk.woff2) format("woff2");font-weight:400 700;font-display:swap}
-:root{color-scheme:light dark;
+/* Version claire pour tout le monde. Pour suivre à nouveau le réglage de l'appareil : color-scheme:light dark */
+:root{color-scheme:only light;
 --sapin:#123B36;--tuile:#F2603C;--colza:#F5C542;--chaux:#F6F5EC;--sur-tuile:#0B2522;
 --fond:light-dark(#F6F5EC,#0B2522);--surface:light-dark(#FFFFFF,#143632);--surface-douce:light-dark(#E4ECDD,#1D4640);
 --encre:light-dark(#123B36,#F6F5EC);--encre-douce:light-dark(#48605A,#B3C7BF);--encre-tuile:light-dark(#A83412,#FF9F82);
