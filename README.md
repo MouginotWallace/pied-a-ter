@@ -1,4 +1,4 @@
-# <img src="docs/logo.svg" alt="Pied-à-TER" width="368">
+# <picture><source media="(prefers-color-scheme: dark)" srcset="docs/logo-fond-sombre.svg"><img src="docs/logo.svg" alt="Pied-à-TER" width="368"></picture>
 
 **Trouver où habiter près d'une gare quand on travaille dans une grande ville.**
 
@@ -53,9 +53,15 @@ Les tableaux utilisent le point-virgule comme séparateur. Une commune entre deu
 
 ## Accessibilité
 
-La page a été conçue en suivant le [RGAA 4.1](https://accessibilite.numerique.gouv.fr/) : utilisation complète au clavier, liens d'évitement, contrastes, tableau et formulaire balisés, messages pour les lecteurs d'écran, affichage sans défilement horizontal à 320 pixels de large, texte agrandi à 200 %.
+La page a été conçue en suivant le [RGAA 4.1](https://accessibilite.numerique.gouv.fr/) : utilisation complète au clavier, liens d'évitement, contrastes, listes et formulaires balisés, messages pour les lecteurs d'écran, affichage sans défilement horizontal à 320 pixels de large, texte agrandi à 200 %.
 
 Elle n'a pas été auditée : aucun taux de conformité n'est annoncé. La carte n'est pas lisible par un lecteur d'écran ; la liste et les fiches des communes donnent les mêmes temps et les mêmes gares.
+
+## Couleurs et polices
+
+Le temps se lit en trois couleurs, toujours avec le nombre de minutes écrit : jaune jusqu'à 30 min, vert jusqu'à 45, bleu jusqu'à 60. Elles portent sur le total voiture et train.
+
+Les polices [Outfit](https://github.com/Outfitio/Outfit-Fonts) et [Hanken Grotesk](https://github.com/marcologous/hanken-grotesk) sont servies par le site, sans appel à Google. Leur licence, l'OFL, est dans [`docs/polices`](docs/polices).
 
 ## Ce que les temps comptent, ou pas
 

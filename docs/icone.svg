@@ -1,1 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><clipPath id="t"><rect width="64" height="64" rx="14"/></clipPath><g clip-path="url(#t)"><rect width="64" height="64" fill="#0e3d7e"/><path d="M32 9.5 55 29.5H49V50H15V29.5H9Z" fill="#fff" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><path d="M22.5 52V38a9.5 9.5 0 0 1 19 0V52Z" fill="#0e3d7e"/><g fill="none"><g stroke="#9cc3f5"><path d="M26.3 42.5H37.7" stroke-width="1.7"/><path d="M23.4 47.3H40.6" stroke-width="2.4"/><path d="M18.4 55.5H45.6" stroke-width="3.4"/></g><path d="M17.1 66 30.7 37M46.9 66 33.3 37" stroke="#ff6f47" stroke-width="3.2"/></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="Pied-à-TER">
+<title>Pied-à-TER</title>
+<rect width="1024" height="1024" rx="230" fill="#123B36"/>
+  <mask id="voie" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024"><rect width="1024" height="1024" fill="#fff"/>
+  <path fill="#000" d="M465.4 494 L344 812 H408 L483.2 494 Z"/>
+  <path fill="#000" d="M558.6 494 L680 812 H616 L540.8 494 Z"/>
+  <rect fill="#000" x="425.5" y="534" width="173.0" height="22" rx="4.8"/>
+  <rect fill="#000" x="381.8" y="616" width="260.5" height="33" rx="7.3"/>
+  <rect fill="#000" x="323.5" y="726" width="377.0" height="46" rx="10.1"/>
+  </mask>
+  <path fill="#F6F5EC" mask="url(#voie)" d="M512 372 L748 582 V788 Q748 812 724 812 H300 Q276 812 276 788 V582 Z"/>
+  <path fill="none" stroke="#F2603C" stroke-width="84" stroke-linecap="round" stroke-linejoin="round" d="M206 530 L512 258 L818 530"/>
+  <path fill="none" stroke="#F2603C" stroke-width="76" stroke-linecap="round" d="M250 226 L306 289"/>
+</svg>
