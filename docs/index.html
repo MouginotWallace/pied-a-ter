@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Habiter près du TER</title>
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pied-à-TER : où habiter autour de Lyon</title>
 <meta name="description" content="Carte des communes à 20 minutes de voiture ou moins d'une gare TER autour de Lyon, avec le temps de trajet jusqu'à Part-Dieu.">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" integrity="sha384-c6Rcwz4e4CITMbu/NBmnNS8yN2sC3cUElMEMfP3vqqKFp7GOYaaBBCqmaWBjmkjb" crossorigin="anonymous">
 <style>
@@ -7,7 +7,7 @@
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Libre Franklin",system-ui,sans-serif;overflow-x:clip}
 header{background:var(--head);color:#fff;padding:24px max(4vw,16px)}
-h1{font-size:clamp(28px,4.4vw,44px);line-height:1.05;font-weight:800;margin:0 0 8px;max-width:22ch}header p{margin:0;max-width:68ch}
+h1{font-size:clamp(28px,4.4vw,44px);line-height:1.05;font-weight:800;margin:0 0 8px;max-width:22ch}header p{margin:0;max-width:68ch}header .nom{font-size:20px;font-weight:600;margin-bottom:6px}
 form{display:flex;flex-wrap:wrap;gap:14px 20px;padding:16px max(4vw,16px);border-bottom:1px solid var(--line);align-items:end}
 label{display:grid;gap:4px;font-size:14px;color:var(--mute);flex:1 1 160px}
 select,input,button{font:16px "Libre Franklin",system-ui,sans-serif;height:44px;padding:0 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);width:100%}
@@ -26,7 +26,7 @@ td button{all:unset;cursor:pointer;font-weight:600;padding:2px 0}td button:focus
 section{padding:28px max(4vw,16px)}section h2{font-size:24px;margin:0 0 10px}a{color:var(--b)}section li{margin:0 0 8px;max-width:75ch}section ul{padding-left:20px;margin:0}
 @media(max-width:820px){main{grid-template-columns:minmax(0,1fr)}#map{height:58vh}#side{border:0;height:auto}#list{max-height:70vh}th,td{padding-inline:4px}table{font-size:13px}th:last-child,td:last-child{padding-right:14px}}
 </style></head><body>
-<header><h1 id="h">Communes à 20 minutes d'une gare TER</h1><p>Temps total = voiture jusqu'à la gare, puis TER et métro jusqu'à Part-Dieu. Touchez une commune ou une gare sur la carte.</p></header>
+<header><p class="nom">Pied-à-TER</p><h1 id="h">Communes à 20 minutes d'une gare TER</h1><p>Temps total = voiture jusqu'à la gare, puis TER et métro jusqu'à Part-Dieu. Touchez une commune ou une gare sur la carte.</p></header>
 <form id="f"><label>Temps total maximum<select id="tot"><option value="999">Tout le périmètre</option><option value="30">30 min</option><option value="40">40 min</option><option value="50">50 min</option><option value="60">60 min</option><option value="70">70 min</option></select></label>
 <label>Voiture maximum<select id="car"><option value="20">20 min</option><option value="15">15 min</option><option value="10">10 min</option><option value="5">5 min</option></select></label>
 <label>Gare<select id="gare"><option value="">Toutes les gares</option></select></label>
