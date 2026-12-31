@@ -17,13 +17,13 @@ L.Layer.include({_addFocusListeners(){}});
 
 // IDX : villes ; V : ville affichée ; ARR, A : gares d'arrivée et celle choisie ; G : gares ; C : communes
 let IDX=[],V,ARR=[],A=0,G,C,map,R,P={},rows=[],par=new Map(),shown=PAGE,sel=null,retour=null,dernier=null,tour=0,auto=true;
-let couches=[],ZO=[],ZF=[],zo,zf,ra,gm=[];
+let couches=[],ZO=[],ZF=[],zo,zf,gm=[];
 
 // Le curseur va de 20 à 80 min ; 80 veut dire « sans limite » (20 min de voiture et 60 de train au plus)
 const total=()=>+$('tot').value>=80?999:+$('tot').value;
 // Les trois couronnes de la charte, puis « plus loin »
 const classe=t=>t<=30?1:t<=45?2:t<=60?3:4;
-const PAYSAGE=['colza','pre','brume','soir'];
+const PAYSAGE=['pre','colza','soir','soir'];
 const how=g=>g.corr===0?'direct':g.corr+' correspondance'+(g.corr>1?'s':'');
 const precis=()=>V.id==='lyon'&&A===0;
 const dep=g=>precis()?g.n+' départs entre 6 h et 9 h 30':g.n+' départs pour arriver entre 7 h 30 et 9 h 30';
@@ -131,8 +131,8 @@ const DEFAUT='60';
 function effacer(){$('q').value='';$('car').value='20';$('gare').value='';$('corr').checked=false;$('tot').value=DEFAUT;run();$('res').focus({preventScroll:true});montrer($('resultats'))}
 
 function theme(){
- P={c1:css('--colza'),c2:css('--pre'),c3:css('--brume'),c4:css('--loin'),zone:css('--surface'),encre:css('--encre'),bord:css('--trait-fort'),tuile:css('--tuile'),surface:css('--surface')};if(!C)return;
- zo.setStyle({color:P.bord});zf.setStyle({fillColor:P.zone});ra.setStyle({color:P.tuile});gm.forEach(m=>m.setStyle({color:P.encre,fillColor:P.surface}));peindre();
+ P={c1:css('--t1'),c2:css('--t2'),c3:css('--t3'),c4:css('--t4'),zone:css('--surface'),encre:css('--encre'),bord:css('--trait-fort'),surface:css('--surface')};if(!C)return;
+ zo.setStyle({color:P.bord});zf.setStyle({fillColor:P.zone});gm.forEach(m=>m.setStyle({color:P.encre,fillColor:P.surface}));peindre();
 }
 const lire=u=>fetch(u).then(r=>{if(!r.ok)throw Error(u);return r.json()});
 
@@ -180,7 +180,8 @@ async function ville(id,arr){
  zo=add(L.featureGroup());zf=add(L.featureGroup());
  C.forEach((c,i)=>{c.l=L.polygon(geo.com[i].map(q=>q.map(flip)),{renderer:R.com,pane:'com'}).on('click',()=>{if(c.o.length)pick(c)}).bindTooltip(()=>{const r=par.get(c),e=el('div');e.append(el('strong',c.nom),el('div',r?`${r.t} min : ${r.d} en voiture, ${G[r.i].t} en train depuis ${G[r.i].nom}`:'Hors de vos réglages'));return e},{sticky:true})});
  add(L.featureGroup(C.map(c=>c.l)));
- ra=add(L.polyline(geo.rail.map(flip),{renderer:R.rail,pane:'rail',weight:3,opacity:1,interactive:false}));
+ // Voies ferrées : trait foncé bordé de clair, lisible sur toutes les couleurs de temps, en clair comme en sombre
+ const rail=geo.rail.map(flip);[['--chaux',5],['--sur-tuile',2.5]].forEach(([c,weight])=>add(L.polyline(rail,{renderer:R.rail,pane:'rail',color:css(c),weight,opacity:1,interactive:false})));
  const dense=G.length>150;
  gm=G.map((x,i)=>L.circleMarker([x.xy[1],x.xy[0]],{renderer:R.gares,pane:'gares',radius:dense?3:5,weight:dense?1.5:2.5,fillOpacity:1}).bindTooltip(()=>{const e=el('div');e.append(el('strong','Gare '+de(x.nom)),el('div',`${x.t} min jusqu'à ${ARR[A].nom}, ${how(x)}`));return e}).on('click',()=>{$('gare').value=$('gare').value===String(i)?'':i;run()}));
  // Quelques noms de villes, les plus peuplées, assez loin les unes des autres
