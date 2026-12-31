@@ -1,132 +1,111 @@
-<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pied-à-TER : où habiter près d'une gare</title>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Où habiter près d'une gare | Pied-à-TER</title>
 <meta name="description" content="Carte des communes à 20 minutes de voiture ou moins d'une gare, autour de 12 métropoles françaises, avec le temps de trajet en train jusqu'au centre.">
+<meta name="theme-color" content="#0e3d7e">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icone-180.png">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" integrity="sha384-c6Rcwz4e4CITMbu/NBmnNS8yN2sC3cUElMEMfP3vqqKFp7GOYaaBBCqmaWBjmkjb" crossorigin="anonymous">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#121416);--ink:light-dark(#14181d,#eceff2);--mute:light-dark(#59616b,#a5adb6);--line:light-dark(#d9dde2,#343a41);--land:light-dark(#eef0f2,#1c2024);--zone:light-dark(#dfe3e8,#2b3138);--a:light-dark(#0e3d7e,#9dc8f7);--b:light-dark(#2370cd,#519ced);--c:light-dark(#6aabf1,#2370cd);--d:light-dark(#b6d5f8,#0f4a96);--hot:light-dark(#d43d1a,#ff7a54);--head:#0e3d7e}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Libre Franklin",system-ui,sans-serif;overflow-x:clip}
-header{background:var(--head);color:#fff;padding:24px max(4vw,16px)}
-h1{font-size:clamp(28px,4.4vw,44px);line-height:1.05;font-weight:800;margin:0 0 8px;max-width:22ch}header p{margin:0;max-width:68ch}header .nom{font-size:20px;font-weight:600;margin-bottom:6px}
-#menu{display:flex;flex-wrap:wrap;align-items:end;gap:10px 16px;margin-bottom:22px}#menu .nom{flex:1 1 auto;margin:0;align-self:center}#menu label{color:#fff;flex:0 1 250px}#menu select{border-color:#fff}
-form{display:flex;flex-wrap:wrap;gap:14px 20px;padding:16px max(4vw,16px);border-bottom:1px solid var(--line);align-items:end}
-label{display:grid;gap:4px;font-size:14px;color:var(--mute);flex:1 1 160px}
-select,input,button{font:16px "Libre Franklin",system-ui,sans-serif;height:44px;padding:0 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);width:100%}
-button{background:var(--head);color:#fff;border-color:var(--head);font-weight:600;cursor:pointer;width:auto}
-:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
-main{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
-#map{height:min(76vh,760px);background:var(--land);z-index:0;font:inherit}
-.leaflet-tooltip.v{background:none;border:0;box-shadow:none;color:var(--ink);font:600 13px "Libre Franklin",sans-serif;text-shadow:0 0 3px var(--bg),0 0 3px var(--bg),0 0 3px var(--bg);padding:0}.leaflet-tooltip.v::before{display:none}
-.leaflet-tooltip{font:14px/1.4 "Libre Franklin",sans-serif}
-#side{display:flex;flex-direction:column;height:min(76vh,760px);border-left:1px solid var(--line)}
-#fiche{padding:14px 16px;border-bottom:1px solid var(--line)}#fiche h2{margin:0 0 4px;font-size:20px}#fiche p{margin:0 0 6px}#fiche ul{margin:0;padding:0;list-style:none;max-height:170px;overflow:auto}#fiche li{padding:3px 0;font-size:15px}
-#list{overflow:auto;flex:1}table{border-collapse:collapse;width:100%;font-size:14px}th{position:sticky;top:0;background:var(--bg);text-align:left;font-weight:600;color:var(--mute);padding:8px}td{padding:9px 8px;border-top:1px solid var(--line);vertical-align:top}th:first-child,td:first-child{padding-left:16px}td:nth-child(n+3),th:nth-child(n+3){text-align:right;font-variant-numeric:tabular-nums}
-td button{all:unset;cursor:pointer;font-weight:600;padding:2px 0}td button:focus-visible{outline:3px solid var(--hot)}td small{color:var(--mute);font-size:13px;display:block}tr.on{background:var(--zone)}
-#more{margin:12px 16px;display:block}
-.leg{display:flex;flex-wrap:wrap;gap:6px 18px;padding:10px max(4vw,16px);font-size:14px;border-block:1px solid var(--line)}.leg i{display:inline-block;width:16px;height:12px;margin-right:6px;border-radius:2px}
-section{padding:28px max(4vw,16px)}section h2{font-size:24px;margin:0 0 10px}a{color:var(--b)}section li{margin:0 0 8px;max-width:75ch}section ul{padding-left:20px;margin:0}
-@media(max-width:600px){#menu .nom{flex-basis:100%}#menu label{flex:1 1 140px}}
-@media(max-width:820px){main{grid-template-columns:minmax(0,1fr)}#map{height:58vh}#side{border:0;height:auto}#list{max-height:70vh}th,td{padding-inline:4px}table{font-size:13px}th:last-child,td:last-child{padding-right:14px}}
-</style></head><body>
-<header><div id="menu"><p class="nom">Pied-à-TER</p><label>Métropole<select id="ville"></select></label><label>Gare d'arrivée<select id="arr"></select></label></div><h1 id="h">Où habiter près d'une gare</h1><p id="sous">Temps total = voiture jusqu'à la gare, puis train et métro. Touchez une commune ou une gare sur la carte.</p></header>
-<form id="f"><label>Temps total maximum<select id="tot"><option value="999">Tout le périmètre</option><option value="30">30 min</option><option value="40">40 min</option><option value="50">50 min</option><option value="60">60 min</option><option value="70">70 min</option></select></label>
-<label>Voiture maximum<select id="car"><option value="20">20 min</option><option value="15">15 min</option><option value="10">10 min</option><option value="5">5 min</option></select></label>
-<label>Gare de départ<select id="gare"><option value="">Toutes les gares</option></select></label>
-<label>Trajet en train<select id="corr"><option value="9">Tous</option><option value="0">Direct seulement</option></select></label>
-<label>Chercher une commune<input id="q" type="search" placeholder="Ex. Trévoux" autocomplete="off"></label>
-<button type="button" id="copy">Copier la liste</button></form>
-<main><div id="map" role="application" aria-label="Carte des communes et des gares"></div>
-<div id="side"><div id="fiche" aria-live="polite"></div><div id="list"><table><thead><tr><th>Commune</th><th>Gare conseillée</th><th>Voiture</th><th>Train</th><th>Total</th></tr></thead><tbody id="tb"></tbody></table><button type="button" id="more">Afficher la suite</button></div></div></main>
-<div class="leg"><span><i style="background:var(--a)"></i>40 min ou moins</span><span><i style="background:var(--b)"></i>41 à 50 min</span><span><i style="background:var(--c)"></i>51 à 60 min</span><span><i style="background:var(--d)"></i>Plus de 60 min</span><span><i style="background:var(--zone);border:1px solid var(--mute)"></i>Périmètre de 20 min</span><span><i style="background:var(--hot);border-radius:50%;width:12px"></i>Gare</span></div>
-<section><h2>Comment lire ces temps</h2><ul>
-<li><b>Voiture :</b> durée maximale par palier de 5 min, de la mairie à la gare, sans bouchons (IGN). Un second calcul donne parfois 2 à 4 min de plus, et jusqu'à 9 min dans l'arrière-pays niçois. Un hameau éloigné du bourg peut dépasser 20 min.</li>
-<li><b>Train :</b> <span id="mtrain"></span></li>
-<li><b>À ajouter :</b> le stationnement, l'attente sur le quai et la marche jusqu'à votre travail.</li>
-<li><b>Gare conseillée :</b> le meilleur compromis, avec la voiture comptée une fois et demie. La fiche de chaque commune donne les autres gares.</li>
-<li><b>Gares retenues :</b> celles à 60 min ou moins de la destination, avec au moins deux départs utiles le matin. <span id="mexcl"></span></li>
-<li><b>Sources :</b> <a href="https://data.sncf.com/">SNCF Open Data</a> (ODbL), horaires via <a href="https://transitous.org/sources/">Transitous</a>, routes et zones <a href="https://geoservices.ign.fr/">IGN Géoplateforme</a>, communes <a href="https://geo.api.gouv.fr/">geo.api.gouv.fr</a>, © <a href="https://www.openstreetmap.org/copyright">contributeurs OpenStreetMap</a>. Données du 31 décembre 2026.</li>
-<li><b>Réutiliser :</b> <a id="csv" href="villes/lyon/communes.csv" download>télécharger le tableau (CSV)</a>. Projet personnel, sans lien avec la SNCF, les réseaux de transport ou l'IGN : vérifiez les horaires avant de décider.</li></ul></section>
+<link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+<nav aria-label="Accès rapide"><ul class="evitement">
+<li><a href="#f">Aller aux réglages</a></li>
+<li><a href="#resultats">Aller à la liste des communes</a></li>
+<li><a href="#methode">Aller aux explications</a></li>
+</ul></nav>
+
+<header class="bandeau">
+<p><svg viewBox="0 0 346 64" aria-hidden="true" focusable="false"><rect width="64" height="64" fill="#0e3d7e"/><path d="M32 9.5 55 29.5H49V50H15V29.5H9Z" fill="#fff" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><path d="M22.5 52V38a9.5 9.5 0 0 1 19 0V52Z" fill="#0e3d7e"/><g fill="none"><g stroke="#9cc3f5"><path d="M26.3 42.5H37.7" stroke-width="1.7"/><path d="M23.4 47.3H40.6" stroke-width="2.4"/><path d="M18.4 55.5H45.6" stroke-width="3.4"/></g><path d="M17.1 66 30.7 37M46.9 66 33.3 37" stroke="#ff6f47" stroke-width="3.2"/></g><g transform="translate(80 2)"><g fill="none" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"><g stroke="#fff"><path d="M3 45V15h10a9 9 0 0 1 0 18H3"/><path d="M34 25v20"/><path d="M43.5 34.5h21a10.5 10.5 0 1 0-3.1 7.4"/><circle cx="86" cy="34.5" r="10.5"/><path d="M96.5 13v32"/><path d="M107.5 34.5h7"/><circle cx="135" cy="34.5" r="10.5"/><path d="M145.5 24v21M129.5 12.5l6 4.5"/><path d="M156.5 34.5h7"/></g><circle cx="34" cy="14.5" r="4" fill="#fff"/><g stroke="#ff8a66"><path d="M173 15h22M184 15v30"/><path d="M220 15h-15v30h15M205 30h12"/><path d="M231 45V15h10a9 9 0 0 1 0 18h-10M242 33l9 12"/></g></g></g></svg><span class="sr">Pied-à-TER</span></p>
+<nav aria-label="Rubriques"><ul><li><a href="#methode">Comprendre les temps</a></li><li><a href="#accessibilite">Accessibilité</a></li></ul></nav>
+</header>
+
+<main>
+<div class="accroche">
+<h1 id="h">Où habiter près d'une gare ?</h1>
+<p>Trouvez les communes à 20 minutes de voiture ou moins d'une gare, avec le temps de trajet jusqu'à votre arrivée.</p>
+</div>
+
+<form id="f" tabindex="-1" aria-label="Réglages">
+<div class="choix">
+<div><label for="ville">Métropole</label><select id="ville"></select></div>
+<div><label for="arr">Gare d'arrivée</label><select id="arr"></select></div>
+<fieldset><legend>Temps total maximum, voiture et train</legend><div class="puces" id="tot">
+<label><input type="radio" name="tot" value="30"><span>30 min</span></label>
+<label><input type="radio" name="tot" value="40"><span>40 min</span></label>
+<label><input type="radio" name="tot" value="50"><span>50 min</span></label>
+<label><input type="radio" name="tot" value="60"><span>60 min</span></label>
+<label><input type="radio" name="tot" value="70"><span>70 min</span></label>
+<label><input type="radio" name="tot" value="999" checked><span>Sans limite</span></label>
+</div></fieldset>
+</div>
+<details class="plus" id="plus"><summary>Affiner la recherche<span id="actifs"></span></summary>
+<div class="affiner">
+<div><label for="q">Nom ou code postal de la commune</label><input id="q" type="search" autocomplete="off"></div>
+<div><label for="car">Voiture maximum</label><select id="car"><option value="20">20 min</option><option value="15">15 min</option><option value="10">10 min</option><option value="5">5 min</option></select></div>
+<div><label for="gare">Gare de départ</label><select id="gare"><option value="">Toutes les gares</option></select></div>
+<label class="case" for="corr"><input id="corr" type="checkbox">Trains directs seulement</label>
+<button type="button" id="raz">Tout effacer</button>
+</div></details>
+</form>
+<p id="dit" class="sr" role="status"></p>
+<noscript><p class="texte">La carte a besoin de JavaScript. Sans lui, les listes de communes restent disponibles, ville par ville, en tableaux CSV : par exemple <a href="villes/lyon/communes.csv" download>les communes autour de Lyon (CSV)</a>.</p></noscript>
+
+<div class="vue">
+<section class="carte" aria-labelledby="tcarte">
+<h2 id="tcarte" class="sr">Carte</h2>
+<ul class="legende" aria-label="Légende : temps total">
+<li><i style="background:var(--a)"></i>40 min ou moins</li><li><i style="background:var(--b)"></i>41 à 50 min</li><li><i style="background:var(--c)"></i>51 à 60 min</li><li><i style="background:var(--d)"></i>Plus de 60 min</li><li><i style="background:var(--zone)"></i>Hors réglages</li><li><i class="g"></i>Gare</li>
+</ul>
+<p id="aidecarte" class="sr">Au clavier : flèches pour se déplacer, plus et moins pour zoomer. La liste des communes, juste après, donne les mêmes informations que la carte.</p>
+<div id="map" role="region" aria-label="Carte interactive des communes et des gares" aria-describedby="aidecarte"></div>
+</section>
+
+<section id="resultats" tabindex="-1" aria-labelledby="res">
+<div id="liste">
+<h2 id="res" tabindex="-1">Chargement…</h2>
+<div id="info" hidden></div>
+<div class="outils">
+<div style="flex:1 1 190px"><label for="tri">Trier par</label><select id="tri"><option value="t">Temps total</option><option value="d">Temps de voiture</option><option value="pop">Nombre d'habitants</option><option value="nom">Nom</option></select></div>
+<button type="button" id="copy">Copier la liste</button>
+</div>
+<table id="tableau"><caption id="cap" class="sr"></caption>
+<thead><tr><th scope="col">Commune</th><th scope="col">Gare conseillée</th><th scope="col">Voiture</th><th scope="col">Train</th><th scope="col">Total</th></tr></thead><tbody id="tb"></tbody></table>
+<div id="vide" class="vide" hidden><p id="pourquoi"></p><button type="button" id="raz2">Effacer les réglages</button></div>
+<button type="button" id="more" hidden>Afficher la suite</button>
+</div>
+<div id="fiche" hidden></div>
+</section>
+</div>
+
+<section class="texte" id="methode" tabindex="-1" aria-labelledby="tmethode">
+<h2 id="tmethode">Comprendre les temps</h2>
+<dl>
+<div><dt>Voiture</dt><dd>Durée maximale par palier de 5 min, de la mairie à la gare, sans bouchons. Un second calcul donne parfois 2 à 4 min de plus, et jusqu'à 9 min dans l'arrière-pays niçois. Un hameau éloigné du bourg peut dépasser 20 min.</dd></div>
+<div><dt>Train</dt><dd id="mtrain"></dd></div>
+<div><dt>À ajouter</dt><dd>Le stationnement, l'attente sur le quai et la marche jusqu'à votre travail.</dd></div>
+<div><dt>Gare conseillée</dt><dd>Le meilleur compromis, avec la voiture comptée une fois et demie. La fiche de chaque commune donne les autres gares.</dd></div>
+<div><dt>Gares retenues</dt><dd>Celles à 60 min ou moins de l'arrivée, avec au moins deux départs utiles le matin. <span id="mexcl"></span></dd></div>
+<div><dt>Réutiliser la liste</dt><dd><a id="csv" href="villes/lyon/communes.csv" download>Télécharger les communes</a></dd></div>
+</dl>
+</section>
+
+<section class="texte" id="accessibilite" tabindex="-1" aria-labelledby="tacc">
+<h2 id="tacc">Accessibilité</h2>
+<p>Cette page a été conçue en suivant le RGAA 4.1 : navigation au clavier, contrastes, titres, tableaux et formulaires balisés. Elle n'a pas fait l'objet d'un audit de conformité.</p>
+<p>La carte ne peut pas être lue par un lecteur d'écran. La liste des communes et les fiches donnent les mêmes temps et les mêmes gares.</p>
+<p>Un blocage ? <a href="https://github.com/MouginotWallace/pied-a-ter/issues">Signalez-le sur GitHub</a>.</p>
+</section>
+</main>
+
+<footer>
+<p>Sources : <a href="https://data.sncf.com/">SNCF Open Data</a> (ODbL), horaires via <a href="https://transitous.org/sources/">Transitous</a>, routes et zones <a href="https://geoservices.ign.fr/">IGN Géoplateforme</a>, communes <a href="https://geo.api.gouv.fr/">geo.api.gouv.fr</a>, © <a href="https://www.openstreetmap.org/copyright">contributeurs OpenStreetMap</a>, carte affichée avec <a href="https://leafletjs.com/">Leaflet</a>. Données du 31 décembre 2026.</p>
+<p>Projet personnel, sans lien avec la SNCF, les réseaux de transport ou l'IGN : vérifiez les horaires avant de décider. <a href="https://github.com/MouginotWallace/pied-a-ter">Code et données sur GitHub</a>.</p>
+</footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" integrity="sha384-NElt3Op+9NBMCYaef5HxeJmU4Xeard/Lku8ek6hoPTvYkQPh3zLIrJP7KiRocsxO" crossorigin="anonymous"></script>
-<script>{
-const $=i=>document.getElementById(i),el=(t,x)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;return e};
-const css=v=>{const e=el('i');e.style.color=`var(${v})`;document.body.append(e);const c=getComputedStyle(e).color;e.remove();return c};
-const flip=r=>r.map(([a,b])=>[b,a]),plat=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
-let IDX=[],V,A=0,ARR=[],GEO,G,C,map,rows=[],par=new Map(),shown=60,sel=null,P={},couches=[],zo,zf,ra,gm=[],tour=0;
-const best=c=>{const g=$('gare').value,m=+$('car').value,k=+$('corr').value;return c.o.find(([i,d])=>d<=m&&(g===''||i===+g)&&(k===9||G[i].corr===0))};
-const col=t=>t<=40?P.a:t<=50?P.b:t<=60?P.c:P.d;
-const how=g=>g.corr===0?'direct':g.corr+' correspondance'+(g.corr>1?'s':'');
-const precis=()=>V.id==='lyon'&&A===0;
-const dep=g=>precis()?g.n+' départs entre 6h et 9h30':g.n+' départs pour arriver entre 7h30 et 9h30';
-const nb=()=>rows.length.toLocaleString('fr-FR')+(rows.length>1?' communes affichées':' commune affichée');
-function pick(c,zoom){sel=c;const F=$('fiche');F.replaceChildren(el('h2',c.nom+' ('+c.cp+')'),el('p',(c.pop||0).toLocaleString('fr-FR')+' habitants. Gares à 20 min de voiture ou moins :'));const u=el('ul');c.o.slice().sort((x,y)=>x[1]*1.5+G[x[0]].t-y[1]*1.5-G[y[0]].t).slice(0,15).forEach(([i,d])=>{const g=G[i];u.append(el('li',`${g.nom} : ${d} min de voiture + ${g.t} min (${how(g)}, ${dep(g)})`))});if(c.o.length>15)u.append(el('li',`Et ${c.o.length-15} autres gares, dans le tableau à télécharger.`));F.append(u);if(zoom)map.setView([c.xy[1],c.xy[0]],Math.max(map.getZoom(),11));paint()}
-function hint(){if(sel)return;const g=$('gare').value;$('fiche').replaceChildren(el('h2',g===''?nb():'Gare de '+G[+g].nom),el('p',g===''?'Classées par temps total, la plus rapide en premier.':`${G[+g].t} min jusqu'à ${ARR[A].nom}, ${how(G[+g])}, ${dep(G[+g])}. ${nb()}.`))}
-function paint(){C.forEach(c=>{const r=par.get(c);c.l.setStyle({fillColor:r?col(r.t):P.zone,fillOpacity:r?.88:0,color:c===sel?P.hot:P.bg,weight:c===sel?3:.7,opacity:r||c===sel?1:0})});if(sel)sel.l.bringToFront();
-$('tb').replaceChildren(...rows.slice(0,shown).map(r=>{const tr=el('tr');if(r.c===sel)tr.className='on';const a=el('td'),bt=el('button',r.c.nom);bt.type='button';bt.onclick=()=>pick(r.c,true);a.append(bt,el('small',r.c.cp));const g=el('td',G[r.i].nom);g.append(el('small',how(G[r.i])));tr.append(a,g,el('td','≤ '+r.d),el('td',G[r.i].t),el('td',r.t));return tr}));$('more').hidden=rows.length<=shown}
-function run(){if(!C)return;const q=plat($('q').value.trim()),T=+$('tot').value;rows=[];C.forEach(c=>{const o=best(c);if(!o)return;const t=o[1]+G[o[0]].t;if(t<=T&&(!q||c.key.includes(q)))rows.push({c,i:o[0],d:o[1],t})});rows.sort((x,y)=>x.t-y.t||x.c.nom.localeCompare(y.c.nom,'fr'));par=new Map(rows.map(r=>[r.c,r]));if(sel&&!par.has(sel))sel=null;shown=60;hint();paint()}
-function theme(){P=Object.fromEntries(['a','b','c','d','zone','bg','hot','ink','mute'].map(k=>[k,css('--'+k)]));if(!C)return;zo.setStyle({color:P.mute});zf.setStyle({fillColor:P.zone});ra.setStyle({color:P.ink});gm.forEach(m=>m.setStyle({color:P.bg,fillColor:P.hot}));paint()}
-const lire=u=>fetch(u).then(r=>{if(!r.ok)throw Error(u);return r.json()});
-let R;
-// Change la gare d'arrivée : temps des gares, gares utilisables de chaque commune, zones et textes.
-function arrivee(id){
- A=Math.max(0,ARR.findIndex(a=>a.id===id));$('arr').value=ARR[A].id;const d=ARR[A].nom;
- G.forEach(g=>{g.ok=!!g.a[A];[g.t,g.n,g.corr]=g.a[A]||[]});
- C.forEach(c=>c.o=c.toutes.filter(([i])=>G[i].ok).sort((x,y)=>x[1]*1.5+G[x[0]].t-y[1]*1.5-G[y[0]].t));
- const avant=$('gare').value,o0=el('option','Toutes les gares');o0.value='';
- $('gare').replaceChildren(o0,...G.map((g,i)=>[g,i]).filter(x=>x[0].ok).sort((x,y)=>x[0].nom.localeCompare(y[0].nom,'fr')).map(([g,i])=>{const o=el('option',g.nom);o.value=i;return o}));
- $('gare').value=avant!==''&&G[+avant]?.ok?avant:'';
- [zo,zf].forEach(z=>{z.clearLayers()});ZO.forEach((l,i)=>{if(G[i].ok){zo.addLayer(l);zf.addLayer(ZF[i])}});
- gm.forEach((m,i)=>G[i].ok?m.addTo(map):m.remove());
- const n=C.filter(c=>c.o.length).length;
- $('h').textContent=`${n.toLocaleString('fr-FR')} communes à 20 minutes d'une gare`;
- $('sous').textContent=`Temps total = voiture jusqu'à la gare, puis train et métro jusqu'à ${d}. Touchez une commune ou une gare sur la carte.`;
- document.title='Pied-à-TER : où habiter autour de '+V.nom;
- $('csv').href=`villes/${V.id}/communes${A?'-'+ARR[A].id:''}.csv`;
- $('mtrain').textContent=(precis()?'durée habituelle des trajets les plus rapides entre 6h et 9h30, le mardi 12 janvier 2027.':'durée habituelle des trajets les plus rapides pour arriver entre 7h30 et 9h30, le mardi 12 janvier 2027. C\'est une estimation : comptez quelques minutes d\'écart.')+` Le métro ou le tram est compté quand le train n'arrive pas à ${d}.`;
- theme();run();if(sel)pick(sel);
-}
-let ZO=[],ZF=[];
-async function ville(id,arr){
- const v=IDX.find(x=>x.id===id)||IDX[0];
- if(V===v&&C){tour++;arrivee(arr);return}
- const n=++tour;$('ville').value=v.id;
- $('fiche').replaceChildren(el('h2','Chargement de '+v.nom+'…'));
- const [d,geo]=await Promise.all(['data','geo'].map(f=>lire(`villes/${v.id}/${f}.json`)));
- if(n!==tour)return;
- V=v;couches.forEach(l=>l.remove());gm.forEach(m=>m.remove());couches=[];sel=null;rows=[];par=new Map();$('q').value='';$('gare').value='';
- ARR=d[0].arrivees;G=d[0].gares;C=d.slice(1);C.forEach(c=>{c.key=plat(c.nom+' '+c.cp);c.toutes=c.o});
- $('arr').replaceChildren(...ARR.map(a=>{const o=el('option',a.nom);o.value=a.id;return o}));
- $('q').placeholder='Ex. '+C.reduce((a,b)=>b.pop>a.pop?b:a).nom;
- $('mexcl').textContent=`Non listé : ${v.exclues}, où les transports urbains suffisent.`;
- const add=l=>(couches.push(l.addTo(map)),l),iso=geo.iso.map(p=>p.map(q=>q.map(flip)));
- ZO=iso.map(p=>L.polygon(p,{renderer:R.zone,pane:'zone',fill:false,weight:3,interactive:false}));
- ZF=iso.map(p=>L.polygon(p,{renderer:R.zone,pane:'zone',stroke:false,fillOpacity:1,interactive:false}));
- const B=L.featureGroup(ZO).getBounds();map.fitBounds(B,{padding:[4,4],animate:false});
- zo=add(L.featureGroup());zf=add(L.featureGroup());
- C.forEach((c,i)=>{c.l=L.polygon(geo.com[i].map(q=>q.map(flip)),{renderer:R.com,pane:'com'}).on('click',()=>{if(c.o.length)pick(c)}).bindTooltip(()=>{const r=par.get(c),e=el('div');e.append(el('b',c.nom),el('div',r?`${G[r.i].nom} : ${r.d} + ${G[r.i].t} = ${r.t} min`:'Hors filtre'));return e},{sticky:true})});
- add(L.featureGroup(C.map(c=>c.l)));
- ra=add(L.polyline(geo.rail.map(flip),{renderer:R.rail,pane:'rail',weight:1.6,opacity:.75,interactive:false}));
- gm=G.map((x,i)=>L.circleMarker([x.xy[1],x.xy[0]],{renderer:R.gares,pane:'gares',radius:G.length>150?3.5:5,weight:G.length>150?1:1.5,fillOpacity:1}).bindTooltip(()=>{const e=el('div');e.append(el('b','Gare de '+x.nom),el('div',`${x.t} min jusqu'à ${ARR[A].nom}, ${how(x)}`));return e}).on('click',()=>{sel=null;$('gare').value=$('gare').value===String(i)?'':i;run()}));
- const pts=[{nom:v.nom,xy:v.xy}],w=(B.getEast()-B.getWest())*.17,h=(B.getNorth()-B.getSouth())*.09;
- for(const c of C.slice().sort((a,b)=>b.pop-a.pop)){if(pts.length>10)break;if(pts.every(p=>Math.abs(p.xy[0]-c.xy[0])>w||Math.abs(p.xy[1]-c.xy[1])>h))pts.push(c)}
- pts.forEach(p=>add(L.tooltip({permanent:true,direction:'top',className:'v',offset:[0,-4],interactive:false}).setLatLng([p.xy[1],p.xy[0]]).setContent(el('span',p.nom))));
- arrivee(arr);
-}
-const rate=e=>{$('fiche').textContent='La carte n’a pas pu se charger. Rechargez la page.';console.error(e)};
-// Adresse : #lyon ou #lyon-perrache
-const route=()=>{const [,v,a]=location.hash.match(/^#([a-z]+)-?(.*)$/)||[];return ville(v,a).catch(rate)};
-async function start(){
- IDX=await lire('villes/index.json');
- $('ville').append(...IDX.map(v=>{const o=el('option',v.nom);o.value=v.id;return o}));
- $('ville').addEventListener('change',()=>{location.hash=$('ville').value});
- $('arr').addEventListener('change',()=>{location.hash=V.id+($('arr').selectedIndex?'-'+$('arr').value:'')});
- map=L.map('map',{zoomSnap:.25,minZoom:6,maxZoom:14,attributionControl:false}).setView([45.76,4.86],8);
- ['zone','com','rail','gares'].forEach((n,i)=>map.createPane(n).style.zIndex=300+i*50);map.getPane('rail').style.pointerEvents='none';map.getPane('zone').style.pointerEvents='none';
- R={zone:L.canvas({pane:'zone'}),com:L.canvas({pane:'com'}),rail:L.svg({pane:'rail'}),gares:L.svg({pane:'gares'})};
- ['tot','car','gare','corr'].forEach(i=>$(i).addEventListener('change',()=>{if(i==='gare')sel=null;run()}));$('q').addEventListener('input',run);
- addEventListener('hashchange',route);await route();
-}
-$('f').addEventListener('submit',e=>e.preventDefault());$('more').addEventListener('click',()=>{shown+=100;paint()});
-$('copy').addEventListener('click',async()=>{const b=$('copy');try{await navigator.clipboard.writeText(rows.map(r=>r.c.nom+' ('+r.c.cp+')').join('\n'));b.textContent=rows.length+' communes copiées'}catch(e){b.textContent='Copie refusée'}setTimeout(()=>b.textContent='Copier la liste',2500)});
-matchMedia('(prefers-color-scheme:dark)').addEventListener('change',theme);
-start().catch(rate);
-}</script></body></html>
+<script src="app.js?v=5"></script>
+</body>
+</html>
