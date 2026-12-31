@@ -1,6 +1,6 @@
 ﻿Commune;Code postal;Département;Habitants;Gare conseillée;Voiture (min max);Gare vers Nice-Ville (min);Voiture + train (min max);Trajet;Départs utiles le matin;Autres gares à 20 min ou moins
-Villefranche-sur-Mer;06230;06;5008;Villefranche-sur-Mer;5;6;11;direct;9;Beaulieu-sur-Mer (10 min), Èze (20 min)
-Beaulieu-sur-Mer;06310;06;3874;Beaulieu-sur-Mer;5;9;14;direct;9;Villefranche-sur-Mer (15 min), Èze (10 min), Cap-d'Ail (20 min)
+Villefranche-sur-Mer;06230;06;5008;Villefranche-sur-Mer;5;7;12;direct;9;Beaulieu-sur-Mer (10 min), Èze (20 min)
+Beaulieu-sur-Mer;06310;06;3874;Beaulieu-sur-Mer;5;9;14;direct;9;Èze (10 min), Villefranche-sur-Mer (15 min), Cap-d'Ail (20 min)
 La Trinité;06340;06;10602;La Trinité Victor;5;10;15;direct;5;L'Ariane La Trinité (10 min), Drap - Cantaron (10 min), Peillon Sainte-Thècle (20 min)
 Saint-André-de-la-Roche;06730;06;5896;L'Ariane La Trinité;10;8;18;direct;5;La Trinité Victor (10 min), Drap - Cantaron (15 min)
 Saint-Jean-Cap-Ferrat;06230;06;1531;Beaulieu-sur-Mer;10;9;19;direct;9;Villefranche-sur-Mer (15 min), Èze (15 min)

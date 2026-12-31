@@ -1,7 +1,7 @@
-"""Méthode précise, une requête par gare (environ 230) : utilisée pour Lyon seulement."""
+"""Méthode précise, une requête par gare (environ 230) : utilisée pour Lyon Part-Dieu seulement."""
 from lib import *
-def plan(v,lat,lon,day='2027-01-12',start='05:00',window=12600,modes='REGIONAL_RAIL,REGIONAL_FAST_RAIL,SUBURBAN,LONG_DISTANCE,SUBWAY,TRAM,FUNICULAR'):
-    q=urllib.parse.urlencode({'fromPlace':f'{lat},{lon}','toPlace':'%s,%s'%VILLES[v][2:4],'time':f'{day}T{start}:00Z','searchWindow':window,'transitModes':modes,'numItineraries':3,'maxPreTransitTime':600,'maxTravelTime':150,'directModes':''})
+def plan(dest,lat,lon,day='2027-01-12',start='05:00',window=12600,modes='REGIONAL_RAIL,REGIONAL_FAST_RAIL,SUBURBAN,LONG_DISTANCE,SUBWAY,TRAM,FUNICULAR'):
+    q=urllib.parse.urlencode({'fromPlace':f'{lat},{lon}','toPlace':'%s,%s'%dest[2:4],'time':f'{day}T{start}:00Z','searchWindow':window,'transitModes':modes,'numItineraries':3,'maxPreTransitTime':600,'maxTravelTime':150,'directModes':''})
     return get('https://api.transitous.org/api/v5/plan?'+q)
 import math,statistics as S
 from concurrent.futures import ThreadPoolExecutor
@@ -9,7 +9,7 @@ RAIL={'REGIONAL_RAIL','REGIONAL_FAST_RAIL','SUBURBAN','LONG_DISTANCE'}
 def dist(a,b,c,d): return math.hypot((a-c)*111.2,(b-d)*77.6)
 def one(x):
     p=x['position_geographique']
-    try: r=plan('lyon',p['lat'],p['lon'])
+    try: r=plan(VILLES['lyon'][2][0],p['lat'],p['lon'])
     except Exception as e: return x['nom'],{'err':str(e)}
     T=[]
     for i in r['itineraries']:

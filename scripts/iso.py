@@ -24,6 +24,6 @@ if __name__=='__main__':
     a=sys.argv[1:]
     if a[:1]==['--duree']: DUREE=int(a[1]);a=a[2:]
     for v in villes(a):
-        G=lire(dossier(v)+'sel.json')
+        G=lire(dossier(v)+'sel.json')['gares']
         with ThreadPoolExecutor(6) as ex: c=Counter(ex.map(one,[(x,m) for x in G for m in (20,15,10,5)]))
         print(v,dict(c),round(time.time()-T0),'s',flush=True)

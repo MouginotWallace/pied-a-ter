@@ -46,28 +46,34 @@ def rails(G,KX,box):
             if near and len(P)>3: vus|=near;out.append([[round(a,4),round(b,4)] for a,b in P])
     return out,[g['nom'] for i,g in enumerate(G) if i not in vus]
 def corr(c): return 'direct' if c==0 else f"{c} correspondance"+('s' if c>1 else '')
+def choix(c,gs,i):
+    """Gares utilisables vers l'arrivée i, la conseillée en premier (1,5 x voiture + train)."""
+    return sorted([(k,m) for k,m in c['o'] if gs[k]['a'][i]],key=lambda o:(o[1]*1.5+gs[o[0]]['a'][i][0],o[1],o[0]))
 def ville(v):
-    nom,dest,la,lo,_=VILLES[v];KX=KY*math.cos(math.radians(la));G=lire(dossier(v)+'sel.json');C=lire(dossier(v)+'result.json');CT={c['code']:c for c in charge(v)}
+    KX=KY*math.cos(math.radians(VILLES[v][2][0][2]));S=lire(dossier(v)+'sel.json');G=S['gares'];C=lire(dossier(v)+'result.json');CT={c['code']:c for c in charge(v)}
     I=[lire(f"data/iso/{g['uic'].split(';')[0]}_20.json") for g in G];iso=[simp(g,.3 if len(G)>150 else .2,KX,8) for g in I]
     X=[p for i in iso for q in i for p in q[0]];box=(min(p[0] for p in X)-.05,min(p[1] for p in X)-.03,max(p[0] for p in X)+.05,max(p[1] for p in X)+.03)
     ra,sans=rails(G,KX,box);d=f'docs/villes/{v}/';os.makedirs(d,exist_ok=True)
     com=[simp(CT[c['code']]['contour'],.1 if len(C)>900 else .07,KX) for c in C]
     json.dump({'com':com,'iso':iso,'rail':ra},open(d+'geo.json','w'),separators=(',',':'))
-    gs=[{'nom':g['nom'],'xy':[round(g['position_geographique']['lon'],4),round(g['position_geographique']['lat'],4)],'t':g['typ'],'n':g['n'],'corr':g['corr']} for g in G]
+    # a : pour chaque gare d'arrivée, [minutes, départs utiles, correspondances] ou null
+    gs=[{'nom':g['nom'],'xy':[round(g['position_geographique']['lon'],4),round(g['position_geographique']['lat'],4)],'a':g['a']} for g in G]
     cs=[{'nom':c['nom'],'cp':c['cp'],'dep':c['dep'],'pop':c['pop'],'xy':c['xy'],'o':c['opts']} for c in C]
-    with open(d+'data.json','w',encoding='utf8',newline='\n') as f: f.write('[\n'+',\n'.join(json.dumps(o,ensure_ascii=False,separators=(',',':')) for o in [{'gares':gs}]+cs)+'\n]')
-    with open(d+'communes.csv','w',encoding='utf-8-sig',newline='') as f:
-        w=csv.writer(f,delimiter=';');w.writerow(['Commune','Code postal','Département','Habitants','Gare conseillée','Voiture (min max)',f'Gare vers {dest} (min)','Voiture + train (min max)','Trajet','Départs utiles le matin','Autres gares à 20 min ou moins'])
-        for c in sorted(cs,key=lambda c:(c['o'][0][1]+gs[c['o'][0][0]]['t'],c['nom'])):
-            k,m=c['o'][0];g=gs[k];w.writerow([c['nom'],c['cp'],c['dep'],c['pop'],g['nom'],m,g['t'],m+g['t'],corr(g['corr']),g['n'],', '.join(f"{gs[a]['nom']} ({b} min)" for a,b in c['o'][1:])])
-    vides=[C[i]['nom'] for i,q in enumerate(com) if not q]
-    print(f"{v:12}{len(gs):4} gares {len(cs):5} communes {len(ra):3} voies | geo {os.path.getsize(d+'geo.json')//1024} Ko | sans voie tracée {len(sans)} {sans[:4]} | sans contour {vides[:4]}",flush=True)
+    with open(d+'data.json','w',encoding='utf8',newline='\n') as f: f.write('[\n'+',\n'.join(json.dumps(o,ensure_ascii=False,separators=(',',':')) for o in [{'arrivees':[{'id':a,'nom':n} for a,n in S['arrivees']],'gares':gs}]+cs)+'\n]')
+    nb=[]
+    for i,(a,dest) in enumerate(S['arrivees']):
+        L=sorted(((choix(c,gs,i),c) for c in cs if choix(c,gs,i)),key=lambda t:(t[0][0][1]+gs[t[0][0][0]]['a'][i][0],t[1]['nom']));nb.append(f'{a} {len(L)}')
+        with open(d+f"communes{'-'+a if i else ''}.csv",'w',encoding='utf-8-sig',newline='') as f:
+            w=csv.writer(f,delimiter=';');w.writerow(['Commune','Code postal','Département','Habitants','Gare conseillée','Voiture (min max)',f'Gare vers {dest} (min)','Voiture + train (min max)','Trajet','Départs utiles le matin','Autres gares à 20 min ou moins'])
+            for o,c in L:
+                k,m=o[0];t,n,r=gs[k]['a'][i];w.writerow([c['nom'],c['cp'],c['dep'],c['pop'],gs[k]['nom'],m,t,m+t,corr(r),n,', '.join(f"{gs[q]['nom']} ({b} min)" for q,b in o[1:])])
+    print(f"{v:12}{len(gs):4} gares {len(cs):5} communes | {', '.join(nb)} | geo {os.path.getsize(d+'geo.json')//1024} Ko",flush=True)
 EXCL={'lyon':'Lyon et Villeurbanne'}
 def index():
     L=[]
-    for v,(nom,dest,la,lo,_) in VILLES.items():
+    for v,(nom,_,A) in VILLES.items():
         p=f'docs/villes/{v}/data.json'
-        if os.path.exists(p): d=lire(p);L.append({'id':v,'nom':nom,'dest':dest,'xy':[lo,la],'exclues':EXCL.get(v,nom),'gares':len(d[0]['gares']),'communes':len(d)-1})
+        if os.path.exists(p): d=lire(p);L.append({'id':v,'nom':nom,'xy':[A[0][3],A[0][2]],'exclues':EXCL.get(v,nom),'arrivees':[a['nom'] for a in d[0]['arrivees']],'gares':len(d[0]['gares']),'communes':len(d)-1})
     json.dump(L,open('docs/villes/index.json','w',encoding='utf8',newline='\n'),ensure_ascii=False,indent=0)
 if __name__=='__main__':
     for v in villes(sys.argv[1:]): ville(v)

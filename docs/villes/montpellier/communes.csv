@@ -1,10 +1,10 @@
 ﻿Commune;Code postal;Département;Habitants;Gare conseillée;Voiture (min max);Gare vers Montpellier Saint-Roch (min);Voiture + train (min max);Trajet;Départs utiles le matin;Autres gares à 20 min ou moins
-Saint-Aunès;34130;34;4530;Saint-Aunès;5;6;11;direct;4;Baillargues (10 min), Valergues - Lansargues (20 min)
+Saint-Aunès;34130;34;4530;Saint-Aunès;5;7;12;direct;4;Baillargues (10 min), Valergues - Lansargues (20 min)
 Villeneuve-lès-Maguelone;34750;34;10872;Villeneuve-lès-Maguelone;5;9;14;direct;4;Vic - Mireval (15 min)
-Le Crès;34920;34;9226;Saint-Aunès;10;6;16;direct;4;Baillargues (20 min)
-Mauguio;34130;34;16522;Saint-Aunès;10;6;16;direct;4;Baillargues (10 min), Valergues - Lansargues (20 min)
-Vendargues;34740;34;7262;Saint-Aunès;10;6;16;direct;4;Baillargues (10 min), Valergues - Lansargues (20 min), Lunel-Viel (20 min)
 Frontignan;34110;34;24136;Frontignan;5;12;17;direct;6;Vic - Mireval (15 min), Sète (15 min)
+Le Crès;34920;34;9226;Saint-Aunès;10;7;17;direct;4;Baillargues (20 min)
+Mauguio;34130;34;16522;Saint-Aunès;10;7;17;direct;4;Baillargues (10 min), Valergues - Lansargues (20 min)
+Vendargues;34740;34;7262;Saint-Aunès;10;7;17;direct;4;Baillargues (10 min), Valergues - Lansargues (20 min), Lunel-Viel (20 min)
 Mireval;34110;34;3301;Vic - Mireval;5;14;19;direct;4;Villeneuve-lès-Maguelone (15 min), Frontignan (15 min)
 Vic-la-Gardiole;34110;34;3428;Vic - Mireval;5;14;19;direct;4;Villeneuve-lès-Maguelone (15 min), Frontignan (15 min)
 Baillargues;34670;34;7829;Baillargues;10;10;20;direct;8;Saint-Aunès (15 min), Valergues - Lansargues (15 min), Lunel-Viel (15 min)
@@ -12,10 +12,10 @@ Lansargues;34130;34;3233;Baillargues;10;10;20;direct;8;Valergues - Lansargues (1
 Mudaison;34130;34;3009;Baillargues;10;10;20;direct;8;Saint-Aunès (15 min), Valergues - Lansargues (15 min), Lunel-Viel (15 min), Lunel (20 min)
 Saint-Brès;34670;34;3623;Baillargues;10;10;20;direct;8;Saint-Aunès (15 min), Valergues - Lansargues (10 min), Lunel-Viel (15 min), Lunel (20 min)
 Valergues;34130;34;2238;Valergues - Lansargues;5;15;20;direct;4;Baillargues (15 min), Lunel-Viel (10 min), Saint-Aunès (20 min), Lunel (20 min)
-Castelnau-le-Lez;34170;34;26058;Saint-Aunès;15;6;21;direct;4;
-Castries;34160;34;6883;Saint-Aunès;15;6;21;direct;4;Baillargues (15 min), Valergues - Lansargues (20 min), Lunel-Viel (20 min)
-Teyran;34820;34;4787;Saint-Aunès;15;6;21;direct;4;Baillargues (20 min)
+Castelnau-le-Lez;34170;34;26058;Saint-Aunès;15;7;22;direct;4;
+Castries;34160;34;6883;Saint-Aunès;15;7;22;direct;4;Baillargues (15 min), Valergues - Lansargues (20 min), Lunel-Viel (20 min)
 Lunel;34400;34;26623;Lunel;5;17;22;direct;8;Lunel-Viel (10 min), Valergues - Lansargues (20 min), Vergèze - Codognan (20 min), Gallargues-le-Montueux (15 min)
+Teyran;34820;34;4787;Saint-Aunès;15;7;22;direct;4;Baillargues (20 min)
 Fabrègues;34690;34;7447;Villeneuve-lès-Maguelone;15;9;24;direct;4;Vic - Mireval (15 min), Frontignan (20 min)
 Lattes;34970;34;17351;Villeneuve-lès-Maguelone;15;9;24;direct;4;Saint-Aunès (20 min), Baillargues (20 min)
 Lunel-Viel;34400;34;4507;Lunel-Viel;5;19;24;direct;4;Valergues - Lansargues (10 min), Lunel (15 min), Baillargues (20 min), Gallargues-le-Montueux (20 min)
@@ -24,11 +24,11 @@ Saint-Jean-de-Védas;34430;34;13328;Villeneuve-lès-Maguelone;15;9;24;direct;4;
 Saussan;34570;34;2069;Villeneuve-lès-Maguelone;15;9;24;direct;4;Vic - Mireval (20 min)
 Candillargues;34130;34;2091;Baillargues;15;10;25;direct;8;Saint-Aunès (20 min), Valergues - Lansargues (20 min), Lunel-Viel (20 min)
 Saint-Geniès-des-Mourgues;34160;34;2148;Valergues - Lansargues;10;15;25;direct;4;Baillargues (15 min), Lunel-Viel (10 min), Saint-Aunès (20 min), Lunel (20 min)
-Assas;34820;34;1405;Saint-Aunès;20;6;26;direct;4;Baillargues (20 min)
-Guzargues;34820;34;502;Saint-Aunès;20;6;26;direct;4;Baillargues (20 min)
-Jacou;34830;34;6924;Saint-Aunès;20;6;26;direct;4;
-Pérols;34470;34;9615;Saint-Aunès;20;6;26;direct;4;Baillargues (20 min)
-Sussargues;34160;34;2840;Saint-Aunès;20;6;26;direct;4;Baillargues (20 min), Lunel-Viel (15 min), Valergues - Lansargues (20 min)
+Assas;34820;34;1405;Saint-Aunès;20;7;27;direct;4;Baillargues (20 min)
+Guzargues;34820;34;502;Saint-Aunès;20;7;27;direct;4;Baillargues (20 min)
+Jacou;34830;34;6924;Saint-Aunès;20;7;27;direct;4;
+Pérols;34470;34;9615;Saint-Aunès;20;7;27;direct;4;Baillargues (20 min)
+Sussargues;34160;34;2840;Saint-Aunès;20;7;27;direct;4;Baillargues (20 min), Lunel-Viel (15 min), Valergues - Lansargues (20 min)
 Sète;34200;34;45337;Sète;10;18;28;direct;6;Frontignan (20 min)
 Cournonsec;34660;34;3616;Vic - Mireval;15;14;29;direct;4;
 Cournonterral;34660;34;7359;Vic - Mireval;15;14;29;direct;4;

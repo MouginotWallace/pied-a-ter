@@ -1,12 +1,13 @@
-"""Garde les gares à 60 min ou moins de la destination, avec au moins deux départs."""
+"""Pour chaque gare d'arrivée, garde les gares à 60 min ou moins avec au moins deux départs utiles, puis réunit les listes."""
 import sys,math,statistics as S
 from lib import *
 CORRECTION=5  # la méthode par arrivées surestime de 5 min en moyenne (mesuré sur 91 gares de Lyon)
+def corrige(d): return max(round(d)-CORRECTION,round(d*.6))  # moins de correction sous 12 min, sinon les trajets courts tombent à 1 ou 2 min
 def exclue(insee,v):
     if v=='lyon': return insee.startswith('6938')
     if v=='paris': return insee.startswith('75')
     if v=='marseille': return insee.startswith('132') or insee=='13055'
-    return insee in VILLES[v][4]
+    return insee in VILLES[v][1]
 def gare(x,typ,n,corr):
     return {'nom':x['nom'].replace('Sâone','Saône'),'uic':x['codes_uic'],'codes_uic':x['codes_uic'],'insee':x['codeinsee'],'position_geographique':x['position_geographique'],'typ':typ,'n':n,'corr':corr}
 def ratp(G,A,la):
@@ -31,8 +32,8 @@ def lyon(G):
         if not T or R[x['nom']]['uic']!=x['codes_uic'] or len(T)<2: continue
         q=sorted(T,key=lambda t:t['min'])[:3];out.append(gare(x,round(S.median(t['min'] for t in q)),len(T),min(t['corr'] for t in q)))
     return out
-def autres(G,v):
-    A=lire(f'data/arrivees_{v}.json');_,_,la,lo,_=VILLES[v];kx=111.2*math.cos(math.radians(la));out=[]
+def autres(G,v,dest):
+    A=lire(f_arr(v,dest[0]));_,_,la,lo=dest;kx=111.2*math.cos(math.radians(la));out=[]
     if v=='paris': G=G+ratp(G,A,la)
     for x in G:
         p=x['position_geographique'];best={}
@@ -42,11 +43,17 @@ def autres(G,v):
             if m:
                 d,k=min(m);h,mi=map(int,t.split(':'));dep=h*60+mi-d;best[dep]=min(best.get(dep,(999,9)),(d,k))
         if len(best)>=2:
-            q=sorted(best.values())[:3];out.append(gare(x,max(1,round(S.median(d for d,_ in q))-CORRECTION),len(best),max(0,min(k for _,k in q)-1)))
+            q=sorted(best.values())[:3];out.append(gare(x,corrige(S.median(d for d,_ in q)),len(best),max(0,min(k for _,k in q)-1)))
     return out
 if __name__=='__main__':
     T=[x for x in lire('data/gares.json') if x['position_geographique'] and x['codeinsee'] and x['codes_uic']]
     for v in villes(sys.argv[1:]):
-        G=[x for x in T if not exclue(x['codeinsee'],v)];out=[g for g in (lyon(G) if v=='lyon' else autres(G,v)) if g['typ']<=60]
-        out.sort(key=lambda g:(g['typ'],g['nom']));ecrire(dossier(v)+'sel.json',out)
-        print(f"{v:12}{len(out):4} gares | directes {sum(g['corr']==0 for g in out)} |",', '.join(f"{g['nom']} {g['typ']}" for g in out[::max(1,len(out)//9)]))
+        G=[x for x in T if not exclue(x['codeinsee'],v)];L=calculees(v);tout={}
+        for i,d in enumerate(L):
+            n=0
+            for g in (lyon(G) if (v,d[0])==('lyon','part-dieu') else autres(G,v,d)):
+                if g['typ']>60: continue
+                e=tout.setdefault(g['uic'],{k:g[k] for k in ('nom','uic','codes_uic','insee','position_geographique')}|{'a':[None]*len(L)});e['a'][i]=[g['typ'],g['n'],g['corr']];n+=1
+            print(f"{v+'/'+d[0]:24}{n:4} gares")
+        out=sorted(tout.values(),key=lambda g:(min(a[0] for a in g['a'] if a),g['nom']))
+        ecrire(dossier(v)+'sel.json',{'arrivees':[d[:2] for d in L],'gares':out});print(f"{v:24}{len(out):4} gares en tout")
