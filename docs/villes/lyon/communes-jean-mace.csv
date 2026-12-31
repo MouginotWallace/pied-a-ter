@@ -1,0 +1,599 @@
+﻿Commune;Code postal;Département;Habitants;Gare conseillée;Voiture (min max);Gare vers Jean Macé (min);Voiture + train (min max);Trajet;Départs utiles le matin;Autres gares à 20 min ou moins
+Saint-Fons;69190;69;19285;Saint-Fons;5;4;9;direct;5;Vénissieux (15 min), Oullins (15 min), Feyzin (15 min), Pierre-Bénite (15 min), Irigny Yvours (15 min), Saint-Priest (20 min), Sérézin-du-Rhône (20 min), Vernaison (15 min), Ecully - Tassin (20 min), Givors Canal (20 min), Chaponost (20 min), Brignais (20 min)
+Vénissieux;69200;69;65502;Vénissieux;5;6;11;direct;17;Saint-Fons (15 min), Feyzin (15 min), Saint-Priest (15 min), Oullins (20 min), Pierre-Bénite (20 min), Sérézin-du-Rhône (20 min), Irigny Yvours (20 min), Vernaison (20 min), Brignais (20 min)
+Feyzin;69320;69;10304;Feyzin;5;7;12;direct;5;Saint-Fons (15 min), Vénissieux (15 min), Oullins (20 min), Saint-Priest (20 min), Pierre-Bénite (20 min), Sérézin-du-Rhône (20 min), Vernaison (15 min), Irigny Yvours (20 min), Chasse-sur-Rhône (20 min), Givors (20 min), Givors Canal (20 min), Brignais (20 min)
+Oullins-Pierre-Bénite;69310;69;38168;Oullins;5;7;12;direct;25;Pierre-Bénite (10 min), Saint-Fons (15 min), Vénissieux (20 min), Feyzin (20 min), Irigny Yvours (15 min), Sérézin-du-Rhône (20 min), Ecully - Tassin (20 min), Vernaison (20 min), Francheville (15 min), Alaï (20 min), Chaponost (15 min), Brignais (20 min)
+Saint-Priest;69800;69;49229;Saint-Priest;5;9;14;direct;4;Vénissieux (15 min), Saint-Fons (20 min)
+Sérézin-du-Rhône;69360;69;3133;Sérézin-du-Rhône;5;11;16;direct;5;Saint-Fons (15 min), Feyzin (15 min), Vernaison (10 min), Vénissieux (20 min), Oullins (20 min), Chasse-sur-Rhône (15 min), Pierre-Bénite (20 min), Irigny Yvours (20 min), Givors Canal (15 min), Grigny le Sablon (20 min), Givors (20 min), Brignais (20 min)
+La Mulatière;69350;69;6534;Oullins;10;7;17;direct;25;Pierre-Bénite (15 min), Saint-Fons (20 min), Irigny Yvours (20 min), Ecully - Tassin (20 min), Francheville (15 min), Tassin (20 min), Alaï (20 min), Chaponost (20 min), Brignais (20 min)
+Saint-Genis-Laval;69230;69;21212;Oullins;10;7;17;direct;25;Pierre-Bénite (10 min), Saint-Fons (20 min), Irigny Yvours (15 min), Chaponost (10 min), Francheville (15 min), Alaï (20 min), Brignais (15 min)
+Saint-Symphorien-d'Ozon;69360;69;6186;Feyzin;10;7;17;direct;5;Sérézin-du-Rhône (10 min), Saint-Fons (20 min), Vernaison (15 min), Chasse-sur-Rhône (20 min), Estressin (20 min), Givors (20 min), Givors Canal (20 min)
+Solaize;69360;69;3144;Feyzin;10;7;17;direct;5;Sérézin-du-Rhône (10 min), Saint-Fons (15 min), Vernaison (10 min), Vénissieux (20 min), Oullins (20 min), Pierre-Bénite (20 min), Irigny Yvours (20 min), Chasse-sur-Rhône (20 min), Grigny le Sablon (20 min), Givors (20 min), Givors Canal (20 min), Brignais (20 min)
+Bron;69500;69;42982;Saint-Fons;15;4;19;direct;5;Vénissieux (15 min), Saint-Priest (20 min), Pierre-Bénite (20 min), Crépieux la Pape (20 min), Ecully - Tassin (20 min), Saint-Maurice-de-Beynost (20 min), Les Échets (20 min), Beynost (20 min)
+Corbas;69960;69;11315;Saint-Fons;15;4;19;direct;5;Vénissieux (15 min), Feyzin (15 min), Saint-Priest (15 min), Oullins (20 min), Pierre-Bénite (20 min), Sérézin-du-Rhône (20 min), Irigny Yvours (20 min), Chasse-sur-Rhône (20 min), Vernaison (20 min), Givors (20 min), Givors Canal (20 min), Brignais (20 min)
+Vienne;38200;38;31778;Vienne;5;15;20;direct;9;Estressin (10 min), Chasse-sur-Rhône (20 min), Saint-Clair - Les Roches (20 min), Givors Canal (20 min)
+Chasse-sur-Rhône;38670;38;6588;Chasse-sur-Rhône;5;16;21;direct;5;Vienne (15 min), Sérézin-du-Rhône (20 min), Estressin (15 min), Vernaison (20 min), Givors (15 min), Givors Canal (15 min), Grigny le Sablon (20 min)
+Communay;69360;69;4540;Sérézin-du-Rhône;10;11;21;direct;5;Saint-Fons (20 min), Feyzin (20 min), Chasse-sur-Rhône (15 min), Vernaison (20 min), Givors Canal (15 min), Estressin (20 min), Grigny le Sablon (20 min), Givors (20 min)
+Ternay;69360;69;5596;Sérézin-du-Rhône;10;11;21;direct;5;Saint-Fons (20 min), Feyzin (20 min), Chasse-sur-Rhône (15 min), Vernaison (15 min), Givors (15 min), Givors Canal (15 min), Grigny le Sablon (20 min)
+Vernaison;69390;69;5210;Sérézin-du-Rhône;10;11;21;direct;5;Saint-Fons (15 min), Vernaison (5 min), Feyzin (15 min), Vénissieux (20 min), Oullins (20 min), Grigny le Sablon (10 min), Pierre-Bénite (20 min), Irigny Yvours (20 min), Chasse-sur-Rhône (20 min), Givors Canal (15 min), Givors (20 min), Brignais (20 min)
+Collonges-au-Mont-d'Or;69660;69;4669;Collonges - Fontaines;5;17;22;direct;5;Couzon-au-Mont-d'Or (10 min), Sathonay - Rillieux (15 min), Albigny - Neuville (20 min)
+Couzon-au-Mont-d'Or;69270;69;2619;Collonges - Fontaines;5;17;22;direct;5;Couzon-au-Mont-d'Or (5 min), Albigny - Neuville (15 min), Saint-Germain-au-Mont-d'Or (15 min), Sathonay - Rillieux (20 min), Quincieux (20 min)
+Fontaines-sur-Saône;69270;69;6957;Collonges - Fontaines;5;17;22;direct;5;Couzon-au-Mont-d'Or (10 min), Sathonay - Rillieux (15 min), Albigny - Neuville (15 min), Saint-Germain-au-Mont-d'Or (20 min), Les Échets (20 min)
+Francheville;69340;69;15604;Oullins;15;7;22;direct;25;Francheville (5 min), Alaï (10 min), Pierre-Bénite (20 min), Ecully - Tassin (15 min), Tassin (15 min), Le Méridien La Ferrière (20 min), Chaponost (15 min), Charbonnières-les-Bains (20 min), Les Flachères (20 min), Brignais (20 min)
+Saint-Romain-au-Mont-d'Or;69270;69;1247;Collonges - Fontaines;5;17;22;direct;5;Couzon-au-Mont-d'Or (10 min), Sathonay - Rillieux (15 min), Albigny - Neuville (15 min), Saint-Germain-au-Mont-d'Or (20 min), Quincieux (20 min)
+Sainte-Foy-lès-Lyon;69110;69;21692;Oullins;15;7;22;direct;25;Pierre-Bénite (20 min), Francheville (10 min), Alaï (15 min), Ecully - Tassin (20 min), Tassin (20 min), Le Méridien La Ferrière (20 min), Chaponost (20 min)
+Sathonay-Camp;69580;69;7019;Sathonay - Rillieux;5;17;22;1 correspondance;7;Collonges - Fontaines (10 min), Couzon-au-Mont-d'Or (15 min), Crépieux la Pape (20 min), Les Échets (15 min), Albigny - Neuville (20 min)
+Sathonay-Village;69580;69;2412;Sathonay - Rillieux;5;17;22;1 correspondance;7;Collonges - Fontaines (15 min), Crépieux la Pape (20 min), Les Échets (15 min), Miribel (20 min), Couzon-au-Mont-d'Or (20 min), Saint-Maurice-de-Beynost (20 min), Beynost (20 min), Mionnay (20 min)
+Simandres;69360;69;1918;Feyzin;15;7;22;direct;5;Sérézin-du-Rhône (15 min), Chasse-sur-Rhône (15 min), Vernaison (20 min), Givors Canal (15 min), Estressin (20 min), Grigny le Sablon (20 min), Givors (20 min)
+Saint-Quentin-Fallavier;38070;38;6189;Saint-Quentin-Fallavier;5;18;23;direct;5;La Verpillière (15 min), L'Isle-d'Abeau (20 min), Lyon Saint-Exupéry TGV (20 min)
+Brignais;69530;69;12503;Saint-Fons;20;4;24;direct;5;Oullins (20 min), Irigny Yvours (15 min), Pierre-Bénite (20 min), Brignais (5 min), Chaponost (10 min), Vernaison (20 min), Francheville (20 min)
+Mions;69780;69;13843;Saint-Priest;15;9;24;direct;4;Vénissieux (20 min), Saint-Quentin-Fallavier (20 min)
+Tassin-la-Demi-Lune;69160;69;23200;Ecully - Tassin;5;19;24;2 correspondances;13;Alaï (5 min), Saint-Fons (20 min), Oullins (20 min), Tassin (10 min), Le Méridien La Ferrière (10 min), Pierre-Bénite (20 min), Crépieux la Pape (20 min), Charbonnières-les-Bains (15 min), Les Flachères (10 min), Francheville (15 min), Casino Lacroix Laval (20 min), Dardilly Les Mouilles (15 min), La Tour-de-Salvagny (20 min), Chaponost (20 min), Lentilly Charpenay (20 min), Dardilly Le Jubin (20 min)
+Vaulx-en-Velin;69120;69;53069;Saint-Fons;20;4;24;direct;5;Vénissieux (20 min), Crépieux la Pape (20 min), Ecully - Tassin (20 min), Miribel (20 min), Saint-Maurice-de-Beynost (20 min), Les Échets (20 min), Beynost (20 min)
+Vourles;69390;69;3332;Saint-Fons;20;4;24;direct;5;Pierre-Bénite (20 min), Sérézin-du-Rhône (20 min), Vernaison (15 min), Irigny Yvours (20 min), Brignais (10 min), Grigny le Sablon (20 min), Givors Canal (20 min), Chaponost (20 min)
+Miribel;01700;01;10395;Miribel;5;20;25;1 correspondance;6;Crépieux la Pape (15 min), Saint-Maurice-de-Beynost (10 min), Les Échets (15 min), Beynost (15 min), Mionnay (20 min), Montluel (20 min), La Valbonne (20 min)
+Neyron;01700;01;2421;Crépieux la Pape;10;15;25;1 correspondance;6;Miribel (10 min), Saint-Maurice-de-Beynost (15 min), Sathonay - Rillieux (20 min), Les Échets (15 min), Beynost (20 min), Mionnay (20 min), Montluel (20 min), La Valbonne (20 min)
+Rillieux-la-Pape;69140;69;31389;Crépieux la Pape;10;15;25;1 correspondance;6;Sathonay - Rillieux (10 min), Collonges - Fontaines (20 min), Les Échets (15 min), Miribel (20 min), Saint-Maurice-de-Beynost (20 min), Beynost (20 min), Mionnay (20 min), Montluel (20 min)
+Rochetaillée-sur-Saône;69270;69;1551;Couzon-au-Mont-d'Or;5;20;25;direct;5;Collonges - Fontaines (10 min), Sathonay - Rillieux (15 min), Albigny - Neuville (15 min), Saint-Germain-au-Mont-d'Or (15 min), Les Échets (20 min), Quincieux (20 min)
+Saint-Romain-en-Gal;69560;69;2001;Vienne;10;15;25;direct;9;Estressin (10 min), Chasse-sur-Rhône (15 min), Sérézin-du-Rhône (20 min), Vernaison (20 min), Saint-Clair - Les Roches (20 min), Grigny le Sablon (20 min), Givors (20 min), Givors Canal (20 min)
+Sainte-Colombe;69560;69;2036;Vienne;10;15;25;direct;9;Estressin (10 min), Chasse-sur-Rhône (20 min)
+Chaponnay;69970;69;4548;Vénissieux;20;6;26;direct;17;Saint-Priest (20 min), Givors Canal (20 min)
+Charly;69390;69;4811;Sérézin-du-Rhône;15;11;26;direct;5;Saint-Fons (20 min), Vernaison (10 min), Feyzin (20 min), Pierre-Bénite (20 min), Irigny Yvours (20 min), Chasse-sur-Rhône (20 min), Grigny le Sablon (15 min), Givors (20 min), Givors Canal (20 min), Brignais (15 min)
+Chuzelles;38200;38;2366;Sérézin-du-Rhône;15;11;26;direct;5;Feyzin (20 min), Chasse-sur-Rhône (15 min), Estressin (15 min), Vienne (20 min), Givors (15 min), Givors Canal (15 min), Grigny le Sablon (20 min)
+Givors;69700;69;21379;Chasse-sur-Rhône;10;16;26;direct;5;Sérézin-du-Rhône (15 min), Saint-Fons (20 min), Givors (5 min), Feyzin (20 min), Givors Canal (10 min), Vienne (20 min), Grigny le Sablon (15 min), Vernaison (20 min), Estressin (20 min), Rive-de-Gier (20 min)
+Irigny;69540;69;9034;Pierre-Bénite;15;11;26;1 correspondance;6;Saint-Fons (20 min), Oullins (20 min), Feyzin (20 min), Irigny Yvours (15 min), Sérézin-du-Rhône (20 min), Vernaison (15 min), Grigny le Sablon (20 min), Givors Canal (20 min), Brignais (15 min)
+Marennes;69970;69;1992;Vénissieux;20;6;26;direct;17;Feyzin (20 min), Saint-Priest (20 min), Sérézin-du-Rhône (20 min), Chasse-sur-Rhône (20 min), Givors (20 min), Givors Canal (20 min)
+Chaponost;69630;69;9382;Oullins;20;7;27;direct;25;Chaponost (10 min), Francheville (15 min), Alaï (20 min), Brignais (15 min)
+Fontaines-Saint-Martin;69270;69;3098;Collonges - Fontaines;10;17;27;direct;5;Couzon-au-Mont-d'Or (10 min), Sathonay - Rillieux (15 min), Les Échets (15 min), Albigny - Neuville (20 min), Saint-Germain-au-Mont-d'Or (20 min), Mionnay (20 min)
+La Verpillière;38290;38;7786;La Verpillière;5;22;27;direct;6;Saint-Quentin-Fallavier (15 min), L'Isle-d'Abeau (15 min), Bourgoin-Jallieu (20 min)
+Albigny-sur-Saône;69250;69;3057;Albigny - Neuville;5;23;28;1 correspondance;11;Couzon-au-Mont-d'Or (10 min), Saint-Germain-au-Mont-d'Or (10 min), Collonges - Fontaines (15 min), Quincieux (15 min), Les Échets (20 min), Saint-André-de-Corcy (20 min)
+Bonnefamille;38090;38;1114;Saint-Quentin-Fallavier;10;18;28;direct;5;La Verpillière (15 min), L'Isle-d'Abeau (20 min)
+Curis-au-Mont-d'Or;69250;69;1195;Albigny - Neuville;5;23;28;1 correspondance;11;Saint-Germain-au-Mont-d'Or (10 min), Collonges - Fontaines (15 min), Couzon-au-Mont-d'Or (15 min), Quincieux (15 min), Les Échets (20 min), Chazay - Marcilly (20 min), Saint-André-de-Corcy (20 min), Anse Halte (20 min)
+Diémoz;38790;38;2947;Saint-Quentin-Fallavier;10;18;28;direct;5;La Verpillière (15 min)
+Grenay;38540;38;1628;Saint-Quentin-Fallavier;10;18;28;direct;5;La Verpillière (20 min), Lyon Saint-Exupéry TGV (15 min)
+Heyrieux;38540;38;4956;Saint-Quentin-Fallavier;10;18;28;direct;5;La Verpillière (20 min)
+Neuville-sur-Saône;69250;69;7812;Albigny - Neuville;5;23;28;1 correspondance;11;Couzon-au-Mont-d'Or (10 min), Saint-Germain-au-Mont-d'Or (10 min), Collonges - Fontaines (15 min), Les Échets (15 min), Quincieux (15 min), Saint-André-de-Corcy (15 min), Mionnay (20 min), Anse Halte (20 min)
+Saint-Germain-au-Mont-d'Or;69650;69;3124;Saint-Germain-au-Mont-d'Or;5;23;28;1 correspondance;9;Albigny - Neuville (10 min), Couzon-au-Mont-d'Or (15 min), Quincieux (10 min), Collonges - Fontaines (20 min), Chazay - Marcilly (15 min), Anse Halte (20 min), Dommartin - Lissieu (20 min), Civrieux-d'Azergues (20 min)
+Saint-Maurice-de-Beynost;01700;01;4332;Saint-Maurice-de-Beynost;5;23;28;1 correspondance;6;Miribel (10 min), Beynost (10 min), Crépieux la Pape (20 min), Les Échets (15 min), Montluel (15 min), Mionnay (20 min), Saint-André-de-Corcy (20 min), La Valbonne (20 min)
+Champagne-au-Mont-d'Or;69410;69;6311;Ecully - Tassin;10;19;29;2 correspondances;13;Oullins (20 min), Pierre-Bénite (20 min), Crépieux la Pape (20 min), Tassin (15 min), Alaï (15 min), Le Méridien La Ferrière (20 min), Charbonnières-les-Bains (20 min), Casino Lacroix Laval (20 min), Dardilly Les Mouilles (15 min), Lozanne (20 min), La Tour-de-Salvagny (20 min), Dardilly Le Jubin (15 min), Les Flachères (20 min), Lentilly Charpenay (20 min), Lentilly (20 min), Fleurieux-sur-l'Arbresle (20 min), Dommartin - Lissieu (20 min)
+Chassieu;69680;69;11208;Saint-Priest;20;9;29;direct;4;Lyon Saint-Exupéry TGV (20 min)
+Genas;69740;69;13421;Saint-Priest;20;9;29;direct;4;Lyon Saint-Exupéry TGV (15 min)
+Les Roches-de-Condrieu;38370;38;2055;Saint-Clair - Les Roches;5;24;29;direct;5;Vienne (20 min)
+Saint-Bonnet-de-Mure;69720;69;6984;Saint-Priest;20;9;29;direct;4;Saint-Quentin-Fallavier (20 min), Lyon Saint-Exupéry TGV (15 min)
+Saint-Clair-du-Rhône;38370;38;3778;Saint-Clair - Les Roches;5;24;29;direct;5;Le Péage-de-Roussillon (20 min)
+Saint-Pierre-de-Chandieu;69780;69;4616;Saint-Priest;20;9;29;direct;4;Saint-Quentin-Fallavier (15 min)
+Toussieu;69780;69;3177;Saint-Priest;20;9;29;direct;4;Saint-Quentin-Fallavier (15 min)
+Écully;69130;69;17944;Ecully - Tassin;10;19;29;2 correspondances;13;Oullins (20 min), Tassin (10 min), Le Méridien La Ferrière (10 min), Pierre-Bénite (20 min), Crépieux la Pape (20 min), Alaï (15 min), Charbonnières-les-Bains (15 min), Dardilly Les Mouilles (10 min), Les Flachères (15 min), Francheville (20 min), Casino Lacroix Laval (20 min), Lozanne (20 min), La Tour-de-Salvagny (20 min), Dardilly Le Jubin (15 min), Lentilly Charpenay (20 min), Dommartin - Lissieu (20 min)
+Caluire-et-Cuire;69300;69;43597;Crépieux la Pape;15;15;30;1 correspondance;6;Sathonay - Rillieux (15 min), Collonges - Fontaines (15 min), Ecully - Tassin (20 min), Couzon-au-Mont-d'Or (20 min)
+Fleurieu-sur-Saône;69250;69;1597;Couzon-au-Mont-d'Or;10;20;30;direct;5;Albigny - Neuville (10 min), Collonges - Fontaines (15 min), Saint-Germain-au-Mont-d'Or (15 min), Sathonay - Rillieux (20 min), Quincieux (15 min), Les Échets (20 min), Saint-André-de-Corcy (20 min)
+Grigny-sur-Rhône;69520;69;10030;Grigny le Sablon;5;25;30;1 correspondance;6;Sérézin-du-Rhône (20 min), Vernaison (15 min), Givors Canal (10 min), Chasse-sur-Rhône (20 min), Givors (15 min)
+Jardin;38200;38;2178;Vienne;15;15;30;direct;9;Estressin (20 min)
+Millery;69390;69;4299;Vernaison;10;20;30;1 correspondance;6;Sérézin-du-Rhône (20 min), Irigny Yvours (20 min), Grigny le Sablon (15 min), Givors Canal (15 min), Givors (20 min), Brignais (15 min), Chaponost (20 min)
+Mionnay;01390;01;2294;Les Échets;5;25;30;1 correspondance;5;Mionnay (5 min), Sathonay - Rillieux (20 min), Saint-André-de-Corcy (10 min), Albigny - Neuville (20 min), Saint-Maurice-de-Beynost (20 min), Beynost (20 min), Montluel (20 min), Saint-Marcel en Dombes (20 min)
+Pont-Évêque;38780;38;6213;Vienne;15;15;30;direct;9;Estressin (15 min)
+Reventin-Vaugris;38121;38;2035;Vienne;15;15;30;direct;9;Chasse-sur-Rhône (20 min), Estressin (20 min), Saint-Clair - Les Roches (20 min)
+Saint-Cyr-sur-le-Rhône;69560;69;1286;Vienne;15;15;30;direct;9;Estressin (15 min), Chasse-sur-Rhône (20 min)
+Serpaize;38200;38;2091;Vienne;15;15;30;direct;9;Estressin (15 min)
+Charbonnières-les-Bains;69260;69;5383;Le Méridien La Ferrière;5;26;31;2 correspondances;9;Charbonnières-les-Bains (5 min), Tassin (10 min), Ecully - Tassin (15 min), Les Flachères (5 min), Casino Lacroix Laval (10 min), Alaï (15 min), La Tour-de-Salvagny (15 min), Francheville (20 min), Dardilly Les Mouilles (15 min), Lozanne (20 min), Lentilly Charpenay (20 min), Lentilly (20 min), Dardilly Le Jubin (20 min), Fleurieux-sur-l'Arbresle (20 min), Dommartin - Lissieu (20 min)
+Loire-sur-Rhône;69700;69;2746;Chasse-sur-Rhône;15;16;31;direct;5;Vienne (20 min), Givors (15 min), Givors Canal (15 min), Estressin (20 min), Grigny le Sablon (20 min)
+Saint-Romain-en-Gier;69700;69;600;Chasse-sur-Rhône;15;16;31;direct;5;Sérézin-du-Rhône (20 min), Givors (15 min), Givors Canal (15 min), Grigny le Sablon (20 min), Rive-de-Gier (15 min)
+Villette-de-Vienne;38200;38;2025;Sérézin-du-Rhône;20;11;31;direct;5;Vienne (20 min), Chasse-sur-Rhône (20 min), Estressin (20 min), Givors Canal (20 min)
+Beynost;01700;01;5198;Beynost;5;27;32;1 correspondance;6;Saint-Maurice-de-Beynost (10 min), Miribel (15 min), Les Échets (15 min), Montluel (15 min), Mionnay (20 min), Saint-André-de-Corcy (20 min), La Valbonne (20 min)
+Cailloux-sur-Fontaines;69270;69;2989;Sathonay - Rillieux;15;17;32;1 correspondance;7;Collonges - Fontaines (15 min), Les Échets (10 min), Couzon-au-Mont-d'Or (15 min), Mionnay (15 min), Albigny - Neuville (20 min), Saint-Maurice-de-Beynost (20 min), Saint-André-de-Corcy (20 min)
+Saint-Alban-de-Roche;38080;38;2168;L'Isle-d'Abeau;5;27;32;direct;4;La Verpillière (20 min), Bourgoin-Jallieu (15 min)
+Saint-Cyr-au-Mont-d'Or;69450;69;6327;Collonges - Fontaines;15;17;32;direct;5;Ecully - Tassin (20 min), Couzon-au-Mont-d'Or (20 min), Albigny - Neuville (20 min)
+Seyssuel;38200;38;2248;Estressin;10;22;32;direct;9;Chasse-sur-Rhône (15 min), Sérézin-du-Rhône (20 min), Vienne (20 min), Givors (20 min), Givors Canal (20 min)
+Villefontaine;38090;38;19445;La Verpillière;10;22;32;direct;6;Saint-Quentin-Fallavier (15 min), L'Isle-d'Abeau (15 min)
+Ambérieux;69480;69;651;Saint-Germain-au-Mont-d'Or;10;23;33;1 correspondance;9;Albigny - Neuville (15 min), Quincieux (10 min), Couzon-au-Mont-d'Or (20 min), Anse Halte (10 min), Chazay - Marcilly (15 min), Villefranche-sur-Saône (20 min), Dommartin - Lissieu (20 min), Civrieux-d'Azergues (20 min)
+Chamagnieu;38460;38;1822;Saint-Quentin-Fallavier;15;18;33;direct;5;La Verpillière (15 min)
+Chasselay;69380;69;2973;Saint-Germain-au-Mont-d'Or;10;23;33;1 correspondance;9;Albigny - Neuville (15 min), Quincieux (10 min), Chazay - Marcilly (10 min), Couzon-au-Mont-d'Or (20 min), Lozanne (20 min), Anse Halte (20 min), Dommartin - Lissieu (15 min), Civrieux-d'Azergues (15 min)
+Genay;69730;69;5585;Albigny - Neuville;10;23;33;1 correspondance;11;Saint-Germain-au-Mont-d'Or (15 min), Collonges - Fontaines (20 min), Les Échets (15 min), Couzon-au-Mont-d'Or (20 min), Saint-André-de-Corcy (15 min), Mionnay (20 min), Quincieux (20 min)
+Montanay;69250;69;3308;Albigny - Neuville;10;23;33;1 correspondance;11;Les Échets (10 min), Couzon-au-Mont-d'Or (15 min), Saint-Germain-au-Mont-d'Or (15 min), Collonges - Fontaines (20 min), Mionnay (15 min), Quincieux (20 min), Saint-André-de-Corcy (20 min)
+Oytier-Saint-Oblas;38780;38;1743;Saint-Quentin-Fallavier;15;18;33;direct;5;
+Poleymieux-au-Mont-d'Or;69250;69;1412;Albigny - Neuville;10;23;33;1 correspondance;11;Couzon-au-Mont-d'Or (15 min), Saint-Germain-au-Mont-d'Or (15 min), Collonges - Fontaines (20 min), Quincieux (20 min)
+Quincieux;69650;69;3679;Albigny - Neuville;10;23;33;1 correspondance;11;Saint-Germain-au-Mont-d'Or (10 min), Quincieux (5 min), Collonges - Fontaines (20 min), Couzon-au-Mont-d'Or (20 min), Anse Halte (15 min), Villefranche-sur-Saône (20 min), Chazay - Marcilly (20 min), Dommartin - Lissieu (20 min), Civrieux-d'Azergues (20 min)
+Saint-Genis-les-Ollières;69290;69;5439;Tassin;10;23;33;2 correspondances;9;Ecully - Tassin (15 min), Le Méridien La Ferrière (15 min), Alaï (15 min), Charbonnières-les-Bains (15 min), Casino Lacroix Laval (15 min), Les Flachères (15 min), Francheville (20 min), La Tour-de-Salvagny (20 min)
+Saint-Georges-d'Espéranche;38790;38;3545;Saint-Quentin-Fallavier;15;18;33;direct;5;
+Trévoux;01600;01;7013;Saint-Germain-au-Mont-d'Or;10;23;33;1 correspondance;9;Albigny - Neuville (15 min), Quincieux (10 min), Couzon-au-Mont-d'Or (20 min), Anse Halte (15 min), Villefranche-sur-Saône (20 min), Chazay - Marcilly (20 min), Saint-André-de-Corcy (20 min), Civrieux-d'Azergues (20 min)
+Dardilly;69570;69;9221;Ecully - Tassin;15;19;34;2 correspondances;13;Charbonnières-les-Bains (10 min), Casino Lacroix Laval (10 min), Dardilly Les Mouilles (5 min), Le Méridien La Ferrière (15 min), Tassin (20 min), La Tour-de-Salvagny (15 min), Alaï (20 min), Dardilly Le Jubin (10 min), Les Flachères (15 min), Lentilly Charpenay (15 min), Lozanne (20 min), Chazay - Marcilly (20 min), Dommartin - Lissieu (15 min), L'Arbresle (20 min), Lentilly (20 min), Fleurieux-sur-l'Arbresle (20 min), Civrieux-d'Azergues (20 min)
+Limonest;69760;69;4012;Ecully - Tassin;15;19;34;2 correspondances;13;Couzon-au-Mont-d'Or (20 min), Saint-Germain-au-Mont-d'Or (20 min), Tassin (20 min), Lozanne (15 min), Chazay - Marcilly (15 min), La Tour-de-Salvagny (15 min), Dardilly Le Jubin (10 min), Charbonnières-les-Bains (20 min), Lentilly Charpenay (15 min), Casino Lacroix Laval (20 min), Les Flachères (20 min), Dardilly Les Mouilles (20 min), Dommartin - Lissieu (15 min), L'Arbresle (20 min), Lentilly (20 min), Fleurieux-sur-l'Arbresle (20 min), Civrieux-d'Azergues (20 min)
+Saint-Alban-du-Rhône;38370;38;965;Saint-Clair - Les Roches;10;24;34;direct;5;Le Péage-de-Roussillon (20 min)
+Saint-Prim;38370;38;1478;Saint-Clair - Les Roches;10;24;34;direct;5;
+Ampuis;69420;69;2769;Vienne;20;15;35;direct;9;Saint-Clair - Les Roches (20 min)
+Chalon;38122;38;176;Vienne;20;15;35;direct;9;
+Chonas-l'Amballan;38121;38;1729;Vienne;20;15;35;direct;9;Saint-Clair - Les Roches (15 min)
+Civrieux;01390;01;2016;Les Échets;10;25;35;1 correspondance;5;Albigny - Neuville (15 min), Saint-André-de-Corcy (10 min), Couzon-au-Mont-d'Or (20 min), Mionnay (15 min), Saint-Germain-au-Mont-d'Or (20 min), Quincieux (20 min), Saint-Marcel en Dombes (20 min)
+Estrablin;38780;38;3677;Vienne;20;15;35;direct;9;
+Eyzin-Pinet;38780;38;2285;Vienne;20;15;35;direct;9;
+Les Côtes-d'Arey;38138;38;2023;Vienne;20;15;35;direct;9;Saint-Clair - Les Roches (20 min)
+Montagny;69700;69;3218;Irigny Yvours;20;15;35;1 correspondance;6;Vernaison (20 min), Givors Canal (15 min), Grigny le Sablon (20 min), Givors (20 min), Brignais (15 min), Chaponost (20 min)
+Orliénas;69530;69;2675;Irigny Yvours;20;15;35;1 correspondance;6;Vernaison (20 min), Grigny le Sablon (20 min), Givors Canal (20 min), Brignais (15 min), Chaponost (20 min)
+Saint-Sorlin-de-Vienne;38200;38;964;Vienne;20;15;35;direct;9;
+Tramoyes;01390;01;1852;Les Échets;10;25;35;1 correspondance;5;Saint-Maurice-de-Beynost (15 min), Beynost (15 min), Miribel (20 min), Mionnay (15 min), Montluel (15 min), Saint-André-de-Corcy (15 min), Saint-Marcel en Dombes (20 min)
+Beauvallon;69700;69;4260;Chasse-sur-Rhône;20;16;36;direct;5;Givors (15 min), Givors Canal (15 min), Grigny le Sablon (20 min), Rive-de-Gier (20 min)
+Bourgoin-Jallieu;38300;38;30151;Bourgoin-Jallieu;5;31;36;direct;8;L'Isle-d'Abeau (15 min)
+Châteauneuf;42800;42;1724;Chasse-sur-Rhône;20;16;36;direct;5;Rive-de-Gier (10 min), Givors (20 min), Givors Canal (20 min)
+Dagneux;01120;01;4778;Montluel;5;31;36;1 correspondance;6;La Valbonne (10 min), Saint-Maurice-de-Beynost (20 min), Les Échets (20 min), Beynost (20 min), Meximieux - Pérouges (20 min)
+Dargoire;42800;42;524;Chasse-sur-Rhône;20;16;36;direct;5;Givors (20 min), Givors Canal (20 min), Rive-de-Gier (15 min)
+Le Péage-de-Roussillon;38550;38;6718;Le Péage-de-Roussillon;5;31;36;direct;5;Saint-Rambert-d'Albon (20 min)
+Les Haies;69420;69;723;Chasse-sur-Rhône;20;16;36;direct;5;Givors (20 min)
+Meximieux;01800;01;8247;Meximieux - Pérouges;5;31;36;1 correspondance;8;La Valbonne (15 min), Montluel (20 min), Ambérieu-en-Bugey (20 min)
+Montluel;01120;01;6895;Montluel;5;31;36;1 correspondance;6;Saint-Maurice-de-Beynost (15 min), Beynost (15 min), Miribel (20 min), Les Échets (20 min), La Valbonne (15 min), Meximieux - Pérouges (20 min), Saint-André-de-Corcy (20 min), Saint-Marcel en Dombes (20 min)
+Rive-de-Gier;42800;42;15242;Chasse-sur-Rhône;20;16;36;direct;5;Rive-de-Gier (5 min), Givors (20 min), Givors Canal (20 min), Saint-Chamond (20 min)
+Tartaras;42800;42;958;Chasse-sur-Rhône;20;16;36;direct;5;Givors (15 min), Givors Canal (15 min), Grigny le Sablon (20 min), Rive-de-Gier (15 min)
+Trèves;69420;69;712;Chasse-sur-Rhône;20;16;36;direct;5;Givors (15 min), Givors Canal (15 min), Grigny le Sablon (20 min), Rive-de-Gier (15 min)
+Échalas;69700;69;1994;Chasse-sur-Rhône;20;16;36;direct;5;Givors (15 min), Givors Canal (20 min), Rive-de-Gier (20 min)
+Domarin;38300;38;1659;L'Isle-d'Abeau;10;27;37;direct;4;Bourgoin-Jallieu (10 min), La Verpillière (20 min)
+Frontonas;38290;38;2123;La Verpillière;15;22;37;direct;6;Saint-Quentin-Fallavier (20 min), L'Isle-d'Abeau (20 min)
+L'Isle-d'Abeau;38080;38;17515;L'Isle-d'Abeau;10;27;37;direct;4;La Verpillière (20 min), Bourgoin-Jallieu (15 min)
+La Boisse;01120;01;3449;Beynost;10;27;37;1 correspondance;6;Saint-Maurice-de-Beynost (15 min), Montluel (10 min), Miribel (20 min), Les Échets (20 min), La Valbonne (15 min), Mionnay (20 min), Meximieux - Pérouges (20 min), Saint-André-de-Corcy (20 min)
+Roche;38090;38;2196;La Verpillière;15;22;37;direct;6;Saint-Quentin-Fallavier (20 min), L'Isle-d'Abeau (20 min)
+Saint-Didier-au-Mont-d'Or;69370;69;7435;Collonges - Fontaines;20;17;37;direct;5;Ecully - Tassin (20 min), Couzon-au-Mont-d'Or (20 min), Albigny - Neuville (20 min), Dardilly Les Mouilles (20 min), Dardilly Le Jubin (20 min)
+Thil;01120;01;1261;Beynost;10;27;37;1 correspondance;6;Saint-Maurice-de-Beynost (15 min), Miribel (20 min), Montluel (15 min), Les Échets (20 min), La Valbonne (20 min), Lyon Saint-Exupéry TGV (20 min)
+Vaulx-Milieu;38090;38;2472;L'Isle-d'Abeau;10;27;37;direct;4;La Verpillière (15 min), Saint-Quentin-Fallavier (20 min), Bourgoin-Jallieu (20 min)
+Belmont-d'Azergues;69380;69;720;Lozanne;5;33;38;1 correspondance;9;Ecully - Tassin (20 min), Lentilly Charpenay (10 min), Lentilly (10 min), Chazay - Marcilly (15 min), Fleurieux-sur-l'Arbresle (10 min), Charbonnières-les-Bains (20 min), Casino Lacroix Laval (20 min), L'Arbresle (15 min), La Tour-de-Salvagny (20 min), Anse Halte (20 min), Les Flachères (20 min), Dardilly Les Mouilles (20 min), Dommartin - Lissieu (15 min), Civrieux-d'Azergues (15 min), Dardilly Le Jubin (20 min), Saint-Romain-de-Popey (20 min), Sain-Bel (20 min), Pontcharra - Saint-Forgeux (20 min)
+Charantonnay;38790;38;2019;Saint-Quentin-Fallavier;20;18;38;direct;5;
+Chazay-d'Azergues;69380;69;4410;Chazay - Marcilly;5;33;38;1 correspondance;3;Lozanne (10 min), Saint-Germain-au-Mont-d'Or (20 min), Lentilly Charpenay (15 min), Quincieux (20 min), Civrieux-d'Azergues (10 min), La Tour-de-Salvagny (20 min), Fleurieux-sur-l'Arbresle (15 min), Anse Halte (20 min), Dommartin - Lissieu (15 min), L'Arbresle (20 min), Lentilly (20 min)
+Civrieux-d'Azergues;69380;69;1675;Chazay - Marcilly;5;33;38;1 correspondance;3;Lozanne (10 min), Saint-Germain-au-Mont-d'Or (20 min), Civrieux-d'Azergues (5 min), Charbonnières-les-Bains (20 min), Casino Lacroix Laval (20 min), Dommartin - Lissieu (10 min), Quincieux (20 min), La Tour-de-Salvagny (20 min), Fleurieux-sur-l'Arbresle (15 min), Les Flachères (20 min), Lentilly Charpenay (20 min), L'Arbresle (20 min), Lentilly (20 min), Dardilly Le Jubin (20 min)
+Craponne;69290;69;12084;Tassin;15;23;38;2 correspondances;9;Le Méridien La Ferrière (15 min), Alaï (15 min), Ecully - Tassin (20 min), Charbonnières-les-Bains (20 min), Francheville (20 min), Casino Lacroix Laval (20 min), Les Flachères (20 min)
+Four;38080;38;1673;Saint-Quentin-Fallavier;20;18;38;direct;5;L'Isle-d'Abeau (15 min), La Verpillière (20 min), Bourgoin-Jallieu (20 min)
+Les Chères;69380;69;1503;Saint-Germain-au-Mont-d'Or;15;23;38;1 correspondance;9;Quincieux (10 min), Chazay - Marcilly (10 min), Albigny - Neuville (20 min), Anse Halte (15 min), Lozanne (20 min), Villefranche-sur-Saône (20 min), Dommartin - Lissieu (15 min), Civrieux-d'Azergues (15 min), Fleurieux-sur-l'Arbresle (20 min)
+Lissieu;69380;69;3181;Chazay - Marcilly;5;33;38;1 correspondance;3;Saint-Germain-au-Mont-d'Or (15 min), Ecully - Tassin (20 min), Albigny - Neuville (20 min), Quincieux (15 min), Lozanne (15 min), Charbonnières-les-Bains (20 min), Casino Lacroix Laval (20 min), Dommartin - Lissieu (10 min), Civrieux-d'Azergues (10 min), La Tour-de-Salvagny (20 min), Anse Halte (20 min), Lentilly Charpenay (20 min), Lentilly (20 min), Dardilly Le Jubin (20 min), Fleurieux-sur-l'Arbresle (20 min)
+Lozanne;69380;69;3182;Lozanne;5;33;38;1 correspondance;9;Chazay - Marcilly (10 min), Ecully - Tassin (20 min), Lentilly Charpenay (10 min), L'Arbresle (10 min), Lentilly (10 min), Fleurieux-sur-l'Arbresle (10 min), Charbonnières-les-Bains (20 min), Casino Lacroix Laval (20 min), Civrieux-d'Azergues (10 min), La Tour-de-Salvagny (20 min), Les Flachères (20 min), Dardilly Les Mouilles (20 min), Dommartin - Lissieu (15 min), Dardilly Le Jubin (20 min), Saint-Romain-de-Popey (15 min), Sain-Bel (20 min), Pontcharra - Saint-Forgeux (20 min)
+Marcilly-d'Azergues;69380;69;1066;Chazay - Marcilly;5;33;38;1 correspondance;3;Saint-Germain-au-Mont-d'Or (15 min), Albigny - Neuville (20 min), Lozanne (15 min), Dommartin - Lissieu (10 min), Quincieux (20 min), Civrieux-d'Azergues (10 min), La Tour-de-Salvagny (20 min), Anse Halte (20 min), Lentilly Charpenay (20 min), L'Arbresle (20 min), Lentilly (20 min), Fleurieux-sur-l'Arbresle (20 min)
+Marcy-l'Étoile;69280;69;3778;Charbonnières-les-Bains;10;28;38;2 correspondances;9;Tassin (15 min), Casino Lacroix Laval (10 min), La Tour-de-Salvagny (10 min), Le Méridien La Ferrière (15 min), Ecully - Tassin (20 min), Alaï (20 min), Les Flachères (15 min), Lentilly (15 min), Lentilly Charpenay (20 min), Dardilly Les Mouilles (20 min), Dommartin - Lissieu (20 min)
+Massieux;01600;01;2843;Albigny - Neuville;15;23;38;1 correspondance;11;Les Échets (15 min), Saint-Germain-au-Mont-d'Or (20 min), Saint-André-de-Corcy (15 min), Mionnay (20 min)
+Niévroz;01120;01;1662;Saint-Maurice-de-Beynost;15;23;38;1 correspondance;6;Montluel (10 min), Miribel (20 min), Les Échets (20 min), Beynost (20 min), Meximieux - Pérouges (20 min), La Valbonne (20 min)
+Saint-Didier-de-Formans;01600;01;2203;Saint-Germain-au-Mont-d'Or;15;23;38;1 correspondance;9;Albigny - Neuville (20 min), Quincieux (15 min), Anse Halte (15 min), Villefranche-sur-Saône (20 min), Saint-André-de-Corcy (20 min)
+Saint-Just-Chaleyssin;38540;38;2695;Saint-Quentin-Fallavier;20;18;38;direct;5;
+Saint-Laurent-de-Mure;69720;69;5791;Saint-Quentin-Fallavier;20;18;38;direct;5;Lyon Saint-Exupéry TGV (15 min)
+Satolas-et-Bonce;38290;38;2532;Saint-Quentin-Fallavier;20;18;38;direct;5;La Verpillière (20 min), Lyon Saint-Exupéry TGV (15 min)
+Septème;38780;38;2186;Saint-Quentin-Fallavier;20;18;38;direct;5;
+Valencin;38540;38;2878;Saint-Quentin-Fallavier;20;18;38;direct;5;
+Villefranche-sur-Saône;69400;69;36172;Villefranche-sur-Saône;5;33;38;1 correspondance;7;Anse Halte (15 min), Saint-Georges-de-Reneins (20 min)
+Auberives-sur-Varèze;38550;38;1501;Saint-Clair - Les Roches;15;24;39;direct;5;Le Péage-de-Roussillon (15 min)
+Cheyssieu;38550;38;1074;Saint-Clair - Les Roches;15;24;39;direct;5;Le Péage-de-Roussillon (20 min)
+Clonas-sur-Varèze;38550;38;1535;Saint-Clair - Les Roches;15;24;39;direct;5;Le Péage-de-Roussillon (15 min), Saint-Rambert-d'Albon (20 min)
+Saint-André-de-Corcy;01390;01;3370;Saint-André-de-Corcy;5;34;39;1 correspondance;5;Mionnay (10 min), Les Échets (15 min), Saint-Marcel en Dombes (10 min), Albigny - Neuville (20 min), Saint-Maurice-de-Beynost (20 min), Montluel (20 min), Villars-les-Dombes (20 min)
+Saint-Denis-en-Bugey;01500;01;2246;Ambérieu-en-Bugey;5;34;39;1 correspondance;10;Meximieux - Pérouges (20 min)
+Saint-Maurice-l'Exil;38550;38;6889;Saint-Clair - Les Roches;15;24;39;direct;5;Le Péage-de-Roussillon (15 min), Saint-Rambert-d'Albon (20 min)
+Béligneux;01360;01;3535;La Valbonne;5;35;40;1 correspondance;6;Saint-Maurice-de-Beynost (20 min), Meximieux - Pérouges (15 min), Montluel (15 min)
+Décines-Charpieu;69150;69;29877;Miribel;20;20;40;1 correspondance;6;Saint-Maurice-de-Beynost (20 min), Les Échets (20 min), Beynost (20 min)
+Saint-Jean-de-Thurigneux;01390;01;863;Les Échets;15;25;40;1 correspondance;5;Saint-André-de-Corcy (10 min), Albigny - Neuville (20 min), Mionnay (20 min), Saint-Marcel en Dombes (15 min), Villars-les-Dombes (20 min)
+Anse;69480;69;8206;Anse Halte;5;36;41;direct;7;Saint-Germain-au-Mont-d'Or (15 min), Albigny - Neuville (20 min), Quincieux (15 min), Villefranche-sur-Saône (15 min), Chazay - Marcilly (15 min), Lozanne (20 min), Dommartin - Lissieu (20 min), Civrieux-d'Azergues (20 min)
+Balan;01360;01;3077;Montluel;10;31;41;1 correspondance;6;La Valbonne (10 min), Saint-Maurice-de-Beynost (20 min), Beynost (20 min), Meximieux - Pérouges (20 min)
+Bourg-Saint-Christophe;01800;01;1562;Meximieux - Pérouges;10;31;41;1 correspondance;8;La Valbonne (10 min), Montluel (20 min)
+Bressolles;01360;01;1028;Montluel;10;31;41;1 correspondance;6;La Valbonne (10 min), Saint-Maurice-de-Beynost (20 min), Meximieux - Pérouges (20 min)
+Charnoz-sur-Ain;01800;01;951;Meximieux - Pérouges;10;31;41;1 correspondance;8;Saint-Maurice-de-Beynost (20 min), Montluel (20 min), La Valbonne (20 min)
+Chazey-sur-Ain;01150;01;1632;Meximieux - Pérouges;10;31;41;1 correspondance;8;Ambérieu-en-Bugey (20 min), La Valbonne (20 min)
+La Tour-de-Salvagny;69890;69;4649;Casino Lacroix Laval;10;31;41;2 correspondances;9;La Tour-de-Salvagny (10 min), Le Méridien La Ferrière (15 min), Ecully - Tassin (20 min), Charbonnières-les-Bains (15 min), Lentilly Charpenay (10 min), Tassin (20 min), Lozanne (15 min), Les Flachères (15 min), Dardilly Les Mouilles (15 min), Dommartin - Lissieu (10 min), Lentilly (15 min), Chazay - Marcilly (20 min), Dardilly Le Jubin (15 min), Fleurieux-sur-l'Arbresle (15 min), L'Arbresle (20 min), Civrieux-d'Azergues (15 min), Saint-Romain-de-Popey (20 min), Pontcharra - Saint-Forgeux (20 min)
+Maubec;38300;38;1930;Bourgoin-Jallieu;10;31;41;direct;8;L'Isle-d'Abeau (20 min)
+Meyrié;38300;38;1096;Bourgoin-Jallieu;10;31;41;direct;8;L'Isle-d'Abeau (20 min), Cessieu (20 min)
+Pizay;01120;01;937;Montluel;10;31;41;1 correspondance;6;La Valbonne (15 min), Meximieux - Pérouges (20 min), Saint-André-de-Corcy (20 min), Saint-Marcel en Dombes (20 min), Villars-les-Dombes (20 min)
+Pérouges;01800;01;1387;Meximieux - Pérouges;10;31;41;1 correspondance;8;La Valbonne (15 min), Montluel (20 min)
+Roussillon;38150;38;8595;Le Péage-de-Roussillon;10;31;41;direct;5;
+Saint-Agnin-sur-Bion;38300;38;1187;Bourgoin-Jallieu;10;31;41;direct;8;
+Saint-Bernard;01600;01;1590;Anse Halte;5;36;41;direct;7;Saint-Germain-au-Mont-d'Or (20 min), Villefranche-sur-Saône (15 min), Quincieux (20 min), Chazay - Marcilly (20 min)
+Sainte-Consorce;69280;69;2154;Le Méridien La Ferrière;15;26;41;2 correspondances;9;Charbonnières-les-Bains (15 min), Tassin (20 min), Casino Lacroix Laval (15 min), La Tour-de-Salvagny (15 min), Alaï (20 min), Lentilly (15 min), Les Flachères (20 min), Lentilly Charpenay (20 min)
+Villieu-Loyes-Mollon;01800;01;3849;Meximieux - Pérouges;10;31;41;1 correspondance;8;Ambérieu-en-Bugey (20 min), La Valbonne (20 min)
+Chozeau;38460;38;987;La Verpillière;20;22;42;direct;6;L'Isle-d'Abeau (20 min)
+Chèzeneuve;38300;38;654;L'Isle-d'Abeau;15;27;42;direct;4;Bourgoin-Jallieu (15 min)
+Panossas;38460;38;696;La Verpillière;20;22;42;direct;6;L'Isle-d'Abeau (20 min)
+Ruy-Montceau;38300;38;4805;L'Isle-d'Abeau;15;27;42;direct;4;Bourgoin-Jallieu (15 min), Cessieu (15 min), La Tour-du-Pin (20 min)
+Saint-Marcel-Bel-Accueil;38080;38;1505;L'Isle-d'Abeau;15;27;42;direct;4;La Verpillière (20 min), Bourgoin-Jallieu (20 min)
+Saint-Rambert-d'Albon;26140;26;7001;Saint-Rambert-d'Albon;5;37;42;direct;5;
+Veyssilieu;38460;38;328;La Verpillière;20;22;42;direct;6;L'Isle-d'Abeau (20 min)
+Cessieu;38110;38;3259;Cessieu;5;38;43;direct;4;Bourgoin-Jallieu (20 min), La Tour-du-Pin (20 min)
+Charnay;69380;69;1023;Lozanne;10;33;43;1 correspondance;9;Chazay - Marcilly (15 min), Fleurieux-sur-l'Arbresle (10 min), Anse Halte (15 min), Lentilly Charpenay (15 min), L'Arbresle (15 min), Lentilly (15 min), La Tour-de-Salvagny (20 min), Civrieux-d'Azergues (15 min), Dardilly Le Jubin (20 min), Dommartin - Lissieu (20 min), Saint-Romain-de-Popey (20 min), Pontcharra - Saint-Forgeux (20 min)
+Chessy;69380;69;2055;Lozanne;10;33;43;1 correspondance;9;Lentilly Charpenay (15 min), L'Arbresle (15 min), Lentilly (15 min), Chazay - Marcilly (20 min), La Tour-de-Salvagny (20 min), Fleurieux-sur-l'Arbresle (15 min), Civrieux-d'Azergues (15 min), Dardilly Le Jubin (20 min), Saint-Romain-de-Popey (15 min), Dommartin - Lissieu (20 min), Pontcharra - Saint-Forgeux (20 min)
+Châtillon;69380;69;2252;Lozanne;10;33;43;1 correspondance;9;Fleurieux-sur-l'Arbresle (10 min), Charbonnières-les-Bains (20 min), Lentilly Charpenay (15 min), Casino Lacroix Laval (20 min), L'Arbresle (15 min), Lentilly (15 min), Chazay - Marcilly (20 min), La Tour-de-Salvagny (20 min), Anse Halte (20 min), Les Flachères (20 min), Civrieux-d'Azergues (15 min), Dardilly Le Jubin (20 min), Saint-Romain-de-Popey (15 min), Dommartin - Lissieu (20 min), Sain-Bel (20 min), Pontcharra - Saint-Forgeux (20 min)
+Dommartin;69380;69;2687;Lozanne;10;33;43;1 correspondance;9;Ecully - Tassin (20 min), Charbonnières-les-Bains (15 min), Casino Lacroix Laval (15 min), Chazay - Marcilly (15 min), La Tour-de-Salvagny (15 min), Le Méridien La Ferrière (20 min), Les Flachères (15 min), Lentilly Charpenay (15 min), Dommartin - Lissieu (10 min), Lentilly (15 min), Civrieux-d'Azergues (10 min), Dardilly Le Jubin (15 min), Fleurieux-sur-l'Arbresle (15 min), Dardilly Les Mouilles (20 min), L'Arbresle (20 min), Saint-Romain-de-Popey (20 min)
+Fleurieux-sur-l'Arbresle;69210;69;2361;Lozanne;10;33;43;1 correspondance;9;Fleurieux-sur-l'Arbresle (5 min), Lentilly Charpenay (10 min), L'Arbresle (10 min), Lentilly (10 min), Charbonnières-les-Bains (20 min), Casino Lacroix Laval (20 min), Chazay - Marcilly (20 min), La Tour-de-Salvagny (20 min), Les Flachères (20 min), Civrieux-d'Azergues (15 min), Dardilly Le Jubin (20 min), Sain-Bel (15 min), Dommartin - Lissieu (20 min), Saint-Romain-de-Popey (20 min), Pontcharra - Saint-Forgeux (20 min)
+Gleizé;69400;69;8035;Villefranche-sur-Saône;10;33;43;1 correspondance;7;Anse Halte (20 min)
+Grézieu-la-Varenne;69290;69;6472;Tassin;20;23;43;2 correspondances;9;Le Méridien La Ferrière (20 min), Alaï (20 min), Charbonnières-les-Bains (20 min), Casino Lacroix Laval (20 min), La Tour-de-Salvagny (20 min), Les Flachères (20 min)
+Janneyrias;38280;38;1896;Saint-Maurice-de-Beynost;20;23;43;1 correspondance;6;Montluel (20 min), Lyon Saint-Exupéry TGV (10 min)
+Jonage;69330;69;6144;Saint-Maurice-de-Beynost;20;23;43;1 correspondance;6;Montluel (20 min), Lyon Saint-Exupéry TGV (20 min)
+Limas;69400;69;4750;Villefranche-sur-Saône;10;33;43;1 correspondance;7;Anse Halte (15 min)
+Meyzieu;69330;69;36687;Saint-Maurice-de-Beynost;20;23;43;1 correspondance;6;Les Échets (20 min), Lyon Saint-Exupéry TGV (20 min)
+Misérieux;01600;01;2008;Saint-Germain-au-Mont-d'Or;20;23;43;1 correspondance;9;Quincieux (20 min), Villefranche-sur-Saône (20 min), Saint-André-de-Corcy (20 min), Anse Halte (20 min), Saint-Marcel en Dombes (20 min)
+Morancé;69480;69;2261;Chazay - Marcilly;10;33;43;1 correspondance;3;Saint-Germain-au-Mont-d'Or (20 min), Lozanne (15 min), Anse Halte (15 min), Quincieux (20 min), Lentilly Charpenay (20 min), L'Arbresle (20 min), Lentilly (20 min), Civrieux-d'Azergues (15 min), Fleurieux-sur-l'Arbresle (20 min), Dommartin - Lissieu (20 min)
+Parcieux;01600;01;1315;Albigny - Neuville;20;23;43;1 correspondance;11;Saint-Germain-au-Mont-d'Or (20 min), Les Échets (20 min), Mionnay (20 min), Quincieux (20 min), Saint-André-de-Corcy (20 min), Anse Halte (20 min)
+Pusignan;69330;69;4119;Saint-Maurice-de-Beynost;20;23;43;1 correspondance;6;Montluel (20 min), Lyon Saint-Exupéry TGV (10 min)
+Reyrieux;01600;01;5358;Albigny - Neuville;20;23;43;1 correspondance;11;Saint-Germain-au-Mont-d'Or (20 min), Les Échets (20 min), Saint-André-de-Corcy (15 min), Mionnay (20 min), Quincieux (20 min), Saint-Marcel en Dombes (20 min)
+Saint-Germain-Nuelles;69210;69;2246;Lozanne;10;33;43;1 correspondance;9;L'Arbresle (10 min), Lentilly Charpenay (15 min), Lentilly (15 min), Chazay - Marcilly (20 min), Fleurieux-sur-l'Arbresle (15 min), Saint-Romain-de-Popey (10 min), Sain-Bel (15 min), Dommartin - Lissieu (20 min), Civrieux-d'Azergues (20 min), Pontcharra - Saint-Forgeux (20 min)
+Saint-Jean-des-Vignes;69380;69;486;Lozanne;10;33;43;1 correspondance;9;Chazay - Marcilly (10 min), Fleurieux-sur-l'Arbresle (10 min), Charbonnières-les-Bains (20 min), Lentilly Charpenay (15 min), L'Arbresle (15 min), Lentilly (15 min), La Tour-de-Salvagny (20 min), Anse Halte (20 min), Civrieux-d'Azergues (15 min), Dardilly Le Jubin (20 min), Dommartin - Lissieu (20 min), Saint-Romain-de-Popey (20 min), Pontcharra - Saint-Forgeux (20 min)
+Saint-Marcel;01390;01;1340;Saint-Marcel en Dombes;5;38;43;1 correspondance;6;Saint-André-de-Corcy (10 min), Mionnay (15 min), Les Échets (20 min), Montluel (20 min), Villars-les-Dombes (15 min)
+Sainte-Euphémie;01600;01;1757;Saint-Germain-au-Mont-d'Or;20;23;43;1 correspondance;9;Quincieux (20 min), Villefranche-sur-Saône (20 min), Saint-André-de-Corcy (20 min), Anse Halte (20 min)
+Toussieux;01600;01;1257;Saint-Germain-au-Mont-d'Or;20;23;43;1 correspondance;9;Saint-André-de-Corcy (15 min), Quincieux (20 min), Saint-Marcel en Dombes (20 min)
+Ambutrix;01500;01;760;Ambérieu-en-Bugey;10;34;44;1 correspondance;10;Meximieux - Pérouges (20 min)
+Ambérieu-en-Bugey;01500;01;15934;Ambérieu-en-Bugey;10;34;44;1 correspondance;10;
+Bettant;01500;01;774;Ambérieu-en-Bugey;10;34;44;1 correspondance;10;
+Chavanay;42410;42;2884;Saint-Clair - Les Roches;20;24;44;direct;5;
+Monthieux;01390;01;664;Saint-André-de-Corcy;10;34;44;1 correspondance;5;Saint-Marcel en Dombes (10 min), Les Échets (20 min), Mionnay (20 min), Villars-les-Dombes (15 min)
+Saint-Maurice-de-Rémens;01500;01;756;Ambérieu-en-Bugey;10;34;44;1 correspondance;10;Meximieux - Pérouges (20 min)
+Villars-les-Dombes;01330;01;5163;Villars-les-Dombes;5;39;44;1 correspondance;7;Saint-Marcel en Dombes (15 min), Saint-André-de-Corcy (20 min), Marlieux - Châtillon (15 min), Saint-Paul-de-Varax (15 min)
+Ambérieux-en-Dombes;01330;01;1906;Les Échets;20;25;45;1 correspondance;5;Saint-André-de-Corcy (15 min), Saint-Marcel en Dombes (15 min), Villars-les-Dombes (15 min)
+L'Arbresle;69210;69;6537;L'Arbresle;5;40;45;1 correspondance;12;Lozanne (10 min), Fleurieux-sur-l'Arbresle (10 min), Charbonnières-les-Bains (20 min), Lentilly Charpenay (15 min), Casino Lacroix Laval (20 min), Lentilly (15 min), Chazay - Marcilly (20 min), La Tour-de-Salvagny (20 min), Sain-Bel (10 min), Dardilly Le Jubin (20 min), Saint-Romain-de-Popey (15 min), Dommartin - Lissieu (20 min), Civrieux-d'Azergues (20 min), Pontcharra - Saint-Forgeux (20 min)
+Le Montellier;01800;01;336;Les Échets;20;25;45;1 correspondance;5;Saint-André-de-Corcy (15 min), Mionnay (20 min), Saint-Marcel en Dombes (15 min), Meximieux - Pérouges (20 min), Montluel (20 min), Villars-les-Dombes (15 min)
+Lentilly;69210;69;6623;Lentilly;5;40;45;2 correspondances;9;Lentilly Charpenay (10 min), Lozanne (15 min), La Tour-de-Salvagny (15 min), Charbonnières-les-Bains (20 min), Casino Lacroix Laval (20 min), L'Arbresle (15 min), Fleurieux-sur-l'Arbresle (15 min), Les Flachères (20 min), Dardilly Les Mouilles (20 min), Dommartin - Lissieu (15 min), Dardilly Le Jubin (20 min), Sain-Bel (15 min), Civrieux-d'Azergues (20 min), Saint-Romain-de-Popey (20 min), Pontcharra - Saint-Forgeux (20 min)
+Rancé;01390;01;775;Les Échets;20;25;45;1 correspondance;5;Saint-André-de-Corcy (15 min), Mionnay (20 min), Saint-Marcel en Dombes (15 min), Villars-les-Dombes (20 min)
+Éveux;69210;69;1160;L'Arbresle;5;40;45;1 correspondance;12;Lentilly (10 min), Lozanne (15 min), Fleurieux-sur-l'Arbresle (10 min), Lentilly Charpenay (15 min), La Tour-de-Salvagny (20 min), Sain-Bel (10 min), Dardilly Le Jubin (20 min), Dommartin - Lissieu (20 min), Civrieux-d'Azergues (20 min), Saint-Romain-de-Popey (20 min), Pontcharra - Saint-Forgeux (20 min)
+Blyes;01150;01;1401;Meximieux - Pérouges;15;31;46;1 correspondance;8;La Valbonne (20 min)
+Crachier;38300;38;600;Bourgoin-Jallieu;15;31;46;direct;8;L'Isle-d'Abeau (20 min)
+Culin;38300;38;790;Bourgoin-Jallieu;15;31;46;direct;8;
+Faramans;01800;01;934;Meximieux - Pérouges;15;31;46;1 correspondance;8;Montluel (15 min), La Valbonne (15 min), Saint-André-de-Corcy (20 min), Saint-Marcel en Dombes (20 min), Villars-les-Dombes (20 min)
+Jons;69330;69;1647;Montluel;15;31;46;1 correspondance;6;La Valbonne (20 min), Lyon Saint-Exupéry TGV (20 min)
+Les Éparres;38300;38;1028;Bourgoin-Jallieu;15;31;46;direct;8;
+Leyment;01150;01;1441;Meximieux - Pérouges;15;31;46;1 correspondance;8;Ambérieu-en-Bugey (15 min)
+Lucenay;69480;69;2070;Anse Halte;10;36;46;direct;7;Chazay - Marcilly (15 min), Quincieux (20 min), Lozanne (20 min), Civrieux-d'Azergues (15 min), Fleurieux-sur-l'Arbresle (20 min), Dommartin - Lissieu (20 min)
+Marcy;69480;69;916;Anse Halte;10;36;46;direct;7;Lozanne (15 min), Quincieux (20 min), Villefranche-sur-Saône (20 min), Chazay - Marcilly (20 min), Lentilly Charpenay (20 min), L'Arbresle (20 min), Lentilly (20 min), Fleurieux-sur-l'Arbresle (20 min), Civrieux-d'Azergues (20 min)
+Meyrieu-les-Étangs;38440;38;1024;Bourgoin-Jallieu;15;31;46;direct;8;
+Nivolas-Vermelle;38300;38;2706;Bourgoin-Jallieu;15;31;46;direct;8;L'Isle-d'Abeau (20 min), Cessieu (15 min)
+Pommiers;69480;69;2618;Anse Halte;10;36;46;direct;7;Villefranche-sur-Saône (15 min)
+Rignieux-le-Franc;01800;01;1180;Meximieux - Pérouges;15;31;46;1 correspondance;8;
+Saint-Jean-de-Niost;01800;01;1866;Meximieux - Pérouges;15;31;46;1 correspondance;8;Montluel (20 min), La Valbonne (20 min)
+Saint-Maurice-de-Gourdans;01800;01;2903;Meximieux - Pérouges;15;31;46;1 correspondance;8;La Valbonne (15 min), Montluel (20 min)
+Saint-Éloi;01800;01;525;Meximieux - Pérouges;15;31;46;1 correspondance;8;Montluel (20 min), Saint-André-de-Corcy (20 min), La Valbonne (20 min), Saint-Marcel en Dombes (20 min), Villars-les-Dombes (20 min)
+Sainte-Croix;01120;01;544;Montluel;15;31;46;1 correspondance;6;Les Échets (20 min), Saint-André-de-Corcy (15 min), Beynost (20 min), Mionnay (20 min), La Valbonne (20 min), Saint-Marcel en Dombes (20 min), Villars-les-Dombes (20 min)
+Sainte-Julie;01150;01;1094;Meximieux - Pérouges;15;31;46;1 correspondance;8;Ambérieu-en-Bugey (20 min)
+Salaise-sur-Sanne;38150;38;4606;Le Péage-de-Roussillon;15;31;46;direct;5;Saint-Rambert-d'Albon (15 min)
+Tramolé;38300;38;810;Bourgoin-Jallieu;15;31;46;direct;8;
+Ville-sous-Anjou;38150;38;1175;Le Péage-de-Roussillon;15;31;46;direct;5;Saint-Rambert-d'Albon (20 min)
+Belleville-en-Beaujolais;69220;69;14016;Belleville sur Saône;5;42;47;1 correspondance;7;Saint-Georges-de-Reneins (10 min), Villefranche-sur-Saône (20 min), Romanèche-Thorins (15 min)
+Chanas;38150;38;2706;Saint-Rambert-d'Albon;10;37;47;direct;5;Le Péage-de-Roussillon (20 min)
+Sablons;38550;38;2346;Saint-Rambert-d'Albon;10;37;47;direct;5;Le Péage-de-Roussillon (15 min)
+Saint-Hilaire-de-Brens;38460;38;603;L'Isle-d'Abeau;20;27;47;direct;4;
+Saint-Savin;38300;38;4323;L'Isle-d'Abeau;20;27;47;direct;4;Bourgoin-Jallieu (20 min)
+Vénérieu;38460;38;968;L'Isle-d'Abeau;20;27;47;direct;4;Bourgoin-Jallieu (20 min)
+Alix;69380;69;777;Lozanne;15;33;48;1 correspondance;9;Anse Halte (15 min), Chazay - Marcilly (20 min), Fleurieux-sur-l'Arbresle (15 min), Lentilly Charpenay (20 min), L'Arbresle (20 min), Lentilly (20 min), Civrieux-d'Azergues (20 min), Saint-Romain-de-Popey (20 min)
+Arnas;69400;69;4601;Villefranche-sur-Saône;15;33;48;1 correspondance;7;Saint-Georges-de-Reneins (10 min), Anse Halte (20 min), Belleville sur Saône (20 min)
+Bagnols;69620;69;765;Lozanne;15;33;48;1 correspondance;9;Anse Halte (20 min), Lentilly Charpenay (20 min), Fleurieux-sur-l'Arbresle (20 min), Saint-Romain-de-Popey (20 min), Pontcharra - Saint-Forgeux (20 min)
+Beauregard;01480;01;872;Villefranche-sur-Saône;15;33;48;1 correspondance;7;
+Birieux;01330;01;275;Saint-Marcel en Dombes;10;38;48;1 correspondance;6;Villars-les-Dombes (10 min), Saint-André-de-Corcy (15 min), Mionnay (20 min), Montluel (20 min), Marlieux - Châtillon (20 min)
+Bully;69210;69;2213;Lozanne;15;33;48;1 correspondance;9;L'Arbresle (15 min), Fleurieux-sur-l'Arbresle (15 min), Saint-Romain-de-Popey (10 min), Lentilly Charpenay (20 min), Lentilly (20 min), Civrieux-d'Azergues (20 min), Pontcharra - Saint-Forgeux (15 min), Sain-Bel (20 min)
+Denicé;69640;69;1571;Villefranche-sur-Saône;15;33;48;1 correspondance;7;Saint-Georges-de-Reneins (20 min)
+Frans;01480;01;2582;Villefranche-sur-Saône;15;33;48;1 correspondance;7;Anse Halte (20 min)
+Jassans-Riottier;01480;01;6247;Villefranche-sur-Saône;15;33;48;1 correspondance;7;Anse Halte (15 min)
+La Tour-du-Pin;38110;38;8111;La Tour-du-Pin;5;43;48;direct;8;L'Isle-d'Abeau (20 min), Cessieu (15 min), Bourgoin-Jallieu (20 min), Saint-André-le-Gaz (15 min)
+Lacenas;69640;69;1076;Villefranche-sur-Saône;15;33;48;1 correspondance;7;
+Lapeyrouse;01330;01;348;Saint-Marcel en Dombes;10;38;48;1 correspondance;6;Villars-les-Dombes (10 min), Saint-André-de-Corcy (20 min), Marlieux - Châtillon (20 min), Saint-Paul-de-Varax (20 min)
+Le Breuil;69620;69;533;Lozanne;15;33;48;1 correspondance;9;Saint-Romain-de-Popey (10 min), Lentilly Charpenay (20 min), L'Arbresle (20 min), Lentilly (20 min), Fleurieux-sur-l'Arbresle (20 min), Civrieux-d'Azergues (20 min), Pontcharra - Saint-Forgeux (15 min)
+Pollionnay;69290;69;2958;Charbonnières-les-Bains;20;28;48;2 correspondances;9;Casino Lacroix Laval (20 min), La Tour-de-Salvagny (20 min), Lentilly Charpenay (20 min), Lentilly (20 min), Sain-Bel (20 min)
+Porte des Pierres Dorées;69400;69;4185;Villefranche-sur-Saône;15;33;48;1 correspondance;7;Anse Halte (15 min)
+Saint-Victor-de-Cessieu;38110;38;2148;Cessieu;10;38;48;direct;4;Bourgoin-Jallieu (20 min), La Tour-du-Pin (15 min), Saint-André-le-Gaz (20 min)
+Sarcey;69490;69;980;Lozanne;15;33;48;1 correspondance;9;Saint-Romain-de-Popey (5 min), Lentilly Charpenay (20 min), L'Arbresle (20 min), Lentilly (20 min), Pontcharra - Saint-Forgeux (10 min), Fleurieux-sur-l'Arbresle (20 min), Tarare (20 min), Sain-Bel (20 min)
+Sérézin-de-la-Tour;38300;38;1135;Cessieu;10;38;48;direct;4;L'Isle-d'Abeau (20 min), Bourgoin-Jallieu (20 min), La Tour-du-Pin (20 min)
+Val d'Oingt;69620;69;4117;Lozanne;15;33;48;1 correspondance;9;Anse Halte (20 min), Lentilly Charpenay (20 min), Fleurieux-sur-l'Arbresle (20 min), Saint-Romain-de-Popey (15 min), Pontcharra - Saint-Forgeux (20 min)
+Ambronay;01500;01;2841;Ambérieu-en-Bugey;15;34;49;1 correspondance;10;
+Bouligneux;01330;01;318;Villars-les-Dombes;10;39;49;1 correspondance;7;Saint-Marcel en Dombes (20 min), Marlieux - Châtillon (15 min), Saint-Paul-de-Varax (20 min)
+Brindas;69126;69;6775;Francheville;20;29;49;2 correspondances;5;Chaponost (20 min)
+Chabanière;69440;69;4323;Givors;20;29;49;1 correspondance;9;Givors Canal (20 min), Rive-de-Gier (20 min)
+Château-Gaillard;01500;01;2443;Ambérieu-en-Bugey;15;34;49;1 correspondance;10;
+Douvres;01500;01;1104;Ambérieu-en-Bugey;15;34;49;1 correspondance;10;
+Le Plantay;01330;01;559;Villars-les-Dombes;10;39;49;1 correspondance;7;Marlieux - Châtillon (10 min), Saint-Marcel en Dombes (20 min), Saint-Paul-de-Varax (15 min), Servas - Lent (20 min)
+Longes;69420;69;938;Givors;20;29;49;1 correspondance;9;Rive-de-Gier (20 min)
+Mornant;69440;69;6282;Givors;20;29;49;1 correspondance;9;Givors Canal (20 min)
+Saint-Joseph;42800;42;1996;Givors;20;29;49;1 correspondance;9;Givors Canal (20 min), Rive-de-Gier (15 min)
+Saint-Laurent-d'Agny;69440;69;2111;Givors;20;29;49;1 correspondance;9;Givors Canal (20 min), Brignais (20 min)
+Taluyers;69440;69;2686;Givors;20;29;49;1 correspondance;9;Givors Canal (20 min), Brignais (20 min)
+Vaux-en-Bugey;01150;01;1201;Ambérieu-en-Bugey;15;34;49;1 correspondance;10;Meximieux - Pérouges (20 min)
+Versailleux;01330;01;497;Villars-les-Dombes;10;39;49;1 correspondance;7;Saint-Marcel en Dombes (15 min), Saint-André-de-Corcy (20 min), Marlieux - Châtillon (20 min), Saint-Paul-de-Varax (20 min)
+Farnay;42320;42;1355;Rive-de-Gier;10;40;50;1 correspondance;9;
+Genilac;42800;42;3839;Rive-de-Gier;10;40;50;1 correspondance;9;Saint-Chamond (20 min)
+La Grand-Croix;42320;42;4947;Rive-de-Gier;10;40;50;1 correspondance;9;Givors (20 min), Givors Canal (20 min), Saint-Chamond (15 min)
+Lorette;42420;42;4983;Rive-de-Gier;10;40;50;1 correspondance;9;Givors (20 min), Givors Canal (20 min), Saint-Chamond (20 min)
+Sain-Bel;69210;69;2566;L'Arbresle;10;40;50;1 correspondance;12;Sain-Bel (5 min), Lentilly (15 min), Lozanne (20 min), Lentilly Charpenay (20 min), Fleurieux-sur-l'Arbresle (20 min), Saint-Romain-de-Popey (20 min)
+Saint-Martin-la-Plaine;42800;42;3764;Rive-de-Gier;10;40;50;1 correspondance;9;
+Saint-Vallier;26240;26;4027;Saint-Vallier sur Rhône;5;45;50;direct;5;
+Sarras;07370;07;2220;Saint-Vallier sur Rhône;5;45;50;direct;5;
+Sourcieux-les-Mines;69210;69;2100;L'Arbresle;10;40;50;1 correspondance;12;Lentilly (10 min), Lentilly Charpenay (15 min), Lozanne (20 min), La Tour-de-Salvagny (20 min), Fleurieux-sur-l'Arbresle (15 min), Sain-Bel (10 min), Dommartin - Lissieu (20 min)
+Artas;38440;38;1799;Bourgoin-Jallieu;20;31;51;direct;8;
+Assieu;38150;38;1726;Le Péage-de-Roussillon;20;31;51;direct;5;
+Chalamont;01320;01;2533;Meximieux - Pérouges;20;31;51;1 correspondance;8;Marlieux - Châtillon (15 min), Villars-les-Dombes (20 min), Saint-Paul-de-Varax (20 min)
+Châtillon-la-Palud;01320;01;1698;Meximieux - Pérouges;20;31;51;1 correspondance;8;Ambérieu-en-Bugey (20 min)
+Châtonnay;38440;38;2009;Bourgoin-Jallieu;20;31;51;direct;8;
+Crans;01320;01;326;Meximieux - Pérouges;20;31;51;1 correspondance;8;Ambérieu-en-Bugey (20 min)
+Joyeux;01800;01;262;Meximieux - Pérouges;20;31;51;1 correspondance;8;Villars-les-Dombes (15 min), Saint-André-de-Corcy (20 min), Saint-Marcel en Dombes (20 min), Marlieux - Châtillon (20 min)
+La Chapelle-de-Surieu;38150;38;757;Le Péage-de-Roussillon;20;31;51;direct;5;
+Lachassagne;69480;69;1332;Anse Halte;15;36;51;direct;7;Lozanne (20 min), Villefranche-sur-Saône (20 min), Chazay - Marcilly (20 min), Fleurieux-sur-l'Arbresle (20 min)
+Marlieux;01240;01;1185;Marlieux - Châtillon;5;46;51;1 correspondance;6;Villars-les-Dombes (15 min), Saint-Paul-de-Varax (10 min), Servas - Lent (15 min)
+Peyraud;07340;07;516;Le Péage-de-Roussillon;20;31;51;direct;5;Saint-Rambert-d'Albon (20 min)
+Saint-Germain-sur-Renon;01240;01;264;Marlieux - Châtillon;5;46;51;1 correspondance;6;Villars-les-Dombes (15 min), Saint-Paul-de-Varax (10 min), Servas - Lent (15 min)
+Saint-Pierre-de-Bœuf;42520;42;1712;Le Péage-de-Roussillon;20;31;51;direct;5;
+Saint-Romain-de-Surieu;38150;38;468;Le Péage-de-Roussillon;20;31;51;direct;5;
+Saint-Vulbas;01150;01;1247;Meximieux - Pérouges;20;31;51;1 correspondance;8;
+Sainte-Anne-sur-Gervonde;38440;38;759;Bourgoin-Jallieu;20;31;51;direct;8;
+Villette-d'Anthon;38280;38;5268;Montluel;20;31;51;1 correspondance;6;La Valbonne (20 min), Lyon Saint-Exupéry TGV (20 min)
+Agnin;38150;38;1245;Saint-Rambert-d'Albon;15;37;52;direct;5;Le Péage-de-Roussillon (20 min)
+Albon;26140;26;1942;Saint-Rambert-d'Albon;15;37;52;direct;5;Saint-Vallier sur Rhône (20 min)
+Andancette;26140;26;1330;Saint-Rambert-d'Albon;15;37;52;direct;5;Saint-Vallier sur Rhône (15 min)
+Anjou;38150;38;1031;Saint-Rambert-d'Albon;15;37;52;direct;5;
+Anneyron;26140;26;4169;Saint-Rambert-d'Albon;15;37;52;direct;5;
+Bougé-Chambalud;38150;38;1467;Saint-Rambert-d'Albon;15;37;52;direct;5;
+Cercié;69220;69;1131;Belleville sur Saône;10;42;52;1 correspondance;7;Saint-Georges-de-Reneins (15 min), Romanèche-Thorins (20 min)
+Saint-Chamond;42400;42;35646;Saint-Chamond;5;47;52;1 correspondance;9;Rive-de-Gier (15 min), Saint-Étienne Châteaucreux (20 min)
+Serrières;07340;07;1095;Saint-Rambert-d'Albon;15;37;52;direct;5;Le Péage-de-Roussillon (20 min)
+Soucieu-en-Jarrest;69510;69;4660;Brignais;15;37;52;2 correspondances;5;Chaponost (20 min)
+Ars-sur-Formans;01480;01;1528;Villefranche-sur-Saône;20;33;53;1 correspondance;7;Saint-André-de-Corcy (20 min), Anse Halte (20 min)
+Biol;38690;38;1594;Cessieu;15;38;53;direct;4;La Tour-du-Pin (20 min)
+Blacé;69460;69;1715;Villefranche-sur-Saône;20;33;53;1 correspondance;7;Saint-Georges-de-Reneins (15 min), Belleville sur Saône (20 min)
+Châteauvilain;38300;38;737;Cessieu;15;38;53;direct;4;
+Cogny;69640;69;1211;Villefranche-sur-Saône;20;33;53;1 correspondance;7;
+Fareins;01480;01;2533;Villefranche-sur-Saône;20;33;53;1 correspondance;7;
+Frontenas;69620;69;915;Lozanne;20;33;53;1 correspondance;9;Anse Halte (20 min), Fleurieux-sur-l'Arbresle (20 min), Saint-Romain-de-Popey (20 min), Pontcharra - Saint-Forgeux (20 min)
+La Chapelle-de-la-Tour;38110;38;1992;La Tour-du-Pin;10;43;53;direct;8;Cessieu (20 min), Saint-André-le-Gaz (20 min)
+Légny;69620;69;685;Lozanne;20;33;53;1 correspondance;9;Fleurieux-sur-l'Arbresle (20 min), Saint-Romain-de-Popey (15 min), Pontcharra - Saint-Forgeux (15 min)
+Moiré;69620;69;240;Lozanne;20;33;53;1 correspondance;9;Anse Halte (20 min), Fleurieux-sur-l'Arbresle (20 min), Saint-Romain-de-Popey (20 min), Pontcharra - Saint-Forgeux (20 min)
+Montagnieu;38110;38;1179;La Tour-du-Pin;10;43;53;direct;8;Cessieu (15 min), Saint-André-le-Gaz (15 min)
+Montmelas-Saint-Sorlin;69640;69;528;Villefranche-sur-Saône;20;33;53;1 correspondance;7;Saint-Georges-de-Reneins (20 min)
+Rivolet;69640;69;585;Villefranche-sur-Saône;20;33;53;1 correspondance;7;
+Rochetoirin;38110;38;1090;Cessieu;15;38;53;direct;4;La Tour-du-Pin (15 min)
+Saint-Clair-de-la-Tour;38110;38;3628;La Tour-du-Pin;10;43;53;direct;8;Saint-André-le-Gaz (10 min), Cessieu (20 min)
+Saint-Forgeux;69490;69;1544;Lozanne;20;33;53;1 correspondance;9;Saint-Romain-de-Popey (10 min), Pontcharra - Saint-Forgeux (10 min), Tarare (15 min)
+Saint-Georges-de-Reneins;69830;69;4677;Saint-Georges-de-Reneins;5;48;53;direct;3;Belleville sur Saône (10 min), Villefranche-sur-Saône (20 min), Romanèche-Thorins (20 min)
+Saint-Jean-de-Soudain;38110;38;1714;La Tour-du-Pin;10;43;53;direct;8;Cessieu (15 min), Saint-André-le-Gaz (20 min)
+Saint-Julien;69640;69;969;Villefranche-sur-Saône;20;33;53;1 correspondance;7;Saint-Georges-de-Reneins (15 min), Belleville sur Saône (20 min)
+Saint-Romain-de-Popey;69490;69;1725;Lozanne;20;33;53;1 correspondance;9;Saint-Romain-de-Popey (10 min), Lentilly Charpenay (20 min), L'Arbresle (20 min), Fleurieux-sur-l'Arbresle (20 min), Pontcharra - Saint-Forgeux (15 min), Tarare (20 min), Sain-Bel (20 min)
+Sainte-Blandine;38110;38;1039;La Tour-du-Pin;10;43;53;direct;8;Cessieu (15 min), Saint-André-le-Gaz (15 min)
+Succieu;38300;38;777;Cessieu;15;38;53;direct;4;
+Theizé;69620;69;1278;Lozanne;20;33;53;1 correspondance;9;Anse Halte (20 min)
+Torchefelon;38690;38;838;Cessieu;15;38;53;direct;4;La Tour-du-Pin (20 min), Saint-André-le-Gaz (20 min)
+Ville-sur-Jarnioux;69640;69;828;Villefranche-sur-Saône;20;33;53;1 correspondance;7;Anse Halte (20 min)
+Vindry-sur-Turdine;69490;69;5305;Lozanne;20;33;53;1 correspondance;9;Saint-Romain-de-Popey (10 min), Lentilly Charpenay (20 min), Pontcharra - Saint-Forgeux (10 min), Fleurieux-sur-l'Arbresle (20 min), Tarare (15 min)
+Lagnieu;01150;01;7411;Ambérieu-en-Bugey;20;34;54;1 correspondance;10;
+Messimy;69510;69;3546;Chaponost;20;34;54;2 correspondances;5;
+Pont-d'Ain;01160;01;2843;Ambérieu-en-Bugey;20;34;54;1 correspondance;10;
+Priay;01160;01;1842;Ambérieu-en-Bugey;20;34;54;1 correspondance;10;
+Saint-André-le-Gaz;38490;38;2754;Saint-André-le-Gaz;5;49;54;direct;4;La Tour-du-Pin (15 min)
+Saint-Didier-de-la-Tour;38110;38;2143;Saint-André-le-Gaz;5;49;54;direct;4;La Tour-du-Pin (10 min), Cessieu (20 min)
+Saint-Jean-le-Vieux;01640;01;1839;Ambérieu-en-Bugey;20;34;54;1 correspondance;10;
+Sainte-Olive;01330;01;357;Villars-les-Dombes;15;39;54;1 correspondance;7;Saint-Marcel en Dombes (20 min), Marlieux - Châtillon (20 min)
+Sandrans;01400;01;582;Villars-les-Dombes;15;39;54;1 correspondance;7;Marlieux - Châtillon (15 min), Saint-Paul-de-Varax (20 min)
+Torcieu;01230;01;739;Ambérieu-en-Bugey;20;34;54;1 correspondance;10;
+Villette-sur-Ain;01320;01;780;Ambérieu-en-Bugey;20;34;54;1 correspondance;10;
+Argis;01230;01;419;Tenay - Hauteville;5;50;55;1 correspondance;2;
+Arras-sur-Rhône;07370;07;529;Saint-Vallier sur Rhône;10;45;55;direct;5;Tain-l'Hermitage - Tournon (20 min)
+Cellieu;42320;42;1731;Rive-de-Gier;15;40;55;1 correspondance;9;Saint-Chamond (20 min)
+Chagnon;42800;42;527;Rive-de-Gier;15;40;55;1 correspondance;9;Saint-Chamond (20 min)
+Ozon;07370;07;382;Saint-Vallier sur Rhône;10;45;55;direct;5;
+Ponsas;26240;26;523;Saint-Vallier sur Rhône;10;45;55;direct;5;Tain-l'Hermitage - Tournon (20 min)
+Saint-Paul-en-Jarez;42740;42;4699;Rive-de-Gier;15;40;55;1 correspondance;9;Saint-Chamond (15 min)
+Saint-Pierre-la-Palud;69210;69;2616;Lentilly;15;40;55;2 correspondances;9;Lentilly Charpenay (20 min), Sain-Bel (10 min), L'Arbresle (20 min)
+Savigny;69210;69;1995;L'Arbresle;15;40;55;1 correspondance;12;Lozanne (20 min), Lentilly Charpenay (20 min), Sain-Bel (10 min), Lentilly (20 min), Fleurieux-sur-l'Arbresle (20 min), Saint-Romain-de-Popey (15 min), Pontcharra - Saint-Forgeux (20 min)
+Tenay;01230;01;1030;Tenay - Hauteville;5;50;55;1 correspondance;2;
+La Chapelle-du-Châtelard;01240;01;388;Marlieux - Châtillon;10;46;56;1 correspondance;6;Villars-les-Dombes (15 min), Saint-Paul-de-Varax (15 min), Servas - Lent (20 min)
+Saint-André-le-Bouchoux;01240;01;409;Marlieux - Châtillon;10;46;56;1 correspondance;6;Saint-Paul-de-Varax (10 min), Villars-les-Dombes (20 min), Servas - Lent (15 min)
+Saint-Georges-sur-Renon;01400;01;228;Marlieux - Châtillon;10;46;56;1 correspondance;6;Villars-les-Dombes (20 min), Saint-Paul-de-Varax (15 min), Servas - Lent (20 min)
+Saint-Nizier-le-Désert;01320;01;921;Marlieux - Châtillon;10;46;56;1 correspondance;6;Villars-les-Dombes (15 min), Saint-Paul-de-Varax (10 min), Servas - Lent (15 min)
+Saint-Paul-de-Varax;01240;01;1634;Saint-Paul-de-Varax;5;51;56;1 correspondance;5;Marlieux - Châtillon (10 min), Villars-les-Dombes (15 min), Servas - Lent (10 min)
+Andance;07340;07;1192;Saint-Rambert-d'Albon;20;37;57;direct;5;Saint-Vallier sur Rhône (15 min)
+Beausemblant;26240;26;1475;Saint-Rambert-d'Albon;20;37;57;direct;5;Saint-Vallier sur Rhône (15 min)
+Charnas;07340;07;925;Saint-Rambert-d'Albon;20;37;57;direct;5;
+Corcelles-en-Beaujolais;69220;69;1001;Belleville sur Saône;15;42;57;1 correspondance;7;Romanèche-Thorins (10 min), Saint-Georges-de-Reneins (20 min)
+Dracé;69220;69;1212;Belleville sur Saône;15;42;57;1 correspondance;7;Romanèche-Thorins (10 min), Saint-Georges-de-Reneins (20 min)
+Félines;07340;07;1934;Saint-Rambert-d'Albon;20;37;57;direct;5;
+Guéreins;01090;01;1512;Belleville sur Saône;15;42;57;1 correspondance;7;Saint-Georges-de-Reneins (20 min), Romanèche-Thorins (20 min)
+Jarcieu;38270;38;1135;Saint-Rambert-d'Albon;20;37;57;direct;5;
+L'Horme;42152;42;4806;Saint-Chamond;10;47;57;1 correspondance;9;Rive-de-Gier (15 min)
+Lancié;69220;69;1101;Belleville sur Saône;15;42;57;1 correspondance;7;Romanèche-Thorins (5 min), Saint-Georges-de-Reneins (20 min)
+Limony;07340;07;833;Saint-Rambert-d'Albon;20;37;57;direct;5;
+Montceaux;01090;01;1196;Belleville sur Saône;15;42;57;1 correspondance;7;Saint-Georges-de-Reneins (20 min), Romanèche-Thorins (20 min)
+Odenas;69460;69;938;Belleville sur Saône;15;42;57;1 correspondance;7;Saint-Georges-de-Reneins (15 min)
+Saint-Lager;69220;69;1056;Belleville sur Saône;15;42;57;1 correspondance;7;Saint-Georges-de-Reneins (15 min), Romanèche-Thorins (20 min)
+Saint-Sorlin-en-Valloire;26210;26;2251;Saint-Rambert-d'Albon;20;37;57;direct;5;
+Sonnay;38150;38;1234;Saint-Rambert-d'Albon;20;37;57;direct;5;
+Taponas;69220;69;914;Belleville sur Saône;15;42;57;1 correspondance;7;Saint-Georges-de-Reneins (15 min), Romanèche-Thorins (15 min)
+Tarare;69170;69;10893;Tarare;5;52;57;1 correspondance;7;Pontcharra - Saint-Forgeux (15 min), Saint-Romain-de-Popey (20 min)
+Villié-Morgon;69910;69;2148;Belleville sur Saône;15;42;57;1 correspondance;7;Romanèche-Thorins (10 min), Saint-Georges-de-Reneins (20 min)
+Épinouze;26210;26;1531;Saint-Rambert-d'Albon;20;37;57;direct;5;
+Belmont;38690;38;636;Cessieu;20;38;58;direct;4;
+Charentay;69220;69;1273;Saint-Georges-de-Reneins;10;48;58;direct;3;Belleville sur Saône (15 min), Romanèche-Thorins (20 min)
+Chélieu;38730;38;733;La Tour-du-Pin;15;43;58;direct;8;Cessieu (20 min), Saint-André-le-Gaz (15 min)
+Doissin;38730;38;876;Cessieu;20;38;58;direct;4;La Tour-du-Pin (20 min), Saint-André-le-Gaz (20 min)
+Eclose-Badinières;38300;38;1515;Cessieu;20;38;58;direct;4;
+La Bâtie-Montgascon;38110;38;2035;La Tour-du-Pin;15;43;58;direct;8;Saint-André-le-Gaz (15 min)
+Montcarra;38890;38;612;Cessieu;20;38;58;direct;4;La Tour-du-Pin (20 min)
+Montmerle-sur-Saône;01090;01;3799;Saint-Georges-de-Reneins;10;48;58;direct;3;Belleville sur Saône (15 min)
+Montrevel;38690;38;452;Cessieu;20;38;58;direct;4;La Tour-du-Pin (20 min)
+Saint-Étienne-des-Oullières;69460;69;2264;Saint-Georges-de-Reneins;10;48;58;direct;3;Belleville sur Saône (15 min)
+Savigneux;01480;01;1469;Saint-Marcel en Dombes;20;38;58;1 correspondance;6;Villars-les-Dombes (20 min)
+Charancieu;38490;38;738;Saint-André-le-Gaz;10;49;59;direct;4;
+Le Passage;38490;38;983;Saint-André-le-Gaz;10;49;59;direct;4;La Tour-du-Pin (15 min), Cessieu (20 min)
+Les Abrets en Dauphiné;38490;38;6850;Saint-André-le-Gaz;10;49;59;direct;4;
+Mâcon;71000;71;35177;Mâcon;5;54;59;1 correspondance;7;
+Saint-Laurent-sur-Saône;01750;01;1810;Mâcon;5;54;59;1 correspondance;7;
+Saint-Ondras;38490;38;668;Saint-André-le-Gaz;10;49;59;direct;4;La Tour-du-Pin (20 min)
+Saint-Trivier-sur-Moignans;01990;01;1963;Villars-les-Dombes;20;39;59;1 correspondance;7;Marlieux - Châtillon (20 min)
+Tain-l'Hermitage;26600;26;5915;Tain-l'Hermitage - Tournon;5;54;59;direct;5;
+Tournon-sur-Rhône;07300;07;11279;Tain-l'Hermitage - Tournon;5;54;59;direct;5;
+Ancy;69490;69;671;L'Arbresle;20;40;60;1 correspondance;12;Saint-Romain-de-Popey (15 min), Sain-Bel (20 min), Pontcharra - Saint-Forgeux (20 min)
+Ardoix;07290;07;1308;Saint-Vallier sur Rhône;15;45;60;direct;5;
+Chaley;01230;01;129;Tenay - Hauteville;10;50;60;1 correspondance;2;
+Courzieu;69690;69;1183;L'Arbresle;20;40;60;1 correspondance;12;Sain-Bel (15 min)
+Eclassan;07370;07;1054;Saint-Vallier sur Rhône;15;45;60;direct;5;
+La Terrasse-sur-Dorlay;42740;42;778;Rive-de-Gier;20;40;60;1 correspondance;9;
+Laveyron;26240;26;1253;Saint-Vallier sur Rhône;15;45;60;direct;5;
+Pavezin;42410;42;400;Rive-de-Gier;20;40;60;1 correspondance;9;
+Saint-Barthélemy-de-Vals;26240;26;1895;Saint-Vallier sur Rhône;15;45;60;direct;5;
+Saint-Romain-en-Jarez;42800;42;1206;Rive-de-Gier;20;40;60;1 correspondance;9;
+Saint-Uze;26240;26;2139;Saint-Vallier sur Rhône;15;45;60;direct;5;
+Sainte-Croix-en-Jarez;42800;42;480;Rive-de-Gier;20;40;60;1 correspondance;9;
+Serves-sur-Rhône;26600;26;782;Saint-Vallier sur Rhône;15;45;60;direct;5;Tain-l'Hermitage - Tournon (15 min)
+Talencieux;07340;07;1112;Saint-Vallier sur Rhône;15;45;60;direct;5;
+Valfleury;42320;42;739;Rive-de-Gier;20;40;60;1 correspondance;9;Saint-Chamond (20 min)
+Châtillon-sur-Chalaronne;01400;01;5250;Marlieux - Châtillon;15;46;61;1 correspondance;6;Villars-les-Dombes (20 min), Saint-Paul-de-Varax (20 min)
+Condeissiat;01400;01;839;Marlieux - Châtillon;15;46;61;1 correspondance;6;Saint-Paul-de-Varax (15 min), Servas - Lent (15 min)
+Dompierre-sur-Veyle;01240;01;1245;Saint-Paul-de-Varax;10;51;61;1 correspondance;5;Marlieux - Châtillon (20 min), Servas - Lent (15 min)
+Lent;01240;01;1512;Servas - Lent;5;56;61;1 correspondance;6;Saint-Paul-de-Varax (10 min), Marlieux - Châtillon (20 min), Bourg-en-Bresse (20 min)
+Relevant;01990;01;465;Marlieux - Châtillon;15;46;61;1 correspondance;6;Villars-les-Dombes (20 min), Saint-Paul-de-Varax (20 min)
+Romans;01400;01;640;Marlieux - Châtillon;15;46;61;1 correspondance;6;Villars-les-Dombes (20 min), Saint-Paul-de-Varax (15 min), Servas - Lent (20 min)
+Saint-André-sur-Vieux-Jonc;01960;01;1229;Saint-Paul-de-Varax;10;51;61;1 correspondance;5;Servas - Lent (10 min), Marlieux - Châtillon (20 min), Bourg-en-Bresse (20 min)
+Servas;01960;01;1286;Servas - Lent;5;56;61;1 correspondance;6;Saint-Paul-de-Varax (10 min), Marlieux - Châtillon (15 min), Villars-les-Dombes (20 min), Bourg-en-Bresse (20 min)
+Chaneins;01990;01;1046;Belleville sur Saône;20;42;62;1 correspondance;7;
+Chiroubles;69115;69;434;Belleville sur Saône;20;42;62;1 correspondance;7;Romanèche-Thorins (10 min)
+Chénas;69840;69;533;Belleville sur Saône;20;42;62;1 correspondance;7;Romanèche-Thorins (10 min)
+Colombier-Saugnieu;69124;69;2874;Lyon Saint-Exupéry TGV;15;47;62;1 correspondance;7;
+Fleurie;69820;69;1382;Belleville sur Saône;20;42;62;1 correspondance;7;Romanèche-Thorins (10 min)
+Francheleins;01090;01;1597;Belleville sur Saône;20;42;62;1 correspondance;7;Saint-Georges-de-Reneins (20 min)
+Genouilleux;01090;01;701;Belleville sur Saône;20;42;62;1 correspondance;7;Romanèche-Thorins (20 min)
+La Chapelle-de-Guinchay;71570;71;4018;Belleville sur Saône;20;42;62;1 correspondance;7;Romanèche-Thorins (10 min)
+La Talaudière;42350;42;7133;Saint-Chamond;15;47;62;1 correspondance;9;Saint-Étienne Châteaucreux (20 min)
+Lantignié;69430;69;849;Belleville sur Saône;20;42;62;1 correspondance;7;Romanèche-Thorins (20 min)
+Le Perréon;69460;69;1500;Belleville sur Saône;20;42;62;1 correspondance;7;Saint-Georges-de-Reneins (20 min)
+Messimy-sur-Saône;01480;01;1338;Belleville sur Saône;20;42;62;1 correspondance;7;Saint-Georges-de-Reneins (20 min)
+Quincié-en-Beaujolais;69430;69;1408;Belleville sur Saône;20;42;62;1 correspondance;7;Saint-Georges-de-Reneins (20 min)
+Régnié-Durette;69430;69;1151;Belleville sur Saône;20;42;62;1 correspondance;7;Saint-Georges-de-Reneins (20 min), Romanèche-Thorins (20 min)
+Saint-Didier-sur-Chalaronne;01140;01;2934;Belleville sur Saône;20;42;62;1 correspondance;7;Romanèche-Thorins (15 min)
+Saint-Jean-Bonnefonds;42650;42;6563;Saint-Chamond;15;47;62;1 correspondance;9;Saint-Étienne Châteaucreux (15 min)
+Saint-Marcel-l'Éclairé;69170;69;575;Tarare;10;52;62;1 correspondance;7;Pontcharra - Saint-Forgeux (15 min), Saint-Romain-de-Popey (20 min)
+Saint-Symphorien-d'Ancelles;71570;71;1131;Belleville sur Saône;20;42;62;1 correspondance;7;Romanèche-Thorins (10 min)
+Thoissey;01140;01;1626;Belleville sur Saône;20;42;62;1 correspondance;7;Romanèche-Thorins (10 min)
+Bessenay;69690;69;2331;Sain-Bel;10;53;63;2 correspondances;5;L'Arbresle (20 min)
+Bibost;69690;69;538;Sain-Bel;10;53;63;2 correspondances;5;L'Arbresle (20 min), Saint-Romain-de-Popey (20 min)
+Blandin;38730;38;158;La Tour-du-Pin;20;43;63;direct;8;Saint-André-le-Gaz (20 min)
+Bourg-en-Bresse;01000;01;42372;Bourg-en-Bresse;5;58;63;1 correspondance;7;Servas - Lent (20 min)
+Chevinay;69210;69;580;Sain-Bel;10;53;63;2 correspondances;5;L'Arbresle (20 min)
+Chimilin;38490;38;1417;La Tour-du-Pin;20;43;63;direct;8;Saint-André-le-Gaz (20 min)
+Dolomieu;38110;38;3173;La Tour-du-Pin;20;43;63;direct;8;Saint-André-le-Gaz (20 min)
+Lurcy;01090;01;406;Saint-Georges-de-Reneins;15;48;63;direct;3;Belleville sur Saône (20 min)
+Romanèche-Thorins;71570;71;2005;Romanèche-Thorins;5;58;63;direct;4;Belleville sur Saône (20 min)
+Saint-Étienne-la-Varenne;69460;69;784;Saint-Georges-de-Reneins;15;48;63;direct;3;Belleville sur Saône (20 min)
+Salles-Arbuissonnas-en-Beaujolais;69460;69;815;Saint-Georges-de-Reneins;15;48;63;direct;3;Belleville sur Saône (20 min)
+Vignieu;38890;38;1024;La Tour-du-Pin;20;43;63;direct;8;
+Chassignieu;38730;38;225;Saint-André-le-Gaz;15;49;64;direct;4;La Tour-du-Pin (20 min)
+Crozes-Hermitage;26600;26;660;Tain-l'Hermitage - Tournon;10;54;64;direct;5;
+Faverges-de-la-Tour;38110;38;1487;Saint-André-le-Gaz;15;49;64;direct;4;La Tour-du-Pin (20 min)
+Gervans;26600;26;545;Tain-l'Hermitage - Tournon;10;54;64;direct;5;Saint-Vallier sur Rhône (20 min)
+Larnage;26600;26;1009;Tain-l'Hermitage - Tournon;10;54;64;direct;5;
+Montferrat;38620;38;1846;Saint-André-le-Gaz;15;49;64;direct;4;
+Val-de-Virieu;38730;38;1528;Saint-André-le-Gaz;15;49;64;direct;4;La Tour-du-Pin (20 min)
+Valencogne;38730;38;666;Saint-André-le-Gaz;15;49;64;direct;4;La Tour-du-Pin (20 min)
+Arandas;01230;01;138;Tenay - Hauteville;15;50;65;1 correspondance;2;
+La Burbanche;01510;01;98;Tenay - Hauteville;15;50;65;1 correspondance;2;
+Oncieu;01230;01;72;Tenay - Hauteville;15;50;65;1 correspondance;2;
+Ordonnaz;01510;01;151;Tenay - Hauteville;15;50;65;1 correspondance;2;
+Prémillieu;01110;01;49;Tenay - Hauteville;15;50;65;1 correspondance;2;
+Quintenas;07290;07;1770;Saint-Vallier sur Rhône;20;45;65;direct;5;
+Rossillon;01510;01;166;Tenay - Hauteville;15;50;65;1 correspondance;2;
+Saint-Désirat;07340;07;891;Saint-Vallier sur Rhône;20;45;65;direct;5;
+Saint-Jeure-d'Ay;07290;07;495;Saint-Vallier sur Rhône;20;45;65;direct;5;
+Saint-Rambert-en-Bugey;01230;01;2190;Tenay - Hauteville;15;50;65;1 correspondance;2;
+Saint-Étienne-de-Valoux;07340;07;263;Saint-Vallier sur Rhône;20;45;65;direct;5;
+Sécheras;07610;07;516;Saint-Vallier sur Rhône;20;45;65;direct;5;
+Vion;07610;07;923;Saint-Vallier sur Rhône;20;45;65;direct;5;Tain-l'Hermitage - Tournon (20 min)
+Érôme;26600;26;848;Saint-Vallier sur Rhône;20;45;65;direct;5;Tain-l'Hermitage - Tournon (15 min)
+Évosges;01230;01;142;Tenay - Hauteville;15;50;65;1 correspondance;2;
+Chaveyriat;01660;01;1078;Marlieux - Châtillon;20;46;66;1 correspondance;6;Saint-Paul-de-Varax (20 min), Servas - Lent (20 min)
+Châtenay;01320;01;373;Saint-Paul-de-Varax;15;51;66;1 correspondance;5;Marlieux - Châtillon (20 min), Servas - Lent (20 min)
+Neuville-les-Dames;01400;01;1565;Marlieux - Châtillon;20;46;66;1 correspondance;6;Saint-Paul-de-Varax (20 min), Servas - Lent (20 min)
+Péronnas;01960;01;6444;Servas - Lent;10;56;66;1 correspondance;6;Bourg-en-Bresse (10 min), Saint-Paul-de-Varax (20 min)
+Saint-Vérand;69620;69;1164;Saint-Romain-de-Popey;15;51;66;1 correspondance;3;Pontcharra - Saint-Forgeux (15 min)
+Affoux;69170;69;398;Tarare;15;52;67;1 correspondance;7;Saint-Romain-de-Popey (20 min), Pontcharra - Saint-Forgeux (20 min)
+Anthon;38280;38;1154;Lyon Saint-Exupéry TGV;20;47;67;1 correspondance;7;
+Charvieu-Chavagneux;38230;38;10547;Lyon Saint-Exupéry TGV;20;47;67;1 correspondance;7;
+Chavanoz;38230;38;5126;Lyon Saint-Exupéry TGV;20;47;67;1 correspondance;7;
+Joux;69170;69;752;Tarare;15;52;67;1 correspondance;7;Saint-Romain-de-Popey (20 min), Pontcharra - Saint-Forgeux (20 min)
+La Valla-en-Gier;42131;42;1140;Saint-Chamond;20;47;67;1 correspondance;9;
+Pont-de-Chéruy;38230;38;6302;Lyon Saint-Exupéry TGV;20;47;67;1 correspondance;7;
+Saint-Clément-sur-Valsonne;69170;69;900;Tarare;15;52;67;1 correspondance;7;Saint-Romain-de-Popey (20 min), Pontcharra - Saint-Forgeux (20 min)
+Saint-Étienne;42000;42;173136;Saint-Étienne Châteaucreux;10;57;67;1 correspondance;9;
+Sorbiers;42290;42;8116;Saint-Chamond;20;47;67;1 correspondance;9;
+Brullioles;69690;69;821;Sain-Bel;15;53;68;2 correspondances;5;
+Brussieu;69690;69;1382;Sain-Bel;15;53;68;2 correspondances;5;
+Saint-Denis-lès-Bourg;01000;01;6160;Bourg-en-Bresse;10;58;68;1 correspondance;7;Servas - Lent (15 min), Saint-Paul-de-Varax (20 min)
+Saint-Julien-sur-Bibost;69690;69;622;Sain-Bel;15;53;68;2 correspondances;5;Saint-Romain-de-Popey (20 min)
+Vaux-en-Beaujolais;69460;69;1169;Saint-Georges-de-Reneins;20;48;68;direct;3;
+Aoste;38490;38;2876;Saint-André-le-Gaz;20;49;69;direct;4;
+Chanos-Curson;26600;26;1196;Tain-l'Hermitage - Tournon;15;54;69;direct;5;
+Chantemerle-les-Blés;26600;26;1343;Tain-l'Hermitage - Tournon;15;54;69;direct;5;
+Charnay-lès-Mâcon;71850;71;8227;Mâcon;15;54;69;1 correspondance;7;
+Corbelin;38630;38;2375;Saint-André-le-Gaz;20;49;69;direct;4;
+Cormoranche-sur-Saône;01290;01;1179;Mâcon;15;54;69;1 correspondance;7;
+Granieu;38490;38;519;Saint-André-le-Gaz;20;49;69;direct;4;
+Grièges;01290;01;1910;Mâcon;15;54;69;1 correspondance;7;
+Mauves;07300;07;1210;Tain-l'Hermitage - Tournon;15;54;69;direct;5;
+Mercurol-Veaunes;26600;26;2816;Tain-l'Hermitage - Tournon;15;54;69;direct;5;
+Pressins;38480;38;1194;Saint-André-le-Gaz;20;49;69;direct;4;
+Replonges;01750;01;3956;Mâcon;15;54;69;1 correspondance;7;
+Romagnieu;38480;38;1753;Saint-André-le-Gaz;20;49;69;direct;4;
+Saint-Jean-de-Muzols;07300;07;2489;Tain-l'Hermitage - Tournon;15;54;69;direct;5;
+Saint-Sulpice-des-Rivoires;38620;38;425;Saint-André-le-Gaz;20;49;69;direct;4;
+Sancé;71000;71;2151;Mâcon;15;54;69;1 correspondance;7;
+Varennes-lès-Mâcon;71000;71;588;Mâcon;15;54;69;1 correspondance;7;
+Velanne;38620;38;572;Saint-André-le-Gaz;20;49;69;direct;4;
+Villages du Lac de Paladru;38730;38;2598;Saint-André-le-Gaz;20;49;69;direct;4;
+Aranc;01110;01;331;Tenay - Hauteville;20;50;70;1 correspondance;2;
+Armix;01510;01;25;Tenay - Hauteville;20;50;70;1 correspondance;2;
+Cheignieu-la-Balme;01510;01;131;Tenay - Hauteville;20;50;70;1 correspondance;2;
+Contrevoz;01300;01;494;Tenay - Hauteville;20;50;70;1 correspondance;2;
+Nivollet-Montgriffon;01230;01;122;Tenay - Hauteville;20;50;70;1 correspondance;2;
+Plateau d'Hauteville;01110;01;4857;Tenay - Hauteville;20;50;70;1 correspondance;2;
+Certines;01240;01;1531;Servas - Lent;15;56;71;1 correspondance;6;Saint-Paul-de-Varax (20 min)
+Dième;69170;69;199;Saint-Romain-de-Popey;20;51;71;1 correspondance;3;Pontcharra - Saint-Forgeux (20 min)
+La Tranclière;01160;01;290;Servas - Lent;15;56;71;1 correspondance;6;Saint-Paul-de-Varax (20 min)
+Montracol;01310;01;1018;Servas - Lent;15;56;71;1 correspondance;6;Saint-Paul-de-Varax (20 min), Bourg-en-Bresse (20 min)
+Saint-Rémy;01310;01;915;Servas - Lent;15;56;71;1 correspondance;6;Bourg-en-Bresse (15 min), Saint-Paul-de-Varax (20 min)
+Ternand;69620;69;762;Saint-Romain-de-Popey;20;51;71;1 correspondance;3;Pontcharra - Saint-Forgeux (20 min)
+Villechenève;69770;69;922;Saint-Romain-de-Popey;20;51;71;1 correspondance;3;Tarare (20 min)
+Les Sauvages;69170;69;626;Tarare;20;52;72;1 correspondance;7;
+Machézal;42114;42;403;Tarare;20;52;72;1 correspondance;7;
+Saint-Priest-en-Jarez;42270;42;6471;Saint-Étienne Châteaucreux;15;57;72;1 correspondance;9;
+Valsonne;69170;69;1005;Tarare;20;52;72;1 correspondance;7;
+Violay;42780;42;1218;Tarare;20;52;72;1 correspondance;7;
+Mogneneins;01140;01;841;Romanèche-Thorins;15;58;73;direct;4;
+Montrottier;69770;69;1400;Sain-Bel;20;53;73;2 correspondances;5;
+Saint-Genis-l'Argentière;69610;69;986;Sain-Bel;20;53;73;2 correspondances;5;
+Saint-Laurent-de-Chamousset;69930;69;2017;Sain-Bel;20;53;73;2 correspondances;5;
+Sainte-Foy-l'Argentière;69610;69;1312;Sain-Bel;20;53;73;2 correspondances;5;
+Vaugneray;69670;69;6304;Sain-Bel;20;53;73;2 correspondances;5;
+Vauxrenard;69820;69;311;Romanèche-Thorins;15;58;73;direct;4;
+Émeringes;69840;69;275;Romanèche-Thorins;15;58;73;direct;4;
+Beaumont-Monteux;26600;26;1394;Tain-l'Hermitage - Tournon;20;54;74;direct;5;
+Bey;01290;01;286;Mâcon;20;54;74;1 correspondance;7;
+Bâgé-le-Châtel;01380;01;971;Mâcon;20;54;74;1 correspondance;7;
+Chaintré;71570;71;569;Mâcon;20;54;74;1 correspondance;7;
+Chavannes;26260;26;768;Tain-l'Hermitage - Tournon;20;54;74;direct;5;
+Chevagny-les-Chevrières;71960;71;607;Mâcon;20;54;74;1 correspondance;7;
+Châteaubourg;07130;07;227;Tain-l'Hermitage - Tournon;20;54;74;direct;5;
+Châteauneuf-sur-Isère;26300;26;4281;Tain-l'Hermitage - Tournon;20;54;74;direct;5;
+Crottet;01290;01;1847;Mâcon;20;54;74;1 correspondance;7;
+Crêches-sur-Saône;71680;71;3198;Mâcon;20;54;74;1 correspondance;7;Romanèche-Thorins (20 min)
+Davayé;71960;71;666;Mâcon;20;54;74;1 correspondance;7;
+Feillens;01570;01;3411;Mâcon;20;54;74;1 correspondance;7;
+Fuissé;71960;71;347;Mâcon;20;54;74;1 correspondance;7;
+Glun;07300;07;677;Tain-l'Hermitage - Tournon;20;54;74;direct;5;
+Granges-les-Beaumont;26600;26;949;Tain-l'Hermitage - Tournon;20;54;74;direct;5;
+Hurigny;71870;71;1959;Mâcon;20;54;74;1 correspondance;7;
+La Roche-de-Glun;26600;26;3569;Tain-l'Hermitage - Tournon;20;54;74;direct;5;
+Laiz;01290;01;1293;Mâcon;20;54;74;1 correspondance;7;
+Plats;07300;07;828;Tain-l'Hermitage - Tournon;20;54;74;direct;5;
+Pont-de-Veyle;01290;01;1594;Mâcon;20;54;74;1 correspondance;7;
+Pont-de-l'Isère;26600;26;3681;Tain-l'Hermitage - Tournon;20;54;74;direct;5;
+Prissé;71960;71;1898;Mâcon;20;54;74;1 correspondance;7;
+Saint-André-de-Bâgé;01380;01;841;Mâcon;20;54;74;1 correspondance;7;
+Solutré-Pouilly;71960;71;331;Mâcon;20;54;74;1 correspondance;7;
+Vinzelles;71680;71;758;Mâcon;20;54;74;1 correspondance;7;
+Buellas;01310;01;1899;Servas - Lent;20;56;76;1 correspondance;6;Bourg-en-Bresse (20 min)
+Montagnat;01250;01;2186;Servas - Lent;20;56;76;1 correspondance;6;Bourg-en-Bresse (20 min)
+Montcet;01310;01;709;Servas - Lent;20;56;76;1 correspondance;6;
+Saint-Just;01250;01;952;Servas - Lent;20;56;76;1 correspondance;6;Bourg-en-Bresse (20 min)
+L'Étrat;42580;42;2879;Saint-Étienne Châteaucreux;20;57;77;1 correspondance;9;
+La Fouillouse;42480;42;4630;Saint-Étienne Châteaucreux;20;57;77;1 correspondance;9;
+La Ricamarie;42150;42;8039;Saint-Étienne Châteaucreux;20;57;77;1 correspondance;9;
+La Tour-en-Jarez;42580;42;1495;Saint-Étienne Châteaucreux;20;57;77;1 correspondance;9;
+Le Chambon-Feugerolles;42500;42;12314;Saint-Étienne Châteaucreux;20;57;77;1 correspondance;9;
+Planfoy;42660;42;1075;Saint-Étienne Châteaucreux;20;57;77;1 correspondance;9;
+Roche-la-Molière;42230;42;9843;Saint-Étienne Châteaucreux;20;57;77;1 correspondance;9;
+Saint-Genest-Lerpt;42530;42;6181;Saint-Étienne Châteaucreux;20;57;77;1 correspondance;9;
+Villars;42390;42;7664;Saint-Étienne Châteaucreux;20;57;77;1 correspondance;9;
+Chânes;71570;71;530;Romanèche-Thorins;20;58;78;direct;4;
+Garnerans;01140;01;711;Romanèche-Thorins;20;58;78;direct;4;
+Juliénas;69840;69;880;Romanèche-Thorins;20;58;78;direct;4;
+Jullié;69840;69;492;Romanèche-Thorins;20;58;78;direct;4;
+Peyzieux-sur-Saône;01140;01;654;Romanèche-Thorins;20;58;78;direct;4;
+Polliat;01310;01;2741;Bourg-en-Bresse;20;58;78;1 correspondance;7;
+Pruzilly;71570;71;321;Romanèche-Thorins;20;58;78;direct;4;
+Saint-Amour-Bellevue;71570;71;609;Romanèche-Thorins;20;58;78;direct;4;
+Saint-Vérand;71570;71;155;Romanèche-Thorins;20;58;78;direct;4;
+Saint-Étienne-sur-Chalaronne;01140;01;1637;Romanèche-Thorins;20;58;78;direct;4;
+Viriat;01440;01;7102;Bourg-en-Bresse;20;58;78;1 correspondance;7;

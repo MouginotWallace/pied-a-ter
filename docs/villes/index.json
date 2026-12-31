@@ -1,0 +1,172 @@
+[
+{
+"id": "lyon",
+"nom": "Lyon",
+"xy": [
+4.8599,
+45.7606
+],
+"exclues": "Lyon et Villeurbanne",
+"arrivees": [
+"Part-Dieu",
+"Perrache",
+"Jean Macé"
+],
+"gares": 98,
+"communes": 685
+},
+{
+"id": "paris",
+"nom": "Paris",
+"xy": [
+2.347,
+48.8617
+],
+"exclues": "Paris",
+"arrivees": [
+"Châtelet - Les Halles"
+],
+"gares": 366,
+"communes": 1400
+},
+{
+"id": "marseille",
+"nom": "Marseille",
+"xy": [
+5.3806,
+43.3027
+],
+"exclues": "Marseille",
+"arrivees": [
+"Marseille Saint-Charles"
+],
+"gares": 31,
+"communes": 88
+},
+{
+"id": "toulouse",
+"nom": "Toulouse",
+"xy": [
+1.4536,
+43.6113
+],
+"exclues": "Toulouse",
+"arrivees": [
+"Toulouse Matabiau"
+],
+"gares": 53,
+"communes": 660
+},
+{
+"id": "lille",
+"nom": "Lille",
+"xy": [
+3.0709,
+50.6364
+],
+"exclues": "Lille",
+"arrivees": [
+"Lille Flandres"
+],
+"gares": 86,
+"communes": 753
+},
+{
+"id": "bordeaux",
+"nom": "Bordeaux",
+"xy": [
+-0.556,
+44.8256
+],
+"exclues": "Bordeaux",
+"arrivees": [
+"Bordeaux Saint-Jean"
+],
+"gares": 65,
+"communes": 561
+},
+{
+"id": "nantes",
+"nom": "Nantes",
+"xy": [
+-1.542,
+47.217
+],
+"exclues": "Nantes",
+"arrivees": [
+"Nantes"
+],
+"gares": 53,
+"communes": 234
+},
+{
+"id": "strasbourg",
+"nom": "Strasbourg",
+"xy": [
+7.7345,
+48.585
+],
+"exclues": "Strasbourg",
+"arrivees": [
+"Strasbourg"
+],
+"gares": 95,
+"communes": 645
+},
+{
+"id": "nice",
+"nom": "Nice",
+"xy": [
+7.262,
+43.7046
+],
+"exclues": "Nice",
+"arrivees": [
+"Nice-Ville"
+],
+"gares": 31,
+"communes": 41
+},
+{
+"id": "rennes",
+"nom": "Rennes",
+"xy": [
+-1.6724,
+48.1035
+],
+"exclues": "Rennes",
+"arrivees": [
+"Rennes"
+],
+"gares": 50,
+"communes": 384
+},
+{
+"id": "montpellier",
+"nom": "Montpellier",
+"xy": [
+3.8805,
+43.6046
+],
+"exclues": "Montpellier",
+"arrivees": [
+"Montpellier Saint-Roch"
+],
+"gares": 22,
+"communes": 181
+},
+{
+"id": "grenoble",
+"nom": "Grenoble",
+"xy": [
+5.7146,
+45.1915
+],
+"exclues": "Grenoble",
+"arrivees": [
+"Grenoble"
+],
+"gares": 34,
+"communes": 371
+}
+]

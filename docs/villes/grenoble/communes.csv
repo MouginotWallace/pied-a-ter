@@ -1,0 +1,372 @@
+﻿Commune;Code postal;Département;Habitants;Gare conseillée;Voiture (min max);Gare vers Grenoble (min);Voiture + train (min max);Trajet;Départs utiles le matin;Autres gares à 20 min ou moins
+Échirolles;38130;38;37491;Échirolles;5;5;10;direct;9;Grenoble Universités - Gières (15 min), Saint-Égrève Saint-Robert (20 min), Jarrie - Vizille (20 min), Brignoud (20 min), Vif (20 min)
+Saint-Égrève;38120;38;17986;Saint-Égrève Saint-Robert;5;6;11;direct;11;Voreppe (15 min), Échirolles (20 min)
+Gières;38610;38;7376;Grenoble Universités - Gières;5;9;14;direct;11;Échirolles (10 min), Lancey (20 min), Brignoud (20 min)
+Bresson;38320;38;663;Échirolles;10;5;15;direct;9;Grenoble Universités - Gières (15 min), Jarrie - Vizille (20 min)
+Claix;38640;38;7836;Échirolles;10;5;15;direct;9;Saint-Égrève Saint-Robert (20 min), Grenoble Universités - Gières (20 min), Jarrie - Vizille (20 min), Vif (15 min), Saint-Georges-de-Commiers (20 min)
+Eybens;38320;38;10493;Échirolles;10;5;15;direct;9;Grenoble Universités - Gières (10 min), Saint-Égrève Saint-Robert (20 min), Jarrie - Vizille (20 min), Brignoud (20 min)
+Le Pont-de-Claix;38800;38;10956;Échirolles;10;5;15;direct;9;Saint-Égrève Saint-Robert (20 min), Jarrie - Vizille (15 min), Grenoble Universités - Gières (20 min), Vif (15 min), Saint-Georges-de-Commiers (20 min)
+Moirans;38430;38;7818;Moirans;5;10;15;direct;13;Moirans La Galifette (5 min), Voreppe (20 min), Voiron (20 min), Tullins Fures (20 min), Réaumont - Saint-Cassien (15 min), Rives (20 min)
+Poisat;38320;38;2173;Échirolles;10;5;15;direct;9;Grenoble Universités - Gières (10 min), Lancey (20 min), Brignoud (20 min)
+Seyssinet-Pariset;38170;38;11739;Échirolles;10;5;15;direct;9;Saint-Égrève Saint-Robert (15 min), Grenoble Universités - Gières (15 min), Voreppe (20 min), Jarrie - Vizille (20 min), Vif (20 min)
+Seyssins;38180;38;8092;Échirolles;10;5;15;direct;9;Saint-Égrève Saint-Robert (20 min), Grenoble Universités - Gières (20 min), Jarrie - Vizille (20 min)
+Voreppe;38340;38;9922;Voreppe;5;10;15;direct;9;Saint-Égrève Saint-Robert (15 min), Moirans (15 min), Échirolles (20 min), Moirans La Galifette (20 min), Tullins Fures (20 min)
+Fontanil-Cornillon;38120;38;3404;Saint-Égrève Saint-Robert;10;6;16;direct;11;Voreppe (15 min), Échirolles (20 min), Moirans (20 min)
+Voiron;38500;38;21847;Voiron;5;12;17;direct;7;Moirans (20 min), Moirans La Galifette (20 min), Réaumont - Saint-Cassien (15 min)
+Meylan;38240;38;18770;Grenoble Universités - Gières;10;9;19;direct;11;Échirolles (15 min), Brignoud (15 min), Lancey (20 min)
+Murianette;38420;38;910;Grenoble Universités - Gières;10;9;19;direct;11;Échirolles (20 min), Lancey (20 min), Brignoud (20 min)
+Saint-Martin-d'Hères;38400;38;37695;Grenoble Universités - Gières;10;9;19;direct;11;Échirolles (15 min), Brignoud (20 min)
+Venon;38610;38;841;Grenoble Universités - Gières;10;9;19;direct;11;Échirolles (20 min)
+Champ-sur-Drac;38560;38;3335;Jarrie - Vizille;5;15;20;direct;2;Échirolles (20 min), Saint-Georges-de-Commiers (15 min), Vif (15 min)
+Champagnier;38800;38;1557;Échirolles;15;5;20;direct;9;Jarrie - Vizille (10 min), Saint-Georges-de-Commiers (20 min), Vif (20 min)
+Fontaine;38600;38;22020;Échirolles;15;5;20;direct;9;Saint-Égrève Saint-Robert (15 min), Grenoble Universités - Gières (20 min), Voreppe (20 min), Jarrie - Vizille (20 min)
+Jarrie;38560;38;3952;Jarrie - Vizille;5;15;20;direct;2;Échirolles (20 min), Saint-Georges-de-Commiers (15 min), Vif (20 min)
+La Buisse;38500;38;3500;Moirans;10;10;20;direct;13;Voreppe (15 min), Voiron (15 min), Saint-Égrève Saint-Robert (20 min), Moirans La Galifette (15 min), Tullins Fures (20 min), Réaumont - Saint-Cassien (20 min), Rives (20 min)
+Saint-Jean-de-Moirans;38430;38;3620;Moirans;10;10;20;direct;13;Voiron (10 min), Moirans La Galifette (10 min), Voreppe (15 min), Réaumont - Saint-Cassien (15 min), Rives (20 min)
+Saint-Martin-le-Vinoux;38950;38;6078;Échirolles;15;5;20;direct;9;Saint-Égrève Saint-Robert (15 min), Voreppe (20 min)
+Sassenage;38360;38;11646;Échirolles;15;5;20;direct;9;Saint-Égrève Saint-Robert (15 min), Voreppe (20 min)
+Varces-Allières-et-Risset;38760;38;8542;Échirolles;15;5;20;direct;9;Vif (10 min), Saint-Georges-de-Commiers (15 min), Jarrie - Vizille (20 min), Monestier-de-Clermont (20 min)
+Veurey-Voroize;38113;38;1427;Voreppe;10;10;20;direct;9;Saint-Égrève Saint-Robert (15 min), Échirolles (20 min), Moirans (20 min), Moirans La Galifette (20 min), Tullins Fures (20 min)
+Mont-Saint-Martin;38120;38;93;Saint-Égrève Saint-Robert;15;6;21;direct;11;Voreppe (20 min)
+Noyarey;38360;38;2365;Saint-Égrève Saint-Robert;15;6;21;direct;11;Voreppe (15 min), Échirolles (20 min), Moirans (20 min)
+Proveysieux;38120;38;522;Saint-Égrève Saint-Robert;15;6;21;direct;11;
+Quaix-en-Chartreuse;38950;38;943;Saint-Égrève Saint-Robert;15;6;21;direct;11;
+Coublevie;38500;38;5520;Voiron;10;12;22;direct;7;Moirans (15 min), Voreppe (20 min), Moirans La Galifette (20 min), Réaumont - Saint-Cassien (20 min)
+Tullins;38210;38;7624;Tullins Fures;5;17;22;direct;7;Moirans (20 min), Moirans La Galifette (20 min), Poliénas (15 min), Réaumont - Saint-Cassien (20 min), Rives (20 min), Vinay (20 min)
+Corenc;38700;38;4215;Grenoble Universités - Gières;15;9;24;direct;11;Échirolles (20 min), Lancey (20 min), Brignoud (20 min)
+Domène;38420;38;6835;Grenoble Universités - Gières;15;9;24;direct;11;Échirolles (20 min), Brignoud (15 min), Lancey (20 min), Goncelin (20 min)
+Montbonnot-Saint-Martin;38330;38;5698;Grenoble Universités - Gières;15;9;24;direct;11;Échirolles (20 min), Lancey (20 min), Brignoud (20 min)
+Saint-Nazaire-les-Eymes;38330;38;3016;Grenoble Universités - Gières;15;9;24;direct;11;Échirolles (20 min), Lancey (15 min), Brignoud (15 min), Goncelin (20 min)
+Villard-Bonnot;38190;38;7509;Lancey;5;19;24;direct;5;Brignoud (10 min)
+Avignonet;38650;38;203;Échirolles;20;5;25;direct;9;Saint-Georges-de-Commiers (20 min), Vif (20 min), Monestier-de-Clermont (15 min)
+Brié-et-Angonnes;38320;38;2497;Échirolles;20;5;25;direct;9;Jarrie - Vizille (15 min)
+Charnècles;38140;38;1517;Moirans;15;10;25;direct;13;Moirans La Galifette (15 min), Tullins Fures (15 min), Réaumont - Saint-Cassien (10 min), Voiron (20 min), Rives (10 min), Le Grand-Lemps (20 min)
+Herbeys;38320;38;1424;Échirolles;20;5;25;direct;9;
+La Sure en Chartreuse;38134;38;1072;Voreppe;15;10;25;direct;9;Voiron (20 min)
+La Tronche;38700;38;6424;Échirolles;20;5;25;direct;9;Saint-Égrève Saint-Robert (20 min), Grenoble Universités - Gières (20 min), Brignoud (20 min)
+Notre-Dame-de-Mésage;38220;38;1129;Jarrie - Vizille;10;15;25;direct;2;Échirolles (20 min), Saint-Georges-de-Commiers (20 min), Vif (20 min)
+Rives;38140;38;6549;Moirans;15;10;25;direct;13;Rives (5 min), Moirans La Galifette (15 min), Réaumont - Saint-Cassien (10 min), Voiron (20 min), Tullins Fures (20 min), Le Grand-Lemps (20 min)
+Saint-Cassien;38500;38;1154;Moirans;15;10;25;direct;13;Réaumont - Saint-Cassien (5 min), Voiron (15 min), Moirans La Galifette (15 min), Tullins Fures (20 min), Rives (15 min)
+Saint-Ismier;38330;38;7165;Échirolles;20;5;25;direct;9;Grenoble Universités - Gières (20 min), Brignoud (15 min), Lancey (20 min), Goncelin (20 min)
+Saint-Paul-de-Varces;38760;38;2218;Échirolles;20;5;25;direct;9;Vif (20 min)
+Saint-Pierre-de-Mésage;38220;38;784;Jarrie - Vizille;10;15;25;direct;2;
+Vaulnaveys-le-Haut;38410;38;4006;Échirolles;20;5;25;direct;9;Jarrie - Vizille (20 min)
+Vizille;38220;38;7292;Jarrie - Vizille;10;15;25;direct;2;Échirolles (20 min), Saint-Georges-de-Commiers (20 min), Vif (20 min)
+Saint-Georges-de-Commiers;38450;38;2699;Saint-Georges-de-Commiers;5;21;26;direct;2;Jarrie - Vizille (15 min), Vif (10 min)
+Vourey;38210;38;1688;Moirans La Galifette;10;16;26;direct;5;Tullins Fures (10 min), Moirans (15 min), Voiron (20 min), Réaumont - Saint-Cassien (15 min), Rives (15 min), Poliénas (20 min), Vinay (20 min)
+Morette;38210;38;358;Tullins Fures;10;17;27;direct;7;Poliénas (10 min), Rives (20 min), Vinay (20 min)
+Saint-Nicolas-de-Macherin;38500;38;937;Voiron;15;12;27;direct;7;Réaumont - Saint-Cassien (15 min)
+Saint-Quentin-sur-Isère;38210;38;1466;Tullins Fures;10;17;27;direct;7;Voreppe (15 min), Saint-Égrève Saint-Robert (20 min), Moirans La Galifette (15 min), Moirans (20 min), Poliénas (15 min), Vinay (20 min)
+Saint-Étienne-de-Crossey;38960;38;2619;Voiron;15;12;27;direct;7;Voreppe (20 min), Réaumont - Saint-Cassien (20 min)
+Bernin;38190;38;3334;Grenoble Universités - Gières;20;9;29;direct;11;Brignoud (15 min), Lancey (20 min), Goncelin (20 min)
+Biviers;38330;38;2377;Grenoble Universités - Gières;20;9;29;direct;11;Lancey (20 min), Brignoud (20 min)
+La Combe-de-Lancey;38190;38;745;Lancey;10;19;29;direct;5;
+Le Versoud;38420;38;4900;Lancey;10;19;29;direct;5;Échirolles (20 min), Grenoble Universités - Gières (20 min), Brignoud (15 min), Goncelin (20 min)
+Saint-Martin-d'Uriage;38410;38;5587;Grenoble Universités - Gières;20;9;29;direct;11;
+Apprieu;38140;38;3615;Moirans;20;10;30;direct;13;Réaumont - Saint-Cassien (15 min), Rives (15 min), Châbons (15 min), Le Grand-Lemps (20 min)
+Laffrey;38220;38;466;Jarrie - Vizille;15;15;30;direct;2;
+Montaud;38210;38;530;Voreppe;20;10;30;direct;9;Tullins Fures (20 min)
+Montchaboud;38220;38;352;Jarrie - Vizille;15;15;30;direct;2;
+Saint-Joseph-de-Rivière;38134;38;1254;Voreppe;20;10;30;direct;9;Voiron (20 min)
+Vaulnaveys-le-Bas;38410;38;1398;Jarrie - Vizille;15;15;30;direct;2;
+Vif;38450;38;8530;Vif;5;25;30;direct;2;Échirolles (20 min), Saint-Georges-de-Commiers (10 min), Jarrie - Vizille (20 min), Monestier-de-Clermont (20 min)
+Poliénas;38210;38;1111;Poliénas;5;26;31;direct;5;Tullins Fures (15 min), Vinay (15 min)
+Beaucroissant;38140;38;1790;Tullins Fures;15;17;32;direct;7;Moirans (20 min), Rives (10 min), Moirans La Galifette (20 min), Réaumont - Saint-Cassien (15 min), Le Grand-Lemps (15 min), Châbons (20 min)
+Chantesse;38470;38;397;Tullins Fures;15;17;32;direct;7;Poliénas (10 min), Vinay (15 min)
+Chirens;38850;38;2546;Voiron;20;12;32;direct;7;Réaumont - Saint-Cassien (15 min), Rives (20 min)
+Cras;38210;38;407;Tullins Fures;15;17;32;direct;7;Poliénas (10 min), Vinay (15 min)
+La Murette;38140;38;1836;Réaumont - Saint-Cassien;5;27;32;direct;7;Voiron (15 min), Moirans (20 min), Moirans La Galifette (20 min), Rives (15 min)
+Renage;38140;38;3348;Tullins Fures;15;17;32;direct;7;Moirans (20 min), Rives (10 min), Moirans La Galifette (20 min), Réaumont - Saint-Cassien (15 min), Le Grand-Lemps (20 min)
+Réaumont;38140;38;1019;Réaumont - Saint-Cassien;5;27;32;direct;7;Voiron (15 min), Moirans (20 min), Rives (10 min), Moirans La Galifette (20 min), Tullins Fures (20 min), Le Grand-Lemps (20 min)
+Saint-Aupre;38960;38;1182;Voiron;20;12;32;direct;7;
+Saint-Blaise-du-Buis;38140;38;1062;Réaumont - Saint-Cassien;5;27;32;direct;7;Moirans (20 min), Voiron (20 min), Rives (10 min), Moirans La Galifette (20 min), Le Grand-Lemps (20 min), Châbons (20 min)
+Froges;38190;38;3285;Brignoud;10;24;34;direct;5;Lancey (20 min), Goncelin (20 min)
+Pontcharra;38530;38;7350;Pontcharra sur Bréda;5;29;34;direct;7;Goncelin (20 min), Montmélian (20 min)
+Saint-Mury-Monteymond;38190;38;342;Lancey;15;19;34;direct;5;Brignoud (20 min)
+Sainte-Agnès;38190;38;548;Lancey;15;19;34;direct;5;Brignoud (15 min)
+Cholonge;38220;38;339;Jarrie - Vizille;20;15;35;direct;2;
+Saint-Barthélemy-de-Séchilienne;38220;38;423;Jarrie - Vizille;20;15;35;direct;2;
+Saint-Jean-de-Vaulx;38220;38;536;Jarrie - Vizille;20;15;35;direct;2;
+Saint-Théoffrey;38119;38;612;Jarrie - Vizille;20;15;35;direct;2;
+Séchilienne;38220;38;993;Jarrie - Vizille;20;15;35;direct;2;
+Goncelin;38570;38;2400;Goncelin;5;31;36;direct;5;Brignoud (15 min), Pontcharra sur Bréda (15 min), Montmélian (20 min)
+L'Albenc;38470;38;1255;Poliénas;10;26;36;direct;5;Tullins Fures (20 min), Vinay (10 min)
+La Rivière;38210;38;720;Moirans La Galifette;20;16;36;direct;5;Tullins Fures (20 min)
+Monteynard;38770;38;502;Saint-Georges-de-Commiers;15;21;36;direct;2;Vif (20 min)
+Notre-Dame-de-Commiers;38450;38;519;Saint-Georges-de-Commiers;15;21;36;direct;2;Vif (15 min)
+Notre-Dame-de-l'Osier;38470;38;535;Poliénas;10;26;36;direct;5;Tullins Fures (20 min), Vinay (10 min)
+Cognin-les-Gorges;38470;38;615;Tullins Fures;20;17;37;direct;7;Vinay (10 min), Saint-Marcellin (15 min), Poliénas (20 min)
+Izeaux;38140;38;2134;Tullins Fures;20;17;37;direct;7;Rives (15 min), Le Grand-Lemps (15 min)
+La Forteresse;38590;38;338;Tullins Fures;20;17;37;direct;7;Poliénas (20 min)
+Saint-Marcellin;38160;38;7700;Saint-Marcellin;5;32;37;direct;8;Vinay (20 min), Saint-Hilaire - Saint-Nazaire (20 min)
+Saint-Paul-d'Izeaux;38140;38;307;Tullins Fures;20;17;37;direct;7;Rives (20 min), Le Grand-Lemps (20 min)
+Vatilieu;38470;38;373;Tullins Fures;20;17;37;direct;7;Poliénas (15 min), Vinay (15 min)
+Vinay;38470;38;4438;Vinay;5;33;38;direct;5;Tullins Fures (20 min), Poliénas (20 min), Saint-Marcellin (20 min)
+Barraux;38530;38;2016;Pontcharra sur Bréda;10;29;39;direct;7;Goncelin (15 min), Montmélian (20 min)
+Chapareillan;38530;38;3065;Pontcharra sur Bréda;10;29;39;direct;7;Montmélian (15 min), Goncelin (20 min)
+Crolles;38920;38;8609;Brignoud;15;24;39;direct;5;Goncelin (20 min)
+La Buissière;38530;38;827;Pontcharra sur Bréda;10;29;39;direct;7;Goncelin (15 min), Montmélian (20 min)
+La Pierre;38570;38;664;Brignoud;15;24;39;direct;5;Goncelin (15 min)
+Laissaud;73800;73;778;Pontcharra sur Bréda;10;29;39;direct;7;Montmélian (15 min)
+Laval-en-Belledonne;38190;38;1029;Brignoud;15;24;39;direct;5;Lancey (20 min)
+Le Champ-près-Froges;38190;38;1289;Brignoud;15;24;39;direct;5;Lancey (20 min), Goncelin (20 min)
+Lumbin;38660;38;2164;Brignoud;15;24;39;direct;5;Goncelin (15 min)
+Saint-Jean-le-Vieux;38420;38;280;Lancey;20;19;39;direct;5;
+Saint-Maximin;38530;38;689;Pontcharra sur Bréda;10;29;39;direct;7;
+Le Gua;38450;38;1928;Vif;15;25;40;direct;2;Saint-Georges-de-Commiers (20 min)
+Le Cheylas;38570;38;2389;Goncelin;10;31;41;direct;5;Brignoud (20 min), Pontcharra sur Bréda (20 min)
+Le Touvet;38660;38;3116;Goncelin;10;31;41;direct;5;Pontcharra sur Bréda (15 min), Brignoud (20 min), Montmélian (20 min)
+Montmélian;73800;73;4024;Montmélian;5;36;41;direct;8;Pontcharra sur Bréda (20 min), Goncelin (20 min)
+Saint-Gervais;38470;38;538;Poliénas;15;26;41;direct;5;Vinay (15 min)
+Saint-Martin-de-la-Cluze;38650;38;754;Saint-Georges-de-Commiers;20;21;41;direct;2;Vif (20 min), Monestier-de-Clermont (20 min)
+Saint-Vincent-de-Mercuze;38660;38;1532;Goncelin;10;31;41;direct;5;Brignoud (20 min), Pontcharra sur Bréda (20 min)
+Sainte-Marie-d'Alloix;38660;38;486;Goncelin;10;31;41;direct;5;Pontcharra sur Bréda (15 min), Brignoud (20 min), Montmélian (20 min)
+Tencin;38570;38;2180;Goncelin;10;31;41;direct;5;Brignoud (15 min)
+Beauvoir-en-Royans;38160;38;96;Saint-Marcellin;10;32;42;direct;8;Vinay (20 min), Saint-Hilaire - Saint-Nazaire (20 min)
+Izeron;38160;38;809;Saint-Marcellin;10;32;42;direct;8;Vinay (15 min)
+Saint-Sauveur;38160;38;2127;Saint-Marcellin;10;32;42;direct;8;Vinay (15 min)
+Saint-Vérand;38160;38;1711;Saint-Marcellin;10;32;42;direct;8;Vinay (15 min)
+Beaulieu;38470;38;635;Vinay;10;33;43;direct;5;Saint-Marcellin (15 min), Poliénas (20 min)
+Rovon;38470;38;605;Vinay;10;33;43;direct;5;Poliénas (15 min), Saint-Marcellin (20 min)
+Serre-Nerpol;38470;38;307;Vinay;10;33;43;direct;5;Poliénas (20 min)
+Têche;38470;38;596;Vinay;10;33;43;direct;5;Saint-Marcellin (15 min), Poliénas (20 min)
+Détrier;73110;73;427;Pontcharra sur Bréda;15;29;44;direct;7;
+La Chapelle-Blanche;73110;73;596;Pontcharra sur Bréda;15;29;44;direct;7;Montmélian (20 min)
+La Flachère;38530;38;449;Pontcharra sur Bréda;15;29;44;direct;7;Goncelin (15 min)
+Le Grand-Lemps;38690;38;3083;Le Grand-Lemps;5;39;44;direct;5;Châbons (10 min), Rives (20 min), Virieu sur Bourbre (20 min)
+Les Adrets;38190;38;1079;Brignoud;20;24;44;direct;5;
+Les Mollettes;73800;73;870;Pontcharra sur Bréda;15;29;44;direct;7;Montmélian (15 min)
+Sinard;38650;38;724;Vif;20;25;45;direct;2;Monestier-de-Clermont (15 min)
+Arbin;73800;73;841;Montmélian;10;36;46;direct;8;Pontcharra sur Bréda (20 min)
+Chignin;73800;73;923;Montmélian;10;36;46;direct;8;Pontcharra sur Bréda (20 min), Goncelin (20 min), Chambéry - Challes-les-Eaux (20 min)
+Colombe;38690;38;1890;Rives;15;31;46;direct;7;Le Grand-Lemps (10 min), Réaumont - Saint-Cassien (20 min), Châbons (15 min), Virieu sur Bourbre (20 min)
+Crêts en Belledonne;38570;38;3470;Goncelin;15;31;46;direct;5;Pontcharra sur Bréda (20 min)
+La Chavanne;73800;73;720;Montmélian;10;36;46;direct;8;Pontcharra sur Bréda (15 min), Goncelin (20 min), Chambéry - Challes-les-Eaux (20 min)
+La Frette;38260;38;1083;Rives;15;31;46;direct;7;Le Grand-Lemps (10 min), Réaumont - Saint-Cassien (20 min), Châbons (20 min)
+La Terrasse;38660;38;2470;Goncelin;15;31;46;direct;5;Brignoud (20 min), Pontcharra sur Bréda (20 min)
+Planaise;73800;73;560;Montmélian;10;36;46;direct;8;Pontcharra sur Bréda (20 min), Goncelin (20 min)
+Porte-de-Savoie;73800;73;3974;Montmélian;10;36;46;direct;8;Pontcharra sur Bréda (15 min), Goncelin (20 min), Chambéry - Challes-les-Eaux (20 min)
+Saint-Nazaire-en-Royans;26190;26;826;Saint-Hilaire - Saint-Nazaire;5;41;46;direct;3;Saint-Marcellin (20 min)
+Theys;38570;38;2011;Goncelin;15;31;46;direct;5;
+Charavines;38850;38;2003;Réaumont - Saint-Cassien;20;27;47;direct;7;Rives (20 min), Le Grand-Lemps (20 min), Châbons (20 min), Virieu sur Bourbre (20 min)
+Chatte;38160;38;2518;Saint-Marcellin;15;32;47;direct;8;Saint-Hilaire - Saint-Nazaire (15 min)
+Chevrières;38160;38;742;Saint-Marcellin;15;32;47;direct;8;Vinay (20 min)
+La Sône;38840;38;634;Saint-Marcellin;15;32;47;direct;8;Saint-Hilaire - Saint-Nazaire (10 min)
+Massieu;38620;38;773;Réaumont - Saint-Cassien;20;27;47;direct;7;
+Murinais;38160;38;412;Saint-Marcellin;15;32;47;direct;8;Vinay (20 min)
+Saint-Hilaire-du-Rosier;38840;38;2004;Saint-Marcellin;15;32;47;direct;8;Saint-Hilaire - Saint-Nazaire (10 min)
+Saint-Pierre-de-Chérennes;38160;38;461;Saint-Marcellin;15;32;47;direct;8;Vinay (20 min)
+Saint-Romans;38160;38;1897;Saint-Marcellin;15;32;47;direct;8;Vinay (20 min), Saint-Hilaire - Saint-Nazaire (20 min)
+Chasselay;38470;38;444;Vinay;15;33;48;direct;5;Poliénas (20 min), Saint-Marcellin (20 min)
+La Tour-du-Pin;38110;38;8111;La Tour-du-Pin;5;43;48;direct;4;Virieu sur Bourbre (15 min), Cessieu (15 min), Saint-André-le-Gaz (15 min), Bourgoin-Jallieu (20 min)
+Monestier-de-Clermont;38650;38;1478;Monestier-de-Clermont;5;43;48;direct;2;Clelles - Mens (15 min)
+Quincieu;38470;38;106;Vinay;15;33;48;direct;5;Poliénas (20 min)
+Varacieux;38470;38;881;Vinay;15;33;48;direct;5;Saint-Marcellin (20 min)
+Apremont;73190;73;979;Pontcharra sur Bréda;20;29;49;direct;7;Montmélian (20 min), Chambéry - Challes-les-Eaux (20 min)
+Arvillard;73110;73;861;Pontcharra sur Bréda;20;29;49;direct;7;
+Burcin;38690;38;430;Châbons;5;44;49;direct;5;Le Grand-Lemps (10 min), Rives (20 min), Virieu sur Bourbre (15 min)
+Bévenais;38690;38;1049;Le Grand-Lemps;10;39;49;direct;5;Rives (20 min), Châbons (15 min)
+Châbons;38690;38;2133;Châbons;5;44;49;direct;5;Rives (20 min), Le Grand-Lemps (15 min), Virieu sur Bourbre (15 min)
+La Chapelle-du-Bard;38580;38;541;Pontcharra sur Bréda;20;29;49;direct;7;
+La Croix-de-la-Rochette;73110;73;380;Pontcharra sur Bréda;20;29;49;direct;7;
+Le Moutaret;38580;38;250;Pontcharra sur Bréda;20;29;49;direct;7;
+Rotherens;73110;73;371;Pontcharra sur Bréda;20;29;49;direct;7;
+Sainte-Marie-du-Mont;38660;38;243;Pontcharra sur Bréda;20;29;49;direct;7;Goncelin (20 min)
+Valgelon-La Rochette;73110;73;4207;Pontcharra sur Bréda;20;29;49;direct;7;
+Villaroux;73110;73;192;Pontcharra sur Bréda;20;29;49;direct;7;Montmélian (20 min)
+Allevard;38580;38;3971;Goncelin;20;31;51;direct;5;
+Auberives-en-Royans;38680;38;367;Saint-Hilaire - Saint-Nazaire;10;41;51;direct;3;Saint-Marcellin (20 min)
+Barberaz;73000;73;5306;Montmélian;15;36;51;direct;8;Pontcharra sur Bréda (20 min), Chambéry - Challes-les-Eaux (10 min)
+Brézins;38590;38;2312;Rives;20;31;51;direct;7;Le Grand-Lemps (20 min)
+Challes-les-Eaux;73190;73;5630;Montmélian;15;36;51;direct;8;Pontcharra sur Bréda (20 min), Chambéry - Challes-les-Eaux (15 min)
+Cruet;73800;73;1056;Montmélian;15;36;51;direct;8;
+Eymeux;26730;26;1097;Saint-Hilaire - Saint-Nazaire;10;41;51;direct;3;Saint-Marcellin (20 min)
+Hostun;26730;26;1037;Saint-Hilaire - Saint-Nazaire;10;41;51;direct;3;Saint-Marcellin (20 min)
+Hurtières;38570;38;233;Goncelin;20;31;51;direct;5;
+La Baume-d'Hostun;26730;26;592;Saint-Hilaire - Saint-Nazaire;10;41;51;direct;3;Saint-Marcellin (20 min)
+La Motte-Fanjas;26190;26;198;Saint-Hilaire - Saint-Nazaire;10;41;51;direct;3;
+Myans;73800;73;1318;Montmélian;15;36;51;direct;8;Pontcharra sur Bréda (20 min), Chambéry - Challes-les-Eaux (20 min)
+Plateau-des-Petites-Roches;38660;38;2433;Goncelin;20;31;51;direct;5;
+Rochechinard;26190;26;131;Saint-Hilaire - Saint-Nazaire;10;41;51;direct;3;
+Saint-Baldoph;73190;73;2949;Montmélian;15;36;51;direct;8;Pontcharra sur Bréda (20 min), Chambéry - Challes-les-Eaux (20 min)
+Saint-Hilaire-de-la-Côte;38260;38;1600;Rives;20;31;51;direct;7;Le Grand-Lemps (15 min), Châbons (20 min)
+Saint-Jeoire-Prieuré;73190;73;1999;Montmélian;15;36;51;direct;8;Pontcharra sur Bréda (20 min), Goncelin (20 min), Chambéry - Challes-les-Eaux (20 min)
+Saint-Just-de-Claix;38680;38;1401;Saint-Hilaire - Saint-Nazaire;10;41;51;direct;3;Saint-Marcellin (20 min)
+Saint-Lattier;38840;38;1486;Saint-Hilaire - Saint-Nazaire;10;41;51;direct;3;Saint-Marcellin (20 min)
+Saint-Pierre-de-Soucy;73800;73;437;Montmélian;15;36;51;direct;8;Pontcharra sur Bréda (20 min)
+Saint-Étienne-de-Saint-Geoirs;38590;38;3425;Rives;20;31;51;direct;7;Le Grand-Lemps (20 min)
+Sainte-Hélène-du-Lac;73800;73;855;Montmélian;15;36;51;direct;8;Pontcharra sur Bréda (20 min)
+Sillans;38590;38;1919;Rives;20;31;51;direct;7;Le Grand-Lemps (15 min)
+Bessins;38160;38;123;Saint-Marcellin;20;32;52;direct;8;
+Chambéry;73000;73;59964;Chambéry - Challes-les-Eaux;5;47;52;direct;8;Montmélian (20 min)
+Saint Antoine l'Abbaye;38160;38;1263;Saint-Marcellin;20;32;52;direct;8;Saint-Hilaire - Saint-Nazaire (20 min)
+Saint-André-en-Royans;38680;38;342;Saint-Marcellin;20;32;52;direct;8;Saint-Hilaire - Saint-Nazaire (15 min)
+Saint-Appolinard;38160;38;395;Saint-Marcellin;20;32;52;direct;8;
+Saint-Bonnet-de-Chavagne;38840;38;655;Saint-Marcellin;20;32;52;direct;8;Saint-Hilaire - Saint-Nazaire (15 min)
+Brion;38590;38;141;Vinay;20;33;53;direct;5;
+La Chapelle-de-la-Tour;38110;38;1992;La Tour-du-Pin;10;43;53;direct;4;Cessieu (20 min), Saint-André-le-Gaz (20 min)
+Malleval-en-Vercors;38470;38;57;Vinay;20;33;53;direct;5;
+Montagnieu;38110;38;1179;La Tour-du-Pin;10;43;53;direct;4;Virieu sur Bourbre (10 min), Châbons (20 min), Cessieu (15 min), Saint-André-le-Gaz (15 min)
+Roissard;38650;38;324;Monestier-de-Clermont;10;43;53;direct;2;Clelles - Mens (15 min)
+Saint-Clair-de-la-Tour;38110;38;3628;La Tour-du-Pin;10;43;53;direct;4;Saint-André-le-Gaz (10 min), Virieu sur Bourbre (20 min), Cessieu (20 min)
+Saint-Didier-de-la-Tour;38110;38;2143;La Tour-du-Pin;10;43;53;direct;4;Saint-André-le-Gaz (5 min), Virieu sur Bourbre (15 min), Cessieu (20 min)
+Saint-Jean-de-Soudain;38110;38;1714;La Tour-du-Pin;10;43;53;direct;4;Cessieu (15 min), Virieu sur Bourbre (20 min), Saint-André-le-Gaz (20 min)
+Saint-Michel-de-Saint-Geoirs;38590;38;281;Vinay;20;33;53;direct;5;
+Saint-Michel-les-Portes;38650;38;285;Monestier-de-Clermont;10;43;53;direct;2;Clelles - Mens (10 min)
+Saint-Paul-lès-Monestier;38650;38;288;Monestier-de-Clermont;10;43;53;direct;2;Clelles - Mens (20 min)
+Sainte-Blandine;38110;38;1039;La Tour-du-Pin;10;43;53;direct;4;Virieu sur Bourbre (15 min), Cessieu (15 min), Saint-André-le-Gaz (15 min)
+Bizonnes;38690;38;1028;Le Grand-Lemps;15;39;54;direct;5;Châbons (15 min), Virieu sur Bourbre (15 min)
+Blandin;38730;38;158;Châbons;10;44;54;direct;5;Le Grand-Lemps (15 min), Virieu sur Bourbre (10 min), La Tour-du-Pin (20 min), Saint-André-le-Gaz (20 min)
+Longechenal;38690;38;593;Le Grand-Lemps;15;39;54;direct;5;Châbons (15 min)
+Oyeu;38690;38;1106;Châbons;10;44;54;direct;5;Rives (20 min), Le Grand-Lemps (15 min), Virieu sur Bourbre (20 min)
+Beauregard-Baret;26300;26;905;Saint-Hilaire - Saint-Nazaire;15;41;56;direct;3;
+Bourgneuf;73390;73;656;Montmélian;20;36;56;direct;8;
+Chamousset;73390;73;621;Montmélian;20;36;56;direct;8;
+Châteauneuf;73390;73;901;Montmélian;20;36;56;direct;8;
+Coise-Saint-Jean-Pied-Gauthier;73800;73;1305;Montmélian;20;36;56;direct;8;
+Curienne;73190;73;704;Montmélian;20;36;56;direct;8;
+Fréterive;73250;73;640;Montmélian;20;36;56;direct;8;
+Jaillans;26300;26;1009;Saint-Hilaire - Saint-Nazaire;15;41;56;direct;3;
+La Ravoire;73490;73;9332;Montmélian;20;36;56;direct;8;Chambéry - Challes-les-Eaux (15 min)
+Puygros;73190;73;406;Montmélian;20;36;56;direct;8;
+Saint-Jean-de-la-Porte;73250;73;989;Montmélian;20;36;56;direct;8;
+Saint-Jean-en-Royans;26190;26;2874;Saint-Hilaire - Saint-Nazaire;15;41;56;direct;3;
+Saint-Pierre-d'Albigny;73250;73;4217;Montmélian;20;36;56;direct;8;
+Saint-Thomas-en-Royans;26190;26;569;Saint-Hilaire - Saint-Nazaire;15;41;56;direct;3;
+Val-de-Virieu;38730;38;1528;Virieu sur Bourbre;5;51;56;direct;5;Châbons (10 min), Le Grand-Lemps (20 min), La Tour-du-Pin (20 min), Saint-André-le-Gaz (15 min)
+Villard-d'Héry;73800;73;270;Montmélian;20;36;56;direct;8;
+Bassens;73000;73;5175;Chambéry - Challes-les-Eaux;10;47;57;direct;8;Montmélian (20 min)
+Cognin;73160;73;6954;Chambéry - Challes-les-Eaux;10;47;57;direct;8;
+Jacob-Bellecombette;73000;73;4499;Chambéry - Challes-les-Eaux;10;47;57;direct;8;
+Chélieu;38730;38;733;La Tour-du-Pin;15;43;58;direct;4;Virieu sur Bourbre (10 min), Châbons (20 min), Saint-André-le-Gaz (15 min), Cessieu (20 min)
+Clelles;38930;38;596;Monestier-de-Clermont;15;43;58;direct;2;Clelles - Mens (5 min)
+La Bâtie-Montgascon;38110;38;2035;La Tour-du-Pin;15;43;58;direct;4;Saint-André-le-Gaz (15 min)
+Lavars;38710;38;172;Monestier-de-Clermont;15;43;58;direct;2;Clelles - Mens (15 min)
+Le Passage;38490;38;983;La Tour-du-Pin;15;43;58;direct;4;Saint-André-le-Gaz (10 min), Virieu sur Bourbre (15 min), Châbons (20 min), Cessieu (20 min)
+Rochetoirin;38110;38;1090;La Tour-du-Pin;15;43;58;direct;4;Cessieu (15 min)
+Romans-sur-Isère;26100;26;33464;Romans - Bourg-de-Péage;5;53;58;direct;4;
+Saint-Guillaume;38650;38;238;Monestier-de-Clermont;15;43;58;direct;2;
+Saint-Martin-de-Clelles;38930;38;184;Monestier-de-Clermont;15;43;58;direct;2;Clelles - Mens (5 min)
+Saint-Victor-de-Cessieu;38110;38;2148;La Tour-du-Pin;15;43;58;direct;4;Cessieu (10 min), Virieu sur Bourbre (20 min), Bourgoin-Jallieu (20 min), Saint-André-le-Gaz (20 min)
+Treffort;38650;38;249;Monestier-de-Clermont;15;43;58;direct;2;
+Belmont;38690;38;636;Le Grand-Lemps;20;39;59;direct;5;Châbons (20 min), Virieu sur Bourbre (20 min), Cessieu (20 min)
+Biol;38690;38;1594;Châbons;15;44;59;direct;5;Le Grand-Lemps (20 min), La Tour-du-Pin (20 min), Virieu sur Bourbre (15 min), Cessieu (15 min)
+Bourgoin-Jallieu;38300;38;30151;Bourgoin-Jallieu;5;54;59;direct;4;
+Champier;38260;38;1582;Le Grand-Lemps;20;39;59;direct;5;Châbons (20 min)
+Eydoche;38690;38;543;Châbons;15;44;59;direct;5;Le Grand-Lemps (20 min), Virieu sur Bourbre (20 min)
+Gillonnay;38260;38;1009;Le Grand-Lemps;20;39;59;direct;5;
+Mottier;38260;38;825;Le Grand-Lemps;20;39;59;direct;5;Châbons (20 min)
+Plan;38590;38;300;Le Grand-Lemps;20;39;59;direct;5;
+Saint-Didier-de-Bizonnes;38690;38;341;Le Grand-Lemps;20;39;59;direct;5;Châbons (20 min), Virieu sur Bourbre (20 min)
+Villages du Lac de Paladru;38730;38;2598;Le Grand-Lemps;20;39;59;direct;5;Châbons (20 min), Virieu sur Bourbre (20 min), Saint-André-le-Gaz (20 min)
+Cessieu;38110;38;3259;Cessieu;5;56;61;1 correspondance;4;La Tour-du-Pin (20 min), Bourgoin-Jallieu (20 min)
+Chassignieu;38730;38;225;Virieu sur Bourbre;10;51;61;direct;5;Châbons (15 min), La Tour-du-Pin (20 min), Saint-André-le-Gaz (15 min)
+Châtillon-Saint-Jean;26750;26;1305;Saint-Hilaire - Saint-Nazaire;20;41;61;direct;3;Romans - Bourg-de-Péage (20 min)
+Doissin;38730;38;876;Virieu sur Bourbre;10;51;61;direct;5;Châbons (15 min), La Tour-du-Pin (20 min), Cessieu (20 min), Saint-André-le-Gaz (20 min)
+Montagne;38160;38;273;Saint-Hilaire - Saint-Nazaire;20;41;61;direct;3;
+Montrevel;38690;38;452;Virieu sur Bourbre;10;51;61;direct;5;Châbons (15 min), Le Grand-Lemps (20 min), La Tour-du-Pin (20 min), Cessieu (20 min)
+Oriol-en-Royans;26190;26;518;Saint-Hilaire - Saint-Nazaire;20;41;61;direct;3;
+Parnans;26750;26;701;Saint-Hilaire - Saint-Nazaire;20;41;61;direct;3;
+Pont-en-Royans;38680;38;805;Saint-Hilaire - Saint-Nazaire;20;41;61;direct;3;
+Rochefort-Samson;26300;26;1084;Saint-Hilaire - Saint-Nazaire;20;41;61;direct;3;
+Saint-Laurent-en-Royans;26190;26;1377;Saint-Hilaire - Saint-Nazaire;20;41;61;direct;3;
+Saint-Martin-le-Colonel;26190;26;224;Saint-Hilaire - Saint-Nazaire;20;41;61;direct;3;
+Saint-Ondras;38490;38;668;Virieu sur Bourbre;10;51;61;direct;5;Saint-André-le-Gaz (10 min), La Tour-du-Pin (20 min), Châbons (20 min)
+Saint-Paul-lès-Romans;26750;26;1916;Saint-Hilaire - Saint-Nazaire;20;41;61;direct;3;Romans - Bourg-de-Péage (20 min)
+Sainte-Eulalie-en-Royans;26190;26;538;Saint-Hilaire - Saint-Nazaire;20;41;61;direct;3;
+Triors;26750;26;633;Saint-Hilaire - Saint-Nazaire;20;41;61;direct;3;Romans - Bourg-de-Péage (20 min)
+La Motte-Servolex;73290;73;12067;Chambéry - Challes-les-Eaux;15;47;62;direct;8;
+Montagnole;73000;73;1038;Chambéry - Challes-les-Eaux;15;47;62;direct;8;
+Saint-Alban-Leysse;73230;73;6734;Chambéry - Challes-les-Eaux;15;47;62;direct;8;
+Saint-André-le-Gaz;38490;38;2754;Saint-André-le-Gaz;5;57;62;direct;5;La Tour-du-Pin (15 min), Virieu sur Bourbre (20 min)
+Saint-Cassin;73160;73;1046;Chambéry - Challes-les-Eaux;15;47;62;direct;8;
+Bourg-de-Péage;26300;26;9921;Romans - Bourg-de-Péage;10;53;63;direct;4;Saint-Hilaire - Saint-Nazaire (20 min)
+Chimilin;38490;38;1417;La Tour-du-Pin;20;43;63;direct;4;Saint-André-le-Gaz (20 min)
+Château-Bernard;38650;38;295;Monestier-de-Clermont;20;43;63;direct;2;
+Cornillon-en-Trièves;38710;38;173;Monestier-de-Clermont;20;43;63;direct;2;Clelles - Mens (20 min)
+Dolomieu;38110;38;3173;La Tour-du-Pin;20;43;63;direct;4;Saint-André-le-Gaz (20 min)
+Faverges-de-la-Tour;38110;38;1487;La Tour-du-Pin;20;43;63;direct;4;Saint-André-le-Gaz (15 min)
+Gresse-en-Vercors;38650;38;351;Monestier-de-Clermont;20;43;63;direct;2;
+Le Percy;38930;38;167;Monestier-de-Clermont;20;43;63;direct;2;Clelles - Mens (10 min)
+Miribel-Lanchâtre;38450;38;445;Monestier-de-Clermont;20;43;63;direct;2;
+Montcarra;38890;38;612;La Tour-du-Pin;20;43;63;direct;4;Cessieu (20 min)
+Mours-Saint-Eusèbe;26540;26;3424;Romans - Bourg-de-Péage;10;53;63;direct;4;
+Ruy-Montceau;38300;38;4805;La Tour-du-Pin;20;43;63;direct;4;Bourgoin-Jallieu (15 min), Cessieu (15 min)
+Saint-Andéol;38650;38;117;Monestier-de-Clermont;20;43;63;direct;2;
+Torchefelon;38690;38;838;La Tour-du-Pin;20;43;63;direct;4;Virieu sur Bourbre (15 min), Châbons (20 min), Cessieu (15 min), Saint-André-le-Gaz (20 min)
+Valencogne;38730;38;666;La Tour-du-Pin;20;43;63;direct;4;Virieu sur Bourbre (15 min), Châbons (20 min), Saint-André-le-Gaz (15 min)
+Vignieu;38890;38;1024;La Tour-du-Pin;20;43;63;direct;4;
+Bilieu;38850;38;1578;Châbons;20;44;64;direct;5;
+Chichilianne;38930;38;336;Clelles - Mens;5;59;64;direct;2;Monestier-de-Clermont (20 min)
+Domarin;38300;38;1659;Bourgoin-Jallieu;10;54;64;direct;4;
+Maubec;38300;38;1930;Bourgoin-Jallieu;10;54;64;direct;4;
+Meyrié;38300;38;1096;Bourgoin-Jallieu;10;54;64;direct;4;Cessieu (20 min)
+Saint-Agnin-sur-Bion;38300;38;1187;Bourgoin-Jallieu;10;54;64;direct;4;
+Aix-les-Bains;73100;73;32406;Aix-les-Bains le Revard;5;60;65;direct;4;
+Sérézin-de-la-Tour;38300;38;1135;Cessieu;10;56;66;1 correspondance;4;La Tour-du-Pin (20 min), Bourgoin-Jallieu (20 min)
+Barby;73230;73;3772;Chambéry - Challes-les-Eaux;20;47;67;direct;8;
+Charancieu;38490;38;738;Saint-André-le-Gaz;10;57;67;direct;5;Virieu sur Bourbre (15 min), Châbons (20 min)
+Le Bourget-du-Lac;73370;73;5216;Chambéry - Challes-les-Eaux;20;47;67;direct;8;Aix-les-Bains le Revard (20 min)
+Les Abrets en Dauphiné;38490;38;6850;Saint-André-le-Gaz;10;57;67;direct;5;Virieu sur Bourbre (15 min)
+Saint-Sulpice;73160;73;821;Chambéry - Challes-les-Eaux;20;47;67;direct;8;
+Saint-Thibaud-de-Couz;73160;73;1107;Chambéry - Challes-les-Eaux;20;47;67;direct;8;
+Sonnaz;73000;73;2130;Chambéry - Challes-les-Eaux;20;47;67;direct;8;Aix-les-Bains le Revard (20 min)
+Verel-Pragondran;73230;73;640;Chambéry - Challes-les-Eaux;20;47;67;direct;8;
+Vimines;73160;73;2372;Chambéry - Challes-les-Eaux;20;47;67;direct;8;
+Viviers-du-Lac;73420;73;2355;Chambéry - Challes-les-Eaux;20;47;67;direct;8;Aix-les-Bains le Revard (15 min)
+Voglans;73420;73;2021;Chambéry - Challes-les-Eaux;20;47;67;direct;8;Aix-les-Bains le Revard (20 min)
+Granges-les-Beaumont;26600;26;949;Romans - Bourg-de-Péage;15;53;68;direct;4;
+Génissieux;26750;26;2428;Romans - Bourg-de-Péage;15;53;68;direct;4;
+Peyrins;26380;26;2613;Romans - Bourg-de-Péage;15;53;68;direct;4;
+Saint-Bardoux;26260;26;599;Romans - Bourg-de-Péage;15;53;68;direct;4;
+Chèzeneuve;38300;38;654;Bourgoin-Jallieu;15;54;69;direct;4;
+Crachier;38300;38;600;Bourgoin-Jallieu;15;54;69;direct;4;
+Culin;38300;38;790;Bourgoin-Jallieu;15;54;69;direct;4;
+L'Isle-d'Abeau;38080;38;17515;Bourgoin-Jallieu;15;54;69;direct;4;
+Les Éparres;38300;38;1028;Bourgoin-Jallieu;15;54;69;direct;4;
+Meyrieu-les-Étangs;38440;38;1024;Bourgoin-Jallieu;15;54;69;direct;4;
+Monestier-du-Percy;38930;38;254;Clelles - Mens;10;59;69;direct;2;
+Nivolas-Vermelle;38300;38;2706;Bourgoin-Jallieu;15;54;69;direct;4;Cessieu (15 min)
+Saint-Alban-de-Roche;38080;38;2168;Bourgoin-Jallieu;15;54;69;direct;4;
+Tramolé;38300;38;810;Bourgoin-Jallieu;15;54;69;direct;4;
+Mouxy;73100;73;2311;Aix-les-Bains le Revard;10;60;70;direct;4;
+Tresserve;73100;73;2909;Aix-les-Bains le Revard;10;60;70;direct;4;
+Châteauvilain;38300;38;737;Cessieu;15;56;71;1 correspondance;4;Virieu sur Bourbre (20 min)
+Succieu;38300;38;777;Cessieu;15;56;71;1 correspondance;4;Virieu sur Bourbre (20 min)
+Montferrat;38620;38;1846;Saint-André-le-Gaz;15;57;72;direct;5;Virieu sur Bourbre (20 min)
+Alixan;26300;26;2729;Romans - Bourg-de-Péage;20;53;73;direct;4;
+Charmes-sur-l'Herbasse;26260;26;806;Romans - Bourg-de-Péage;20;53;73;direct;4;
+Chatuzange-le-Goubet;26300;26;6523;Romans - Bourg-de-Péage;20;53;73;direct;4;
+Châteauneuf-sur-Isère;26300;26;4281;Romans - Bourg-de-Péage;20;53;73;direct;4;
+Clérieux;26260;26;1910;Romans - Bourg-de-Péage;20;53;73;direct;4;
+Geyssans;26750;26;755;Romans - Bourg-de-Péage;20;53;73;direct;4;
+Margès;26260;26;1067;Romans - Bourg-de-Péage;20;53;73;direct;4;
+Saint-Donat-sur-l'Herbasse;26260;26;4193;Romans - Bourg-de-Péage;20;53;73;direct;4;
+Artas;38440;38;1799;Bourgoin-Jallieu;20;54;74;direct;4;
+Châtonnay;38440;38;2009;Bourgoin-Jallieu;20;54;74;direct;4;
+Four;38080;38;1673;Bourgoin-Jallieu;20;54;74;direct;4;
+La Verpillière;38290;38;7786;Bourgoin-Jallieu;20;54;74;direct;4;
+Lalley;38930;38;178;Clelles - Mens;15;59;74;direct;2;
+Saint-Marcel-Bel-Accueil;38080;38;1505;Bourgoin-Jallieu;20;54;74;direct;4;
+Saint-Maurice-en-Trièves;38930;38;180;Clelles - Mens;15;59;74;direct;2;
+Saint-Savin;38300;38;4323;Bourgoin-Jallieu;20;54;74;direct;4;
+Sainte-Anne-sur-Gervonde;38440;38;759;Bourgoin-Jallieu;20;54;74;direct;4;
+Vaulx-Milieu;38090;38;2472;Bourgoin-Jallieu;20;54;74;direct;4;
+Vénérieu;38460;38;968;Bourgoin-Jallieu;20;54;74;direct;4;
+Brison-Saint-Innocent;73100;73;2445;Aix-les-Bains le Revard;15;60;75;direct;4;
+Drumettaz-Clarafond;73420;73;3012;Aix-les-Bains le Revard;15;60;75;direct;4;
+Grésy-sur-Aix;73100;73;4740;Aix-les-Bains le Revard;15;60;75;direct;4;
+Eclose-Badinières;38300;38;1515;Cessieu;20;56;76;1 correspondance;4;
+Aoste;38490;38;2876;Saint-André-le-Gaz;20;57;77;direct;5;
+Corbelin;38630;38;2375;Saint-André-le-Gaz;20;57;77;direct;5;
+Granieu;38490;38;519;Saint-André-le-Gaz;20;57;77;direct;5;
+Pressins;38480;38;1194;Saint-André-le-Gaz;20;57;77;direct;5;
+Romagnieu;38480;38;1753;Saint-André-le-Gaz;20;57;77;direct;5;
+Saint-Sulpice-des-Rivoires;38620;38;425;Saint-André-le-Gaz;20;57;77;direct;5;
+Velanne;38620;38;572;Saint-André-le-Gaz;20;57;77;direct;5;
+Mens;38710;38;1415;Clelles - Mens;20;59;79;direct;2;
+Prébois;38710;38;170;Clelles - Mens;20;59;79;direct;2;
+La Biolle;73410;73;2948;Aix-les-Bains le Revard;20;60;80;direct;4;
+Méry;73420;73;2150;Aix-les-Bains le Revard;20;60;80;direct;4;
+Pugny-Chatenod;73100;73;1071;Aix-les-Bains le Revard;20;60;80;direct;4;
+Trévignin;73100;73;870;Aix-les-Bains le Revard;20;60;80;direct;4;
