@@ -3,109 +3,110 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Où habiter près d'une gare | Pied-à-TER</title>
-<meta name="description" content="Carte des communes à 20 minutes de voiture ou moins d'une gare, autour de 12 métropoles françaises, avec le temps de trajet en train jusqu'au centre.">
-<meta name="theme-color" content="#0e3d7e">
-<link rel="icon" href="icone.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="icone-180.png">
+<title>À combien de minutes voulez-vous vivre ? | Pied-à-TER</title>
+<meta name="description" content="Les villes et villages à 20 minutes de voiture ou moins d'une gare, autour de 12 métropoles françaises, avec le temps de trajet jusqu'à votre arrivée.">
+<meta name="theme-color" content="#123B36">
+<link rel="icon" href="icone.svg?v=6" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icone-180.png?v=6">
+<link rel="preload" href="polices/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="polices/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" integrity="sha384-c6Rcwz4e4CITMbu/NBmnNS8yN2sC3cUElMEMfP3vqqKFp7GOYaaBBCqmaWBjmkjb" crossorigin="anonymous">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
+<svg class="symboles" aria-hidden="true"><symbol id="i-train" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="14" rx="4"/><path d="M5 10h14M9 14h.01M15 14h.01M8 17l-2 4M16 17l2 4"/></symbol><symbol id="i-voiture" viewBox="0 0 24 24"><path d="M4 17v-4.5l2-5.5q.5-1.5 2-1.5h8q1.5 0 2 1.5l2 5.5V17zM4.5 12h15M7.5 14.6h.01M16.5 14.6h.01M6 17v2.5M18 17v2.5"/></symbol><symbol id="i-horloge" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol><symbol id="i-maison" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M6 9.5V20h12V9.5M10 20v-5h4v5"/></symbol><symbol id="i-retour" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol><symbol id="i-recherche" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol><symbol id="i-alerte" viewBox="0 0 24 24"><path d="M12 4l9 16H3zM12 10v4M12 17h.01"/></symbol></svg>
 <nav aria-label="Accès rapide"><ul class="evitement">
-<li><a href="#f">Aller aux réglages</a></li>
-<li><a href="#resultats">Aller à la liste des communes</a></li>
-<li><a href="#methode">Aller aux explications</a></li>
+<li><a href="#f">Aller à la recherche</a></li>
+<li><a href="#resultats">Aller à la liste des villes et villages</a></li>
+<li><a href="#methode">Aller au mode d'emploi</a></li>
 </ul></nav>
 
 <header class="bandeau">
-<p><svg viewBox="0 0 346 64" aria-hidden="true" focusable="false"><rect width="64" height="64" fill="#0e3d7e"/><path d="M32 9.5 55 29.5H49V50H15V29.5H9Z" fill="#fff" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><path d="M22.5 52V38a9.5 9.5 0 0 1 19 0V52Z" fill="#0e3d7e"/><g fill="none"><g stroke="#9cc3f5"><path d="M26.3 42.5H37.7" stroke-width="1.7"/><path d="M23.4 47.3H40.6" stroke-width="2.4"/><path d="M18.4 55.5H45.6" stroke-width="3.4"/></g><path d="M17.1 66 30.7 37M46.9 66 33.3 37" stroke="#ff6f47" stroke-width="3.2"/></g><g transform="translate(80 2)"><g fill="none" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"><g stroke="#fff"><path d="M3 45V15h10a9 9 0 0 1 0 18H3"/><path d="M34 25v20"/><path d="M43.5 34.5h21a10.5 10.5 0 1 0-3.1 7.4"/><circle cx="86" cy="34.5" r="10.5"/><path d="M96.5 13v32"/><path d="M107.5 34.5h7"/><circle cx="135" cy="34.5" r="10.5"/><path d="M145.5 24v21M129.5 12.5l6 4.5"/><path d="M156.5 34.5h7"/></g><circle cx="34" cy="14.5" r="4" fill="#fff"/><g stroke="#ff8a66"><path d="M173 15h22M184 15v30"/><path d="M220 15h-15v30h15M205 30h12"/><path d="M231 45V15h10a9 9 0 0 1 0 18h-10M242 33l9 12"/></g></g></g></svg><span class="sr">Pied-à-TER</span></p>
-<nav aria-label="Rubriques"><ul><li><a href="#methode">Comprendre les temps</a></li><li><a href="#accessibilite">Accessibilité</a></li></ul></nav>
+<p class="logo"><svg viewBox="20 20 2077 352" aria-hidden="true" focusable="false"><g transform="translate(-42.0 -54.0) scale(0.5)"><mask id="voie" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024"><rect width="1024" height="1024" fill="#fff"/><path fill="#000" d="M465.4 494 L344 812 H408 L483.2 494 Z"/><path fill="#000" d="M558.6 494 L680 812 H616 L540.8 494 Z"/><rect fill="#000" x="425.5" y="534" width="173.0" height="22" rx="4.8"/><rect fill="#000" x="381.8" y="616" width="260.5" height="33" rx="7.3"/><rect fill="#000" x="323.5" y="726" width="377.0" height="46" rx="10.1"/></mask><path fill="#F6F5EC" mask="url(#voie)" d="M512 372 L748 582 V788 Q748 812 724 812 H300 Q276 812 276 788 V582 Z"/><path fill="none" stroke="#F2603C" stroke-width="84" stroke-linecap="round" stroke-linejoin="round" d="M206 530 L512 258 L818 530"/><path fill="none" stroke="#F2603C" stroke-width="76" stroke-linecap="round" d="M250 226 L306 289"/></g><g transform="translate(461.8 310.2) scale(1.42)"><g fill="none" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 0)"><path d="M0 0 V-150 H48 A42 42 0 0 1 48 -66 H0" stroke="#F6F5EC"/></g><g transform="translate(128 0)"><path d="M0 0 V-100" stroke="#F6F5EC"/><circle cx="0" cy="-146" r="16.5" fill="#F6F5EC"/></g><g transform="translate(166 0)"><path d="M2 -50 H100 A50 50 0 1 0 84 -13" stroke="#F6F5EC"/></g><g transform="translate(302 0)"><path d="M100 -50 A50 50 0 1 1 0 -50 A50 50 0 1 1 100 -50 M100 0 V-152" stroke="#F6F5EC"/></g><g transform="translate(444 0)"><path d="M0 -50 H36" stroke="#F6F5EC"/></g><g transform="translate(522 0)"><path d="M100 -50 A50 50 0 1 1 0 -50 A50 50 0 1 1 100 -50 M100 0 V-100" stroke="#F6F5EC"/><path d="M30 -164 L56 -135" stroke="#F2603C"/></g><g transform="translate(664 0)"><path d="M0 -50 H36" stroke="#F6F5EC"/></g><g transform="translate(744 0)"><path d="M0 -150 H104 M52 -150 V0" stroke="#F2603C"/></g><g transform="translate(894 0)"><path d="M84 -150 H0 V0 H84 M0 -75 H72" stroke="#F2603C"/></g><g transform="translate(1028 0)"><path d="M0 0 V-150 H48 A42 42 0 0 1 48 -66 H0 M46 -66 L90 0" stroke="#F2603C"/></g></g></g></svg><span class="sr">Pied-à-TER</span></p>
+<nav aria-label="Rubriques"><ul><li><a href="#methode">Mode d'emploi</a></li><li><a href="#accessibilite">Accessibilité</a></li></ul></nav>
 </header>
 
 <main>
 <div class="accroche">
-<h1 id="h">Où habiter près d'une gare ?</h1>
-<p>Trouvez les communes à 20 minutes de voiture ou moins d'une gare, avec le temps de trajet jusqu'à votre arrivée.</p>
+<div>
+<h1>À combien de minutes <span class="tenir">voulez-vous</span> vivre ?</h1>
+<p>La ville ou le village où vous dormez, à portée de train. Nous comptons la voiture jusqu'à la gare, puis le train jusqu'à votre arrivée.</p>
+</div>
+<img src="paysages/brume.svg" alt="" width="400" height="230">
 </div>
 
-<form id="f" tabindex="-1" aria-label="Réglages">
+<form id="f" tabindex="-1" aria-label="Recherche">
 <div class="choix">
-<div><label for="ville">Métropole</label><select id="ville"></select></div>
-<div><label for="arr">Gare d'arrivée</label><select id="arr"></select></div>
-<fieldset><legend>Temps total maximum, voiture et train</legend><div class="puces" id="tot">
-<label><input type="radio" name="tot" value="30"><span>30 min</span></label>
-<label><input type="radio" name="tot" value="40"><span>40 min</span></label>
-<label><input type="radio" name="tot" value="50"><span>50 min</span></label>
-<label><input type="radio" name="tot" value="60"><span>60 min</span></label>
-<label><input type="radio" name="tot" value="70"><span>70 min</span></label>
-<label><input type="radio" name="tot" value="999" checked><span>Sans limite</span></label>
-</div></fieldset>
+<div class="champ"><svg class="ico" aria-hidden="true"><use href="#i-maison"/></svg><div><label for="ville">Je travaille à</label><select id="ville"></select></div></div>
+<div class="champ"><svg class="ico" aria-hidden="true"><use href="#i-train"/></svg><div><label for="arr">Mon train arrive à</label><select id="arr"></select></div></div>
+<div class="champ regle"><div><div class="ligne2"><label for="tot">Voiture et train</label><span id="totv" aria-hidden="true">60 min</span></div><input id="tot" type="range" min="20" max="80" step="5" value="60"></div></div>
+<button class="btn" id="voir">Voir la liste</button>
 </div>
-<details class="plus" id="plus"><summary>Affiner la recherche<span id="actifs"></span></summary>
+<details class="plus" id="plus"><summary><svg class="ico" aria-hidden="true"><use href="#i-retour"/></svg><span>Affiner<span id="actifs"></span></span></summary>
 <div class="affiner">
-<div><label for="q">Nom ou code postal de la commune</label><input id="q" type="search" autocomplete="off"></div>
-<div><label for="car">Voiture maximum</label><select id="car"><option value="20">20 min</option><option value="15">15 min</option><option value="10">10 min</option><option value="5">5 min</option></select></div>
-<div><label for="gare">Gare de départ</label><select id="gare"><option value="">Toutes les gares</option></select></div>
+<div class="champ"><svg class="ico" aria-hidden="true"><use href="#i-voiture"/></svg><div><label for="car">Voiture, au plus</label><select id="car"><option value="20">20 min</option><option value="15">15 min</option><option value="10">10 min</option><option value="5">5 min</option></select></div></div>
+<div class="champ"><svg class="ico" aria-hidden="true"><use href="#i-train"/></svg><div><label for="gare">Gare de départ</label><select id="gare"><option value="">Toutes les gares</option></select></div></div>
 <label class="case" for="corr"><input id="corr" type="checkbox">Trains directs seulement</label>
-<button type="button" id="raz">Tout effacer</button>
 </div></details>
 </form>
 <p id="dit" class="sr" role="status"></p>
-<noscript><p class="texte">La carte a besoin de JavaScript. Sans lui, les listes de communes restent disponibles, ville par ville, en tableaux CSV : par exemple <a href="villes/lyon/communes.csv" download>les communes autour de Lyon (CSV)</a>.</p></noscript>
+<noscript><p class="texte">La carte a besoin de JavaScript. Sans lui, les listes restent disponibles, ville par ville, en tableaux CSV : par exemple <a href="villes/lyon/communes.csv" download>les communes autour de Lyon (CSV)</a>.</p></noscript>
 
 <div class="vue">
 <section class="carte" aria-labelledby="tcarte">
 <h2 id="tcarte" class="sr">Carte</h2>
-<ul class="legende" aria-label="Légende : temps total">
-<li><i style="background:var(--a)"></i>40 min ou moins</li><li><i style="background:var(--b)"></i>41 à 50 min</li><li><i style="background:var(--c)"></i>51 à 60 min</li><li><i style="background:var(--d)"></i>Plus de 60 min</li><li><i style="background:var(--zone)"></i>Hors réglages</li><li><i class="g"></i>Gare</li>
+<ul class="legende" aria-label="Légende : voiture et train">
+<li><i class="c1"></i>Tout près, 30 min ou moins</li><li><i class="c2"></i>À portée, 31 à 45 min</li><li><i class="c3"></i>Au vert, 46 à 60 min</li><li id="lc4" hidden><i class="c4"></i>Plus loin, plus de 60 min</li><li><i class="z"></i>Hors de vos réglages</li><li><i class="g"></i>Gare</li>
 </ul>
-<p id="aidecarte" class="sr">Au clavier : flèches pour se déplacer, plus et moins pour zoomer. La liste des communes, juste après, donne les mêmes informations que la carte.</p>
-<div id="map" role="region" aria-label="Carte interactive des communes et des gares" aria-describedby="aidecarte"></div>
+<p id="aidecarte" class="sr">Au clavier : flèches pour se déplacer, plus et moins pour zoomer. La liste, juste après, donne les mêmes informations que la carte.</p>
+<div id="map" role="region" aria-label="Carte interactive des villes, des villages et des gares" aria-describedby="aidecarte"></div>
 </section>
 
 <section id="resultats" tabindex="-1" aria-labelledby="res">
 <div id="liste">
 <h2 id="res" tabindex="-1">Chargement…</h2>
-<div id="info" hidden></div>
+<p class="doux petit" id="source"></p>
+<div id="info" class="encart" hidden></div>
 <div class="outils">
-<div style="flex:1 1 190px"><label for="tri">Trier par</label><select id="tri"><option value="t">Temps total</option><option value="d">Temps de voiture</option><option value="pop">Nombre d'habitants</option><option value="nom">Nom</option></select></div>
-<button type="button" id="copy">Copier la liste</button>
+<div class="champ"><svg class="ico" aria-hidden="true"><use href="#i-recherche"/></svg><div><label for="q">Nom ou code postal</label><input id="q" type="search" autocomplete="off"></div></div>
+<div class="champ"><div><label for="tri">Trier par</label><select id="tri"><option value="t">Temps total</option><option value="d">Temps de voiture</option><option value="pop">Nombre d'habitants</option><option value="nom">Nom</option></select></div></div>
 </div>
-<table id="tableau"><caption id="cap" class="sr"></caption>
-<thead><tr><th scope="col">Commune</th><th scope="col">Gare conseillée</th><th scope="col">Voiture</th><th scope="col">Train</th><th scope="col">Total</th></tr></thead><tbody id="tb"></tbody></table>
-<div id="vide" class="vide" hidden><p id="pourquoi"></p><button type="button" id="raz2">Effacer les réglages</button></div>
-<button type="button" id="more" hidden>Afficher la suite</button>
+<ol id="ligne" class="ligne" role="list"></ol>
+<div id="vide" class="encart" hidden><p id="pourquoi"></p><button type="button" class="btn second" id="elargir"></button></div>
+<div class="actions"><button type="button" class="btn second" id="more" hidden>Afficher la suite</button><button type="button" class="btn texte" id="copy">Copier la liste</button><button type="button" class="btn texte" id="raz" hidden>Effacer les réglages</button></div>
 </div>
 <div id="fiche" hidden></div>
 </section>
 </div>
 
 <section class="texte" id="methode" tabindex="-1" aria-labelledby="tmethode">
-<h2 id="tmethode">Comprendre les temps</h2>
+<h2 id="tmethode">Mode d'emploi</h2>
 <dl>
-<div><dt>Voiture</dt><dd>Durée maximale par palier de 5 min, de la mairie à la gare, sans bouchons. Un second calcul donne parfois 2 à 4 min de plus, et jusqu'à 9 min dans l'arrière-pays niçois. Un hameau éloigné du bourg peut dépasser 20 min.</dd></div>
-<div><dt>Train</dt><dd id="mtrain"></dd></div>
-<div><dt>À ajouter</dt><dd>Le stationnement, l'attente sur le quai et la marche jusqu'à votre travail.</dd></div>
-<div><dt>Gare conseillée</dt><dd>Le meilleur compromis, avec la voiture comptée une fois et demie. La fiche de chaque commune donne les autres gares.</dd></div>
-<div><dt>Gares retenues</dt><dd>Celles à 60 min ou moins de l'arrivée, avec au moins deux départs utiles le matin. <span id="mexcl"></span></dd></div>
-<div><dt>Réutiliser la liste</dt><dd><a id="csv" href="villes/lyon/communes.csv" download>Télécharger les communes</a></dd></div>
+<div><dt>Que valent les minutes de voiture ?</dt><dd>C'est une durée maximale, par palier de 5 min, de la mairie à la gare et sans bouchons. Un second calcul donne parfois 2 à 4 min de plus, et jusqu'à 9 min dans l'arrière-pays niçois. Un hameau éloigné du bourg peut dépasser 20 min.</dd></div>
+<div><dt>Et les minutes de train ?</dt><dd id="mtrain"></dd></div>
+<div><dt>Que faut-il ajouter ?</dt><dd>Le stationnement, l'attente sur le quai et la marche jusqu'à votre travail.</dd></div>
+<div><dt>Pourquoi cette gare et pas une autre ?</dt><dd>C'est le meilleur compromis, avec la voiture comptée une fois et demie. Chaque fiche donne aussi les autres gares.</dd></div>
+<div><dt>Quelles gares sont retenues ?</dt><dd>Celles à 60 min de train ou moins de votre arrivée, avec au moins deux départs utiles le matin. <span id="mexcl"></span></dd></div>
+<div><dt>Puis-je garder la liste ?</dt><dd>Oui : <a id="csv" href="villes/lyon/communes.csv" download>télécharger la liste</a>. Elle contient toutes les communes, sans vos réglages.</dd></div>
 </dl>
 </section>
 
 <section class="texte" id="accessibilite" tabindex="-1" aria-labelledby="tacc">
 <h2 id="tacc">Accessibilité</h2>
-<p>Cette page a été conçue en suivant le RGAA 4.1 : navigation au clavier, contrastes, titres, tableaux et formulaires balisés. Elle n'a pas fait l'objet d'un audit de conformité.</p>
-<p>La carte ne peut pas être lue par un lecteur d'écran. La liste des communes et les fiches donnent les mêmes temps et les mêmes gares.</p>
-<p>Un blocage ? <a href="https://github.com/MouginotWallace/pied-a-ter/issues">Signalez-le sur GitHub</a>.</p>
+<p>Cette page a été conçue en suivant le RGAA 4.1 : navigation au clavier, contrastes, titres, listes et formulaires balisés. Elle n'a pas fait l'objet d'un audit de conformité.</p>
+<p>La carte ne peut pas être lue par un lecteur d'écran. La liste et les fiches donnent les mêmes temps et les mêmes gares.</p>
+<p>Un blocage ? <a href="https://github.com/MouginotWallace/pied-a-ter/issues">Signalez-le sur GitHub</a>.</p>
 </section>
 </main>
 
 <footer>
-<p>Sources : <a href="https://data.sncf.com/">SNCF Open Data</a> (ODbL), horaires via <a href="https://transitous.org/sources/">Transitous</a>, routes et zones <a href="https://geoservices.ign.fr/">IGN Géoplateforme</a>, communes <a href="https://geo.api.gouv.fr/">geo.api.gouv.fr</a>, © <a href="https://www.openstreetmap.org/copyright">contributeurs OpenStreetMap</a>, carte affichée avec <a href="https://leafletjs.com/">Leaflet</a>. Données du 31 décembre 2026.</p>
-<p>Projet personnel, sans lien avec la SNCF, les réseaux de transport ou l'IGN : vérifiez les horaires avant de décider. <a href="https://github.com/MouginotWallace/pied-a-ter">Code et données sur GitHub</a>.</p>
+<img class="frise" src="paysages/nuit.svg" alt="" width="400" height="206">
+<div>
+<p>Sources : <a href="https://data.sncf.com/">SNCF Open Data</a> (ODbL), horaires via <a href="https://transitous.org/sources/">Transitous</a>, routes et zones <a href="https://geoservices.ign.fr/">IGN Géoplateforme</a>, communes <a href="https://geo.api.gouv.fr/">geo.api.gouv.fr</a>, © <a href="https://www.openstreetmap.org/copyright">contributeurs OpenStreetMap</a>, carte affichée avec <a href="https://leafletjs.com/">Leaflet</a>. Données du 31 décembre 2026.</p>
+<p>Projet personnel, sans lien avec la SNCF, les réseaux de transport ou l'IGN. Vérifiez les horaires avant de décider. <a href="https://github.com/MouginotWallace/pied-a-ter">Code et données sur GitHub</a>.</p>
+</div>
 </footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" integrity="sha384-NElt3Op+9NBMCYaef5HxeJmU4Xeard/Lku8ek6hoPTvYkQPh3zLIrJP7KiRocsxO" crossorigin="anonymous"></script>
-<script src="app.js?v=5"></script>
+<script src="app.js?v=6"></script>
 </body>
 </html>
