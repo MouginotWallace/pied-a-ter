@@ -38,7 +38,7 @@ small{display:block;color:var(--encre-douce)}
 .bandeau :focus-visible,footer :focus-visible{outline-color:var(--colza)}
 .bandeau a,footer a{color:var(--chaux)}
 .bandeau{padding-top:20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px}
-.logo svg{display:block;height:2.875rem;width:auto;max-width:100%}
+.logo svg{display:block;height:3.5rem;width:auto;max-width:100%}
 .bandeau ul{display:flex;flex-wrap:wrap;gap:4px 24px;margin:0;padding:0;list-style:none}
 .bandeau a{display:inline-block;padding:8px 0;font-weight:700}
 .accroche{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px 48px;align-items:center;padding-block:20px 76px}
@@ -152,7 +152,7 @@ footer{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16p
 @container(max-width:44em){.affiner{grid-template-columns:minmax(0,1fr)}}
 @container(max-width:32em){.choix{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:820px){
-.logo svg{height:2.5rem}
+.logo svg{height:3rem}
 .accroche{grid-template-columns:minmax(0,1fr);padding-bottom:72px}.accroche img{display:none}
 .vue{grid-template-columns:minmax(0,1fr)}.carte{position:static;height:66vh;min-height:380px}
 #resultats{min-height:0;padding-inline:var(--marge)}
