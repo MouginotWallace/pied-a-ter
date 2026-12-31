@@ -59,7 +59,7 @@ Elle n'a pas été auditée : aucun taux de conformité n'est annoncé. La carte
 
 ## Couleurs et polices
 
-Le temps se lit en trois couleurs, toujours avec le nombre de minutes écrit : jaune jusqu'à 30 min, vert jusqu'à 45, bleu jusqu'à 60. Elles portent sur le total voiture et train.
+Le temps se lit du vert au rouge : vert jusqu'à 30 min, jaune jusqu'à 45, orange jusqu'à 60, rouge au-delà. Les couleurs portent sur le total voiture et train. Leurs teintes ont été choisies pour rester distinctes en cas de daltonisme, et le nombre de minutes est toujours écrit dans la liste et les fiches.
 
 Les polices [Outfit](https://github.com/Outfitio/Outfit-Fonts) et [Hanken Grotesk](https://github.com/marcologous/hanken-grotesk) sont servies par le site, sans appel à Google. Leur licence, l'OFL, est dans [`docs/polices`](docs/polices).
 

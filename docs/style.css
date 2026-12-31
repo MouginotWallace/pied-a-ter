@@ -3,11 +3,12 @@
 @font-face{font-family:Outfit;src:url(polices/outfit.woff2) format("woff2");font-weight:600;font-display:swap}
 @font-face{font-family:"Hanken Grotesk";src:url(polices/hanken-grotesk.woff2) format("woff2");font-weight:400 700;font-display:swap}
 :root{color-scheme:light dark;
---sapin:#123B36;--tuile:#F2603C;--colza:#F5C542;--pre:#A9CFA0;--brume:#B9D9E3;--chaux:#F6F5EC;--sur-tuile:#0B2522;
+--sapin:#123B36;--tuile:#F2603C;--colza:#F5C542;--chaux:#F6F5EC;--sur-tuile:#0B2522;
 --fond:light-dark(#F6F5EC,#0B2522);--surface:light-dark(#FFFFFF,#143632);--surface-douce:light-dark(#E4ECDD,#1D4640);
 --encre:light-dark(#123B36,#F6F5EC);--encre-douce:light-dark(#48605A,#B3C7BF);--encre-tuile:light-dark(#A83412,#FF9F82);
 --trait:light-dark(#D3DACD,#2C534C);--trait-fort:light-dark(#6A8079,#86A39A);--focus:light-dark(#1A7DBD,#F5C542);--alerte:light-dark(#7A5200,#F5C542);
---loin:light-dark(#C9D0BC,#86A39A);
+/* Temps total, du vert au rouge : teintes choisies pour rester distinctes en cas de daltonisme */
+--t1:#2E9F78;--t2:#FADF6B;--t3:#F59B42;--t4:#E85B43;
 --r-s:8px;--r-m:16px;--r-l:28px;--titre:Outfit,"Century Gothic",system-ui,sans-serif;--corps:"Hanken Grotesk","Segoe UI",system-ui,sans-serif;
 --marge:max(4vw,16px)}
 *{box-sizing:border-box;min-width:0}
@@ -81,7 +82,7 @@ form{position:relative;margin-top:-48px;margin-inline:var(--marge);container-typ
 .legende i{display:inline-block;width:18px;height:14px;margin-right:7px;border-radius:4px;border:1px solid var(--encre);vertical-align:-1.5px}
 .legende .z{background:var(--surface)}
 .legende .g{width:15px;height:15px;border:3px solid var(--encre);border-radius:50%;background:var(--surface)}
-.c1{background:var(--colza)}.c2{background:var(--pre)}.c3{background:var(--brume)}.c4{background:var(--loin)}
+.c1{background:var(--t1)}.c2{background:var(--t2)}.c3{background:var(--t3)}.c4{background:var(--t4)}
 #map{flex:1;background:var(--surface-douce);z-index:0;font:inherit}
 #map:focus-visible{outline-offset:-4px;border-radius:0}
 .leaflet-touch .leaflet-bar,.leaflet-bar{border:0;box-shadow:0 8px 28px light-dark(rgba(11,37,34,.18),rgba(0,0,0,.5));border-radius:24px;overflow:hidden}
