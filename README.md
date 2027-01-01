@@ -18,7 +18,7 @@ Pied-à-TER y répond en trois étapes :
 2. tracer autour de chacune la zone à 20 minutes de voiture ou moins ;
 3. en tirer la liste des communes où chercher.
 
-La question se pose partout de la même façon : la carte couvre maintenant 12 métropoles.
+La question se pose partout de la même façon : la carte couvre maintenant les 22 métropoles françaises.
 
 ## Les villes
 
@@ -32,14 +32,29 @@ La question se pose partout de la même façon : la carte couvre maintenant 12 m
 | [Toulouse](https://mouginotwallace.github.io/pied-a-ter/#toulouse) | Toulouse Matabiau | 53 | 660 | [CSV](docs/villes/toulouse/communes.csv) |
 | [Lille](https://mouginotwallace.github.io/pied-a-ter/#lille) | Lille Flandres | 86 | 753 | [CSV](docs/villes/lille/communes.csv) |
 | [Bordeaux](https://mouginotwallace.github.io/pied-a-ter/#bordeaux) | Bordeaux Saint-Jean | 65 | 561 | [CSV](docs/villes/bordeaux/communes.csv) |
+| [Bordeaux](https://mouginotwallace.github.io/pied-a-ter/#bordeaux-pessac) | Pessac | 44 | 275 | [CSV](docs/villes/bordeaux/communes-pessac.csv) |
 | [Nantes](https://mouginotwallace.github.io/pied-a-ter/#nantes) | Nantes | 53 | 234 | [CSV](docs/villes/nantes/communes.csv) |
 | [Strasbourg](https://mouginotwallace.github.io/pied-a-ter/#strasbourg) | Strasbourg | 95 | 645 | [CSV](docs/villes/strasbourg/communes.csv) |
 | [Nice](https://mouginotwallace.github.io/pied-a-ter/#nice) | Nice-Ville | 31 | 41 | [CSV](docs/villes/nice/communes.csv) |
+| [Nice](https://mouginotwallace.github.io/pied-a-ter/#nice-riquier) | Nice Riquier | 27 | 37 | [CSV](docs/villes/nice/communes-riquier.csv) |
+| [Nice](https://mouginotwallace.github.io/pied-a-ter/#nice-saint-augustin) | Nice Saint-Augustin | 33 | 44 | [CSV](docs/villes/nice/communes-saint-augustin.csv) |
 | [Rennes](https://mouginotwallace.github.io/pied-a-ter/#rennes) | Rennes | 50 | 384 | [CSV](docs/villes/rennes/communes.csv) |
 | [Montpellier](https://mouginotwallace.github.io/pied-a-ter/#montpellier) | Montpellier Saint-Roch | 22 | 181 | [CSV](docs/villes/montpellier/communes.csv) |
 | [Grenoble](https://mouginotwallace.github.io/pied-a-ter/#grenoble) | Grenoble | 34 | 371 | [CSV](docs/villes/grenoble/communes.csv) |
+| [Grenoble](https://mouginotwallace.github.io/pied-a-ter/#grenoble-gieres) | Grenoble Universités - Gières | 28 | 308 | [CSV](docs/villes/grenoble/communes-gieres.csv) |
+| [Grenoble](https://mouginotwallace.github.io/pied-a-ter/#grenoble-echirolles) | Échirolles | 27 | 313 | [CSV](docs/villes/grenoble/communes-echirolles.csv) |
+| [Brest](https://mouginotwallace.github.io/pied-a-ter/#brest) | Brest | 11 | 110 | [CSV](docs/villes/brest/communes.csv) |
+| [Clermont-Ferrand](https://mouginotwallace.github.io/pied-a-ter/#clermont) | Clermont-Ferrand | 30 | 353 | [CSV](docs/villes/clermont/communes.csv) |
+| [Dijon](https://mouginotwallace.github.io/pied-a-ter/#dijon) | Dijon | 41 | 621 | [CSV](docs/villes/dijon/communes.csv) |
+| [Metz](https://mouginotwallace.github.io/pied-a-ter/#metz) | Metz | 52 | 698 | [CSV](docs/villes/metz/communes.csv) |
+| [Nancy](https://mouginotwallace.github.io/pied-a-ter/#nancy) | Nancy | 56 | 780 | [CSV](docs/villes/nancy/communes.csv) |
+| [Orléans](https://mouginotwallace.github.io/pied-a-ter/#orleans) | Orléans | 27 | 253 | [CSV](docs/villes/orleans/communes.csv) |
+| [Rouen](https://mouginotwallace.github.io/pied-a-ter/#rouen) | Rouen Rive Droite | 36 | 713 | [CSV](docs/villes/rouen/communes.csv) |
+| [Saint-Étienne](https://mouginotwallace.github.io/pied-a-ter/#saintetienne) | Saint-Étienne Châteaucreux | 33 | 284 | [CSV](docs/villes/saintetienne/communes.csv) |
+| [Toulon](https://mouginotwallace.github.io/pied-a-ter/#toulon) | Toulon | 20 | 53 | [CSV](docs/villes/toulon/communes.csv) |
+| [Tours](https://mouginotwallace.github.io/pied-a-ter/#tours) | Tours | 36 | 397 | [CSV](docs/villes/tours/communes.csv) |
 
-Les autres gares d'arrivée prévues sont dans `scripts/lib.py` : La Défense, Paris Montparnasse ou Lyon Vaise, par exemple. Elles apparaissent sur la carte dès que leurs horaires sont calculés.
+Neuf autres gares d'arrivée sont prévues dans `scripts/lib.py` : La Défense, Gare de Lyon, Gare du Nord, Montparnasse, Saint-Lazare, Lyon Vaise, Marseille Blancarde, Saint-Cyprien Arènes à Toulouse et Pontchaillou à Rennes. Le métro ou le RER y compte beaucoup : elles apparaîtront quand leurs horaires complets seront calculés.
 
 Les tableaux utilisent le point-virgule comme séparateur. Une commune entre deux métropoles peut figurer dans les deux listes. À Paris, les gares de Transilien et de RER sont comptées, y compris celles de la RATP.
 
@@ -68,7 +83,7 @@ Les polices [Outfit](https://github.com/Outfitio/Outfit-Fonts) et [Hanken Grotes
 | | Méthode |
 |---|---|
 | **Voiture** | De la mairie à la gare, par paliers de 5 minutes, sans bouchons |
-| **Train** | Médiane des trois trajets les plus rapides le matin du mardi 12 janvier 2027, métro et tram compris si besoin |
+| **Train** | Médiane des trois trajets les plus rapides le matin du mardi 12 janvier 2027, métro et tram compris si besoin, sauf dans les villes calculées avec le seul fichier de la SNCF |
 | **Gare conseillée** | Celle qui minimise 1,5 × voiture + train, car la route est moins prévisible |
 | **Non compté** | Stationnement, attente sur le quai, marche jusqu'au travail, trajets du soir |
 | **Non listé** | La ville-centre (et Villeurbanne à Lyon), où les transports urbains suffisent |
@@ -76,7 +91,9 @@ Les polices [Outfit](https://github.com/Outfitio/Outfit-Fonts) et [Hanken Grotes
 
 **Précision du train.** Vers Part-Dieu, chaque gare a été calculée une par une. Pour les autres arrivées, le temps est estimé à partir de 25 heures d'arrivée entre 7h30 et 9h30, puis corrigé de 5 minutes, moins pour les trajets très courts. Cette correction a été mesurée sur les 91 gares de Lyon, où l'estimation tombe à 3 minutes près pour 88 d'entre elles. Un contrôle complet sur 49 gares, vers Perrache, Jean Macé et les 11 autres villes, en donne 48 à 5 minutes près ; l'écart le plus fort est de 7 minutes.
 
-**Précision de la voiture.** Sur 108 trajets recalculés avec un autre moteur dans 7 villes, 91 respectent leur palier à 1,5 minute près. Les autres le dépassent de 2 à 4 minutes environ, surtout près de Marseille et de Nice, avec un cas à 9 minutes dans l'arrière-pays niçois.
+**Villes calculées avec le fichier de la SNCF.** Clermont-Ferrand, Dijon, Metz, Nancy, Orléans, Rouen, Saint-Étienne, Toulon, Tours, et les arrivées Pessac, Nice Riquier, Nice Saint-Augustin, Gières et Échirolles. Seuls les trains régionaux y comptent : ni métro, ni tram, ni car, ni TGV, ni Intercités. Sur 528 gares de 11 villes déjà calculées autrement, hors Lyon et Paris, les deux méthodes donnent le même temps à 5 minutes près pour 497. Le plus gros écart atteint 26 minutes, sur un trajet avec correspondance.
+
+**Précision de la voiture.** Sur 108 trajets recalculés avec un autre moteur dans 7 villes, 91 respectent leur palier à 1,5 minute près. Les autres le dépassent de 2 à 4 minutes environ, surtout près de Marseille et de Nice, avec un cas à 9 minutes dans l'arrière-pays niçois. Le même contrôle sur 120 trajets dans les 10 dernières villes ajoutées en donne 106 dans leur palier, et un écart maximal de 5 minutes.
 
 Les horaires ne se mettent pas à jour seuls : vérifiez-les avant de décider.
 
@@ -112,8 +129,9 @@ python scripts/prep.py lille
 ```
 
 - `arrivees.py` et `iso.py` s'arrêtent au bout d'une minute environ : relancez-les jusqu'à avoir 25 horaires sur 25, puis plus aucun « reste » ni erreur.
-- Transitous demande de le prévenir au-delà d'environ 720 requêtes par jour et interdit l'usage commercial de son API. Chaque gare d'arrivée en demande 25.
+- Transitous demande de rester sous 720 requêtes environ **par 24 heures glissantes** et interdit l'usage commercial de son API. Chaque gare d'arrivée en demande 25. En cas de refus (erreur 429), arrêtez-vous et attendez le lendemain.
 - Pour n'ajouter qu'une gare d'arrivée : `python scripts/arrivees.py lyon/vaise`, puis les scripts suivants avec `lyon`.
+- Quand le métro et le tram ne comptent pas, préférez `horaires_sncf.py`, qui calcule tout sur place. Téléchargez [le fichier d'horaires de la SNCF](https://eu.ftp.opendatasoft.com/sncf/plandata/Export_OpenData_SNCF_GTFS_NewTripId.zip) dans `data/gtfs/sncf.zip`, ajoutez la gare d'arrivée à `SNCF` dans `scripts/lib.py`, puis lancez-le à la place de `arrivees.py`.
 - Pour Lyon Part-Dieu, `trains.py` remplace `arrivees.py` : environ 230 requêtes et une dizaine de minutes.
 - `verif_train.py` et `verif_route.py` contrôlent un échantillon des résultats.
 

@@ -1,0 +1,398 @@
+﻿Commune;Code postal;Département;Habitants;Gare conseillée;Voiture (min max);Gare vers Tours (min);Voiture + train (min max);Trajet;Départs utiles le matin;Autres gares à 20 min ou moins
+Saint-Pierre-des-Corps;37700;37;15898;Saint-Pierre-des-Corps;5;5;10;direct;11;Montlouis-sur-Loire (20 min), Véretz - Montlouis (20 min), Notre-Dame-d'Oé (20 min), Monnaie (20 min)
+Monts;37260;37;8080;Monts;5;10;15;direct;2;Villeperdue (20 min), Sainte-Maure - Noyant (20 min)
+La Membrolle-sur-Choisille;37390;37;3290;La Membrolle-sur-Choisille;5;12;17;direct;4;Notre-Dame-d'Oé (20 min)
+Montlouis-sur-Loire;37270;37;11335;Montlouis-sur-Loire;5;13;18;direct;4;Véretz - Montlouis (10 min), Saint-Pierre-des-Corps (20 min), Azay-sur-Cher (15 min), Saint-Martin-le-Beau (20 min)
+Cinq-Mars-la-Pile;37130;37;4015;Cinq-Mars-la-Pile;5;14;19;direct;3;Langeais (15 min)
+La Ville-aux-Dames;37700;37;5606;Saint-Pierre-des-Corps;15;5;20;direct;11;Montlouis-sur-Loire (15 min), Véretz - Montlouis (15 min), Azay-sur-Cher (20 min)
+Saint-Avertin;37550;37;14999;Saint-Pierre-des-Corps;15;5;20;direct;11;Véretz - Montlouis (15 min), Montlouis-sur-Loire (20 min), Azay-sur-Cher (20 min), Notre-Dame-d'Oé (20 min), Monnaie (20 min)
+Sorigny;37250;37;2938;Monts;10;10;20;direct;2;Villeperdue (10 min), Sainte-Maure - Noyant (20 min)
+Véretz;37270;37;4644;Véretz - Montlouis;5;15;20;direct;3;Saint-Pierre-des-Corps (20 min), Montlouis-sur-Loire (15 min), Azay-sur-Cher (15 min), Saint-Martin-le-Beau (20 min)
+Villeperdue;37260;37;1126;Villeperdue;5;16;21;direct;2;Sainte-Maure - Noyant (20 min)
+Charentilly;37390;37;1365;La Membrolle-sur-Choisille;10;12;22;direct;4;Notre-Dame-d'Oé (20 min)
+Fondettes;37230;37;10954;La Membrolle-sur-Choisille;10;12;22;direct;4;
+Mettray;37390;37;2070;La Membrolle-sur-Choisille;10;12;22;direct;4;Notre-Dame-d'Oé (10 min), Monnaie (20 min)
+Saint-Roch;37390;37;1342;La Membrolle-sur-Choisille;10;12;22;direct;4;Notre-Dame-d'Oé (20 min)
+Vouvray;37210;37;3420;Montlouis-sur-Loire;10;13;23;direct;4;Saint-Pierre-des-Corps (20 min), Véretz - Montlouis (15 min), Monnaie (15 min), Azay-sur-Cher (20 min), Notre-Dame-d'Oé (20 min), Amboise (20 min)
+Azay-sur-Cher;37270;37;3243;Azay-sur-Cher;5;19;24;direct;3;Véretz - Montlouis (10 min), Montlouis-sur-Loire (20 min), Saint-Martin-le-Beau (15 min), Bléré - La Croix (20 min)
+Chanceaux-sur-Choisille;37390;37;3499;Notre-Dame-d'Oé;5;19;24;direct;3;La Membrolle-sur-Choisille (20 min), Monnaie (15 min)
+Langeais;37130;37;4367;Langeais;5;19;24;direct;3;Cinq-Mars-la-Pile (15 min)
+Mazières-de-Touraine;37130;37;1488;Cinq-Mars-la-Pile;10;14;24;direct;3;Langeais (15 min)
+Notre-Dame-d'Oé;37390;37;4515;Notre-Dame-d'Oé;5;19;24;direct;3;La Membrolle-sur-Choisille (20 min), Monnaie (15 min)
+Artannes-sur-Indre;37260;37;2795;Monts;15;10;25;direct;2;Villeperdue (15 min), Cinq-Mars-la-Pile (20 min), Langeais (20 min)
+Chambray-lès-Tours;37170;37;12720;Saint-Pierre-des-Corps;20;5;25;direct;11;
+Larçay;37270;37;2657;Véretz - Montlouis;10;15;25;direct;3;Saint-Pierre-des-Corps (20 min), Montlouis-sur-Loire (15 min), Azay-sur-Cher (15 min), Saint-Martin-le-Beau (20 min)
+Montbazon;37250;37;4874;Monts;15;10;25;direct;2;Villeperdue (20 min)
+Rochecorbon;37210;37;3219;Saint-Pierre-des-Corps;20;5;25;direct;11;Montlouis-sur-Loire (15 min), Véretz - Montlouis (20 min), Monnaie (15 min), Notre-Dame-d'Oé (20 min)
+Veigné;37250;37;6865;Monts;15;10;25;direct;2;
+Amboise;37400;37;12937;Amboise;5;21;26;direct;5;Montlouis-sur-Loire (20 min), Saint-Martin-le-Beau (20 min), Bléré - La Croix (20 min)
+Sainte-Catherine-de-Fierbois;37800;37;732;Villeperdue;10;16;26;direct;2;Sainte-Maure - Noyant (15 min), Maillé (20 min)
+Thilouze;37260;37;1815;Villeperdue;10;16;26;direct;2;Monts (20 min)
+La Riche;37520;37;10487;La Membrolle-sur-Choisille;15;12;27;direct;4;Saint-Pierre-des-Corps (20 min)
+Saint-Antoine-du-Rocher;37360;37;1824;La Membrolle-sur-Choisille;15;12;27;direct;4;Notre-Dame-d'Oé (15 min), Monnaie (20 min)
+Saint-Cyr-sur-Loire;37540;37;17029;La Membrolle-sur-Choisille;15;12;27;direct;4;Saint-Pierre-des-Corps (20 min)
+Semblançay;37360;37;2200;La Membrolle-sur-Choisille;15;12;27;direct;4;Notre-Dame-d'Oé (20 min)
+Noizay;37210;37;1168;Montlouis-sur-Loire;15;13;28;direct;4;Amboise (15 min), Véretz - Montlouis (20 min), Monnaie (20 min)
+Saint-Martin-le-Beau;37270;37;3216;Saint-Martin-le-Beau;5;23;28;direct;3;Azay-sur-Cher (10 min), Véretz - Montlouis (15 min), Montlouis-sur-Loire (20 min), Bléré - La Croix (15 min), Amboise (20 min)
+Vernou-sur-Brenne;37210;37;2870;Montlouis-sur-Loire;15;13;28;direct;4;Véretz - Montlouis (20 min), Monnaie (15 min), Notre-Dame-d'Oé (20 min), Amboise (20 min)
+Bréhémont;37130;37;737;Langeais;10;19;29;direct;3;Cinq-Mars-la-Pile (20 min)
+Druye;37190;37;1024;Cinq-Mars-la-Pile;15;14;29;direct;3;Monts (20 min), Langeais (15 min)
+La Chapelle-aux-Naux;37130;37;562;Langeais;10;19;29;direct;3;Cinq-Mars-la-Pile (15 min)
+La Croix-en-Touraine;37150;37;2543;Bléré - La Croix;5;24;29;direct;5;Véretz - Montlouis (20 min), Saint-Martin-le-Beau (15 min), Azay-sur-Cher (20 min), Amboise (20 min), Chenonceaux (15 min)
+Lignières-de-Touraine;37130;37;1318;Langeais;10;19;29;direct;3;Cinq-Mars-la-Pile (15 min)
+Noyant-de-Touraine;37800;37;1160;Sainte-Maure - Noyant;5;24;29;direct;2;Villeperdue (20 min), Maillé (15 min), Port-de-Piles (20 min)
+Parçay-Meslay;37210;37;2574;Notre-Dame-d'Oé;10;19;29;direct;3;Saint-Pierre-des-Corps (20 min), Monnaie (15 min)
+Saint-Étienne-de-Chigny;37230;37;1579;Cinq-Mars-la-Pile;15;14;29;direct;3;Langeais (20 min)
+Vallères;37190;37;1345;Cinq-Mars-la-Pile;15;14;29;direct;3;Langeais (15 min)
+Villandry;37510;37;1143;Cinq-Mars-la-Pile;15;14;29;direct;3;Langeais (15 min)
+Ballan-Miré;37510;37;8477;Monts;20;10;30;direct;2;La Membrolle-sur-Choisille (20 min), Cinq-Mars-la-Pile (20 min)
+Joué-lès-Tours;37300;37;38423;Monts;20;10;30;direct;2;La Membrolle-sur-Choisille (20 min)
+Saint-Branchs;37320;37;2637;Monts;20;10;30;direct;2;Villeperdue (20 min)
+Chargé;37530;37;1359;Amboise;10;21;31;direct;5;
+Limeray;37530;37;1252;Amboise;10;21;31;direct;5;Onzain - Chaumont-sur-Loire (20 min)
+Louans;37320;37;709;Villeperdue;15;16;31;direct;2;
+Monnaie;37380;37;4833;Monnaie;5;26;31;direct;3;Notre-Dame-d'Oé (15 min), Château-Renault (20 min)
+Nazelles-Négron;37530;37;3776;Amboise;10;21;31;direct;5;Monnaie (20 min)
+Neuil;37190;37;413;Villeperdue;15;16;31;direct;2;Sainte-Maure - Noyant (20 min)
+Pocé-sur-Cisse;37530;37;1711;Amboise;10;21;31;direct;5;
+Pont-de-Ruan;37260;37;1214;Villeperdue;15;16;31;direct;2;Monts (20 min)
+Saché;37190;37;1403;Villeperdue;15;16;31;direct;2;Cinq-Mars-la-Pile (20 min)
+Saint-Ouen-les-Vignes;37530;37;963;Amboise;10;21;31;direct;5;
+Saint-Épain;37800;37;1471;Villeperdue;15;16;31;direct;2;Sainte-Maure - Noyant (10 min), Maillé (20 min)
+Sainte-Maure-de-Touraine;37800;37;4092;Villeperdue;15;16;31;direct;2;Sainte-Maure - Noyant (10 min), Maillé (15 min), Port-de-Piles (20 min)
+Luynes;37230;37;5062;La Membrolle-sur-Choisille;20;12;32;direct;4;Cinq-Mars-la-Pile (20 min)
+Neuillé-Pont-Pierre;37360;37;2252;La Membrolle-sur-Choisille;20;12;32;direct;4;Saint-Paterne-Racan (15 min)
+Pernay;37230;37;1609;La Membrolle-sur-Choisille;20;12;32;direct;4;Cinq-Mars-la-Pile (20 min)
+Saint-Christophe-sur-le-Nais;37370;37;1067;Saint-Paterne-Racan;5;27;32;direct;2;Château-du-Loir (20 min)
+Saint-Genouph;37510;37;1019;La Membrolle-sur-Choisille;20;12;32;direct;4;
+Saint-Paterne-Racan;37370;37;1715;Saint-Paterne-Racan;5;27;32;direct;2;Château-du-Loir (20 min)
+Sonzay;37360;37;1410;La Membrolle-sur-Choisille;20;12;32;direct;4;Saint-Paterne-Racan (15 min)
+Souvigné;37330;37;933;La Membrolle-sur-Choisille;20;12;32;direct;4;Saint-Paterne-Racan (20 min)
+Chançay;37210;37;1122;Montlouis-sur-Loire;20;13;33;direct;4;Monnaie (15 min), Amboise (20 min)
+Dierre;37150;37;645;Saint-Martin-le-Beau;10;23;33;direct;3;Bléré - La Croix (10 min), Azay-sur-Cher (15 min), Véretz - Montlouis (20 min), Amboise (20 min), Chenonceaux (20 min)
+Ambillou;37340;37;1746;Cinq-Mars-la-Pile;20;14;34;direct;3;
+Athée-sur-Cher;37270;37;2855;Azay-sur-Cher;15;19;34;direct;3;Véretz - Montlouis (20 min), Saint-Martin-le-Beau (15 min), Bléré - La Croix (15 min)
+Azay-le-Rideau;37190;37;3438;Cinq-Mars-la-Pile;20;14;34;direct;3;Langeais (20 min)
+Berthenay;37510;37;707;Cinq-Mars-la-Pile;20;14;34;direct;3;Langeais (20 min)
+Bléré;37150;37;5352;Bléré - La Croix;10;24;34;direct;5;Azay-sur-Cher (20 min), Chenonceaux (15 min), Saint-Martin-le-Beau (20 min), Chissay-en-Touraine (20 min)
+Cerelles;37390;37;1252;Notre-Dame-d'Oé;15;19;34;direct;3;La Membrolle-sur-Choisille (20 min), Monnaie (15 min)
+Chenonceaux;37150;37;334;Chenonceaux;5;29;34;direct;3;Bléré - La Croix (15 min), Chissay-en-Touraine (15 min), Montrichard (20 min)
+Chisseaux;37150;37;610;Chenonceaux;5;29;34;direct;3;Chissay-en-Touraine (10 min), Bléré - La Croix (20 min), Montrichard (15 min)
+Civray-de-Touraine;37150;37;1819;Chenonceaux;5;29;34;direct;3;Bléré - La Croix (15 min), Amboise (20 min), Chissay-en-Touraine (20 min), Montrichard (20 min)
+Cléré-les-Pins;37340;37;1429;Cinq-Mars-la-Pile;20;14;34;direct;3;Langeais (20 min)
+Coteaux-sur-Loire;37130;37;1867;Langeais;15;19;34;direct;3;Port Boulet (20 min)
+Draché;37800;37;698;Maillé;5;29;34;direct;2;Sainte-Maure - Noyant (15 min), Port-de-Piles (10 min)
+Lussault-sur-Loire;37400;37;886;Azay-sur-Cher;15;19;34;direct;3;Montlouis-sur-Loire (20 min), Amboise (15 min), Véretz - Montlouis (20 min), Saint-Martin-le-Beau (15 min)
+Maillé;37800;37;557;Maillé;5;29;34;direct;2;Sainte-Maure - Noyant (15 min), Port-de-Piles (15 min)
+Pouzay;37800;37;867;Sainte-Maure - Noyant;10;24;34;direct;2;Maillé (10 min), Port-de-Piles (20 min)
+Rouziers-de-Touraine;37360;37;1362;Notre-Dame-d'Oé;15;19;34;direct;3;La Membrolle-sur-Choisille (20 min), Monnaie (20 min)
+Savonnières;37510;37;3392;Cinq-Mars-la-Pile;20;14;34;direct;3;Langeais (20 min)
+Trogues;37220;37;285;Sainte-Maure - Noyant;10;24;34;direct;2;Villeperdue (20 min), Maillé (20 min)
+Autrèche;37110;37;419;Amboise;15;21;36;direct;5;Château-Renault (15 min)
+Bossée;37240;37;327;Villeperdue;20;16;36;direct;2;Sainte-Maure - Noyant (15 min), Maillé (20 min)
+Cangey;37530;37;1021;Amboise;15;21;36;direct;5;Onzain - Chaumont-sur-Loire (15 min)
+Crissay-sur-Manse;37220;37;107;Villeperdue;20;16;36;direct;2;Sainte-Maure - Noyant (20 min)
+Le Louroux;37240;37;533;Villeperdue;20;16;36;direct;2;
+Montreuil-en-Touraine;37530;37;740;Amboise;15;21;36;direct;5;Monnaie (20 min), Château-Renault (20 min)
+Mosnes;37530;37;812;Amboise;15;21;36;direct;5;Onzain - Chaumont-sur-Loire (20 min)
+Reugny;37380;37;1759;Monnaie;10;26;36;direct;3;Amboise (20 min), Château-Renault (20 min)
+Saint-Règle;37530;37;599;Amboise;15;21;36;direct;5;Bléré - La Croix (20 min), Chenonceaux (20 min), Chissay-en-Touraine (20 min), Montrichard (20 min)
+Villaines-les-Rochers;37190;37;1051;Villeperdue;20;16;36;direct;2;
+Brèches;37330;37;239;Saint-Paterne-Racan;10;27;37;direct;2;Château-du-Loir (20 min)
+Veuzain-sur-Loire;41150;41;3333;Onzain - Chaumont-sur-Loire;5;32;37;direct;4;
+Villebourg;37370;37;303;Saint-Paterne-Racan;10;27;37;direct;2;Château-du-Loir (15 min)
+Avrillé-les-Ponceaux;37340;37;479;Langeais;20;19;39;direct;3;
+Beaumont-Louestault;37360;37;1813;Notre-Dame-d'Oé;20;19;39;direct;3;Monnaie (20 min), Château-Renault (20 min)
+Cheillé;37190;37;1907;Langeais;20;19;39;direct;3;
+Cigogné;37310;37;460;Azay-sur-Cher;20;19;39;direct;3;Saint-Martin-le-Beau (20 min), Bléré - La Croix (20 min), Chenonceaux (20 min)
+Crouzilles;37220;37;528;Sainte-Maure - Noyant;15;24;39;direct;2;
+Francueil;37150;37;1461;Chenonceaux;10;29;39;direct;3;Bléré - La Croix (20 min), Chissay-en-Touraine (15 min), Montrichard (20 min)
+Hommes;37340;37;865;Langeais;20;19;39;direct;3;
+La Celle-Saint-Avant;37160;37;1079;Port-de-Piles;5;34;39;direct;2;Maillé (10 min), Sainte-Maure - Noyant (15 min)
+Marcé-sur-Esves;37160;37;251;Maillé;10;29;39;direct;2;Sainte-Maure - Noyant (15 min), Port-de-Piles (10 min)
+Nouâtre;37800;37;786;Maillé;10;29;39;direct;2;Sainte-Maure - Noyant (15 min), Port-de-Piles (15 min)
+Port-de-Piles;86220;86;545;Port-de-Piles;5;34;39;direct;2;Maillé (15 min), Sainte-Maure - Noyant (20 min)
+Rigny-Ussé;37420;37;512;Langeais;20;19;39;direct;3;
+Rilly-sur-Vienne;37220;37;458;Sainte-Maure - Noyant;15;24;39;direct;2;Maillé (15 min), Port-de-Piles (20 min)
+Rivarennes;37190;37;1000;Langeais;20;19;39;direct;3;
+Saint-Georges-sur-Cher;41400;41;2710;Chenonceaux;10;29;39;direct;3;Chissay-en-Touraine (10 min), Montrichard (15 min)
+Sepmes;37800;37;604;Sainte-Maure - Noyant;15;24;39;direct;2;Maillé (15 min), Port-de-Piles (15 min)
+Sublaines;37310;37;176;Bléré - La Croix;15;24;39;direct;5;Saint-Martin-le-Beau (20 min), Chenonceaux (20 min)
+Truyes;37320;37;2442;Azay-sur-Cher;20;19;39;direct;3;Saint-Martin-le-Beau (20 min), Bléré - La Croix (20 min)
+Bourgueil;37140;37;3631;Port Boulet;10;30;40;direct;3;
+Chouzé-sur-Loire;37140;37;2132;Port Boulet;10;30;40;direct;3;
+La Chapelle-sur-Loire;37140;37;1468;Port Boulet;10;30;40;direct;3;Langeais (20 min)
+Saint-Nicolas-de-Bourgueil;37140;37;1116;Port Boulet;10;30;40;direct;3;
+Château-Renault;37110;37;4392;Château-Renault;5;36;41;direct;3;Monnaie (20 min), Saint-Amand-Longpré (20 min)
+Crotelles;37380;37;649;Monnaie;15;26;41;direct;3;Château-Renault (15 min)
+Dame-Marie-les-Bois;37110;37;343;Amboise;20;21;41;direct;5;Château-Renault (20 min)
+Mesland;41150;41;539;Amboise;20;21;41;direct;5;Onzain - Chaumont-sur-Loire (15 min)
+Montval-sur-Loir;72500;72;5641;Château-du-Loir;5;36;41;direct;2;
+Neuillé-le-Lierre;37380;37;753;Monnaie;15;26;41;direct;3;Amboise (20 min), Château-Renault (15 min)
+Nouzilly;37380;37;1234;Monnaie;15;26;41;direct;3;Notre-Dame-d'Oé (20 min), Château-Renault (20 min)
+Rilly-sur-Loire;41150;41;445;Amboise;20;21;41;direct;5;Onzain - Chaumont-sur-Loire (15 min)
+Saint-Laurent-en-Gâtines;37380;37;873;Monnaie;15;26;41;direct;3;Château-Renault (15 min)
+Souvigny-de-Touraine;37530;37;380;Amboise;20;21;41;direct;5;Chenonceaux (20 min), Montrichard (15 min), Chissay-en-Touraine (20 min)
+Villedômer;37110;37;1290;Monnaie;15;26;41;direct;3;Château-Renault (10 min)
+Bueil-en-Touraine;37370;37;323;Saint-Paterne-Racan;15;27;42;direct;2;Château-du-Loir (20 min)
+Candé-sur-Beuvron;41120;41;1463;Onzain - Chaumont-sur-Loire;10;32;42;direct;4;Blois - Chambord (20 min)
+Chaumont-sur-Loire;41150;41;1096;Onzain - Chaumont-sur-Loire;10;32;42;direct;4;
+Chissay-en-Touraine;41400;41;1100;Chissay-en-Touraine;5;37;42;direct;2;Chenonceaux (15 min), Montrichard (10 min)
+Couesmes;37330;37;543;Saint-Paterne-Racan;15;27;42;direct;2;Château-du-Loir (20 min)
+Dissay-sous-Courcillon;72500;72;966;Saint-Paterne-Racan;15;27;42;direct;2;Château-du-Loir (10 min)
+Monteaux;41150;41;729;Onzain - Chaumont-sur-Loire;10;32;42;direct;4;Amboise (20 min)
+Montrichard Val de Cher;41400;41;3611;Montrichard;5;37;42;direct;3;Chissay-en-Touraine (10 min), Chenonceaux (20 min)
+Neuvy-le-Roi;37370;37;1048;Saint-Paterne-Racan;15;27;42;direct;2;
+Saint-Aubin-le-Dépeint;37370;37;340;Saint-Paterne-Racan;15;27;42;direct;2;Château-du-Loir (10 min)
+Saint-Pierre-de-Chevillé;72500;72;334;Saint-Paterne-Racan;15;27;42;direct;2;Château-du-Loir (15 min)
+Courçay;37310;37;792;Saint-Martin-le-Beau;20;23;43;direct;3;
+Avon-les-Roches;37220;37;534;Sainte-Maure - Noyant;20;24;44;direct;2;
+Blois;41000;41;47219;Blois - Chambord;5;39;44;direct;5;
+Bournan;37240;37;277;Sainte-Maure - Noyant;20;24;44;direct;2;Maillé (20 min), Port-de-Piles (20 min)
+Chezelles;37220;37;130;Sainte-Maure - Noyant;20;24;44;direct;2;Maillé (20 min)
+Civray-sur-Esves;37160;37;212;Sainte-Maure - Noyant;20;24;44;direct;2;Maillé (20 min), Port-de-Piles (20 min)
+L'Île-Bouchard;37220;37;1606;Sainte-Maure - Noyant;20;24;44;direct;2;
+Les Ormes;86220;86;1613;Port-de-Piles;10;34;44;direct;2;Maillé (20 min)
+Luzillé;37150;37;987;Chenonceaux;15;29;44;direct;3;Bléré - La Croix (20 min), Chissay-en-Touraine (20 min)
+Luzé;37120;37;276;Sainte-Maure - Noyant;20;24;44;direct;2;Port-de-Piles (20 min)
+Marcilly-sur-Vienne;37800;37;550;Maillé;15;29;44;direct;2;Sainte-Maure - Noyant (20 min), Port-de-Piles (15 min)
+Panzoult;37220;37;585;Sainte-Maure - Noyant;20;24;44;direct;2;
+Parçay-sur-Vienne;37220;37;616;Sainte-Maure - Noyant;20;24;44;direct;2;Maillé (20 min)
+Ports-sur-Vienne;37800;37;352;Port-de-Piles;10;34;44;direct;2;Sainte-Maure - Noyant (20 min), Maillé (20 min)
+Pussigny;37800;37;159;Port-de-Piles;10;34;44;direct;2;Maillé (20 min)
+Reignac-sur-Indre;37310;37;1288;Bléré - La Croix;20;24;44;direct;5;
+Theneuil;37220;37;294;Sainte-Maure - Noyant;20;24;44;direct;2;
+Verneuil-le-Château;37120;37;124;Sainte-Maure - Noyant;20;24;44;direct;2;Maillé (20 min), Port-de-Piles (20 min)
+Épeigné-les-Bois;37150;37;401;Chenonceaux;15;29;44;direct;3;Chissay-en-Touraine (15 min), Montrichard (20 min)
+Avoine;37420;37;2067;Port Boulet;15;30;45;direct;3;
+Candes-Saint-Martin;37500;37;180;Port Boulet;15;30;45;direct;3;
+Restigné;37140;37;1139;Port Boulet;15;30;45;direct;3;
+Saumur;49400;49;26241;Saumur;5;40;45;direct;5;
+Savigny-en-Véron;37420;37;1541;Port Boulet;15;30;45;direct;3;
+Varennes-sur-Loire;49730;49;1922;Port Boulet;15;30;45;direct;3;Saumur (20 min)
+Auzouer-en-Touraine;37110;37;2159;Château-Renault;10;36;46;direct;3;Monnaie (20 min)
+La Bruère-sur-Loir;72500;72;250;Château-du-Loir;10;36;46;direct;2;Saint-Paterne-Racan (20 min)
+La Ferrière;37110;37;306;Monnaie;20;26;46;direct;3;Château-Renault (20 min)
+Le Boulay;37110;37;810;Château-Renault;10;36;46;direct;3;Monnaie (20 min)
+Neuville-sur-Brenne;37110;37;872;Château-Renault;10;36;46;direct;3;Saint-Amand-Longpré (15 min)
+Nogent-sur-Loir;72500;72;361;Château-du-Loir;10;36;46;direct;2;Saint-Paterne-Racan (20 min)
+Beaumont-sur-Dême;72340;72;326;Saint-Paterne-Racan;20;27;47;direct;2;Château-du-Loir (20 min)
+Chenu;72500;72;421;Saint-Paterne-Racan;20;27;47;direct;2;Château-du-Loir (15 min)
+Château-la-Vallière;37330;37;1734;Saint-Paterne-Racan;20;27;47;direct;2;
+Faverolles-sur-Cher;41400;41;1408;Montrichard;10;37;47;direct;3;Chenonceaux (20 min), Chissay-en-Touraine (15 min)
+Les Montils;41120;41;1945;Onzain - Chaumont-sur-Loire;15;32;47;direct;4;Blois - Chambord (20 min)
+Marçon;72340;72;1057;Saint-Paterne-Racan;20;27;47;direct;2;Château-du-Loir (15 min)
+Saint-Germain-d'Arcé;72800;72;337;Saint-Paterne-Racan;20;27;47;direct;2;Château-du-Loir (20 min)
+Saint-Julien-de-Chédon;41400;41;791;Montrichard;10;37;47;direct;3;Chissay-en-Touraine (15 min)
+Valaire;41120;41;85;Onzain - Chaumont-sur-Loire;15;32;47;direct;4;Blois - Chambord (20 min)
+Valloire-sur-Cisse;41150;41;2385;Onzain - Chaumont-sur-Loire;15;32;47;direct;4;Blois - Chambord (20 min)
+Villiers-au-Bouin;37330;37;727;Saint-Paterne-Racan;20;27;47;direct;2;Château-du-Loir (20 min)
+Épeigné-sur-Dême;37370;37;162;Saint-Paterne-Racan;20;27;47;direct;2;
+Antogny-le-Tillac;37800;37;485;Port-de-Piles;15;34;49;direct;2;
+Buxeuil;37160;86;887;Port-de-Piles;15;34;49;direct;2;Maillé (20 min)
+Dangé-Saint-Romain;86220;86;2959;Port-de-Piles;15;34;49;direct;2;
+Descartes;37160;37;3369;Maillé;20;29;49;direct;2;Port-de-Piles (20 min)
+Le Liège;37460;37;326;Chenonceaux;20;29;49;direct;3;Chissay-en-Touraine (20 min)
+Marigny-Marmande;37120;37;601;Port-de-Piles;15;34;49;direct;2;
+Vallières-les-Grandes;41400;41;943;Chenonceaux;20;29;49;direct;3;Montrichard (15 min), Onzain - Chaumont-sur-Loire (20 min), Chissay-en-Touraine (20 min)
+Allonnes;49650;49;2911;Port Boulet;20;30;50;direct;3;Saumur (20 min)
+Beaumont-en-Véron;37420;37;2717;Port Boulet;20;30;50;direct;3;
+Benais;37140;37;945;Port Boulet;20;30;50;direct;3;
+Brain-sur-Allonnes;49650;49;2056;Port Boulet;20;30;50;direct;3;Saumur (20 min)
+Couziers;37500;37;121;Port Boulet;20;30;50;direct;3;
+Fontevraud-l'Abbaye;49590;49;1453;Port Boulet;20;30;50;direct;3;
+Huismes;37420;37;1498;Port Boulet;20;30;50;direct;3;
+Montsoreau;49730;49;408;Port Boulet;20;30;50;direct;3;Saumur (20 min)
+Neuillé;49680;49;1028;Port Boulet;20;30;50;direct;3;Saumur (20 min)
+Parnay;49730;49;373;Port Boulet;20;30;50;direct;3;Saumur (20 min)
+Saint-Germain-sur-Vienne;37500;37;360;Port Boulet;20;30;50;direct;3;
+Thizay;37500;37;307;Port Boulet;20;30;50;direct;3;
+Turquant;49730;49;566;Port Boulet;20;30;50;direct;3;Saumur (20 min)
+Villebernier;49400;49;1441;Saumur;10;40;50;direct;5;
+Vivy;49680;49;2582;Port Boulet;20;30;50;direct;3;Saumur (15 min)
+Authon;41310;41;753;Château-Renault;15;36;51;direct;3;Saint-Amand-Longpré (20 min)
+Flée;72500;72;528;Château-du-Loir;15;36;51;direct;2;
+Lavernat;72500;72;586;Château-du-Loir;15;36;51;direct;2;Écommoy (20 min)
+Luceau;72500;72;1225;Château-du-Loir;15;36;51;direct;2;
+Monthodon;37110;37;643;Château-Renault;15;36;51;direct;3;
+Morand;37110;37;351;Château-Renault;15;36;51;direct;3;
+Saint-Nicolas-des-Motets;37110;37;238;Château-Renault;15;36;51;direct;3;Saint-Amand-Longpré (20 min)
+Saunay;37110;37;640;Château-Renault;15;36;51;direct;3;Saint-Amand-Longpré (20 min)
+Thoiré-sur-Dinan;72500;72;399;Château-du-Loir;15;36;51;direct;2;
+Vaas;72500;72;1371;Château-du-Loir;15;36;51;direct;2;
+Villechauve;41310;41;256;Château-Renault;15;36;51;direct;3;Saint-Amand-Longpré (15 min)
+Angé;41400;41;795;Montrichard;15;37;52;direct;3;Chissay-en-Touraine (20 min), Saint-Aignan - Noyers (20 min)
+Monthou-sur-Bièvre;41120;41;793;Onzain - Chaumont-sur-Loire;20;32;52;direct;4;
+Pontlevoy;41400;41;1556;Montrichard;15;37;52;direct;3;Onzain - Chaumont-sur-Loire (20 min), Chissay-en-Touraine (20 min)
+Pouillé;41110;41;774;Montrichard;15;37;52;direct;3;Chissay-en-Touraine (20 min), Saint-Aignan - Noyers (15 min)
+Sambin;41120;41;862;Onzain - Chaumont-sur-Loire;20;32;52;direct;4;
+Santenay;41190;41;296;Onzain - Chaumont-sur-Loire;20;32;52;direct;4;
+Seur;41120;41;479;Onzain - Chaumont-sur-Loire;20;32;52;direct;4;Blois - Chambord (20 min)
+Noyers-sur-Cher;41140;41;2631;Saint-Aignan - Noyers;5;48;53;direct;3;Selles-sur-Cher (15 min)
+Braslou;37120;37;319;Port-de-Piles;20;34;54;direct;2;
+Chailles;41120;41;2726;Blois - Chambord;15;39;54;direct;5;Onzain - Chaumont-sur-Loire (20 min)
+Cussay;37240;37;571;Port-de-Piles;20;34;54;direct;2;
+La Chaussée-Saint-Victor;41260;41;4471;Blois - Chambord;15;39;54;direct;5;
+Mondion;86230;86;120;Port-de-Piles;20;34;54;direct;2;
+Saint-Gervais-la-Forêt;41350;41;3180;Blois - Chambord;15;39;54;direct;5;
+Saint-Rémy-sur-Creuse;86220;86;462;Port-de-Piles;20;34;54;direct;2;
+Saint-Sulpice-de-Pommeray;41000;41;1829;Blois - Chambord;15;39;54;direct;5;
+Valencisse;41190;41;2324;Blois - Chambord;15;39;54;direct;5;Onzain - Chaumont-sur-Loire (20 min)
+Vellèches;86230;86;347;Port-de-Piles;20;34;54;direct;2;
+Villebarou;41000;41;2584;Blois - Chambord;15;39;54;direct;5;
+Vineuil;41350;41;8064;Blois - Chambord;15;39;54;direct;5;
+Distré;49400;49;1806;Saumur;15;40;55;direct;5;
+Gennes-Val-de-Loire;49160;49;8429;Les Rosiers-sur-Loire;5;50;55;direct;2;La Ménitré (10 min), Saint-Mathurin-sur-Loire (20 min)
+Saint-Amand-Longpré;41310;41;1218;Saint-Amand-Longpré;5;50;55;direct;3;
+Aubigné-Racan;72800;72;2158;Château-du-Loir;20;36;56;direct;2;
+Beaumont-Pied-de-Bœuf;72500;72;472;Château-du-Loir;20;36;56;direct;2;
+Chahaignes;72340;72;664;Château-du-Loir;20;36;56;direct;2;
+La Chapelle-aux-Choux;72800;72;283;Château-du-Loir;20;36;56;direct;2;
+La Chartre-sur-le-Loir;72340;72;1370;Château-du-Loir;20;36;56;direct;2;
+Prunay-Cassereau;41310;41;577;Château-Renault;20;36;56;direct;3;Saint-Amand-Longpré (15 min)
+Saint-Arnoult;41800;41;302;Château-Renault;20;36;56;direct;3;Saint-Amand-Longpré (20 min)
+Saint-Cyr-du-Gault;41190;41;173;Château-Renault;20;36;56;direct;3;Saint-Amand-Longpré (15 min)
+Saint-Étienne-des-Guérets;41190;41;115;Château-Renault;20;36;56;direct;3;Saint-Amand-Longpré (20 min)
+Verneil-le-Chétif;72360;72;584;Château-du-Loir;20;36;56;direct;2;Écommoy (20 min)
+Villeporcher;41310;41;146;Château-Renault;20;36;56;direct;3;Saint-Amand-Longpré (15 min)
+Céré-la-Ronde;37460;37;418;Chissay-en-Touraine;20;37;57;direct;2;Montrichard (20 min)
+Mer;41500;41;6250;Mer;5;52;57;direct;4;Beaugency (20 min)
+Monthou-sur-Cher;41400;41;986;Montrichard;20;37;57;direct;3;Saint-Aignan - Noyers (20 min)
+Thésée;41140;41;1152;Montrichard;20;37;57;direct;3;Saint-Aignan - Noyers (15 min)
+Saint-Aignan;41110;41;2789;Saint-Aignan - Noyers;10;48;58;direct;3;
+Saint-Biez-en-Belin;72220;72;710;Écommoy;5;53;58;direct;2;
+Saint-Romain-sur-Cher;41140;41;1473;Saint-Aignan - Noyers;10;48;58;direct;3;
+Écommoy;72220;72;4868;Écommoy;5;53;58;direct;2;
+Fossé;41330;41;1254;Blois - Chambord;20;39;59;direct;5;
+Marolles;41330;41;714;Blois - Chambord;20;39;59;direct;5;
+Montlivault;41350;41;1293;Blois - Chambord;20;39;59;direct;5;
+Saint-Bohaire;41330;41;500;Blois - Chambord;20;39;59;direct;5;
+Saint-Claude-de-Diray;41350;41;1764;Blois - Chambord;20;39;59;direct;5;
+Saint-Denis-sur-Loire;41000;41;904;Blois - Chambord;20;39;59;direct;5;
+Saint-Lubin-en-Vergonnois;41190;41;774;Blois - Chambord;20;39;59;direct;5;
+Selles-sur-Cher;41130;41;4184;Selles-sur-Cher;5;54;59;direct;2;
+Villerbon;41000;41;849;Blois - Chambord;20;39;59;direct;5;Mer (20 min)
+Ambloy;41310;41;187;Saint-Amand-Longpré;10;50;60;direct;3;
+Artannes-sur-Thouet;49260;49;405;Saumur;20;40;60;direct;5;
+Bellevigne-les-Châteaux;49260;49;3435;Saumur;20;40;60;direct;5;
+Blou;49160;49;929;Saumur;20;40;60;direct;5;
+Courchamps;49260;49;533;Saumur;20;40;60;direct;5;
+Gombergean;41310;41;167;Saint-Amand-Longpré;10;50;60;direct;3;
+Huisseau-en-Beauce;41310;41;406;Saint-Amand-Longpré;10;50;60;direct;3;
+Lancé;41310;41;471;Saint-Amand-Longpré;10;50;60;direct;3;
+Le Coudray-Macouard;49260;49;918;Saumur;20;40;60;direct;5;
+Les Ulmes;49700;49;544;Saumur;20;40;60;direct;5;
+Nourray;41310;41;127;Saint-Amand-Longpré;10;50;60;direct;3;
+Rou-Marson;49400;49;638;Saumur;20;40;60;direct;5;
+Saint-Clément-des-Levées;49350;49;1128;Les Rosiers-sur-Loire;10;50;60;direct;2;Saumur (20 min), La Ménitré (15 min)
+Saint-Gourgon;41310;41;96;Saint-Amand-Longpré;10;50;60;direct;3;Château-Renault (20 min)
+Souzay-Champigny;49400;49;686;Saumur;20;40;60;direct;5;
+Varrains;49400;49;1312;Saumur;20;40;60;direct;5;
+La Ménitré;49250;49;2079;La Ménitré;5;56;61;direct;2;Les Rosiers-sur-Loire (10 min), Saint-Mathurin-sur-Loire (15 min)
+Avaray;41500;41;672;Mer;10;52;62;direct;4;Beaugency (15 min)
+Courbouzon;41500;41;420;Mer;10;52;62;direct;4;Beaugency (15 min)
+Muides-sur-Loire;41500;41;1264;Mer;10;52;62;direct;4;
+Suèvres;41500;41;1564;Mer;10;52;62;direct;4;
+Couddes;41700;41;530;Saint-Aignan - Noyers;15;48;63;direct;3;
+Mareuil-sur-Cher;41110;41;1150;Saint-Aignan - Noyers;15;48;63;direct;3;
+Méhers;41140;41;303;Saint-Aignan - Noyers;15;48;63;direct;3;Selles-sur-Cher (15 min)
+Saint-Ouen-en-Belin;72220;72;1313;Écommoy;10;53;63;direct;2;
+Seigy;41110;41;971;Saint-Aignan - Noyers;15;48;63;direct;3;
+Billy;41130;41;1118;Selles-sur-Cher;10;54;64;direct;2;Saint-Aignan - Noyers (20 min)
+Châtillon-sur-Cher;41130;41;1700;Selles-sur-Cher;10;54;64;direct;2;Saint-Aignan - Noyers (15 min)
+La Vernelle;36600;36;799;Selles-sur-Cher;10;54;64;direct;2;
+Beaufort-en-Anjou;49250;49;6901;Les Rosiers-sur-Loire;15;50;65;direct;2;La Ménitré (15 min), Saint-Mathurin-sur-Loire (20 min)
+Beaugency;45190;45;8024;Beaugency;5;60;65;direct;4;Mer (20 min)
+Crucheray;41100;41;427;Saint-Amand-Longpré;15;50;65;direct;3;
+Françay;41190;41;271;Saint-Amand-Longpré;15;50;65;direct;3;
+Lancôme;41190;41;123;Saint-Amand-Longpré;15;50;65;direct;3;
+Loire-Authion;49140;49;16765;Saint-Mathurin-sur-Loire;5;60;65;direct;2;La Ménitré (10 min), Les Rosiers-sur-Loire (15 min)
+Longué-Jumelles;49160;49;6564;Les Rosiers-sur-Loire;15;50;65;direct;2;
+Pray;41190;41;278;Saint-Amand-Longpré;15;50;65;direct;3;
+Sainte-Anne;41100;41;476;Saint-Amand-Longpré;15;50;65;direct;3;
+Sasnières;41310;41;88;Saint-Amand-Longpré;15;50;65;direct;3;
+Villerable;41100;41;485;Saint-Amand-Longpré;15;50;65;direct;3;
+Villiersfaux;41100;41;246;Saint-Amand-Longpré;15;50;65;direct;3;
+Cour-sur-Loire;41500;41;259;Mer;15;52;67;direct;4;
+La Chapelle-Saint-Martin-en-Plaine;41500;41;687;Mer;15;52;67;direct;4;
+Lestiou;41500;41;291;Mer;15;52;67;direct;4;Beaugency (15 min)
+Mulsans;41500;41;508;Mer;15;52;67;direct;4;
+Séris;41500;41;388;Mer;15;52;67;direct;4;Beaugency (20 min)
+Talcy;41370;41;279;Mer;15;52;67;direct;4;
+Villexanton;41500;41;198;Mer;15;52;67;direct;4;
+Choussy;41700;41;351;Saint-Aignan - Noyers;20;48;68;direct;3;
+Château-l'Hermitage;72510;72;256;Écommoy;15;53;68;direct;2;
+Châteauvieux;41110;41;514;Saint-Aignan - Noyers;20;48;68;direct;3;
+Couffy;41110;41;506;Saint-Aignan - Noyers;20;48;68;direct;3;Selles-sur-Cher (20 min)
+Laigné-Saint-Gervais;72220;72;4252;Écommoy;15;53;68;direct;2;
+Le Controis-en-Sologne;41120;41;6860;Saint-Aignan - Noyers;20;48;68;direct;3;
+Marigné-Laillé;72220;72;1653;Écommoy;15;53;68;direct;2;
+Mayet;72360;72;3187;Écommoy;15;53;68;direct;2;
+Moncé-en-Belin;72230;72;3697;Écommoy;15;53;68;direct;2;
+Mulsanne;72230;72;5244;Écommoy;15;53;68;direct;2;
+Oisly;41700;41;392;Saint-Aignan - Noyers;20;48;68;direct;3;
+Requeil;72510;72;1108;Écommoy;15;53;68;direct;2;
+Saint-Mars-d'Outillé;72220;72;2483;Écommoy;15;53;68;direct;2;
+Sassay;41700;41;1142;Saint-Aignan - Noyers;20;48;68;direct;3;
+Teloché;72220;72;3067;Écommoy;15;53;68;direct;2;
+Yvré-le-Pôlin;72330;72;1717;Écommoy;15;53;68;direct;2;
+Chabris;36210;36;2740;Selles-sur-Cher;15;54;69;direct;2;
+Chémery;41700;41;925;Selles-sur-Cher;15;54;69;direct;2;Saint-Aignan - Noyers (20 min)
+Fontguenand;36600;36;248;Selles-sur-Cher;15;54;69;direct;2;
+Gy-en-Sologne;41230;41;475;Selles-sur-Cher;15;54;69;direct;2;
+Meusnes;41130;41;1013;Selles-sur-Cher;15;54;69;direct;2;Saint-Aignan - Noyers (20 min)
+Pruniers-en-Sologne;41200;41;2245;Selles-sur-Cher;15;54;69;direct;2;
+Rougeou;41230;41;150;Selles-sur-Cher;15;54;69;direct;2;
+Baule;45130;45;1985;Beaugency;10;60;70;direct;4;
+Herbault;41190;41;1133;Saint-Amand-Longpré;20;50;70;direct;3;
+Houssay;41800;41;365;Saint-Amand-Longpré;20;50;70;direct;3;
+Lailly-en-Val;45740;45;3101;Beaugency;10;60;70;direct;4;
+Lavardin;41800;41;179;Saint-Amand-Longpré;20;50;70;direct;3;
+Les Bois d'Anjou;49250;49;2525;Les Rosiers-sur-Loire;20;50;70;direct;2;
+Marcilly-en-Beauce;41100;41;319;Saint-Amand-Longpré;20;50;70;direct;3;
+Naveil;41100;41;2442;Saint-Amand-Longpré;20;50;70;direct;3;
+Périgny;41100;41;166;Saint-Amand-Longpré;20;50;70;direct;3;
+Saint-Rimay;41800;41;294;Saint-Amand-Longpré;20;50;70;direct;3;
+Tavers;45190;45;1334;Beaugency;10;60;70;direct;4;Mer (20 min)
+Thoré-la-Rochette;41100;41;810;Saint-Amand-Longpré;20;50;70;direct;3;
+Tourailles;41190;41;129;Saint-Amand-Longpré;20;50;70;direct;3;
+Vendôme;41100;41;15758;Saint-Amand-Longpré;20;50;70;direct;3;
+Villavard;41800;41;122;Saint-Amand-Longpré;20;50;70;direct;3;
+Villeromain;41100;41;216;Saint-Amand-Longpré;20;50;70;direct;3;
+Villiers-sur-Loir;41100;41;1105;Saint-Amand-Longpré;20;50;70;direct;3;
+Villorceau;45190;45;1084;Beaugency;10;60;70;direct;4;
+Blaison-Saint-Sulpice;49320;49;1337;La Ménitré;15;56;71;direct;2;Saint-Mathurin-sur-Loire (15 min)
+Mazé-Milon;49140;49;5761;La Ménitré;15;56;71;direct;2;Les Rosiers-sur-Loire (20 min), Saint-Mathurin-sur-Loire (15 min)
+Chambord;41250;41;102;Mer;20;52;72;direct;4;
+Concriers;41370;41;184;Mer;20;52;72;direct;4;Beaugency (20 min)
+Crouy-sur-Cosson;41220;41;507;Mer;20;52;72;direct;4;
+Josnes;41370;41;878;Mer;20;52;72;direct;4;Beaugency (15 min)
+La Madeleine-Villefrouin;41370;41;33;Mer;20;52;72;direct;4;
+Maslives;41250;41;649;Mer;20;52;72;direct;4;
+Maves;41500;41;671;Mer;20;52;72;direct;4;
+Menars;41500;41;609;Mer;20;52;72;direct;4;
+Roches;41370;41;63;Mer;20;52;72;direct;4;Beaugency (20 min)
+Saint-Dyé-sur-Loire;41500;41;1153;Mer;20;52;72;direct;4;
+Thoury;41220;41;430;Mer;20;52;72;direct;4;
+Brette-les-Pins;72250;72;2131;Écommoy;20;53;73;direct;2;
+Oizé;72330;72;1322;Écommoy;20;53;73;direct;2;
+Pontvallain;72510;72;1607;Écommoy;20;53;73;direct;2;
+Gièvres;41130;41;2268;Selles-sur-Cher;20;54;74;direct;2;
+Lassay-sur-Croisne;41230;41;241;Selles-sur-Cher;20;54;74;direct;2;
+Lye;36600;36;758;Selles-sur-Cher;20;54;74;direct;2;
+Menetou-sur-Nahon;36210;36;132;Selles-sur-Cher;20;54;74;direct;2;
+Sembleçay;36210;36;100;Selles-sur-Cher;20;54;74;direct;2;
+Soings-en-Sologne;41230;41;1546;Selles-sur-Cher;20;54;74;direct;2;
+Val-Fouzon;36210;36;968;Selles-sur-Cher;20;54;74;direct;2;
+Cravant;45190;45;946;Beaugency;15;60;75;direct;4;
+Dry;45370;45;1408;Beaugency;15;60;75;direct;4;
+Messas;45190;45;1003;Beaugency;15;60;75;direct;4;
+Saint-Laurent-Nouan;41220;41;4236;Beaugency;15;60;75;direct;4;
+Briou;41370;41;143;Beaugency;20;60;80;direct;4;
+Cléry-Saint-André;45370;45;3596;Beaugency;20;60;80;direct;4;
+Cornillé-les-Caves;49140;49;484;Saint-Mathurin-sur-Loire;20;60;80;direct;2;
+Jouy-le-Potier;45370;45;1643;Beaugency;20;60;80;direct;4;
+La Ferté-Saint-Cyr;41220;41;1093;Beaugency;20;60;80;direct;4;
+Le Bardon;45130;45;984;Beaugency;20;60;80;direct;4;
+Lorges;41370;41;359;Beaugency;20;60;80;direct;4;
+Meung-sur-Loire;45130;45;6670;Beaugency;20;60;80;direct;4;

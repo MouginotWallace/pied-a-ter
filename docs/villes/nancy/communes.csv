@@ -1,0 +1,781 @@
+﻿Commune;Code postal;Département;Habitants;Gare conseillée;Voiture (min max);Gare vers Nancy (min);Voiture + train (min max);Trajet;Départs utiles le matin;Autres gares à 20 min ou moins
+Jarville-la-Malgrange;54140;54;9356;Jarville-la-Malgrange;5;4;9;direct;9;Laneuveville-devant-Nancy (10 min), Houdemont (15 min), Ludres (15 min), Messein (20 min), Pont-Saint-Vincent (20 min)
+Champigneulles;54250;54;6551;Champigneulles;5;5;10;direct;3;Frouard (10 min), Pompey (15 min), Marbache (15 min), Belleville (20 min)
+Frouard;54390;54;6444;Frouard;5;7;12;direct;6;Pompey (10 min), Champigneulles (15 min), Liverdun (15 min), Marbache (15 min), Belleville (20 min)
+Laneuveville-devant-Nancy;54410;54;6630;Laneuveville-devant-Nancy;5;8;13;direct;5;Jarville-la-Malgrange (15 min), Varangéville - Saint-Nicolas (15 min), Houdemont (20 min), Ludres (20 min), Rosières-aux-Salines (20 min)
+Saint-Nicolas-de-Port;54210;54;7359;Varangéville - Saint-Nicolas;5;9;14;direct;7;Laneuveville-devant-Nancy (15 min), Dombasle-sur-Meurthe (15 min), Jarville-la-Malgrange (20 min), Rosières-aux-Salines (15 min), Houdemont (20 min), Ludres (20 min), Blainville - Damelevières (20 min), Messein (20 min)
+Tomblaine;54510;54;9117;Jarville-la-Malgrange;10;4;14;direct;9;Laneuveville-devant-Nancy (15 min), Houdemont (15 min), Varangéville - Saint-Nicolas (20 min), Ludres (20 min), Messein (20 min)
+Vandœuvre-lès-Nancy;54500;54;29942;Jarville-la-Malgrange;10;4;14;direct;9;Houdemont (10 min), Ludres (15 min), Laneuveville-devant-Nancy (20 min), Rosières-aux-Salines (20 min), Messein (20 min), Neuves-Maisons (20 min), Pont-Saint-Vincent (20 min)
+Varangéville;54110;54;3536;Varangéville - Saint-Nicolas;5;9;14;direct;7;Dombasle-sur-Meurthe (10 min), Laneuveville-devant-Nancy (20 min), Rosières-aux-Salines (15 min), Houdemont (20 min)
+Bouxières-aux-Dames;54136;54;4106;Champigneulles;10;5;15;direct;3;Frouard (10 min), Pompey (10 min), Marbache (15 min), Houdemont (20 min), Belleville (15 min), Pont-à-Mousson (20 min), Fontenoy-sur-Moselle (20 min)
+Heillecourt;54180;54;5414;Houdemont;5;10;15;direct;4;Jarville-la-Malgrange (10 min), Laneuveville-devant-Nancy (15 min), Ludres (15 min), Rosières-aux-Salines (20 min), Messein (20 min), Neuves-Maisons (20 min), Pont-Saint-Vincent (20 min)
+Houdemont;54180;54;2066;Houdemont;5;10;15;direct;4;Jarville-la-Malgrange (15 min), Ludres (10 min), Laneuveville-devant-Nancy (20 min), Messein (15 min), Rosières-aux-Salines (20 min), Pont-Saint-Vincent (15 min), Neuves-Maisons (20 min)
+Lay-Saint-Christophe;54690;54;2355;Champigneulles;10;5;15;direct;3;Frouard (15 min), Pompey (15 min), Marbache (20 min), Belleville (20 min)
+Maxéville;54320;54;10090;Champigneulles;10;5;15;direct;3;Frouard (15 min), Jarville-la-Malgrange (20 min), Pompey (20 min), Marbache (20 min), Belleville (20 min)
+Pompey;54340;54;4780;Pompey;5;10;15;direct;4;Frouard (10 min), Champigneulles (15 min), Liverdun (15 min), Marbache (15 min), Belleville (20 min)
+Dombasle-sur-Meurthe;54110;54;9424;Dombasle-sur-Meurthe;5;11;16;direct;7;Varangéville - Saint-Nicolas (10 min), Rosières-aux-Salines (10 min), Blainville - Damelevières (20 min)
+Liverdun;54460;54;5580;Liverdun;5;12;17;direct;5;Pompey (15 min), Frouard (20 min), Fontenoy-sur-Moselle (20 min)
+Art-sur-Meurthe;54510;54;1700;Laneuveville-devant-Nancy;10;8;18;direct;5;Varangéville - Saint-Nicolas (10 min), Jarville-la-Malgrange (15 min), Houdemont (20 min), Dombasle-sur-Meurthe (20 min)
+Fléville-devant-Nancy;54710;54;2171;Laneuveville-devant-Nancy;10;8;18;direct;5;Houdemont (10 min), Jarville-la-Malgrange (15 min), Ludres (10 min), Rosières-aux-Salines (15 min), Varangéville - Saint-Nicolas (20 min), Messein (15 min), Neuves-Maisons (20 min), Pont-Saint-Vincent (20 min)
+Ville-en-Vermois;54210;54;599;Laneuveville-devant-Nancy;10;8;18;direct;5;Varangéville - Saint-Nicolas (15 min), Houdemont (15 min), Jarville-la-Malgrange (20 min), Rosières-aux-Salines (15 min), Dombasle-sur-Meurthe (20 min), Ludres (20 min), Blainville - Damelevières (20 min), Messein (20 min)
+Lenoncourt;54110;54;593;Varangéville - Saint-Nicolas;10;9;19;direct;7;Laneuveville-devant-Nancy (15 min), Jarville-la-Malgrange (20 min), Dombasle-sur-Meurthe (20 min)
+Ludres;54710;54;5843;Ludres;5;14;19;direct;4;Houdemont (10 min), Jarville-la-Malgrange (15 min), Messein (10 min), Laneuveville-devant-Nancy (20 min), Neuves-Maisons (15 min), Rosières-aux-Salines (20 min), Pont-Saint-Vincent (15 min)
+Marbache;54820;54;1665;Marbache;5;14;19;direct;4;Pompey (15 min), Belleville (10 min), Champigneulles (20 min), Frouard (20 min), Liverdun (20 min), Pont-à-Mousson (20 min), Dieulouard (20 min)
+Richardménil;54630;54;2389;Jarville-la-Malgrange;15;4;19;direct;9;Houdemont (15 min), Messein (10 min), Ludres (15 min), Neuves-Maisons (15 min), Rosières-aux-Salines (20 min), Pont-Saint-Vincent (15 min)
+Saint-Max;54130;54;9913;Jarville-la-Malgrange;15;4;19;direct;9;Champigneulles (20 min), Laneuveville-devant-Nancy (20 min), Houdemont (20 min), Ludres (20 min)
+Saulxures-lès-Nancy;54420;54;4344;Jarville-la-Malgrange;15;4;19;direct;9;Laneuveville-devant-Nancy (15 min), Champigneulles (20 min), Varangéville - Saint-Nicolas (20 min), Houdemont (20 min), Ludres (20 min)
+Villers-lès-Nancy;54600;54;14718;Jarville-la-Malgrange;15;4;19;direct;9;Houdemont (15 min), Champigneulles (20 min), Frouard (20 min), Ludres (20 min), Fontenoy-sur-Moselle (20 min)
+Agincourt;54770;54;424;Champigneulles;15;5;20;direct;3;Jarville-la-Malgrange (20 min), Frouard (20 min), Pompey (20 min)
+Bouxières-aux-Chênes;54770;54;1415;Champigneulles;15;5;20;direct;3;Frouard (20 min), Pompey (20 min)
+Custines;54670;54;3089;Pompey;10;10;20;direct;4;Champigneulles (15 min), Marbache (10 min), Frouard (15 min), Belleville (10 min), Liverdun (20 min), Pont-à-Mousson (20 min), Dieulouard (20 min)
+Dommartin-sous-Amance;54770;54;319;Champigneulles;15;5;20;direct;3;Frouard (20 min), Pompey (20 min), Marbache (20 min)
+Eulmont;54690;54;1120;Champigneulles;15;5;20;direct;3;Frouard (15 min), Pompey (20 min), Marbache (20 min)
+Laître-sous-Amance;54770;54;361;Champigneulles;15;5;20;direct;3;Frouard (20 min)
+Malzéville;54220;54;7820;Champigneulles;15;5;20;direct;3;Jarville-la-Malgrange (20 min), Frouard (20 min)
+Flainval;54110;54;159;Dombasle-sur-Meurthe;10;11;21;direct;7;Rosières-aux-Salines (10 min), Varangéville - Saint-Nicolas (20 min), Blainville - Damelevières (20 min), Lunéville (20 min)
+Rosières-aux-Salines;54110;54;2810;Rosières-aux-Salines;5;16;21;direct;5;Varangéville - Saint-Nicolas (10 min), Dombasle-sur-Meurthe (15 min), Blainville - Damelevières (15 min), Houdemont (20 min), Ludres (20 min), Einvaux (20 min)
+Sommerviller;54110;54;1010;Dombasle-sur-Meurthe;10;11;21;direct;7;Varangéville - Saint-Nicolas (15 min), Rosières-aux-Salines (15 min), Blainville - Damelevières (20 min)
+Damelevières;54360;54;3080;Blainville - Damelevières;5;17;22;direct;7;Rosières-aux-Salines (10 min), Varangéville - Saint-Nicolas (20 min), Dombasle-sur-Meurthe (20 min), Einvaux (15 min), Mont-sur-Meurthe (15 min)
+Maidières;54700;54;1492;Pont-à-Mousson;5;17;22;direct;11;Marbache (20 min), Belleville (20 min), Dieulouard (20 min), Vandières (15 min)
+Pont-à-Mousson;54700;54;14190;Pont-à-Mousson;5;17;22;direct;11;Marbache (15 min), Pompey (20 min), Belleville (15 min), Dieulouard (20 min), Vandières (15 min)
+Belleville;54940;54;1512;Belleville;5;18;23;direct;4;Champigneulles (15 min), Marbache (10 min), Frouard (15 min), Pompey (15 min), Dieulouard (10 min), Pont-à-Mousson (20 min)
+Fontenoy-sur-Moselle;54840;54;365;Fontenoy-sur-Moselle;5;18;23;direct;2;Liverdun (20 min), Toul (20 min)
+Lunéville;54300;54;18262;Lunéville;5;18;23;direct;8;Dombasle-sur-Meurthe (20 min), Rosières-aux-Salines (20 min), Mont-sur-Meurthe (20 min), Saint-Clément - Laronxe (20 min), Chenevières (20 min)
+Lupcourt;54210;54;428;Laneuveville-devant-Nancy;15;8;23;direct;5;Jarville-la-Malgrange (20 min), Ludres (15 min), Rosières-aux-Salines (15 min), Varangéville - Saint-Nicolas (20 min), Houdemont (20 min), Messein (20 min)
+Manoncourt-en-Vermois;54210;54;345;Laneuveville-devant-Nancy;15;8;23;direct;5;Varangéville - Saint-Nicolas (15 min), Jarville-la-Malgrange (20 min), Rosières-aux-Salines (15 min), Houdemont (20 min), Dombasle-sur-Meurthe (20 min), Ludres (20 min), Messein (20 min)
+Messein;54850;54;1981;Messein;5;18;23;direct;4;Jarville-la-Malgrange (15 min), Ludres (10 min), Houdemont (15 min), Neuves-Maisons (10 min), Pont-Saint-Vincent (10 min), Rosières-aux-Salines (20 min)
+Autreville-sur-Moselle;54380;54;264;Marbache;10;14;24;direct;4;Pompey (15 min), Belleville (10 min), Dieulouard (10 min), Pont-à-Mousson (20 min)
+Buissoncourt;54110;54;262;Varangéville - Saint-Nicolas;15;9;24;direct;7;Laneuveville-devant-Nancy (20 min), Dombasle-sur-Meurthe (20 min)
+Ceintrey;54134;54;889;Jarville-la-Malgrange;20;4;24;direct;9;Ludres (15 min), Houdemont (20 min), Messein (20 min), Pont-Saint-Vincent (20 min)
+Coyviller;54210;54;157;Varangéville - Saint-Nicolas;15;9;24;direct;7;Laneuveville-devant-Nancy (20 min), Dombasle-sur-Meurthe (20 min), Rosières-aux-Salines (20 min)
+Dommartemont;54130;54;566;Jarville-la-Malgrange;20;4;24;direct;9;Champigneulles (20 min), Frouard (20 min)
+Einvaux;54360;54;338;Einvaux;5;19;24;direct;2;Blainville - Damelevières (20 min), Bayon (15 min), Mont-sur-Meurthe (20 min)
+Essey-lès-Nancy;54270;54;8670;Jarville-la-Malgrange;20;4;24;direct;9;Champigneulles (20 min)
+Haraucourt;54110;54;729;Varangéville - Saint-Nicolas;15;9;24;direct;7;Dombasle-sur-Meurthe (15 min), Rosières-aux-Salines (20 min)
+Laxou;54520;54;14771;Jarville-la-Malgrange;20;4;24;direct;9;Champigneulles (20 min), Frouard (20 min), Houdemont (20 min), Fontenoy-sur-Moselle (20 min)
+Millery;54670;54;599;Marbache;10;14;24;direct;4;Pompey (15 min), Belleville (10 min), Champigneulles (20 min), Dieulouard (10 min), Frouard (20 min), Pont-à-Mousson (20 min)
+Méhoncourt;54360;54;240;Einvaux;5;19;24;direct;2;Blainville - Damelevières (15 min), Rosières-aux-Salines (20 min), Bayon (15 min), Mont-sur-Meurthe (15 min)
+Pulligny;54160;54;1155;Jarville-la-Malgrange;20;4;24;direct;9;Houdemont (20 min), Ludres (20 min), Pont-Saint-Vincent (15 min), Messein (20 min), Neuves-Maisons (20 min)
+Pulnoy;54425;54;5099;Jarville-la-Malgrange;20;4;24;direct;9;Champigneulles (20 min), Laneuveville-devant-Nancy (20 min), Houdemont (20 min)
+Saizerais;54380;54;1453;Marbache;10;14;24;direct;4;Liverdun (15 min), Pompey (20 min), Belleville (15 min), Dieulouard (15 min), Fontenoy-sur-Moselle (20 min)
+Seichamps;54280;54;5165;Jarville-la-Malgrange;20;4;24;direct;9;Champigneulles (20 min), Frouard (20 min)
+Amance;54770;54;365;Champigneulles;20;5;25;direct;3;Frouard (20 min)
+Azelot;54210;54;411;Houdemont;15;10;25;direct;4;Jarville-la-Malgrange (20 min), Ludres (15 min), Laneuveville-devant-Nancy (20 min), Varangéville - Saint-Nicolas (20 min), Messein (15 min), Rosières-aux-Salines (20 min), Neuves-Maisons (20 min), Pont-Saint-Vincent (20 min)
+Chavigny;54230;54;1686;Houdemont;15;10;25;direct;4;Jarville-la-Malgrange (20 min), Champigneulles (20 min), Ludres (15 min), Neuves-Maisons (10 min), Frouard (20 min), Messein (15 min), Rosières-aux-Salines (20 min), Pont-Saint-Vincent (15 min), Fontenoy-sur-Moselle (20 min)
+Flavigny-sur-Moselle;54630;54;1661;Houdemont;15;10;25;direct;4;Jarville-la-Malgrange (20 min), Ludres (15 min), Messein (15 min), Rosières-aux-Salines (20 min), Pont-Saint-Vincent (15 min), Neuves-Maisons (20 min)
+Laneuvelotte;54280;54;430;Champigneulles;20;5;25;direct;3;
+Leyr;54760;54;906;Champigneulles;20;5;25;direct;3;
+Malleloy;54670;54;1007;Pompey;15;10;25;direct;4;Champigneulles (20 min), Marbache (15 min), Frouard (20 min), Belleville (15 min), Dieulouard (20 min)
+Méréville;54850;54;1288;Houdemont;15;10;25;direct;4;Messein (10 min), Jarville-la-Malgrange (20 min), Ludres (15 min), Pont-Saint-Vincent (10 min), Neuves-Maisons (15 min), Rosières-aux-Salines (20 min)
+Anthelupt;54110;54;440;Rosières-aux-Salines;10;16;26;direct;5;Dombasle-sur-Meurthe (15 min), Varangéville - Saint-Nicolas (20 min), Lunéville (15 min), Blainville - Damelevières (20 min)
+Barbonville;54360;54;434;Rosières-aux-Salines;10;16;26;direct;5;Blainville - Damelevières (10 min), Dombasle-sur-Meurthe (15 min), Varangéville - Saint-Nicolas (20 min), Einvaux (15 min), Bayon (20 min), Mont-sur-Meurthe (20 min)
+Bezaumont;54380;54;258;Dieulouard;5;21;26;direct;7;Marbache (15 min), Belleville (15 min), Pont-à-Mousson (20 min)
+Crévic;54110;54;935;Dombasle-sur-Meurthe;15;11;26;direct;7;Rosières-aux-Salines (15 min), Varangéville - Saint-Nicolas (20 min), Lunéville (20 min)
+Dieulouard;54380;54;4581;Dieulouard;5;21;26;direct;7;Belleville (10 min), Marbache (15 min), Pont-à-Mousson (15 min), Pompey (20 min)
+Hudiviller;54110;54;313;Rosières-aux-Salines;10;16;26;direct;5;Dombasle-sur-Meurthe (15 min), Varangéville - Saint-Nicolas (20 min), Blainville - Damelevières (15 min), Houdemont (20 min), Lunéville (15 min), Ludres (20 min), Mont-sur-Meurthe (20 min), Saint-Clément - Laronxe (20 min), Chenevières (20 min)
+Maixe;54370;54;409;Dombasle-sur-Meurthe;15;11;26;direct;7;Varangéville - Saint-Nicolas (20 min), Rosières-aux-Salines (20 min), Lunéville (20 min)
+Vigneulles;54360;54;235;Rosières-aux-Salines;10;16;26;direct;5;Varangéville - Saint-Nicolas (20 min), Blainville - Damelevières (15 min), Dombasle-sur-Meurthe (20 min), Einvaux (20 min), Bayon (20 min), Mont-sur-Meurthe (20 min)
+Vitrimont;54300;54;384;Dombasle-sur-Meurthe;15;11;26;direct;7;Rosières-aux-Salines (15 min), Lunéville (15 min), Blainville - Damelevières (20 min), Mont-sur-Meurthe (20 min)
+Atton;54700;54;897;Pont-à-Mousson;10;17;27;direct;11;Champigneulles (20 min), Dieulouard (10 min), Marbache (15 min), Frouard (20 min), Pompey (20 min), Belleville (15 min), Vandières (20 min)
+Blainville-sur-l'Eau;54360;54;3893;Blainville - Damelevières;10;17;27;direct;7;Rosières-aux-Salines (15 min), Mont-sur-Meurthe (10 min), Einvaux (20 min)
+Blénod-lès-Pont-à-Mousson;54700;54;4659;Pont-à-Mousson;10;17;27;direct;11;Dieulouard (10 min), Belleville (20 min), Vandières (20 min)
+Charmois;54360;54;201;Blainville - Damelevières;10;17;27;direct;7;Einvaux (10 min), Rosières-aux-Salines (15 min), Bayon (20 min), Mont-sur-Meurthe (20 min)
+Jezainville;54700;54;1051;Pont-à-Mousson;10;17;27;direct;11;Dieulouard (15 min)
+Montauville;54700;54;1097;Pont-à-Mousson;10;17;27;direct;11;Vandières (20 min)
+Neuves-Maisons;54230;54;6524;Neuves-Maisons;5;22;27;direct;4;Messein (10 min), Pont-Saint-Vincent (10 min), Houdemont (20 min), Ludres (20 min)
+Pont-Saint-Vincent;54550;54;1775;Neuves-Maisons;5;22;27;direct;4;Pont-Saint-Vincent (5 min), Jarville-la-Malgrange (20 min), Houdemont (20 min), Messein (15 min), Ludres (20 min)
+Aingeray;54460;54;532;Fontenoy-sur-Moselle;10;18;28;direct;2;Liverdun (15 min)
+Bois-de-Haye;54840;54;2312;Fontenoy-sur-Moselle;10;18;28;direct;2;Liverdun (20 min)
+Burthecourt-aux-Chênes;54210;54;151;Laneuveville-devant-Nancy;20;8;28;direct;5;Varangéville - Saint-Nicolas (20 min), Houdemont (20 min), Ludres (20 min), Rosières-aux-Salines (20 min), Messein (20 min)
+Cerville;54420;54;531;Laneuveville-devant-Nancy;20;8;28;direct;5;Varangéville - Saint-Nicolas (20 min)
+Chanteheux;54300;54;2111;Lunéville;10;18;28;direct;8;Saint-Clément - Laronxe (20 min), Chenevières (20 min)
+Ferrières;54210;54;361;Laneuveville-devant-Nancy;20;8;28;direct;5;Rosières-aux-Salines (15 min), Varangéville - Saint-Nicolas (20 min), Blainville - Damelevières (20 min), Einvaux (20 min), Bayon (20 min)
+Gondreville;54840;54;2635;Fontenoy-sur-Moselle;10;18;28;direct;2;Toul (15 min)
+Jolivet;54300;54;888;Lunéville;10;18;28;direct;8;
+Moncel-lès-Lunéville;54300;54;612;Lunéville;10;18;28;direct;8;Rosières-aux-Salines (15 min), Dombasle-sur-Meurthe (20 min), Blainville - Damelevières (20 min), Mont-sur-Meurthe (15 min), Saint-Clément - Laronxe (15 min), Chenevières (15 min), Ménil Flin (20 min), Azerailles (20 min)
+Saffais;54210;54;104;Laneuveville-devant-Nancy;20;8;28;direct;5;Rosières-aux-Salines (15 min), Varangéville - Saint-Nicolas (20 min), Blainville - Damelevières (15 min), Dombasle-sur-Meurthe (20 min), Einvaux (15 min), Bayon (20 min)
+Tonnoy;54210;54;645;Laneuveville-devant-Nancy;20;8;28;direct;5;Varangéville - Saint-Nicolas (20 min), Rosières-aux-Salines (20 min)
+Villey-Saint-Étienne;54200;54;1024;Fontenoy-sur-Moselle;10;18;28;direct;2;Liverdun (20 min), Toul (20 min)
+Brémoncourt;54290;54;166;Einvaux;10;19;29;direct;2;Bayon (10 min), Blainville - Damelevières (20 min), Mont-sur-Meurthe (20 min)
+Clayeures;54290;54;175;Einvaux;10;19;29;direct;2;Blainville - Damelevières (20 min), Bayon (15 min), Mont-sur-Meurthe (20 min)
+Courbesseaux;54110;54;397;Varangéville - Saint-Nicolas;20;9;29;direct;7;
+Domptail-en-l'Air;54290;54;69;Einvaux;10;19;29;direct;2;Blainville - Damelevières (15 min), Rosières-aux-Salines (20 min), Bayon (15 min), Mont-sur-Meurthe (20 min)
+Drouville;54370;54;191;Varangéville - Saint-Nicolas;20;9;29;direct;7;Dombasle-sur-Meurthe (20 min)
+Franconville;54830;54;63;Einvaux;10;19;29;direct;2;Blainville - Damelevières (20 min), Mont-sur-Meurthe (15 min), Bayon (20 min)
+Gellenoncourt;54110;54;81;Varangéville - Saint-Nicolas;20;9;29;direct;7;Dombasle-sur-Meurthe (20 min)
+Haigneville;54290;54;53;Einvaux;10;19;29;direct;2;Bayon (10 min), Blainville - Damelevières (20 min), Mont-sur-Meurthe (20 min)
+Lamath;54300;54;180;Einvaux;10;19;29;direct;2;Blainville - Damelevières (15 min), Mont-sur-Meurthe (10 min), Rosières-aux-Salines (20 min), Lunéville (20 min), Bayon (20 min)
+Landécourt;54360;54;86;Einvaux;10;19;29;direct;2;Blainville - Damelevières (15 min), Mont-sur-Meurthe (15 min), Bayon (20 min)
+Lesménils;54700;54;506;Marbache;15;14;29;direct;4;Pont-à-Mousson (15 min), Pompey (20 min), Belleville (15 min), Dieulouard (20 min), Vandières (20 min), Metz (20 min)
+Moriviller;54830;54;95;Einvaux;10;19;29;direct;2;Bayon (15 min), Mont-sur-Meurthe (20 min)
+Mousson;54700;54;101;Marbache;15;14;29;direct;4;Pont-à-Mousson (15 min), Pompey (20 min), Belleville (15 min), Dieulouard (15 min), Vandières (20 min)
+Romain;54360;54;69;Einvaux;10;19;29;direct;2;Blainville - Damelevières (15 min), Rosières-aux-Salines (20 min), Bayon (15 min), Mont-sur-Meurthe (20 min)
+Rosières-en-Haye;54385;54;258;Marbache;15;14;29;direct;4;Pompey (20 min), Belleville (15 min), Liverdun (20 min), Dieulouard (15 min), Fontenoy-sur-Moselle (20 min)
+Réméréville;54110;54;648;Varangéville - Saint-Nicolas;20;9;29;direct;7;
+Velaine-sous-Amance;54280;54;286;Varangéville - Saint-Nicolas;20;9;29;direct;7;
+Autrey;54160;54;192;Houdemont;20;10;30;direct;4;Ludres (20 min), Pont-Saint-Vincent (15 min)
+Bainville-sur-Madon;54550;54;1441;Pont-Saint-Vincent;5;25;30;direct;4;Houdemont (20 min), Messein (15 min), Ludres (20 min), Neuves-Maisons (15 min)
+Bayon;54290;54;1561;Bayon;5;25;30;direct;4;Einvaux (15 min), Charmes (20 min)
+Belleau;54610;54;766;Pompey;20;10;30;direct;4;Dieulouard (15 min), Marbache (20 min), Belleville (20 min)
+Benney;54740;54;637;Houdemont;20;10;30;direct;4;Ludres (20 min), Messein (20 min)
+Faulx;54760;54;1370;Pompey;20;10;30;direct;4;Marbache (20 min), Belleville (20 min)
+Froville;54290;54;119;Bayon;5;25;30;direct;4;Einvaux (15 min), Charmes (20 min)
+Laneuveville-devant-Bayon;54740;54;231;Houdemont;20;10;30;direct;4;Ludres (20 min), Bayon (15 min), Einvaux (20 min), Charmes (20 min), Vincey (20 min)
+Lemainville;54740;54;407;Houdemont;20;10;30;direct;4;Ludres (20 min), Messein (20 min)
+Pagny-sur-Moselle;54530;54;3919;Pagny-sur-Moselle;5;25;30;direct;9;Vandières (10 min), Onville (15 min), Novéant-sur-Moselle (15 min)
+Virecourt;54290;54;487;Bayon;5;25;30;direct;4;Einvaux (15 min), Charmes (20 min)
+Voinémont;54134;54;334;Houdemont;20;10;30;direct;4;Ludres (20 min), Messein (20 min)
+Deuxville;54370;54;400;Rosières-aux-Salines;15;16;31;direct;5;Lunéville (15 min), Dombasle-sur-Meurthe (20 min), Mont-sur-Meurthe (20 min)
+Griscourt;54380;54;137;Dieulouard;10;21;31;direct;7;Marbache (20 min), Pont-à-Mousson (20 min), Belleville (20 min)
+Haussonville;54290;54;324;Rosières-aux-Salines;15;16;31;direct;5;Blainville - Damelevières (15 min), Dombasle-sur-Meurthe (20 min), Einvaux (15 min), Bayon (15 min), Mont-sur-Meurthe (20 min)
+Hériménil;54300;54;894;Rosières-aux-Salines;15;16;31;direct;5;Lunéville (15 min), Dombasle-sur-Meurthe (20 min), Mont-sur-Meurthe (15 min), Saint-Clément - Laronxe (15 min), Chenevières (15 min), Ménil Flin (20 min), Azerailles (20 min)
+Landremont;54380;54;134;Dieulouard;10;21;31;direct;7;Marbache (15 min), Pompey (20 min), Pont-à-Mousson (20 min), Belleville (20 min)
+Loisy;54700;54;322;Dieulouard;10;21;31;direct;7;Pont-à-Mousson (15 min), Pompey (20 min), Belleville (15 min), Marbache (20 min)
+Rehainviller;54300;54;1057;Rosières-aux-Salines;15;16;31;direct;5;Lunéville (15 min), Dombasle-sur-Meurthe (20 min), Mont-sur-Meurthe (10 min), Blainville - Damelevières (20 min), Einvaux (20 min), Saint-Clément - Laronxe (20 min), Chenevières (20 min), Ménil Flin (20 min)
+Sainte-Geneviève;54700;54;184;Dieulouard;10;21;31;direct;7;Pont-à-Mousson (15 min), Marbache (20 min), Belleville (20 min)
+Ville-au-Val;54380;54;177;Dieulouard;10;21;31;direct;7;Belleville (15 min), Marbache (20 min), Pont-à-Mousson (20 min)
+Villers-en-Haye;54380;54;157;Dieulouard;10;21;31;direct;7;Liverdun (20 min), Marbache (20 min), Belleville (20 min)
+Bouxières-sous-Froidmont;54700;54;430;Pont-à-Mousson;15;17;32;direct;11;Marbache (20 min), Belleville (20 min), Dieulouard (20 min), Vandières (20 min), Novéant-sur-Moselle (20 min)
+Chaligny;54230;54;2729;Neuves-Maisons;10;22;32;direct;4;Pont-Saint-Vincent (10 min), Messein (15 min)
+Champey-sur-Moselle;54700;54;315;Pont-à-Mousson;15;17;32;direct;11;Novéant-sur-Moselle (10 min), Vandières (20 min), Ars-sur-Moselle (20 min)
+Fey-en-Haye;54470;54;57;Pont-à-Mousson;15;17;32;direct;11;
+Mamey;54470;54;333;Pont-à-Mousson;15;17;32;direct;11;
+Norroy-lès-Pont-à-Mousson;54700;54;1149;Pont-à-Mousson;15;17;32;direct;11;Vandières (10 min), Pagny-sur-Moselle (15 min)
+Avrainville;54385;54;215;Fontenoy-sur-Moselle;15;18;33;direct;2;Dieulouard (20 min), Toul (20 min)
+Bicqueley;54200;54;925;Fontenoy-sur-Moselle;15;18;33;direct;2;Toul (15 min)
+Bienville-la-Petite;54300;54;36;Lunéville;15;18;33;direct;8;
+Bonviller;54300;54;183;Lunéville;15;18;33;direct;8;
+Chaudeney-sur-Moselle;54200;54;730;Fontenoy-sur-Moselle;15;18;33;direct;2;Toul (15 min)
+Choloy-Ménillot;54200;54;700;Fontenoy-sur-Moselle;15;18;33;direct;2;Toul (15 min)
+Croismare;54300;54;626;Lunéville;15;18;33;direct;8;Saint-Clément - Laronxe (20 min)
+Francheville;54200;54;297;Fontenoy-sur-Moselle;15;18;33;direct;2;Liverdun (20 min), Toul (15 min), Dieulouard (20 min)
+Gye;54113;54;283;Fontenoy-sur-Moselle;15;18;33;direct;2;Toul (15 min)
+Jaillon;54200;54;469;Fontenoy-sur-Moselle;15;18;33;direct;2;Liverdun (20 min), Marbache (20 min), Dieulouard (20 min), Toul (20 min)
+Manoncourt-en-Woëvre;54385;54;256;Fontenoy-sur-Moselle;15;18;33;direct;2;Dieulouard (20 min), Toul (20 min)
+Pierre-la-Treiche;54200;54;472;Fontenoy-sur-Moselle;15;18;33;direct;2;Toul (15 min), Pont-Saint-Vincent (20 min)
+Sionviller;54300;54;102;Lunéville;15;18;33;direct;8;
+Thiébauménil;54300;54;383;Lunéville;15;18;33;direct;8;Rosières-aux-Salines (20 min), Saint-Clément - Laronxe (15 min), Mont-sur-Meurthe (20 min), Chenevières (15 min), Ménil Flin (20 min)
+Villey-le-Sec;54840;54;419;Fontenoy-sur-Moselle;15;18;33;direct;2;Neuves-Maisons (20 min), Toul (20 min), Pont-Saint-Vincent (20 min)
+Bruley;54200;54;611;Toul;10;24;34;direct;5;Fontenoy-sur-Moselle (20 min)
+Cheminot;57420;57;833;Marbache;20;14;34;direct;4;Pont-à-Mousson (20 min), Belleville (20 min), Dieulouard (20 min), Metz (20 min)
+Clémery;54610;54;491;Marbache;20;14;34;direct;4;Pont-à-Mousson (20 min), Belleville (20 min), Dieulouard (20 min)
+Dommartin-lès-Toul;54200;54;2013;Toul;10;24;34;direct;5;Fontenoy-sur-Moselle (15 min)
+Mont-sur-Meurthe;54360;54;1135;Mont-sur-Meurthe;5;29;34;direct;3;Blainville - Damelevières (15 min), Rosières-aux-Salines (20 min), Lunéville (20 min), Einvaux (20 min), Chenevières (20 min)
+Morville-sur-Seille;54700;54;169;Marbache;20;14;34;direct;4;Pont-à-Mousson (20 min), Belleville (20 min), Dieulouard (20 min)
+Pagney-derrière-Barine;54200;54;646;Toul;10;24;34;direct;5;
+Port-sur-Seille;54700;54;232;Marbache;20;14;34;direct;4;Pont-à-Mousson (20 min), Belleville (20 min), Dieulouard (20 min)
+Remenoville;54830;54;157;Einvaux;15;19;34;direct;2;Bayon (20 min), Mont-sur-Meurthe (20 min)
+Saint-Mard;54290;54;104;Einvaux;15;19;34;direct;2;Rosières-aux-Salines (20 min), Blainville - Damelevières (20 min), Bayon (15 min)
+Toul;54200;54;15768;Toul;10;24;34;direct;5;Fontenoy-sur-Moselle (20 min)
+Tremblecourt;54385;54;155;Marbache;20;14;34;direct;4;Fontenoy-sur-Moselle (20 min), Dieulouard (20 min)
+Velle-sur-Moselle;54290;54;327;Einvaux;15;19;34;direct;2;Rosières-aux-Salines (20 min), Blainville - Damelevières (20 min), Bayon (20 min)
+Xermaménil;54300;54;539;Einvaux;15;19;34;direct;2;Mont-sur-Meurthe (10 min), Rosières-aux-Salines (20 min), Blainville - Damelevières (20 min), Lunéville (20 min), Bayon (20 min), Saint-Clément - Laronxe (20 min), Chenevières (20 min)
+Écrouves;54200;54;4474;Toul;10;24;34;direct;5;Fontenoy-sur-Moselle (20 min)
+Éply;54610;54;291;Marbache;20;14;34;direct;4;Belleville (20 min)
+Arnaville;54530;54;556;Pagny-sur-Moselle;10;25;35;direct;9;Onville (10 min), Novéant-sur-Moselle (10 min), Vandières (20 min), Ars-sur-Moselle (20 min)
+Bainville-aux-Miroirs;54290;54;304;Bayon;10;25;35;direct;4;Charmes (15 min)
+Borville;54290;54;83;Bayon;10;25;35;direct;4;Einvaux (15 min), Charmes (20 min)
+Chamagne;88130;88;446;Bayon;10;25;35;direct;4;Charmes (10 min), Vincey (20 min)
+Frolois;54160;54;717;Pont-Saint-Vincent;10;25;35;direct;4;Houdemont (20 min), Messein (15 min), Ludres (20 min), Neuves-Maisons (15 min)
+Laronxe;54950;54;361;Saint-Clément - Laronxe;5;30;35;direct;2;Rosières-aux-Salines (20 min), Lunéville (20 min), Chenevières (10 min), Ménil Flin (15 min), Azerailles (15 min), Baccarat (20 min), Bertrichamps (20 min)
+Lorey;54290;54;91;Bayon;10;25;35;direct;4;Einvaux (15 min), Blainville - Damelevières (20 min)
+Loromontzey;54290;54;77;Bayon;10;25;35;direct;4;Einvaux (20 min), Charmes (15 min)
+Maizières;54550;54;932;Pont-Saint-Vincent;10;25;35;direct;4;Houdemont (20 min), Ludres (20 min), Neuves-Maisons (15 min), Messein (20 min)
+Prény;54530;54;374;Pagny-sur-Moselle;10;25;35;direct;9;Vandières (15 min), Onville (20 min), Novéant-sur-Moselle (20 min)
+Roville-devant-Bayon;54290;54;739;Bayon;10;25;35;direct;4;Einvaux (15 min), Charmes (20 min)
+Rozelieures;54290;54;185;Bayon;10;25;35;direct;4;Einvaux (15 min)
+Saint-Clément;54950;54;848;Saint-Clément - Laronxe;5;30;35;direct;2;Rosières-aux-Salines (20 min), Lunéville (20 min), Chenevières (10 min), Ménil Flin (10 min), Azerailles (15 min), Baccarat (20 min), Bertrichamps (20 min)
+Saint-Germain;54290;54;156;Bayon;10;25;35;direct;4;Charmes (10 min), Einvaux (20 min), Vincey (20 min)
+Sexey-aux-Forges;54550;54;718;Pont-Saint-Vincent;10;25;35;direct;4;Neuves-Maisons (15 min), Messein (20 min)
+Villacourt;54290;54;360;Bayon;10;25;35;direct;4;Einvaux (15 min), Charmes (20 min)
+Xeuilley;54990;54;959;Pont-Saint-Vincent;10;25;35;direct;4;Houdemont (20 min), Messein (15 min), Ludres (20 min), Neuves-Maisons (15 min)
+Bénaménil;54450;54;592;Rosières-aux-Salines;20;16;36;direct;5;Lunéville (20 min), Saint-Clément - Laronxe (15 min), Chenevières (20 min), Azerailles (20 min)
+Crévéchamps;54290;54;341;Rosières-aux-Salines;20;16;36;direct;5;Blainville - Damelevières (20 min), Einvaux (20 min), Bayon (20 min)
+Gézoncourt;54380;54;185;Dieulouard;15;21;36;direct;7;Belleville (20 min)
+Manonviller;54300;54;172;Rosières-aux-Salines;20;16;36;direct;5;Lunéville (20 min), Saint-Clément - Laronxe (15 min), Chenevières (20 min)
+Rogéville;54380;54;157;Dieulouard;15;21;36;direct;7;Marbache (20 min), Belleville (20 min)
+Sivry;54610;54;235;Dieulouard;15;21;36;direct;7;Marbache (20 min), Belleville (20 min)
+Arry;57680;57;517;Pont-à-Mousson;20;17;37;direct;11;Novéant-sur-Moselle (10 min), Pagny-sur-Moselle (20 min), Onville (20 min), Ars-sur-Moselle (20 min)
+Bayonville-sur-Mad;54890;54;331;Onville;5;32;37;direct;3;Pagny-sur-Moselle (15 min), Novéant-sur-Moselle (15 min)
+Limey-Remenauville;54470;54;317;Pont-à-Mousson;20;17;37;direct;11;
+Maron;54230;54;841;Neuves-Maisons;15;22;37;direct;4;Pont-Saint-Vincent (15 min), Messein (20 min)
+Martincourt;54380;54;89;Pont-à-Mousson;20;17;37;direct;11;Dieulouard (20 min)
+Onville;54890;54;501;Onville;5;32;37;direct;3;Pagny-sur-Moselle (20 min), Novéant-sur-Moselle (20 min)
+Vandelainville;54890;54;144;Onville;5;32;37;direct;3;Pagny-sur-Moselle (15 min), Novéant-sur-Moselle (15 min)
+Vandières;54121;54;934;Vandières;5;32;37;direct;2;Pont-à-Mousson (15 min), Pagny-sur-Moselle (10 min), Novéant-sur-Moselle (20 min)
+Vittonville;54700;54;126;Pont-à-Mousson;20;17;37;direct;11;Novéant-sur-Moselle (10 min), Vandières (20 min), Ars-sur-Moselle (20 min)
+Allain;54170;54;490;Fontenoy-sur-Moselle;20;18;38;direct;2;Toul (20 min), Pont-Saint-Vincent (20 min)
+Andilly;54200;54;275;Fontenoy-sur-Moselle;20;18;38;direct;2;Toul (20 min)
+Bulligny;54113;54;538;Fontenoy-sur-Moselle;20;18;38;direct;2;Toul (20 min)
+Charmes;88130;88;4484;Charmes;5;33;38;direct;4;Bayon (20 min), Vincey (15 min), Châtel - Nomexy (15 min), Igney (20 min)
+Crion;54300;54;112;Lunéville;20;18;38;direct;8;
+Crézilles;54113;54;291;Fontenoy-sur-Moselle;20;18;38;direct;2;Toul (20 min)
+Domjevin;54450;54;268;Lunéville;20;18;38;direct;8;Saint-Clément - Laronxe (20 min), Chenevières (20 min), Azerailles (20 min)
+Einville-au-Jard;54370;54;1053;Lunéville;20;18;38;direct;8;
+Essegney;88130;88;747;Charmes;5;33;38;direct;4;Vincey (10 min), Bayon (20 min), Châtel - Nomexy (20 min), Igney (20 min)
+Fréménil;54450;54;222;Lunéville;20;18;38;direct;8;Saint-Clément - Laronxe (20 min), Chenevières (20 min), Azerailles (20 min)
+Louvigny;57420;57;880;Belleville;20;18;38;direct;4;
+Marainviller;54300;54;704;Lunéville;20;18;38;direct;8;Saint-Clément - Laronxe (15 min), Chenevières (20 min)
+Pagny-sur-Meuse;55190;55;1036;Fontenoy-sur-Moselle;20;18;38;direct;2;Toul (20 min), Commercy (20 min)
+Raville-sur-Sânon;54370;54;106;Lunéville;20;18;38;direct;8;
+Royaumeix;54200;54;385;Fontenoy-sur-Moselle;20;18;38;direct;2;Toul (20 min)
+Valhey;54370;54;158;Lunéville;20;18;38;direct;8;
+Blénod-lès-Toul;54113;54;1013;Toul;15;24;39;direct;5;Fontenoy-sur-Moselle (20 min)
+Bouvron;54200;54;196;Toul;15;24;39;direct;5;Fontenoy-sur-Moselle (20 min)
+Charmes-la-Côte;54113;54;315;Toul;15;24;39;direct;5;Fontenoy-sur-Moselle (20 min)
+Domgermain;54119;54;1120;Toul;15;24;39;direct;5;Fontenoy-sur-Moselle (20 min)
+Gerbéviller;54830;54;1316;Einvaux;20;19;39;direct;2;Mont-sur-Meurthe (15 min), Saint-Clément - Laronxe (20 min), Chenevières (20 min)
+Giriviller;54830;54;71;Einvaux;20;19;39;direct;2;Bayon (20 min)
+Haudonville;54830;54;82;Einvaux;20;19;39;direct;2;Mont-sur-Meurthe (15 min)
+Lagney;54200;54;500;Toul;15;24;39;direct;5;
+Lucey;54200;54;623;Toul;15;24;39;direct;5;
+Mattexey;54830;54;62;Einvaux;20;19;39;direct;2;Bayon (20 min)
+Mont-le-Vignoble;54113;54;421;Toul;15;24;39;direct;5;Fontenoy-sur-Moselle (20 min)
+Moutrot;54113;54;327;Toul;15;24;39;direct;5;Fontenoy-sur-Moselle (20 min)
+Ménil-la-Tour;54200;54;342;Toul;15;24;39;direct;5;
+Seranville;54830;54;102;Einvaux;20;19;39;direct;2;Bayon (20 min), Chenevières (20 min)
+Fraimbois;54300;54;348;Saint-Clément - Laronxe;10;30;40;direct;2;Rosières-aux-Salines (20 min), Lunéville (20 min), Chenevières (10 min), Mont-sur-Meurthe (20 min), Ménil Flin (15 min), Azerailles (15 min), Baccarat (20 min), Bertrichamps (20 min)
+Gripport;54290;54;264;Bayon;15;25;40;direct;4;Charmes (15 min), Vincey (20 min), Châtel - Nomexy (20 min), Igney (20 min)
+Houdelmont;54330;54;363;Pont-Saint-Vincent;15;25;40;direct;4;Messein (20 min), Neuves-Maisons (20 min)
+Lebeuville;54740;54;146;Bayon;15;25;40;direct;4;Charmes (20 min), Vincey (20 min), Châtel - Nomexy (20 min)
+Leménil-Mitry;54740;54;2;Bayon;15;25;40;direct;4;Charmes (20 min)
+Mangonville;54290;54;208;Bayon;15;25;40;direct;4;Einvaux (20 min), Charmes (20 min)
+Marthemont;54330;54;52;Pont-Saint-Vincent;15;25;40;direct;4;Messein (20 min), Neuves-Maisons (20 min)
+Neuviller-sur-Moselle;54290;54;250;Bayon;15;25;40;direct;4;Einvaux (20 min)
+Pierreville;54160;54;299;Pont-Saint-Vincent;15;25;40;direct;4;Messein (20 min), Neuves-Maisons (20 min)
+Saint-Boingt;54290;54;76;Bayon;15;25;40;direct;4;Einvaux (20 min), Charmes (20 min)
+Saint-Rémy-aux-Bois;54290;54;66;Bayon;15;25;40;direct;4;Charmes (15 min), Vincey (20 min)
+Thuilley-aux-Groseilles;54170;54;447;Pont-Saint-Vincent;15;25;40;direct;4;Messein (20 min), Neuves-Maisons (20 min)
+Vennezey;54830;54;37;Bayon;15;25;40;direct;4;Einvaux (20 min)
+Viterne;54123;54;738;Pont-Saint-Vincent;15;25;40;direct;4;Messein (20 min), Neuves-Maisons (20 min)
+Bratte;54610;54;46;Dieulouard;20;21;41;direct;7;
+Domèvre-en-Haye;54385;54;410;Dieulouard;20;21;41;direct;7;
+Jeandelaincourt;54114;54;785;Dieulouard;20;21;41;direct;7;
+Nomeny;54610;54;1142;Dieulouard;20;21;41;direct;7;
+Chenevières;54122;54;469;Chenevières;5;37;42;direct;2;Saint-Clément - Laronxe (10 min), Lunéville (20 min), Ménil Flin (5 min), Azerailles (15 min), Baccarat (20 min), Bertrichamps (20 min)
+Gorze;57680;57;1120;Onville;10;32;42;direct;3;Pagny-sur-Moselle (20 min), Novéant-sur-Moselle (15 min), Ars-sur-Moselle (15 min)
+Rembercourt-sur-Mad;54470;54;164;Onville;10;32;42;direct;3;
+Vathiménil;54122;54;317;Chenevières;5;37;42;direct;2;Saint-Clément - Laronxe (10 min), Lunéville (20 min), Ménil Flin (10 min), Azerailles (15 min), Baccarat (20 min), Bertrichamps (20 min)
+Villecey-sur-Mad;54890;54;344;Onville;10;32;42;direct;3;Pagny-sur-Moselle (20 min), Novéant-sur-Moselle (20 min)
+Villers-sous-Prény;54700;54;332;Vandières;10;32;42;direct;2;Pont-à-Mousson (20 min), Pagny-sur-Moselle (15 min)
+Waville;54890;54;433;Onville;10;32;42;direct;3;Novéant-sur-Moselle (20 min)
+Langley;88130;88;140;Charmes;10;33;43;direct;4;Vincey (10 min), Châtel - Nomexy (15 min), Igney (20 min)
+Portieux;88330;88;1224;Vincey;5;38;43;direct;4;Charmes (15 min), Châtel - Nomexy (15 min), Igney (20 min)
+Vincey;88450;88;2053;Vincey;5;38;43;direct;4;Charmes (15 min), Châtel - Nomexy (15 min), Igney (15 min), Thaon (20 min)
+Bagneux;54170;54;127;Toul;20;24;44;direct;5;
+Boucq;54200;54;359;Toul;20;24;44;direct;5;
+Colombey-les-Belles;54170;54;1416;Toul;20;24;44;direct;5;
+Corny-sur-Moselle;57680;57;2168;Novéant-sur-Moselle;5;39;44;direct;4;Pagny-sur-Moselle (15 min), Onville (20 min), Ars-sur-Moselle (15 min)
+Foug;54570;54;2628;Toul;20;24;44;direct;5;
+Laneuveville-derrière-Foug;54570;54;155;Toul;20;24;44;direct;5;
+Lay-Saint-Remy;54570;54;340;Toul;20;24;44;direct;5;
+Novéant-sur-Moselle;57680;57;1844;Novéant-sur-Moselle;5;39;44;direct;4;Pagny-sur-Moselle (15 min), Onville (15 min), Vandières (20 min), Ars-sur-Moselle (15 min)
+Ourches-sur-Meuse;55190;55;218;Toul;20;24;44;direct;5;
+Sanzey;54200;54;137;Toul;20;24;44;direct;5;
+Trondes;54570;54;522;Toul;20;24;44;direct;5;
+Brouville;54120;54;115;Saint-Clément - Laronxe;15;30;45;direct;2;Azerailles (10 min), Ménil Flin (15 min), Chenevières (20 min), Baccarat (15 min), Bertrichamps (15 min), Raon-l'Étape (20 min)
+Crantenoy;54740;54;147;Bayon;20;25;45;direct;4;Charmes (20 min)
+Crépey;54170;54;388;Pont-Saint-Vincent;20;25;45;direct;4;
+Essey-la-Côte;54830;54;76;Bayon;20;25;45;direct;4;Charmes (20 min)
+Germiny;54170;54;188;Pont-Saint-Vincent;20;25;45;direct;4;
+Germonville;54740;54;133;Bayon;20;25;45;direct;4;Charmes (15 min), Vincey (20 min), Châtel - Nomexy (20 min)
+Gélacourt;54120;54;191;Saint-Clément - Laronxe;15;30;45;direct;2;Azerailles (10 min), Baccarat (10 min), Ménil Flin (15 min), Chenevières (20 min), Bertrichamps (15 min), Thiaville-sur-Meurthe (20 min), Raon-l'Étape (20 min)
+Hablainville;54120;54;220;Saint-Clément - Laronxe;15;30;45;direct;2;Chenevières (15 min), Azerailles (10 min), Ménil Flin (15 min), Baccarat (15 min), Bertrichamps (20 min)
+Houdreville;54330;54;403;Pont-Saint-Vincent;20;25;45;direct;4;
+Moyen;54118;54;517;Saint-Clément - Laronxe;15;30;45;direct;2;Mont-sur-Meurthe (20 min), Chenevières (15 min), Ménil Flin (15 min), Azerailles (20 min)
+Ormes-et-Ville;54740;54;218;Bayon;20;25;45;direct;4;
+Parey-Saint-Césaire;54330;54;248;Pont-Saint-Vincent;20;25;45;direct;4;
+Saint-Remimont;54740;54;324;Bayon;20;25;45;direct;4;
+Socourt;88130;88;282;Bayon;20;25;45;direct;4;Charmes (15 min), Vincey (15 min), Châtel - Nomexy (20 min), Igney (20 min)
+Thiaucourt-Regniéville;54470;54;1120;Pagny-sur-Moselle;20;25;45;direct;9;Onville (20 min)
+Thélod;54330;54;251;Pont-Saint-Vincent;20;25;45;direct;4;
+Vaudeville;54740;54;166;Bayon;20;25;45;direct;4;
+Vaudigny;54740;54;84;Bayon;20;25;45;direct;4;Charmes (20 min)
+Viéville-en-Haye;54470;54;141;Pagny-sur-Moselle;20;25;45;direct;9;Vandières (20 min)
+Commercy;55200;55;5350;Commercy;5;41;46;direct;3;
+Flin;54122;54;398;Ménil Flin;5;41;46;direct;2;Chenevières (10 min), Saint-Clément - Laronxe (15 min), Azerailles (10 min), Baccarat (20 min), Bertrichamps (20 min)
+Chambley-Bussières;54890;54;729;Onville;15;32;47;direct;3;
+Charey;54470;54;88;Onville;15;32;47;direct;3;
+Jaulny;54470;54;220;Onville;15;32;47;direct;3;Pagny-sur-Moselle (20 min)
+Mars-la-Tour;54800;54;875;Onville;15;32;47;direct;3;Conflans - Jarny (20 min)
+Puxieux;54800;54;221;Onville;15;32;47;direct;3;
+Saint-Julien-lès-Gorze;54470;54;162;Onville;15;32;47;direct;3;
+Tronville;54800;54;200;Onville;15;32;47;direct;3;
+Vilcey-sur-Trey;54700;54;145;Vandières;15;32;47;direct;2;Pagny-sur-Moselle (20 min)
+Avrainville;88130;88;111;Charmes;15;33;48;direct;4;Vincey (20 min), Châtel - Nomexy (20 min)
+Bouxurulles;88130;88;176;Charmes;15;33;48;direct;4;Vincey (20 min), Châtel - Nomexy (20 min), Igney (20 min)
+Brantigny;88130;88;198;Charmes;15;33;48;direct;4;Vincey (15 min), Châtel - Nomexy (15 min), Igney (15 min), Thaon (20 min)
+Châtel-sur-Moselle;88330;88;1723;Châtel - Nomexy;5;43;48;direct;4;Vincey (15 min), Charmes (20 min), Igney (15 min), Thaon (20 min)
+Damas-aux-Bois;88330;88;273;Charmes;15;33;48;direct;4;Vincey (20 min), Châtel - Nomexy (20 min)
+Florémont;88130;88;467;Charmes;15;33;48;direct;4;Vincey (15 min), Châtel - Nomexy (15 min), Igney (20 min)
+Le Ban-Saint-Martin;57050;57;4684;Metz;10;38;48;direct;8;Metz Nord (10 min), Ars-sur-Moselle (20 min), Hagondange (20 min)
+Metz;57000;57;122572;Metz;10;38;48;direct;8;Metz Nord (10 min), Hagondange (20 min)
+Montigny-lès-Metz;57950;57;21718;Metz;10;38;48;direct;8;Ars-sur-Moselle (20 min), Metz Nord (20 min)
+Moriville;88330;88;443;Vincey;10;38;48;direct;4;Châtel - Nomexy (10 min), Charmes (20 min), Igney (20 min)
+Nomexy;88440;88;1905;Châtel - Nomexy;5;43;48;direct;4;Vincey (15 min), Igney (10 min), Charmes (20 min), Thaon (15 min)
+Rugney;88130;88;130;Charmes;15;33;48;direct;4;Vincey (15 min), Châtel - Nomexy (20 min), Igney (20 min)
+Savigny;88130;88;211;Charmes;15;33;48;direct;4;Vincey (20 min), Châtel - Nomexy (20 min)
+Ubexy;88130;88;170;Charmes;15;33;48;direct;4;Vincey (15 min), Châtel - Nomexy (15 min), Igney (20 min)
+Varmonzey;88450;88;25;Charmes;15;33;48;direct;4;Vincey (15 min), Châtel - Nomexy (15 min), Igney (20 min)
+Évaux-et-Ménil;88450;88;350;Vincey;10;38;48;direct;4;Charmes (15 min), Châtel - Nomexy (15 min), Igney (15 min), Thaon (20 min)
+Ancy-Dornot;57130;57;1490;Novéant-sur-Moselle;10;39;49;direct;4;Pagny-sur-Moselle (20 min), Ars-sur-Moselle (10 min), Onville (20 min)
+Jouy-aux-Arches;57130;57;1430;Novéant-sur-Moselle;10;39;49;direct;4;Pagny-sur-Moselle (20 min), Ars-sur-Moselle (10 min), Metz (20 min), Metz Nord (20 min)
+Sarrebourg;57400;57;12170;Sarrebourg;5;44;49;direct;2;
+Azerailles;54122;54;786;Azerailles;5;45;50;direct;2;Saint-Clément - Laronxe (15 min), Ménil Flin (10 min), Chenevières (15 min), Baccarat (10 min), Bertrichamps (15 min), Thiaville-sur-Meurthe (20 min), Raon-l'Étape (20 min)
+Bertrichamps;54120;54;1081;Saint-Clément - Laronxe;20;30;50;direct;2;Bertrichamps (5 min), Chenevières (20 min), Azerailles (15 min), Baccarat (15 min), Ménil Flin (20 min), Thiaville-sur-Meurthe (10 min), Raon-l'Étape (15 min)
+Blémerey;54450;54;56;Saint-Clément - Laronxe;20;30;50;direct;2;
+Buriville;54450;54;69;Saint-Clément - Laronxe;20;30;50;direct;2;Chenevières (20 min), Azerailles (15 min), Ménil Flin (20 min)
+Laneuveville-aux-Bois;54370;54;300;Saint-Clément - Laronxe;20;30;50;direct;2;
+Merviller;54120;54;327;Saint-Clément - Laronxe;20;30;50;direct;2;Baccarat (10 min), Chenevières (20 min), Azerailles (15 min), Ménil Flin (20 min), Bertrichamps (15 min), Thiaville-sur-Meurthe (20 min), Raon-l'Étape (20 min)
+Ogéviller;54450;54;276;Saint-Clément - Laronxe;20;30;50;direct;2;Chenevières (20 min), Azerailles (15 min), Ménil Flin (20 min), Baccarat (20 min)
+Reherrey;54120;54;146;Saint-Clément - Laronxe;20;30;50;direct;2;Chenevières (20 min), Azerailles (15 min), Baccarat (15 min), Ménil Flin (20 min), Bertrichamps (20 min)
+Vallois;54830;54;121;Saint-Clément - Laronxe;20;30;50;direct;2;Chenevières (20 min), Ménil Flin (20 min)
+Vého;54450;54;112;Saint-Clément - Laronxe;20;30;50;direct;2;
+Ars-sur-Moselle;57130;57;4616;Ars-sur-Moselle;5;46;51;direct;4;Novéant-sur-Moselle (15 min), Metz (20 min), Metz Nord (20 min)
+Boncourt-sur-Meuse;55200;55;313;Commercy;10;41;51;direct;3;
+Euville;55200;55;1630;Commercy;10;41;51;direct;3;
+Lérouville;55200;55;1358;Commercy;10;41;51;direct;3;
+Vignot;55200;55;1269;Commercy;10;41;51;direct;3;
+Dampvitoux;54470;54;55;Onville;20;32;52;direct;3;
+Dommartin-la-Chaussée;54470;54;29;Onville;20;32;52;direct;3;
+Fontenoy-la-Joûte;54122;54;311;Chenevières;15;37;52;direct;2;Saint-Clément - Laronxe (20 min), Ménil Flin (15 min), Azerailles (15 min), Baccarat (15 min), Bertrichamps (20 min)
+Glonville;54122;54;385;Chenevières;15;37;52;direct;2;Azerailles (10 min), Saint-Clément - Laronxe (20 min), Baccarat (10 min), Ménil Flin (15 min), Bertrichamps (15 min), Thiaville-sur-Meurthe (20 min), Raon-l'Étape (20 min)
+Hagéville;54470;54;111;Onville;20;32;52;direct;3;
+Igney;88150;88;1133;Igney;5;47;52;direct;3;Châtel - Nomexy (10 min), Vincey (15 min), Charmes (20 min), Thaon (15 min)
+Rezonville-Vionville;57130;57;517;Onville;20;32;52;direct;3;Novéant-sur-Moselle (20 min), Ars-sur-Moselle (20 min)
+Sponville;54800;54;108;Onville;20;32;52;direct;3;
+Xammes;54470;54;174;Onville;20;32;52;direct;3;
+Xonville;54800;54;108;Onville;20;32;52;direct;3;
+Ambacourt;88500;88;300;Charmes;20;33;53;direct;4;
+Augny;57685;57;2207;Metz;15;38;53;direct;8;Novéant-sur-Moselle (15 min), Ars-sur-Moselle (20 min), Metz Nord (20 min)
+Baccarat;54120;54;4089;Baccarat;5;48;53;direct;3;Saint-Clément - Laronxe (20 min), Chenevières (20 min), Azerailles (15 min), Bertrichamps (10 min), Ménil Flin (20 min), Thiaville-sur-Meurthe (15 min), Raon-l'Étape (15 min)
+Battexey;88130;88;31;Charmes;20;33;53;direct;4;
+Bettegney-Saint-Brice;88450;88;163;Châtel - Nomexy;10;43;53;direct;4;Vincey (15 min), Charmes (20 min), Igney (15 min), Thaon (20 min)
+Bettoncourt;88500;88;88;Charmes;20;33;53;direct;4;Vincey (20 min)
+Bralleville;54740;54;171;Charmes;20;33;53;direct;4;Vincey (20 min)
+Deneuvre;54120;54;454;Baccarat;5;48;53;direct;3;Saint-Clément - Laronxe (20 min), Chenevières (20 min), Azerailles (15 min), Ménil Flin (20 min), Bertrichamps (15 min), Thiaville-sur-Meurthe (15 min), Raon-l'Étape (20 min)
+Frizon;88440;88;485;Châtel - Nomexy;10;43;53;direct;4;Vincey (15 min), Igney (10 min), Charmes (20 min), Thaon (15 min)
+Gircourt-lès-Viéville;88500;88;183;Charmes;20;33;53;direct;4;Vincey (20 min)
+Gugney-aux-Aulx;88450;88;172;Vincey;15;38;53;direct;4;Charmes (20 min), Châtel - Nomexy (15 min), Igney (20 min)
+Haillainville;88330;88;181;Charmes;20;33;53;direct;4;
+Hergugney;88130;88;134;Charmes;20;33;53;direct;4;Vincey (20 min), Châtel - Nomexy (20 min)
+Jorxey;88500;88;81;Charmes;20;33;53;direct;4;Vincey (20 min), Châtel - Nomexy (20 min), Igney (20 min)
+Jussy;57130;57;466;Metz;15;38;53;direct;8;Ars-sur-Moselle (10 min), Novéant-sur-Moselle (20 min), Metz Nord (20 min)
+La Maxe;57140;57;1056;Metz;15;38;53;direct;8;Metz Nord (15 min), Hagondange (20 min), Uckange (20 min)
+Longeville-lès-Metz;57050;57;4102;Metz;15;38;53;direct;8;Ars-sur-Moselle (20 min), Metz Nord (15 min)
+Madegney;88450;88;117;Vincey;15;38;53;direct;4;Charmes (20 min), Châtel - Nomexy (15 min), Igney (20 min)
+Marly;57155;57;10286;Metz;15;38;53;direct;8;Novéant-sur-Moselle (20 min), Metz Nord (20 min)
+Mazeley;88150;88;266;Châtel - Nomexy;10;43;53;direct;4;Vincey (20 min), Igney (15 min), Thaon (20 min)
+Moulins-lès-Metz;57160;57;5265;Metz;15;38;53;direct;8;Ars-sur-Moselle (15 min), Novéant-sur-Moselle (20 min), Metz Nord (15 min)
+Pont-sur-Madon;88500;88;178;Charmes;20;33;53;direct;4;
+Rapey;88130;88;24;Charmes;20;33;53;direct;4;Vincey (20 min), Châtel - Nomexy (20 min), Igney (20 min)
+Regney;88450;88;99;Vincey;15;38;53;direct;4;Charmes (20 min), Châtel - Nomexy (15 min), Igney (15 min), Thaon (20 min)
+Saint-Julien-lès-Metz;57070;57;3554;Metz;15;38;53;direct;8;Metz Nord (15 min), Hagondange (20 min)
+Saint-Vallier;88270;88;100;Vincey;15;38;53;direct;4;Châtel - Nomexy (15 min), Igney (15 min), Thaon (20 min)
+Sainte-Ruffine;57130;57;623;Metz;15;38;53;direct;8;Ars-sur-Moselle (15 min), Metz Nord (15 min)
+Scy-Chazelles;57160;57;2753;Metz;15;38;53;direct;8;Ars-sur-Moselle (15 min), Metz Nord (15 min)
+Vantoux;57070;57;823;Metz;15;38;53;direct;8;Metz Nord (15 min)
+Vaubexy;88500;88;125;Charmes;20;33;53;direct;4;Vincey (20 min), Châtel - Nomexy (20 min)
+Vaux;57130;57;792;Metz;15;38;53;direct;8;Ars-sur-Moselle (10 min), Novéant-sur-Moselle (20 min), Metz Nord (15 min)
+Vaxoncourt;88330;88;507;Châtel - Nomexy;10;43;53;direct;4;Vincey (20 min), Thaon (15 min), Igney (20 min)
+Vomécourt-sur-Madon;88500;88;67;Charmes;20;33;53;direct;4;Vincey (20 min)
+Xaronval;88130;88;107;Charmes;20;33;53;direct;4;Vincey (20 min)
+Xirocourt;54740;54;456;Charmes;20;33;53;direct;4;Vincey (20 min)
+Buhl-Lorraine;57400;57;1204;Sarrebourg;10;44;54;direct;2;
+Conflans-en-Jarnisy;54800;54;2389;Conflans - Jarny;5;49;54;direct;2;
+Féy;57420;57;754;Novéant-sur-Moselle;15;39;54;direct;4;Metz (20 min), Ars-sur-Moselle (20 min)
+Imling;57400;57;685;Sarrebourg;10;44;54;direct;2;
+Jarny;54800;54;8050;Conflans - Jarny;5;49;54;direct;2;
+Lorry-Mardigny;57420;57;683;Novéant-sur-Moselle;15;39;54;direct;4;
+Marieulles;57420;57;700;Novéant-sur-Moselle;15;39;54;direct;4;
+Neufchâteau;88300;88;6732;Neufchâteau;5;49;54;direct;2;
+Sarraltroff;57400;57;789;Sarrebourg;10;44;54;direct;2;
+Pettonville;54120;54;65;Azerailles;10;45;55;direct;2;Saint-Clément - Laronxe (20 min), Ménil Flin (15 min), Chenevières (20 min), Baccarat (20 min), Bertrichamps (20 min)
+Réclonville;54450;54;68;Azerailles;10;45;55;direct;2;Saint-Clément - Laronxe (20 min), Chenevières (20 min), Ménil Flin (20 min), Baccarat (20 min), Bertrichamps (20 min)
+Thaon-les-Vosges;88150;88;8547;Thaon;5;50;55;direct;4;Igney (10 min), Châtel - Nomexy (15 min), Vincey (20 min), Épinal (20 min)
+Vaxainville;54120;54;83;Azerailles;10;45;55;direct;2;Saint-Clément - Laronxe (20 min), Ménil Flin (15 min), Chenevières (20 min), Baccarat (15 min), Bertrichamps (20 min)
+Chonville-Malaumont;55200;55;207;Commercy;15;41;56;direct;3;
+Domptail;88700;88;334;Ménil Flin;15;41;56;direct;2;Chenevières (20 min), Azerailles (20 min), Baccarat (20 min)
+Laneuville-au-Rupt;55190;55;192;Commercy;15;41;56;direct;3;
+Ménil-la-Horgne;55190;55;180;Commercy;15;41;56;direct;3;
+Pont-sur-Meuse;55200;55;131;Commercy;15;41;56;direct;3;
+Saint-Julien-sous-les-Côtes;55200;55;138;Commercy;15;41;56;direct;3;
+Saulvaux;55500;55;111;Commercy;15;41;56;direct;3;
+Sorcy-Saint-Martin;55190;55;1046;Commercy;15;41;56;direct;3;
+Vadonville;55200;55;245;Commercy;15;41;56;direct;3;
+Void-Vacon;55190;55;1599;Commercy;15;41;56;direct;3;
+Magnières;54129;54;290;Chenevières;20;37;57;direct;2;Ménil Flin (20 min)
+Antilly;57640;57;198;Metz;20;38;58;direct;8;Hagondange (20 min), Metz Nord (20 min), Uckange (20 min)
+Argancy;57640;57;1381;Metz;20;38;58;direct;8;Hagondange (15 min), Metz Nord (15 min), Uckange (20 min)
+Ay-sur-Moselle;57300;57;1601;Metz;20;38;58;direct;8;Hagondange (10 min), Uckange (15 min), Metz Nord (20 min)
+Bousse;57310;57;3236;Metz;20;38;58;direct;8;Hagondange (15 min), Uckange (15 min), Metz Nord (20 min)
+Bouxières-aux-Bois;88270;88;149;Châtel - Nomexy;15;43;58;direct;4;Vincey (20 min), Igney (15 min), Thaon (20 min)
+Chailly-lès-Ennery;57365;57;394;Metz;20;38;58;direct;8;Hagondange (20 min), Metz Nord (20 min), Uckange (20 min)
+Charly-Oradour;57640;57;810;Metz;20;38;58;direct;8;Metz Nord (15 min), Hagondange (20 min)
+Chieulles;57070;57;408;Metz;20;38;58;direct;8;Metz Nord (15 min), Hagondange (20 min)
+Châtel-Saint-Germain;57160;57;1880;Metz;20;38;58;direct;8;Ars-sur-Moselle (20 min), Metz Nord (20 min)
+Coin-lès-Cuvry;57420;57;824;Metz;20;38;58;direct;8;Novéant-sur-Moselle (20 min), Metz Nord (20 min)
+Coin-sur-Seille;57420;57;338;Metz;20;38;58;direct;8;Novéant-sur-Moselle (20 min)
+Cuvry;57420;57;1096;Metz;20;38;58;direct;8;Novéant-sur-Moselle (20 min), Metz Nord (20 min)
+Derbamont;88270;88;100;Vincey;20;38;58;direct;4;Châtel - Nomexy (20 min), Igney (20 min)
+Domèvre-sur-Durbion;88330;88;267;Châtel - Nomexy;15;43;58;direct;4;Thaon (15 min), Igney (20 min)
+Ennery;57365;57;2322;Metz;20;38;58;direct;8;Hagondange (15 min), Metz Nord (20 min), Uckange (20 min)
+Gigney;88390;88;58;Châtel - Nomexy;15;43;58;direct;4;Vincey (20 min), Igney (15 min), Thaon (20 min)
+Hadigny-les-Verrières;88330;88;374;Châtel - Nomexy;15;43;58;direct;4;Vincey (20 min), Igney (20 min), Thaon (20 min)
+Hauconcourt;57280;57;579;Metz;20;38;58;direct;8;Hagondange (15 min), Metz Nord (15 min), Uckange (15 min)
+Lessy;57160;57;794;Metz;20;38;58;direct;8;Ars-sur-Moselle (20 min), Metz Nord (20 min)
+Lorry-lès-Metz;57050;57;1720;Metz;20;38;58;direct;8;Metz Nord (15 min)
+Maizières-lès-Metz;57280;57;11580;Metz;20;38;58;direct;8;Hagondange (15 min), Metz Nord (15 min), Uckange (20 min)
+Malroy;57640;57;353;Metz;20;38;58;direct;8;Metz Nord (15 min), Hagondange (20 min), Uckange (20 min)
+Marange-Silvange;57535;57;6539;Metz;20;38;58;direct;8;Metz Nord (15 min), Hagondange (20 min), Uckange (20 min)
+Mey;57070;57;309;Metz;20;38;58;direct;8;Metz Nord (15 min)
+Mondelange;57300;57;5699;Metz;20;38;58;direct;8;Hagondange (10 min), Uckange (15 min), Metz Nord (20 min)
+Moyemont;88700;88;220;Vincey;20;38;58;direct;4;Châtel - Nomexy (20 min)
+Noisseville;57645;57;1109;Metz;20;38;58;direct;8;
+Nouilly;57645;57;719;Metz;20;38;58;direct;8;
+Ogy-Montoy-Flanville;57530;57;1806;Metz;20;38;58;direct;8;
+Ortoncourt;88700;88;94;Vincey;20;38;58;direct;4;Châtel - Nomexy (20 min)
+Pallegney;88330;88;178;Châtel - Nomexy;15;43;58;direct;4;Vincey (20 min), Thaon (15 min), Igney (20 min)
+Peltre;57245;57;1790;Metz;20;38;58;direct;8;Novéant-sur-Moselle (20 min), Metz Nord (20 min)
+Plappeville;57050;57;2027;Metz;20;38;58;direct;8;Metz Nord (15 min)
+Pouilly;57420;57;963;Metz;20;38;58;direct;8;Novéant-sur-Moselle (20 min), Metz Nord (20 min)
+Pournoy-la-Chétive;57420;57;610;Metz;20;38;58;direct;8;Novéant-sur-Moselle (20 min), Metz Nord (20 min)
+Rehaincourt;88330;88;364;Vincey;20;38;58;direct;4;Châtel - Nomexy (20 min)
+Rozérieulles;57160;57;1334;Metz;20;38;58;direct;8;Ars-sur-Moselle (15 min), Metz Nord (20 min)
+Saint-Genest;88700;88;131;Vincey;20;38;58;direct;4;Châtel - Nomexy (20 min)
+Semécourt;57280;57;1024;Metz;20;38;58;direct;8;Metz Nord (15 min), Hagondange (20 min), Uckange (20 min)
+Talange;57525;57;8120;Metz;20;38;58;direct;8;Hagondange (10 min), Metz Nord (15 min), Uckange (15 min)
+Vany;57070;57;478;Metz;20;38;58;direct;8;Metz Nord (15 min)
+Woippy;57140;57;14967;Metz;20;38;58;direct;8;Metz Nord (10 min)
+Zincourt;88330;88;75;Châtel - Nomexy;15;43;58;direct;4;Vincey (20 min), Thaon (15 min), Igney (20 min)
+Abbéville-lès-Conflans;54800;54;240;Conflans - Jarny;10;49;59;direct;2;
+Boncourt;54800;54;179;Conflans - Jarny;10;49;59;direct;2;
+Brouderdorff;57565;57;987;Sarrebourg;15;44;59;direct;2;
+Brouviller;57635;57;412;Sarrebourg;15;44;59;direct;2;
+Bébing;57830;57;189;Sarrebourg;15;44;59;direct;2;
+Dolving;57400;57;344;Sarrebourg;15;44;59;direct;2;
+Frebécourt;88630;88;341;Neufchâteau;10;49;59;direct;2;
+Friauville;54800;54;364;Conflans - Jarny;10;49;59;direct;2;
+Hagondange;57300;57;9278;Hagondange;5;54;59;direct;4;Metz (20 min), Uckange (15 min), Metz Nord (20 min)
+Haut-Clocher;57400;57;340;Sarrebourg;15;44;59;direct;2;
+Hesse;57400;57;549;Sarrebourg;15;44;59;direct;2;
+Hilbesheim;57400;57;617;Sarrebourg;15;44;59;direct;2;
+Hommarting;57405;57;847;Sarrebourg;15;44;59;direct;2;
+Héming;57830;57;490;Sarrebourg;15;44;59;direct;2;
+Labry;54800;54;1554;Conflans - Jarny;10;49;59;direct;2;
+Langatte;57400;57;627;Sarrebourg;15;44;59;direct;2;
+Lixheim;57635;57;552;Sarrebourg;15;44;59;direct;2;
+Niderviller;57565;57;1138;Sarrebourg;15;44;59;direct;2;
+Oberstinzel;57930;57;316;Sarrebourg;15;44;59;direct;2;
+Rebeuville;88300;88;294;Neufchâteau;10;49;59;direct;2;
+Réding;57445;57;2280;Sarrebourg;15;44;59;direct;2;
+Schneckenbusch;57400;57;314;Sarrebourg;15;44;59;direct;2;
+Sillegny;57420;57;657;Novéant-sur-Moselle;20;39;59;direct;4;
+Chavelot;88150;88;1376;Thaon;10;50;60;direct;4;Châtel - Nomexy (15 min), Igney (15 min), Épinal (20 min)
+Domèvre-sur-Avière;88390;88;439;Thaon;10;50;60;direct;4;Châtel - Nomexy (15 min), Igney (15 min), Épinal (15 min)
+Herbéviller;54450;54;214;Azerailles;15;45;60;direct;2;Ménil Flin (20 min)
+Mignéville;54540;54;170;Azerailles;15;45;60;direct;2;Ménil Flin (20 min), Baccarat (20 min)
+Broussey-Raulecourt;55200;55;283;Commercy;20;41;61;direct;3;
+Frémeréville-sous-les-Côtes;55200;55;129;Commercy;20;41;61;direct;3;
+Geville;55200;55;639;Commercy;20;41;61;direct;3;
+Girauvoisin;55200;55;70;Commercy;20;41;61;direct;3;
+Gravelotte;57130;57;817;Ars-sur-Moselle;15;46;61;direct;4;Novéant-sur-Moselle (20 min)
+Grimaucourt-près-Sampigny;55500;55;95;Commercy;20;41;61;direct;3;
+Mécrin;55300;55;183;Commercy;20;41;61;direct;3;
+Méligny-le-Grand;55190;55;88;Commercy;20;41;61;direct;3;
+Ménarmont;88700;88;58;Ménil Flin;20;41;61;direct;2;Azerailles (20 min), Baccarat (20 min)
+Saint-Aubin-sur-Aire;55500;55;178;Commercy;20;41;61;direct;3;
+Saint-Pierremont;88700;88;153;Ménil Flin;20;41;61;direct;2;Azerailles (20 min), Baccarat (20 min)
+Sampigny;55300;55;692;Commercy;20;41;61;direct;3;
+Troussey;55190;55;467;Commercy;20;41;61;direct;3;
+Xaffévillers;88700;88;131;Ménil Flin;20;41;61;direct;2;Azerailles (20 min), Baccarat (20 min)
+Chantraine;88000;88;3198;Épinal;5;57;62;direct;4;
+Épinal;88000;88;32251;Épinal;5;57;62;direct;4;Igney (20 min), Thaon (20 min)
+Ahéville;88500;88;67;Châtel - Nomexy;20;43;63;direct;4;
+Avillers;88500;88;88;Châtel - Nomexy;20;43;63;direct;4;
+Badménil-aux-Bois;88330;88;135;Châtel - Nomexy;20;43;63;direct;4;
+Bazien;88700;88;79;Baccarat;15;48;63;direct;3;Ménil Flin (20 min), Azerailles (20 min), Bertrichamps (20 min), Thiaville-sur-Meurthe (20 min)
+Bocquegney;88270;88;131;Châtel - Nomexy;20;43;63;direct;4;Igney (20 min), Thaon (20 min), Épinal (20 min)
+Circourt;88270;88;79;Châtel - Nomexy;20;43;63;direct;4;Igney (20 min)
+Damas-et-Bettegney;88270;88;390;Châtel - Nomexy;20;43;63;direct;4;Épinal (20 min)
+Darnieulles;88390;88;1364;Châtel - Nomexy;20;43;63;direct;4;Thaon (20 min), Épinal (20 min)
+Hennecourt;88270;88;343;Châtel - Nomexy;20;43;63;direct;4;Épinal (20 min)
+Lachapelle;54120;54;257;Thiaville-sur-Meurthe;5;58;63;direct;2;Bertrichamps (10 min), Baccarat (15 min), Raon-l'Étape (10 min), Azerailles (20 min)
+Montigny;54540;54;147;Baccarat;15;48;63;direct;3;Azerailles (20 min), Bertrichamps (20 min)
+Ménil-sur-Belvitte;88700;88;288;Baccarat;15;48;63;direct;3;Bertrichamps (20 min), Thiaville-sur-Meurthe (20 min)
+Nossoncourt;88700;88;122;Baccarat;15;48;63;direct;3;Azerailles (20 min)
+Rémilly;57580;57;2070;Rémilly;5;58;63;1 correspondance;4;
+Sainte-Barbe;88700;88;267;Baccarat;15;48;63;direct;3;Thiaville-sur-Meurthe (15 min), Bertrichamps (20 min), Raon-l'Étape (20 min)
+Thiaville-sur-Meurthe;54120;54;597;Thiaville-sur-Meurthe;5;58;63;direct;2;Bertrichamps (10 min), Baccarat (15 min), Raon-l'Étape (10 min), Azerailles (20 min)
+Vacqueville;54540;54;230;Baccarat;15;48;63;direct;3;Azerailles (20 min), Bertrichamps (15 min), Thiaville-sur-Meurthe (20 min), Raon-l'Étape (20 min)
+Villoncourt;88150;88;101;Châtel - Nomexy;20;43;63;direct;4;Thaon (20 min)
+Voimhaut;57580;57;247;Rémilly;5;58;63;1 correspondance;4;
+Amnéville;57360;57;10875;Hagondange;10;54;64;direct;4;Uckange (20 min)
+Arzviller;57405;57;516;Sarrebourg;20;44;64;direct;2;
+Autigny-la-Tour;88300;88;144;Neufchâteau;15;49;64;direct;2;
+Barchain;57830;57;94;Sarrebourg;20;44;64;direct;2;
+Bazoilles-sur-Meuse;88300;88;612;Neufchâteau;15;49;64;direct;2;
+Berthelming;57930;57;509;Sarrebourg;20;44;64;direct;2;
+Bettborn;57930;57;406;Sarrebourg;20;44;64;direct;2;
+Bourscheid;57370;57;173;Sarrebourg;20;44;64;direct;2;
+Brainville;54800;54;167;Conflans - Jarny;15;49;64;direct;2;
+Certilleux;88300;88;216;Neufchâteau;15;49;64;direct;2;
+Circourt-sur-Mouzon;88300;88;186;Neufchâteau;15;49;64;direct;2;
+Coussey;88630;88;716;Neufchâteau;15;49;64;direct;2;
+Dannelbourg;57820;57;505;Sarrebourg;20;44;64;direct;2;Saverne (20 min)
+Diane-Capelle;57830;57;253;Sarrebourg;20;44;64;direct;2;
+Domrémy-la-Pucelle;88630;88;102;Neufchâteau;15;49;64;direct;2;
+Doncourt-lès-Conflans;54800;54;1110;Conflans - Jarny;15;49;64;direct;2;Ars-sur-Moselle (20 min)
+Fréville;88350;88;133;Neufchâteau;15;49;64;direct;2;
+Giraumont;54780;54;1380;Conflans - Jarny;15;49;64;direct;2;
+Gosselming;57930;57;572;Sarrebourg;20;44;64;direct;2;
+Gœrlingen;67320;67;210;Sarrebourg;20;44;64;direct;2;
+Hatrize;54800;54;838;Conflans - Jarny;15;49;64;direct;2;
+Hellering-lès-Fénétrange;57930;57;186;Sarrebourg;20;44;64;direct;2;
+Henridorff;57820;57;706;Sarrebourg;20;44;64;direct;2;
+Hermelange;57790;57;227;Sarrebourg;20;44;64;direct;2;
+Hertzing;57830;57;173;Sarrebourg;20;44;64;direct;2;
+Hérange;57635;57;104;Sarrebourg;20;44;64;direct;2;
+Ibigny;57830;57;90;Sarrebourg;20;44;64;direct;2;
+Jeandelize;54800;54;375;Conflans - Jarny;15;49;64;direct;2;
+Jouaville;54800;54;274;Conflans - Jarny;15;49;64;direct;2;
+Kerprich-aux-Bois;57830;57;197;Sarrebourg;20;44;64;direct;2;
+Landaville;88300;88;288;Neufchâteau;15;49;64;direct;2;
+Liffol-le-Grand;88350;88;2097;Neufchâteau;15;49;64;direct;2;
+Mittelbronn;57370;57;636;Sarrebourg;20;44;64;direct;2;
+Moncel-sur-Vair;88630;88;171;Neufchâteau;15;49;64;direct;2;
+Mont-lès-Neufchâteau;88300;88;267;Neufchâteau;15;49;64;direct;2;
+Neufmoulins;57830;57;34;Sarrebourg;20;44;64;direct;2;
+Nitting;57790;57;529;Sarrebourg;20;44;64;direct;2;
+Ozerailles;54150;54;145;Conflans - Jarny;15;49;64;direct;2;
+Plaine-de-Walsch;57870;57;601;Sarrebourg;20;44;64;direct;2;
+Puxe;54800;54;107;Conflans - Jarny;15;49;64;direct;2;
+Raon-l'Étape;88110;88;5886;Raon-l'Étape;5;59;64;direct;3;Thiaville-sur-Meurthe (10 min), Azerailles (20 min), Bertrichamps (15 min), Baccarat (20 min)
+Rauwiller;67320;67;232;Sarrebourg;20;44;64;direct;2;
+Richeval;57830;57;111;Sarrebourg;20;44;64;direct;2;
+Rouvres-la-Chétive;88170;88;468;Neufchâteau;15;49;64;direct;2;
+Saint-Georges;57830;57;196;Sarrebourg;20;44;64;direct;2;
+Saint-Jean-Kourtzerode;57370;57;647;Sarrebourg;20;44;64;direct;2;
+Saint-Jean-de-Bassel;57930;57;322;Sarrebourg;20;44;64;direct;2;
+Sionne;88630;88;139;Neufchâteau;15;49;64;direct;2;
+Soulosse-sous-Saint-Élophe;88630;88;649;Neufchâteau;15;49;64;direct;2;
+Tilleux;88300;88;67;Neufchâteau;15;49;64;direct;2;
+Veney;54540;54;49;Bertrichamps;10;54;64;direct;2;Azerailles (20 min), Baccarat (20 min), Thiaville-sur-Meurthe (15 min), Raon-l'Étape (20 min)
+Vieux-Lixheim;57635;57;249;Sarrebourg;20;44;64;direct;2;
+Ville-sur-Yron;54800;54;293;Conflans - Jarny;15;49;64;direct;2;
+Vouxey;88170;88;172;Neufchâteau;15;49;64;direct;2;
+Waltembourg;57370;57;227;Sarrebourg;20;44;64;direct;2;
+Xouaxange;57830;57;325;Sarrebourg;20;44;64;direct;2;
+Bayecourt;88150;88;230;Thaon;15;50;65;direct;4;Châtel - Nomexy (20 min), Igney (20 min)
+Deyvillers;88000;88;1379;Thaon;15;50;65;direct;4;Châtel - Nomexy (20 min), Igney (20 min), Épinal (15 min)
+Dogneville;88000;88;1521;Thaon;15;50;65;direct;4;Igney (20 min), Épinal (20 min)
+Domèvre-sur-Vezouze;54450;54;314;Azerailles;20;45;65;direct;2;Baccarat (20 min)
+Fomerey;88390;88;138;Thaon;15;50;65;direct;4;Châtel - Nomexy (20 min), Igney (20 min)
+Jeuxey;88000;88;663;Thaon;15;50;65;direct;4;Châtel - Nomexy (20 min), Igney (20 min), Épinal (15 min)
+Longchamp;88000;88;459;Thaon;15;50;65;direct;4;Igney (20 min), Épinal (20 min)
+Monswiller;67700;67;1995;Saverne;5;60;65;direct;2;
+Saint-Martin;54450;54;53;Azerailles;20;45;65;direct;2;
+Sainte-Pôle;54540;54;177;Azerailles;20;45;65;direct;2;Baccarat (20 min), Bertrichamps (20 min)
+Saverne;67700;67;11460;Saverne;5;60;65;direct;2;
+Uckange;57270;57;7021;Uckange;5;60;65;direct;4;Hagondange (15 min), Metz Nord (20 min)
+Uxegney;88390;88;2237;Thaon;15;50;65;direct;4;Châtel - Nomexy (20 min), Igney (20 min), Épinal (20 min)
+Saint-Ail;54580;54;465;Ars-sur-Moselle;20;46;66;direct;4;
+Saint-Marcel;54800;54;150;Ars-sur-Moselle;20;46;66;direct;4;Conflans - Jarny (20 min)
+Vernéville;57130;57;715;Ars-sur-Moselle;20;46;66;direct;4;Conflans - Jarny (20 min)
+Golbey;88190;88;8832;Épinal;10;57;67;direct;4;Thaon (15 min), Châtel - Nomexy (20 min), Igney (20 min)
+Adaincourt;57580;57;135;Rémilly;10;58;68;1 correspondance;4;
+Ancerville;57580;57;300;Rémilly;10;58;68;1 correspondance;4;
+Ancerviller;54450;54;245;Baccarat;20;48;68;direct;3;
+Anglemont;88700;88;144;Baccarat;20;48;68;direct;3;
+Brû;88700;88;567;Baccarat;20;48;68;direct;3;Raon-l'Étape (20 min)
+Béchy;57580;57;615;Rémilly;10;58;68;1 correspondance;4;
+Chanville;57580;57;147;Rémilly;10;58;68;1 correspondance;4;
+Doncières;88700;88;157;Baccarat;20;48;68;direct;3;
+Han-sur-Nied;57580;57;249;Rémilly;10;58;68;1 correspondance;4;
+Lemud;57580;57;516;Rémilly;10;58;68;1 correspondance;4;
+Pexonne;54540;54;326;Baccarat;20;48;68;direct;3;Bertrichamps (20 min), Raon-l'Étape (20 min)
+Saint-Epvre;57580;57;177;Rémilly;10;58;68;1 correspondance;4;
+Vittoncourt;57580;57;390;Rémilly;10;58;68;1 correspondance;4;
+Allamont;54800;54;156;Conflans - Jarny;20;49;69;direct;2;
+Attignéville;88300;88;219;Neufchâteau;20;49;69;direct;2;
+Auboué;54580;54;2650;Conflans - Jarny;20;49;69;direct;2;
+Aulnois;88300;88;159;Neufchâteau;20;49;69;direct;2;
+Balléville;88170;88;97;Neufchâteau;20;49;69;direct;2;
+Barville;88300;88;79;Neufchâteau;20;49;69;direct;2;
+Batilly;54980;54;1313;Conflans - Jarny;20;49;69;direct;2;
+Bruville;54800;54;217;Conflans - Jarny;20;49;69;direct;2;
+Buzy-Darmont;55400;55;520;Conflans - Jarny;20;49;69;direct;2;
+Châtenois;88170;88;1723;Neufchâteau;20;49;69;direct;2;
+Courcelles-sous-Châtenois;88170;88;74;Neufchâteau;20;49;69;direct;2;
+Dolaincourt;88170;88;85;Neufchâteau;20;49;69;direct;2;
+Fléville-Lixières;54150;54;299;Conflans - Jarny;20;49;69;direct;2;
+Greux;88630;88;130;Neufchâteau;20;49;69;direct;2;
+Hannonville-Suzémont;54800;54;262;Conflans - Jarny;20;49;69;direct;2;
+Harchéchamp;88300;88;87;Neufchâteau;20;49;69;direct;2;
+Harréville-les-Chanteurs;52150;52;259;Neufchâteau;20;49;69;direct;2;
+Houéville;88300;88;43;Neufchâteau;20;49;69;direct;2;
+Lemmecourt;88300;88;23;Neufchâteau;20;49;69;direct;2;
+Les Baroches;54150;54;325;Conflans - Jarny;20;49;69;direct;2;
+Longchamp-sous-Châtenois;88170;88;82;Neufchâteau;20;49;69;direct;2;
+Lubey;54150;54;215;Conflans - Jarny;20;49;69;direct;2;
+Martigny-les-Gerbonvaux;88300;88;121;Neufchâteau;20;49;69;direct;2;
+Maxey-sur-Meuse;88630;88;213;Neufchâteau;20;49;69;direct;2;
+Midrevaux;88630;88;173;Neufchâteau;20;49;69;direct;2;
+Moineville;54580;54;1114;Conflans - Jarny;20;49;69;direct;2;
+Mouaville;54800;54;106;Conflans - Jarny;20;49;69;direct;2;
+Moulotte;55160;55;87;Conflans - Jarny;20;49;69;direct;2;
+Neufmaisons;54540;54;208;Bertrichamps;15;54;69;direct;2;Baccarat (20 min), Raon-l'Étape (15 min), Thiaville-sur-Meurthe (20 min)
+Norroy-le-Sec;54150;54;431;Conflans - Jarny;20;49;69;direct;2;
+Olley;54800;54;220;Conflans - Jarny;20;49;69;direct;2;
+Parfondrupt;55400;55;40;Conflans - Jarny;20;49;69;direct;2;
+Pargny-sous-Mureau;88350;88;190;Neufchâteau;20;49;69;direct;2;
+Pompierre;88300;88;187;Neufchâteau;20;49;69;direct;2;
+Removille;88170;88;189;Neufchâteau;20;49;69;direct;2;
+Saint-Jean-lès-Buzy;55400;55;368;Conflans - Jarny;20;49;69;direct;2;
+Sartes;88300;88;88;Neufchâteau;20;49;69;direct;2;
+Thumeréville;54800;54;103;Conflans - Jarny;20;49;69;direct;2;
+Trémery;57300;57;965;Hagondange;15;54;69;direct;4;Uckange (15 min), Metz Nord (20 min)
+Val de Briey;54150;54;8130;Conflans - Jarny;20;49;69;direct;2;
+Valleroy;54910;54;2375;Conflans - Jarny;20;49;69;direct;2;
+Villers-sous-Pareid;55160;55;77;Conflans - Jarny;20;49;69;direct;2;
+Villouxel;88350;88;83;Neufchâteau;20;49;69;direct;2;
+Arches;88380;88;1617;Thaon;20;50;70;direct;4;Épinal (20 min)
+Archettes;88380;88;1113;Thaon;20;50;70;direct;4;Épinal (20 min)
+Bertrange;57310;57;2941;Uckange;10;60;70;direct;4;Hagondange (20 min)
+Dignonville;88000;88;208;Thaon;20;50;70;direct;4;
+Gottenhouse;67700;67;366;Saverne;10;60;70;direct;2;
+Guénange;57310;57;8083;Uckange;10;60;70;direct;4;Hagondange (20 min)
+Jarménil;88550;88;415;Thaon;20;50;70;direct;4;Épinal (20 min)
+La Baffe;88460;88;631;Thaon;20;50;70;direct;4;Épinal (20 min)
+Ottersthal;67700;67;805;Saverne;10;60;70;direct;2;
+Otterswiller;67700;67;1309;Saverne;10;60;70;direct;2;
+Pouxeux;88550;88;1947;Thaon;20;50;70;direct;4;
+Richemont;57270;57;2175;Uckange;10;60;70;direct;4;Hagondange (15 min), Metz Nord (20 min)
+Saint-Jean-Saverne;67700;67;542;Saverne;10;60;70;direct;2;
+Sanchey;88390;88;963;Thaon;20;50;70;direct;4;Épinal (20 min)
+Sercœur;88600;88;225;Thaon;20;50;70;direct;4;
+Vaudéville;88000;88;199;Thaon;20;50;70;direct;4;
+Les Forges;88390;88;1776;Épinal;15;57;72;direct;4;Thaon (20 min)
+Renauvoid;88390;88;118;Épinal;15;57;72;direct;4;
+Arriance;57580;57;213;Rémilly;15;58;73;1 correspondance;4;
+Aube;57580;57;268;Rémilly;15;58;73;1 correspondance;4;
+Baudrecourt;57580;57;173;Rémilly;15;58;73;1 correspondance;4;
+Bazoncourt;57530;57;526;Rémilly;15;58;73;1 correspondance;4;
+Beux;57580;57;296;Rémilly;15;58;73;1 correspondance;4;
+Buchy;57420;57;101;Rémilly;15;58;73;1 correspondance;4;
+Courcelles-sur-Nied;57530;57;1194;Rémilly;15;58;73;1 correspondance;4;
+Flocourt;57580;57;135;Rémilly;15;58;73;1 correspondance;4;
+Herny;57580;57;515;Rémilly;15;58;73;1 correspondance;4;
+Lucy;57590;57;224;Rémilly;15;58;73;1 correspondance;4;
+Luppy;57580;57;595;Rémilly;15;58;73;1 correspondance;4;
+Morville-sur-Nied;57590;57;121;Rémilly;15;58;73;1 correspondance;4;
+Sanry-sur-Nied;57530;57;426;Rémilly;15;58;73;1 correspondance;4;
+Silly-en-Saulnois;57420;57;35;Rémilly;15;58;73;1 correspondance;4;
+Sorbey;57580;57;387;Rémilly;15;58;73;1 correspondance;4;
+Thimonville;57580;57;133;Rémilly;15;58;73;1 correspondance;4;
+Tragny;57580;57;87;Rémilly;15;58;73;1 correspondance;4;
+Vatimont;57580;57;306;Rémilly;15;58;73;1 correspondance;4;
+Villers-Stoncourt;57530;57;225;Rémilly;15;58;73;1 correspondance;4;
+Clouange;57185;57;3824;Hagondange;20;54;74;direct;4;Uckange (20 min)
+Fenneviller;54540;54;108;Bertrichamps;20;54;74;direct;2;Raon-l'Étape (20 min)
+Flévy;57365;57;602;Hagondange;20;54;74;direct;4;Uckange (20 min)
+La Voivre;88470;88;648;Bertrichamps;20;54;74;direct;2;Thiaville-sur-Meurthe (20 min), Raon-l'Étape (20 min)
+Moyenmoutier;88420;88;3134;Raon-l'Étape;15;59;74;direct;3;Bertrichamps (20 min), Thiaville-sur-Meurthe (20 min)
+Pierrevillers;57120;57;1443;Hagondange;20;54;74;direct;4;Metz Nord (20 min)
+Rombas;57120;57;9371;Hagondange;20;54;74;direct;4;Uckange (20 min)
+Rurange-lès-Thionville;57310;57;2327;Hagondange;20;54;74;direct;4;Uckange (20 min)
+Saint-Benoît-la-Chipotte;88700;88;442;Raon-l'Étape;15;59;74;direct;3;Bertrichamps (20 min), Thiaville-sur-Meurthe (20 min)
+Étival-Clairefontaine;88480;88;2437;Raon-l'Étape;15;59;74;direct;3;Bertrichamps (20 min), Thiaville-sur-Meurthe (20 min)
+Danne-et-Quatre-Vents;57370;57;670;Saverne;15;60;75;direct;2;
+Dettwiller;67490;67;2558;Saverne;15;60;75;direct;2;
+Eckartswiller;67700;67;420;Saverne;15;60;75;direct;2;
+Ernolsheim-lès-Saverne;67330;67;601;Saverne;15;60;75;direct;2;
+Fameck;57290;57;14788;Uckange;15;60;75;direct;4;Hagondange (20 min)
+Florange;57190;57;12035;Uckange;15;60;75;direct;4;
+Furchhausen;67700;67;376;Saverne;15;60;75;direct;2;
+Gandrange;57175;57;3031;Uckange;15;60;75;direct;4;Hagondange (20 min)
+Haegen;67700;67;671;Saverne;15;60;75;direct;2;
+Hattmatt;67330;67;619;Saverne;15;60;75;direct;2;
+Illange;57970;57;1770;Uckange;15;60;75;direct;4;Hagondange (20 min)
+Kleingœft;67440;67;169;Saverne;15;60;75;direct;2;
+Lochwiller;67440;67;371;Saverne;15;60;75;direct;2;
+Lutzelbourg;57820;57;551;Saverne;15;60;75;direct;2;
+Maennolsheim;67700;67;237;Saverne;15;60;75;direct;2;
+Schwenheim;67440;67;742;Saverne;15;60;75;direct;2;
+Serémange-Erzange;57290;57;4251;Uckange;15;60;75;direct;4;Hagondange (20 min)
+Steinbourg;67790;67;1897;Saverne;15;60;75;direct;2;
+Stuckange;57970;57;1515;Uckange;15;60;75;direct;4;Hagondange (20 min)
+Terville;57180;57;7801;Uckange;15;60;75;direct;4;
+Thal-Marmoutier;67440;67;826;Saverne;15;60;75;direct;2;
+Thionville;57100;57;42658;Uckange;15;60;75;direct;4;Hagondange (20 min)
+Waldolwisheim;67700;67;540;Saverne;15;60;75;direct;2;
+Westhouse-Marmoutier;67440;67;372;Saverne;15;60;75;direct;2;
+Wolschheim;67700;67;311;Saverne;15;60;75;direct;2;
+Dinozé;88000;88;648;Épinal;20;57;77;direct;4;
+Uriménil;88220;88;1323;Épinal;20;57;77;direct;4;
+Arraincourt;57380;57;126;Rémilly;20;58;78;1 correspondance;4;
+Bacourt;57590;57;114;Rémilly;20;58;78;1 correspondance;4;
+Brulange;57340;57;99;Rémilly;20;58;78;1 correspondance;4;
+Chenois;57580;57;79;Rémilly;20;58;78;1 correspondance;4;
+Chérisey;57420;57;280;Rémilly;20;58;78;1 correspondance;4;
+Frémery;57590;57;87;Rémilly;20;58;78;1 correspondance;4;
+Guinglange;57690;57;322;Rémilly;20;58;78;1 correspondance;4;
+Hannocourt;57590;57;15;Rémilly;20;58;78;1 correspondance;4;
+Holacourt;57380;57;87;Rémilly;20;58;78;1 correspondance;4;
+Hurbache;88210;88;285;Thiaville-sur-Meurthe;20;58;78;direct;2;Raon-l'Étape (20 min)
+Hémilly;57690;57;136;Rémilly;20;58;78;1 correspondance;4;
+Juville;57590;57;146;Rémilly;20;58;78;1 correspondance;4;
+Laquenexy;57530;57;1255;Rémilly;20;58;78;1 correspondance;4;
+Lesse;57580;57;206;Rémilly;20;58;78;1 correspondance;4;
+Liéhon;57420;57;130;Rémilly;20;58;78;1 correspondance;4;
+Mainvillers;57380;57;318;Rémilly;20;58;78;1 correspondance;4;
+Maizeroy;57530;57;410;Rémilly;20;58;78;1 correspondance;4;
+Many;57380;57;257;Rémilly;20;58;78;1 correspondance;4;
+Moncheux;57420;57;146;Rémilly;20;58;78;1 correspondance;4;
+Pange;57530;57;869;Rémilly;20;58;78;1 correspondance;4;
+Pontoy;57420;57;613;Rémilly;20;58;78;1 correspondance;4;
+Sailly-Achâtel;57420;57;324;Rémilly;20;58;78;1 correspondance;4;
+Saint-Michel-sur-Meurthe;88470;88;1785;Thiaville-sur-Meurthe;20;58;78;direct;2;Raon-l'Étape (20 min)
+Secourt;57420;57;201;Rémilly;20;58;78;1 correspondance;4;
+Servigny-lès-Raville;57530;57;476;Rémilly;20;58;78;1 correspondance;4;
+Solgne;57420;57;1133;Rémilly;20;58;78;1 correspondance;4;
+Vigny;57420;57;389;Rémilly;20;58;78;1 correspondance;4;
+Celles-sur-Plaine;88110;88;737;Raon-l'Étape;20;59;79;direct;3;
+Nompatelize;88470;88;547;Raon-l'Étape;20;59;79;direct;3;
+Pierre-Percée;54540;54;90;Raon-l'Étape;20;59;79;direct;3;
+Saint-Remy;88480;88;518;Raon-l'Étape;20;59;79;direct;3;
+Altenheim;67490;67;229;Saverne;20;60;80;direct;2;
+Basse-Ham;57970;57;2349;Uckange;20;60;80;direct;4;
+Bronvaux;57535;57;503;Metz Nord;20;60;80;1 correspondance;4;
+Distroff;57925;57;1828;Uckange;20;60;80;direct;4;
+Dossenheim-sur-Zinsel;67330;67;1059;Saverne;20;60;80;direct;2;
+Failly;57640;57;532;Metz Nord;20;60;80;1 correspondance;4;
+Friedolsheim;67490;67;263;Saverne;20;60;80;direct;2;
+Fèves;57280;57;1193;Metz Nord;20;60;80;1 correspondance;4;
+Garrebourg;57820;57;485;Saverne;20;60;80;direct;2;
+Gottesheim;67490;67;358;Saverne;20;60;80;direct;2;
+Hayange;57700;57;15806;Uckange;20;60;80;direct;4;
+Hultehouse;57820;57;360;Saverne;20;60;80;direct;2;
+Knutange;57240;57;3199;Uckange;20;60;80;direct;4;
+Knœrsheim;67310;67;188;Saverne;20;60;80;direct;2;
+Kuntzig;57970;57;1359;Uckange;20;60;80;direct;4;
+Landersheim;67700;67;192;Saverne;20;60;80;direct;2;
+Littenheim;67490;67;297;Saverne;20;60;80;direct;2;
+Lupstein;67490;67;830;Saverne;20;60;80;direct;2;
+Marmoutier;67440;67;2699;Saverne;20;60;80;direct;2;
+Metzervisse;57940;57;2277;Uckange;20;60;80;direct;4;
+Neuwiller-lès-Saverne;67330;67;1079;Saverne;20;60;80;direct;2;
+Nilvange;57240;57;4341;Uckange;20;60;80;direct;4;
+Norroy-le-Veneur;57140;57;993;Metz Nord;20;60;80;1 correspondance;4;
+Phalsbourg;57370;57;4688;Saverne;20;60;80;direct;2;
+Plesnois;57140;57;772;Metz Nord;20;60;80;1 correspondance;4;
+Ranguevaux;57700;57;907;Uckange;20;60;80;direct;4;
+Reinhardsmunster;67440;67;430;Saverne;20;60;80;direct;2;
+Reutenbourg;67440;67;388;Saverne;20;60;80;direct;2;
+Saint-Privat-la-Montagne;57855;57;1878;Metz Nord;20;60;80;1 correspondance;4;
+Saulny;57140;57;1590;Metz Nord;20;60;80;1 correspondance;4;
+Vitry-sur-Orne;57185;57;2884;Uckange;20;60;80;direct;4;
+Volstroff;57940;57;2044;Uckange;20;60;80;direct;4;
+Wilwisheim;67270;67;772;Saverne;20;60;80;direct;2;
+Yutz;57970;57;17391;Uckange;20;60;80;direct;4;
+Zehnacker;67310;67;254;Saverne;20;60;80;direct;2;

@@ -59,7 +59,7 @@ def ville(v):
     # a : pour chaque gare d'arrivée, [minutes, départs utiles, correspondances] ou null
     gs=[{'nom':g['nom'],'xy':[round(g['position_geographique']['lon'],4),round(g['position_geographique']['lat'],4)],'a':g['a']} for g in G]
     cs=[{'nom':c['nom'],'cp':c['cp'],'dep':c['dep'],'pop':c['pop'],'xy':c['xy'],'o':c['opts']} for c in C]
-    with open(d+'data.json','w',encoding='utf8',newline='\n') as f: f.write('[\n'+',\n'.join(json.dumps(o,ensure_ascii=False,separators=(',',':')) for o in [{'arrivees':[{'id':a,'nom':n} for a,n in S['arrivees']],'gares':gs}]+cs)+'\n]')
+    with open(d+'data.json','w',encoding='utf8',newline='\n') as f: f.write('[\n'+',\n'.join(json.dumps(o,ensure_ascii=False,separators=(',',':')) for o in [{'arrivees':[{'id':a,'nom':n}|({'trains':1} if par_fichier(v,a) else {}) for a,n in S['arrivees']],'gares':gs}]+cs)+'\n]')
     nb=[]
     for i,(a,dest) in enumerate(S['arrivees']):
         L=sorted(((choix(c,gs,i),c) for c in cs if choix(c,gs,i)),key=lambda t:(t[0][0][1]+gs[t[0][0][0]]['a'][i][0],t[1]['nom']));nb.append(f'{a} {len(L)}')

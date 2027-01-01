@@ -80,10 +80,11 @@
 ],
 "exclues": "Bordeaux",
 "arrivees": [
-"Bordeaux Saint-Jean"
+"Bordeaux Saint-Jean",
+"Pessac"
 ],
-"gares": 65,
-"communes": 561
+"gares": 66,
+"communes": 564
 },
 {
 "id": "nantes",
@@ -122,10 +123,12 @@
 ],
 "exclues": "Nice",
 "arrivees": [
-"Nice-Ville"
+"Nice-Ville",
+"Nice Riquier",
+"Nice Saint-Augustin"
 ],
-"gares": 31,
-"communes": 41
+"gares": 34,
+"communes": 44
 },
 {
 "id": "rennes",
@@ -164,9 +167,151 @@
 ],
 "exclues": "Grenoble",
 "arrivees": [
-"Grenoble"
+"Grenoble",
+"Grenoble Universités - Gières",
+"Échirolles"
 ],
-"gares": 34,
-"communes": 371
+"gares": 37,
+"communes": 397
+},
+{
+"id": "brest",
+"nom": "Brest",
+"xy": [
+-4.4789,
+48.3881
+],
+"exclues": "Brest",
+"arrivees": [
+"Brest"
+],
+"gares": 11,
+"communes": 110
+},
+{
+"id": "clermont",
+"nom": "Clermont-Ferrand",
+"xy": [
+3.1005,
+45.7789
+],
+"exclues": "Clermont-Ferrand",
+"arrivees": [
+"Clermont-Ferrand"
+],
+"gares": 30,
+"communes": 353
+},
+{
+"id": "dijon",
+"nom": "Dijon",
+"xy": [
+5.0272,
+47.3234
+],
+"exclues": "Dijon",
+"arrivees": [
+"Dijon"
+],
+"gares": 41,
+"communes": 621
+},
+{
+"id": "metz",
+"nom": "Metz",
+"xy": [
+6.1766,
+49.1095
+],
+"exclues": "Metz",
+"arrivees": [
+"Metz"
+],
+"gares": 52,
+"communes": 698
+},
+{
+"id": "nancy",
+"nom": "Nancy",
+"xy": [
+6.1746,
+48.6899
+],
+"exclues": "Nancy",
+"arrivees": [
+"Nancy"
+],
+"gares": 56,
+"communes": 780
+},
+{
+"id": "orleans",
+"nom": "Orléans",
+"xy": [
+1.9047,
+47.908
+],
+"exclues": "Orléans",
+"arrivees": [
+"Orléans"
+],
+"gares": 27,
+"communes": 253
+},
+{
+"id": "rouen",
+"nom": "Rouen",
+"xy": [
+1.0941,
+49.4488
+],
+"exclues": "Rouen",
+"arrivees": [
+"Rouen Rive Droite"
+],
+"gares": 36,
+"communes": 713
+},
+{
+"id": "saintetienne",
+"nom": "Saint-Étienne",
+"xy": [
+4.3997,
+45.4434
+],
+"exclues": "Saint-Étienne",
+"arrivees": [
+"Saint-Étienne Châteaucreux"
+],
+"gares": 33,
+"communes": 284
+},
+{
+"id": "toulon",
+"nom": "Toulon",
+"xy": [
+5.9293,
+43.1284
+],
+"exclues": "Toulon",
+"arrivees": [
+"Toulon"
+],
+"gares": 20,
+"communes": 53
+},
+{
+"id": "tours",
+"nom": "Tours",
+"xy": [
+0.6937,
+47.3898
+],
+"exclues": "Tours",
+"arrivees": [
+"Tours"
+],
+"gares": 36,
+"communes": 397
 }
 ]
