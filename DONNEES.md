@@ -6,8 +6,9 @@ Les fichiers du dossier `docs/villes/` sont mis à disposition sous [Open Databa
 |---|---|---|
 | Gares, tracé des voies | [SNCF Open Data](https://data.sncf.com/) | ODbL |
 | Horaires des trains, métros et trams | [Transitous](https://transitous.org/sources/), à partir des données des transporteurs (SNCF, Île-de-France Mobilités, TCL et autres réseaux locaux) | Licence propre à chaque source ; ODbL pour les horaires SNCF |
+| Horaires des trains régionaux de 9 villes et de 5 gares d'arrivée | [SNCF Open Data, fichier GTFS](https://ressources.data.sncf.com/explore/dataset/horaires-sncf/) du 31 décembre 2026 | ODbL |
 | Marche et correspondances | © [contributeurs OpenStreetMap](https://www.openstreetmap.org/copyright), via Transitous | ODbL |
 | Zones et temps de route | [IGN Géoplateforme](https://geoservices.ign.fr/) | [Conditions de la Géoplateforme](https://cartes.gouv.fr/cgu/) |
 | Communes, contours, population | [geo.api.gouv.fr](https://geo.api.gouv.fr/) | Voir le site |
 
-Données extraites le 31 décembre 2026.
+Données extraites entre le 31 décembre 2026 et le 1er janvier 2027.

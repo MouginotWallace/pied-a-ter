@@ -26,7 +26,9 @@ const classe=t=>t<=30?1:t<=45?2:t<=60?3:4;
 const PAYSAGE=['pre','colza','soir','soir'];
 const how=g=>g.corr===0?'direct':g.corr+' correspondance'+(g.corr>1?'s':'');
 const precis=()=>V.id==='lyon'&&A===0;
-const dep=g=>precis()?g.n+' départs entre 6 h et 9 h 30':g.n+' départs pour arriver entre 7 h 30 et 9 h 30';
+const dep=g=>precis()?g.n+' départs entre 6 h et 9 h 30':g.n+` départs pour arriver entre ${debut()} et 9 h 30`;
+// Trains seulement : horaires calculés avec le fichier de la SNCF, sans métro ni tram
+const debut=()=>ARR[A].trains?'7 h 20':'7 h 30';
 const best=c=>{const g=$('gare').value,m=+$('car').value;return c.o.find(([i,d])=>d<=m&&(g===''||i===+g)&&(!$('corr').checked||G[i].corr===0))};
 const etiquette=t=>el('span',t+' min','etq c'+classe(t));
 const lieux=n=>`${fr(n)} ${n>1?'villes et villages':'ville ou village'}`;
@@ -50,7 +52,7 @@ function arret(r){
 }
 function liste(){
  $('res').textContent=titre();$('voir').textContent=rows.length?`Voir ${lieux(rows.length)}`:'Voir les résultats';
- $('source').textContent=`Horaires du mardi 12 janvier 2027, relevés le 31 décembre 2026.`;
+ $('source').textContent=`Horaires du mardi 12 janvier 2027, relevés entre le 31 décembre 2026 et le 1er janvier 2027.`;
  const g=$('gare').value,I=$('info');I.hidden=g==='';
  if(g!==''){const x=G[+g];I.replaceChildren(el('strong','Gare '+de(x.nom)),el('div',`${x.t} min jusqu'à ${ARR[A].nom}, ${how(x)}, ${dep(x)}.`),bouton('Voir toutes les gares','second',()=>{$('gare').value='';run();$('res').focus()}))}
  const L=$('ligne'),d=el('li',null,'depart'),t=el('div');t.append(el('b',ARR[A].nom),el('small','Votre arrivée. Puis du plus proche au plus loin.'));d.append(el('i'),t);
@@ -149,7 +151,7 @@ function arrivee(id){
  gm.forEach((m,i)=>G[i].ok?m.addTo(map):m.remove());
  document.title=`${V.nom}, arrivée ${d} : à combien de minutes voulez-vous vivre ? | Pied-à-TER`;
  $('csv').href=`villes/${V.id}/communes${A?'-'+ARR[A].id:''}.csv`;$('csv').textContent=`télécharger la liste de ${V.nom}, arrivée ${d} (CSV)`;
- $('mtrain').textContent=(precis()?'C\'est la durée habituelle des trajets les plus rapides entre 6 h et 9 h 30, le mardi 12 janvier 2027.':'C\'est la durée habituelle des trajets les plus rapides pour arriver entre 7 h 30 et 9 h 30, le mardi 12 janvier 2027. Ces temps sont estimés\u00a0: comptez quelques minutes d\'écart.')+` Le métro ou le tram est compté quand le train n'arrive pas à ${d}.`;
+ $('mtrain').textContent=ARR[A].trains?`C'est la durée habituelle des trajets les plus rapides pour arriver entre ${debut()} et 9 h 30, le mardi 12 janvier 2027, d'après les horaires de la SNCF. Seuls les trains régionaux comptent : ni métro, ni tram, ni car, ni TGV.`:(precis()?'C\'est la durée habituelle des trajets les plus rapides entre 6 h et 9 h 30, le mardi 12 janvier 2027.':'C\'est la durée habituelle des trajets les plus rapides pour arriver entre 7 h 30 et 9 h 30, le mardi 12 janvier 2027. Ces temps sont estimés\u00a0: comptez quelques minutes d\'écart.')+` Le métro ou le tram est compté quand le train n'arrive pas à ${d}.`;
  $('ligne').classList.add('neuf');setTimeout(()=>$('ligne').classList.remove('neuf'),700);
  theme();run();
  if(garde?.o.length){sel=garde;fiche();$('liste').hidden=true;$('fiche').hidden=false;$('resultats').setAttribute('aria-labelledby','tfiche');peindre()}
@@ -196,7 +198,7 @@ const route=()=>{const [,v,a]=location.hash.match(/^#([a-z]+)-?(.*)$/)||[];retur
 
 async function start(){
  IDX=await lire('villes/index.json');
- $('ville').append(...IDX.map(v=>{const o=el('option',v.nom);o.value=v.id;return o}));
+ $('ville').append(...[...IDX].sort((a,b)=>a.nom.localeCompare(b.nom,'fr')).map(v=>{const o=el('option',v.nom);o.value=v.id;return o}));
  $('ville').addEventListener('change',()=>{location.hash=$('ville').value});
  $('arr').addEventListener('change',()=>{location.hash=V.id+($('arr').selectedIndex?'-'+$('arr').value:'')});
  const bouge=!calme.matches;

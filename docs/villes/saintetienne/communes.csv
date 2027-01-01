@@ -1,0 +1,285 @@
+﻿Commune;Code postal;Département;Habitants;Gare conseillée;Voiture (min max);Gare vers Saint-Étienne Châteaucreux (min);Voiture + train (min max);Trajet;Départs utiles le matin;Autres gares à 20 min ou moins
+Saint-Chamond;42400;42;35646;Saint-Chamond;5;9;14;direct;9;Rive-de-Gier (15 min)
+La Fouillouse;42480;42;4630;La Fouillouse;5;11;16;direct;4;Bouthéon (15 min), Andrézieux-Bouthéon (15 min), Veauche - Saint-Galmier (20 min), Bonson (20 min), Sury-le-Comtal (20 min)
+L'Horme;42152;42;4806;Saint-Chamond;10;9;19;direct;9;Rive-de-Gier (15 min)
+La Ricamarie;42150;42;8039;La Ricamarie;5;14;19;direct;5;Firminy (15 min), Le Chambon-Feugerolles (15 min), Fraisses - Unieux (20 min)
+L'Étrat;42580;42;2879;La Fouillouse;10;11;21;direct;4;Bouthéon (20 min), Andrézieux-Bouthéon (20 min)
+Firminy;42700;42;17060;Firminy;5;17;22;direct;7;Le Chambon-Feugerolles (10 min), La Ricamarie (15 min), Fraisses - Unieux (10 min)
+Rive-de-Gier;42800;42;15242;Rive-de-Gier;5;17;22;direct;9;Saint-Chamond (20 min), Givors (20 min), Givors Canal (20 min)
+Andrézieux-Bouthéon;42160;42;10425;Andrézieux-Bouthéon;5;18;23;direct;4;Bouthéon (10 min), La Fouillouse (15 min), Bonson (10 min), Sury-le-Comtal (15 min), Veauche - Saint-Galmier (20 min)
+Le Chambon-Feugerolles;42500;42;12314;Le Chambon-Feugerolles;5;18;23;direct;5;La Ricamarie (10 min), Firminy (10 min), Fraisses - Unieux (15 min)
+La Grand-Croix;42320;42;4947;Saint-Chamond;15;9;24;direct;9;Rive-de-Gier (10 min), Givors (20 min), Givors Canal (20 min)
+La Talaudière;42350;42;7133;Saint-Chamond;15;9;24;direct;9;
+Saint-Jean-Bonnefonds;42650;42;6563;Saint-Chamond;15;9;24;direct;9;La Fouillouse (20 min), La Ricamarie (20 min)
+Saint-Paul-en-Jarez;42740;42;4699;Saint-Chamond;15;9;24;direct;9;Rive-de-Gier (15 min)
+Veauche;42340;42;8975;Veauche - Saint-Galmier;5;19;24;direct;3;Bouthéon (15 min), La Fouillouse (20 min), Andrézieux-Bouthéon (20 min), Bonson (20 min), Sury-le-Comtal (20 min), Montrond-les-Bains (20 min)
+La Tour-en-Jarez;42580;42;1495;La Fouillouse;15;11;26;direct;4;Bouthéon (20 min)
+Saint-Bonnet-les-Oules;42330;42;1821;La Fouillouse;15;11;26;direct;4;Veauche - Saint-Galmier (15 min), Bouthéon (20 min), Andrézieux-Bouthéon (20 min), Bonson (20 min)
+Saint-Genest-Lerpt;42530;42;6181;La Fouillouse;15;11;26;direct;4;La Ricamarie (15 min), Le Chambon-Feugerolles (20 min)
+Saint-Héand;42570;42;3665;La Fouillouse;15;11;26;direct;4;Veauche - Saint-Galmier (20 min)
+Saint-Just-Saint-Rambert;42170;42;15764;La Fouillouse;15;11;26;direct;4;Bouthéon (15 min), Bonson (10 min), Andrézieux-Bouthéon (15 min), Sury-le-Comtal (15 min), Saint-Romain-le-Puy (20 min)
+Saint-Priest-en-Jarez;42270;42;6471;La Fouillouse;15;11;26;direct;4;Bouthéon (20 min), Andrézieux-Bouthéon (20 min)
+Villars;42390;42;7664;La Fouillouse;15;11;26;direct;4;Bouthéon (20 min), Andrézieux-Bouthéon (20 min)
+Bonson;42160;42;4557;Bonson;5;22;27;direct;4;Andrézieux-Bouthéon (10 min), Bouthéon (15 min), Sury-le-Comtal (10 min), La Fouillouse (20 min), Saint-Romain-le-Puy (20 min)
+Châteauneuf;42800;42;1724;Rive-de-Gier;10;17;27;direct;9;Givors (20 min), Givors Canal (20 min)
+Farnay;42320;42;1355;Rive-de-Gier;10;17;27;direct;9;
+Genilac;42800;42;3839;Rive-de-Gier;10;17;27;direct;9;Saint-Chamond (20 min)
+Lorette;42420;42;4983;Rive-de-Gier;10;17;27;direct;9;Saint-Chamond (20 min), Givors (20 min), Givors Canal (20 min)
+Saint-Ferréol-d'Auroure;43330;43;2441;Firminy;10;17;27;direct;7;Le Chambon-Feugerolles (15 min), La Ricamarie (20 min), Fraisses - Unieux (15 min), Aurec-sur-Loire (20 min), Bas - Monistrol-sur-Loire (20 min)
+Saint-Martin-la-Plaine;42800;42;3764;Rive-de-Gier;10;17;27;direct;9;
+Fraisses;42490;42;3872;Fraisses - Unieux;5;23;28;direct;2;Firminy (10 min), La Ricamarie (15 min), Le Chambon-Feugerolles (15 min), Aurec-sur-Loire (20 min)
+Saint-Cyprien;42160;42;2415;Andrézieux-Bouthéon;10;18;28;direct;4;Bouthéon (15 min), Bonson (10 min), La Fouillouse (20 min), Veauche - Saint-Galmier (15 min), Sury-le-Comtal (15 min), Saint-Romain-le-Puy (20 min)
+Saint-Marcellin-en-Forez;42680;42;5116;Bouthéon;15;13;28;direct;3;Bonson (10 min), Andrézieux-Bouthéon (15 min), Sury-le-Comtal (10 min), La Fouillouse (20 min), Saint-Romain-le-Puy (15 min)
+Saint-Paul-en-Cornillon;42240;42;1352;Fraisses - Unieux;5;23;28;direct;2;Firminy (10 min), La Ricamarie (20 min), Le Chambon-Feugerolles (20 min), Aurec-sur-Loire (15 min)
+Unieux;42240;42;8514;Fraisses - Unieux;5;23;28;direct;2;Firminy (10 min), Le Chambon-Feugerolles (15 min), La Ricamarie (20 min), Aurec-sur-Loire (20 min)
+Cellieu;42320;42;1731;Saint-Chamond;20;9;29;direct;9;Rive-de-Gier (15 min)
+Chagnon;42800;42;527;Saint-Chamond;20;9;29;direct;9;Rive-de-Gier (15 min)
+Chambœuf;42330;42;1767;Veauche - Saint-Galmier;10;19;29;direct;3;La Fouillouse (20 min), Bouthéon (20 min), Andrézieux-Bouthéon (20 min)
+Cuzieu;42330;42;1469;Veauche - Saint-Galmier;10;19;29;direct;3;Bouthéon (20 min), Montrond-les-Bains (15 min)
+La Valla-en-Gier;42131;42;1140;Saint-Chamond;20;9;29;direct;9;
+Roche-la-Molière;42230;42;9843;La Ricamarie;15;14;29;direct;5;Le Chambon-Feugerolles (15 min), La Fouillouse (20 min), Firminy (20 min), Fraisses - Unieux (20 min)
+Sorbiers;42290;42;8116;Saint-Chamond;20;9;29;direct;9;
+Valfleury;42320;42;739;Saint-Chamond;20;9;29;direct;9;Rive-de-Gier (20 min)
+Veauchette;42340;42;1235;Veauche - Saint-Galmier;10;19;29;direct;3;Bouthéon (20 min), Andrézieux-Bouthéon (20 min), Bonson (20 min), Sury-le-Comtal (20 min), Montrond-les-Bains (20 min)
+Aveizieux;42330;42;1701;La Fouillouse;20;11;31;direct;4;Veauche - Saint-Galmier (20 min)
+Sury-le-Comtal;42450;42;6621;Sury-le-Comtal;5;26;31;direct;4;Bonson (10 min), Bouthéon (20 min), Andrézieux-Bouthéon (20 min), Saint-Romain-le-Puy (15 min), Montbrison (20 min)
+Dargoire;42800;42;524;Rive-de-Gier;15;17;32;direct;9;Givors (20 min), Givors Canal (20 min)
+Montrond-les-Bains;42210;42;5652;Montrond-les-Bains;5;27;32;direct;3;Veauche - Saint-Galmier (20 min), Feurs (20 min), Montbrison (20 min)
+Pont-Salomon;43330;43;1875;Firminy;15;17;32;direct;7;Le Chambon-Feugerolles (20 min), Fraisses - Unieux (20 min), Aurec-sur-Loire (20 min), Bas - Monistrol-sur-Loire (20 min)
+Saint-André-le-Puy;42210;42;1530;Montrond-les-Bains;5;27;32;direct;3;Feurs (20 min)
+Saint-Joseph;42800;42;1996;Rive-de-Gier;15;17;32;direct;9;Givors (20 min), Givors Canal (20 min)
+Saint-Romain-en-Gier;69700;69;600;Rive-de-Gier;15;17;32;direct;9;Givors (15 min), Givors Canal (15 min), Grigny le Sablon (20 min)
+Tartaras;42800;42;958;Rive-de-Gier;15;17;32;direct;9;Givors (15 min), Givors Canal (15 min), Grigny le Sablon (20 min)
+Trèves;69420;69;712;Rive-de-Gier;15;17;32;direct;9;Givors (15 min), Givors Canal (15 min), Grigny le Sablon (20 min)
+Aurec-sur-Loire;43110;43;6164;Aurec-sur-Loire;5;28;33;direct;3;Fraisses - Unieux (15 min), Firminy (20 min)
+Boisset-Saint-Priest;42560;42;1298;Bouthéon;20;13;33;direct;3;Bonson (15 min), Andrézieux-Bouthéon (20 min), Sury-le-Comtal (15 min), Saint-Romain-le-Puy (15 min)
+Caloire;42240;42;330;Fraisses - Unieux;10;23;33;direct;2;Firminy (15 min), Aurec-sur-Loire (20 min)
+Givors;69700;69;21379;Givors;5;28;33;direct;9;Givors Canal (10 min), Rive-de-Gier (20 min), Grigny le Sablon (15 min), Vernaison (20 min)
+Saint-Romain-les-Atheux;42660;42;956;Le Chambon-Feugerolles;15;18;33;direct;5;La Ricamarie (20 min), Firminy (20 min)
+Planfoy;42660;42;1075;La Ricamarie;20;14;34;direct;5;Le Chambon-Feugerolles (20 min)
+Rivas;42340;42;747;Veauche - Saint-Galmier;15;19;34;direct;3;Andrézieux-Bouthéon (20 min), Bonson (20 min), Sury-le-Comtal (20 min), Montrond-les-Bains (20 min)
+Saint-Galmier;42330;42;5829;Veauche - Saint-Galmier;15;19;34;direct;3;Montrond-les-Bains (20 min)
+Saint-Just-Malmont;43240;43;4239;La Ricamarie;20;14;34;direct;5;Firminy (20 min), Le Chambon-Feugerolles (20 min), Fraisses - Unieux (20 min)
+Beauvallon;69700;69;4260;Rive-de-Gier;20;17;37;direct;9;Givors (15 min), Givors Canal (15 min), Grigny le Sablon (20 min)
+Bellegarde-en-Forez;42210;42;2019;Montrond-les-Bains;10;27;37;direct;3;Feurs (20 min)
+Chabanière;69440;69;4323;Rive-de-Gier;20;17;37;direct;9;Givors (20 min), Givors Canal (20 min)
+Jonzieux;42660;42;1227;Firminy;20;17;37;direct;7;
+La Chapelle-d'Aurec;43120;43;1115;Firminy;20;17;37;direct;7;Aurec-sur-Loire (15 min), Bas - Monistrol-sur-Loire (20 min)
+La Séauve-sur-Semène;43140;43;1456;Firminy;20;17;37;direct;7;Bas - Monistrol-sur-Loire (20 min)
+La Terrasse-sur-Dorlay;42740;42;778;Rive-de-Gier;20;17;37;direct;9;
+Longes;69420;69;938;Rive-de-Gier;20;17;37;direct;9;Givors (20 min)
+Marclopt;42210;42;552;Montrond-les-Bains;10;27;37;direct;3;Feurs (20 min)
+Monistrol-sur-Loire;43120;43;8823;Firminy;20;17;37;direct;7;Bas - Monistrol-sur-Loire (10 min), Aurec-sur-Loire (20 min)
+Pavezin;42410;42;400;Rive-de-Gier;20;17;37;direct;9;
+Saint-Didier-en-Velay;43140;43;3523;Firminy;20;17;37;direct;7;
+Saint-Romain-en-Jarez;42800;42;1206;Rive-de-Gier;20;17;37;direct;9;
+Saint-Romain-le-Puy;42610;42;4142;Saint-Romain-le-Puy;5;32;37;direct;4;Sury-le-Comtal (10 min), Bonson (20 min), Montbrison (15 min)
+Sainte-Croix-en-Jarez;42800;42;480;Rive-de-Gier;20;17;37;direct;9;
+Échalas;69700;69;1994;Rive-de-Gier;20;17;37;direct;9;Givors (15 min), Givors Canal (20 min)
+Chambles;42170;42;1075;Fraisses - Unieux;15;23;38;direct;2;Firminy (20 min)
+Craintilleux;42210;42;1342;Andrézieux-Bouthéon;20;18;38;direct;4;Veauche - Saint-Galmier (20 min), Bonson (20 min), Sury-le-Comtal (20 min), Montrond-les-Bains (20 min)
+Saint-Genest-Malifaux;42660;42;2921;Le Chambon-Feugerolles;20;18;38;direct;5;
+Saint-Maurice-en-Gourgois;42240;42;1827;Fraisses - Unieux;15;23;38;direct;2;Aurec-sur-Loire (15 min)
+Chevrières;42140;42;1150;Veauche - Saint-Galmier;20;19;39;direct;3;
+Saint-Médard-en-Forez;42330;42;962;Veauche - Saint-Galmier;20;19;39;direct;3;
+Unias;42210;42;469;Veauche - Saint-Galmier;20;19;39;direct;3;Montrond-les-Bains (20 min), Saint-Romain-le-Puy (20 min)
+Feurs;42110;42;8367;Feurs;5;35;40;direct;3;Montrond-les-Bains (20 min), Balbigny (20 min)
+Grigny-sur-Rhône;69520;69;10030;Grigny le Sablon;5;35;40;direct;5;Givors Canal (10 min), Givors (15 min), Vernaison (15 min)
+Margerie-Chantagret;42560;42;860;Sury-le-Comtal;15;26;41;direct;4;Bonson (20 min), Saint-Romain-le-Puy (15 min), Montbrison (20 min)
+Périgneux;42380;42;1621;Sury-le-Comtal;15;26;41;direct;4;Bonson (20 min), Saint-Romain-le-Puy (20 min)
+Boisset-lès-Montrond;42210;42;1212;Montrond-les-Bains;15;27;42;direct;3;Montbrison (20 min)
+Chalain-le-Comtal;42600;42;743;Montrond-les-Bains;15;27;42;direct;3;Montbrison (15 min), Saint-Romain-le-Puy (20 min)
+Chenereilles;42560;42;560;Bonson;20;22;42;direct;4;Sury-le-Comtal (20 min), Saint-Romain-le-Puy (20 min)
+Grézieux-le-Fromental;42600;42;254;Montrond-les-Bains;15;27;42;direct;3;Saint-Romain-le-Puy (15 min), Montbrison (15 min)
+L'Hôpital-le-Grand;42210;42;1053;Bonson;20;22;42;direct;4;Sury-le-Comtal (20 min), Montrond-les-Bains (20 min), Saint-Romain-le-Puy (20 min), Montbrison (20 min)
+Luriecq;42380;42;1238;Bonson;20;22;42;direct;4;Sury-le-Comtal (20 min)
+Magneux-Haute-Rive;42600;42;555;Montrond-les-Bains;15;27;42;direct;3;Feurs (20 min), Montbrison (20 min)
+Précieux;42600;42;1042;Saint-Romain-le-Puy;10;32;42;direct;4;Sury-le-Comtal (15 min), Bonson (20 min), Montrond-les-Bains (20 min), Montbrison (15 min)
+Saint-Cyr-les-Vignes;42210;42;1096;Montrond-les-Bains;15;27;42;direct;3;Feurs (15 min)
+Saint-Georges-Haute-Ville;42610;42;1453;Saint-Romain-le-Puy;10;32;42;direct;4;Sury-le-Comtal (15 min), Montbrison (15 min)
+Saint-Laurent-la-Conche;42210;42;573;Montrond-les-Bains;15;27;42;direct;3;Feurs (15 min)
+Saint-Thomas-la-Garde;42600;42;592;Saint-Romain-le-Puy;10;32;42;direct;4;Sury-le-Comtal (20 min), Montbrison (15 min)
+Valeille;42110;42;675;Montrond-les-Bains;15;27;42;direct;3;Feurs (10 min)
+Chasse-sur-Rhône;38670;38;6588;Givors;15;28;43;direct;9;Givors Canal (15 min), Grigny le Sablon (20 min), Vernaison (20 min)
+Chuzelles;38200;38;2366;Givors;15;28;43;direct;9;Givors Canal (15 min), Grigny le Sablon (20 min)
+Loire-sur-Rhône;69700;69;2746;Givors;15;28;43;direct;9;Givors Canal (15 min), Grigny le Sablon (20 min)
+Malvalette;43210;43;887;Aurec-sur-Loire;15;28;43;direct;3;Bas - Monistrol-sur-Loire (20 min)
+Ternay;69360;69;5596;Givors;15;28;43;direct;9;Givors Canal (15 min), Vernaison (15 min), Grigny le Sablon (20 min)
+Montbrison;42600;42;16123;Montbrison;5;39;44;direct;4;Saint-Romain-le-Puy (20 min)
+Savigneux;42600;42;3509;Montbrison;5;39;44;direct;4;Montrond-les-Bains (20 min), Saint-Romain-le-Puy (20 min)
+Vernaison;69390;69;5210;Vernaison;5;39;44;direct;5;Grigny le Sablon (10 min), Givors Canal (15 min), Givors (20 min), Irigny Yvours (20 min), Pierre-Bénite (20 min), Oullins (20 min), Lyon Perrache (20 min)
+Salt-en-Donzy;42110;42;535;Feurs;10;35;45;direct;3;Montrond-les-Bains (20 min)
+Salvizinet;42110;42;623;Feurs;10;35;45;direct;3;Balbigny (20 min)
+Communay;69360;69;4540;Givors Canal;15;31;46;direct;5;Givors (20 min), Grigny le Sablon (20 min), Vernaison (20 min)
+Lavieu;42560;42;117;Sury-le-Comtal;20;26;46;direct;4;Saint-Romain-le-Puy (20 min)
+Millery;69390;69;4299;Givors Canal;15;31;46;direct;5;Vernaison (10 min), Grigny le Sablon (15 min), Givors (20 min), Irigny Yvours (20 min)
+Montagny;69700;69;3218;Givors Canal;15;31;46;direct;5;Givors (20 min), Grigny le Sablon (20 min), Vernaison (20 min), Irigny Yvours (20 min)
+Simandres;69360;69;1918;Givors Canal;15;31;46;direct;5;Givors (20 min), Grigny le Sablon (20 min), Vernaison (20 min)
+Soleymieux;42560;42;716;Sury-le-Comtal;20;26;46;direct;4;Saint-Romain-le-Puy (20 min)
+Sérézin-du-Rhône;69360;69;3133;Givors Canal;15;31;46;direct;5;Vernaison (10 min), Givors (20 min), Grigny le Sablon (20 min), Irigny Yvours (20 min), Pierre-Bénite (20 min), Oullins (20 min), Lyon Perrache (20 min)
+Balbigny;42510;42;2911;Balbigny;5;42;47;direct;3;Feurs (20 min), Saint-Jodard (20 min)
+Chambéon;42110;42;665;Montrond-les-Bains;20;27;47;direct;3;Feurs (15 min), Montbrison (20 min)
+Chazelles-sur-Lyon;42140;42;5543;Montrond-les-Bains;20;27;47;direct;3;
+Lézigneux;42600;42;1739;Saint-Romain-le-Puy;15;32;47;direct;4;Montbrison (15 min)
+Maringes;42140;42;677;Montrond-les-Bains;20;27;47;direct;3;
+Meys;69610;69;861;Montrond-les-Bains;20;27;47;direct;3;
+Mornand-en-Forez;42600;42;427;Montrond-les-Bains;20;27;47;direct;3;Feurs (20 min), Montbrison (20 min), Boën-sur-Lignon (20 min)
+Nervieux;42510;42;1040;Balbigny;5;42;47;direct;3;Feurs (20 min), Saint-Jodard (20 min)
+Poncins;42110;42;1318;Montrond-les-Bains;20;27;47;direct;3;Feurs (15 min), Balbigny (20 min), Boën-sur-Lignon (20 min)
+Saint-Barthélemy-Lestra;42110;42;679;Montrond-les-Bains;20;27;47;direct;3;Feurs (15 min)
+Viricelles;42140;42;449;Montrond-les-Bains;20;27;47;direct;3;
+Virigneux;42140;42;618;Montrond-les-Bains;20;27;47;direct;3;Feurs (20 min)
+Aboën;42380;42;481;Aurec-sur-Loire;20;28;48;direct;3;
+Corbas;69960;69;11315;Givors;20;28;48;direct;9;Givors Canal (20 min), Vernaison (20 min), Irigny Yvours (20 min), Pierre-Bénite (20 min), Oullins (20 min), Lyon Perrache (20 min)
+Feyzin;69320;69;10304;Givors;20;28;48;direct;9;Givors Canal (20 min), Vernaison (15 min), Irigny Yvours (20 min), Pierre-Bénite (20 min), Oullins (20 min), Lyon Perrache (20 min)
+Les Haies;69420;69;723;Givors;20;28;48;direct;9;
+Marennes;69970;69;1992;Givors;20;28;48;direct;9;Givors Canal (20 min)
+Mornant;69440;69;6282;Givors;20;28;48;direct;9;Givors Canal (20 min)
+Rozier-Côtes-d'Aurec;42380;42;437;Aurec-sur-Loire;20;28;48;direct;3;
+Saint-Laurent-d'Agny;69440;69;2111;Givors;20;28;48;direct;9;Givors Canal (20 min)
+Saint-Romain-en-Gal;69560;69;2001;Givors;20;28;48;direct;9;Givors Canal (20 min), Grigny le Sablon (20 min), Vernaison (20 min)
+Saint-Symphorien-d'Ozon;69360;69;6186;Givors;20;28;48;direct;9;Givors Canal (20 min), Vernaison (15 min)
+Seyssuel;38200;38;2248;Givors;20;28;48;direct;9;Givors Canal (20 min)
+Taluyers;69440;69;2686;Givors;20;28;48;direct;9;Givors Canal (20 min)
+Bas-en-Basset;43210;43;4638;Bas - Monistrol-sur-Loire;10;39;49;direct;3;Aurec-sur-Loire (20 min)
+Charly;69390;69;4811;Vernaison;10;39;49;direct;5;Grigny le Sablon (15 min), Givors (20 min), Givors Canal (20 min), Irigny Yvours (20 min), Pierre-Bénite (20 min)
+Solaize;69360;69;3144;Vernaison;10;39;49;direct;5;Givors (20 min), Givors Canal (20 min), Grigny le Sablon (20 min), Irigny Yvours (20 min), Pierre-Bénite (20 min), Oullins (20 min), Lyon Perrache (20 min)
+Écotay-l'Olme;42600;42;1334;Montbrison;10;39;49;direct;4;Saint-Romain-le-Puy (20 min)
+Civens;42110;42;1468;Feurs;15;35;50;direct;3;Balbigny (15 min)
+Cleppé;42110;42;572;Feurs;15;35;50;direct;3;Balbigny (15 min)
+Cottance;42360;42;755;Feurs;15;35;50;direct;3;Balbigny (20 min)
+Essertines-en-Donzy;42360;42;477;Feurs;15;35;50;direct;3;
+Jas;42110;42;243;Feurs;15;35;50;direct;3;
+Saint-Martin-Lestra;42110;42;947;Feurs;15;35;50;direct;3;
+Chaponnay;69970;69;4548;Givors Canal;20;31;51;direct;5;
+Irigny;69540;69;9034;Givors Canal;20;31;51;direct;5;Vernaison (15 min), Grigny le Sablon (20 min), Irigny Yvours (15 min), Pierre-Bénite (15 min), Oullins (20 min), Lyon Perrache (20 min)
+Orliénas;69530;69;2675;Givors Canal;20;31;51;direct;5;Grigny le Sablon (20 min), Vernaison (20 min), Irigny Yvours (20 min)
+Saint-Fons;69190;69;19285;Givors Canal;20;31;51;direct;5;Vernaison (15 min), Irigny Yvours (15 min), Pierre-Bénite (15 min), Oullins (15 min), Lyon Perrache (20 min)
+Vienne;38200;38;31778;Givors Canal;20;31;51;direct;5;
+Villette-de-Vienne;38200;38;2025;Givors Canal;20;31;51;direct;5;
+Vourles;69390;69;3332;Givors Canal;20;31;51;direct;5;Vernaison (15 min), Grigny le Sablon (20 min), Irigny Yvours (20 min), Pierre-Bénite (20 min)
+Chazelles-sur-Lavieu;42560;42;261;Saint-Romain-le-Puy;20;32;52;direct;4;
+Gumières;42560;42;325;Saint-Romain-le-Puy;20;32;52;direct;4;
+Mizérieux;42110;42;538;Balbigny;10;42;52;direct;3;Feurs (20 min)
+Néronde;42510;42;484;Balbigny;10;42;52;direct;3;
+Pouilly-lès-Feurs;42110;42;1231;Balbigny;10;42;52;direct;3;Feurs (15 min)
+Saint-Jean-Soleymieux;42560;42;840;Saint-Romain-le-Puy;20;32;52;direct;4;
+Épercieux-Saint-Paul;42110;42;732;Balbigny;10;42;52;direct;3;Feurs (15 min)
+Bard;42600;42;700;Montbrison;15;39;54;direct;4;
+Beauzac;43590;43;2954;Bas - Monistrol-sur-Loire;15;39;54;direct;3;Retournac (15 min)
+Chalain-d'Uzore;42600;42;696;Montbrison;15;39;54;direct;4;Boën-sur-Lignon (15 min)
+Champdieu;42600;42;2064;Montbrison;15;39;54;direct;4;Boën-sur-Lignon (20 min)
+Chambost-Longessaigne;69770;69;930;Feurs;20;35;55;direct;3;
+Haute-Rivoire;69610;69;1430;Feurs;20;35;55;direct;3;
+Les Halles;69610;69;472;Feurs;20;35;55;direct;3;
+Panissières;42360;42;2911;Feurs;20;35;55;direct;3;
+Rozier-en-Donzy;42810;42;1456;Feurs;20;35;55;direct;3;Balbigny (20 min)
+Saint-Étienne-le-Molard;42130;42;1033;Feurs;20;35;55;direct;3;Balbigny (20 min), Boën-sur-Lignon (15 min)
+Sainte-Agathe-la-Bouteresse;42130;42;1065;Feurs;20;35;55;direct;3;Boën-sur-Lignon (10 min)
+Oullins-Pierre-Bénite;69310;69;38168;Oullins;5;51;56;direct;5;Pierre-Bénite (10 min), Irigny Yvours (15 min), Vernaison (20 min), Lyon Perrache (15 min)
+Pinay;42590;42;286;Saint-Jodard;5;51;56;direct;3;Balbigny (15 min)
+Saint-Jodard;42590;42;393;Saint-Jodard;5;51;56;direct;3;Balbigny (20 min)
+Bussières;42510;42;1540;Balbigny;15;42;57;direct;3;
+Neulise;42590;42;1344;Balbigny;15;42;57;direct;3;Saint-Jodard (10 min)
+Pommiers-en-Forez;42260;42;378;Balbigny;15;42;57;direct;3;Saint-Jodard (15 min)
+Saint-Georges-de-Baroille;42510;42;460;Balbigny;15;42;57;direct;3;Saint-Jodard (15 min)
+Saint-Marcel-de-Félines;42122;42;827;Balbigny;15;42;57;direct;3;Saint-Jodard (15 min)
+Sainte-Agathe-en-Donzy;42510;42;121;Balbigny;15;42;57;direct;3;
+Sainte-Foy-Saint-Sulpice;42110;42;568;Balbigny;15;42;57;direct;3;Feurs (20 min), Boën-sur-Lignon (20 min)
+Boën-sur-Lignon;42130;42;3001;Boën-sur-Lignon;5;53;58;direct;2;
+Saint-Genis-Laval;69230;69;21212;Pierre-Bénite;10;48;58;direct;5;Oullins (10 min), Irigny Yvours (15 min)
+Trelins;42130;42;682;Boën-sur-Lignon;5;53;58;direct;2;
+Brignais;69530;69;12503;Irigny Yvours;15;44;59;direct;5;Vernaison (20 min), Pierre-Bénite (20 min), Oullins (20 min)
+Essertines-en-Châtelneuf;42600;42;667;Montbrison;20;39;59;direct;4;
+Les Villettes;43600;43;1450;Bas - Monistrol-sur-Loire;20;39;59;direct;3;
+Lérigneux;42600;42;173;Montbrison;20;39;59;direct;4;
+Pralong;42600;42;842;Montbrison;20;39;59;direct;4;Boën-sur-Lignon (15 min)
+Saint-Maurice-de-Lignon;43200;43;2688;Bas - Monistrol-sur-Loire;20;39;59;direct;3;
+Saint-Paul-d'Uzore;42600;42;203;Montbrison;20;39;59;direct;4;Boën-sur-Lignon (20 min)
+Valprivas;43210;43;553;Bas - Monistrol-sur-Loire;20;39;59;direct;3;
+Verrières-en-Forez;42600;42;731;Montbrison;20;39;59;direct;4;
+Vénissieux;69200;69;65502;Vernaison;20;39;59;direct;5;Irigny Yvours (20 min), Pierre-Bénite (20 min), Oullins (20 min), Lyon Perrache (20 min)
+Retournac;43130;43;3007;Retournac;5;55;60;direct;2;
+La Mulatière;69350;69;6534;Oullins;10;51;61;direct;5;Pierre-Bénite (15 min), Irigny Yvours (20 min), Lyon Part Dieu (20 min), Lyon Perrache (15 min)
+Saint-Priest-la-Roche;42590;42;341;Saint-Jodard;10;51;61;direct;3;
+Villeurbanne;69100;69;163684;Lyon Part Dieu;15;46;61;direct;4;Crépieux la Pape (20 min)
+Vézelin-sur-Loire;42260;42;811;Saint-Jodard;10;51;61;direct;3;
+Bussy-Albieux;42260;42;547;Balbigny;20;42;62;direct;3;Boën-sur-Lignon (15 min)
+Croizet-sur-Gand;42540;42;320;Balbigny;20;42;62;direct;3;Saint-Jodard (15 min)
+Montchal;42360;42;512;Balbigny;20;42;62;direct;3;
+Nollieux;42260;42;184;Balbigny;20;42;62;direct;3;Boën-sur-Lignon (20 min)
+Saint-Cyr-de-Valorges;42114;42;304;Balbigny;20;42;62;direct;3;
+Saint-Germain-Laval;42260;42;1608;Balbigny;20;42;62;direct;3;Saint-Jodard (20 min), Boën-sur-Lignon (20 min)
+Saint-Just-la-Pendue;42540;42;1635;Balbigny;20;42;62;direct;3;Saint-Jodard (20 min)
+Sainte-Colombe-sur-Gand;42540;42;384;Balbigny;20;42;62;direct;3;
+Vendranges;42590;42;390;Balbigny;20;42;62;direct;3;Saint-Jodard (15 min)
+Arthun;42130;42;532;Boën-sur-Lignon;10;53;63;direct;2;
+Leigneux;42130;42;359;Boën-sur-Lignon;10;53;63;direct;2;
+Marcilly-le-Châtel;42130;42;1401;Boën-sur-Lignon;10;53;63;direct;2;Montbrison (20 min)
+Marcoux;42130;42;781;Boën-sur-Lignon;10;53;63;direct;2;
+Montverdun;42130;42;1283;Boën-sur-Lignon;10;53;63;direct;2;
+Chamalières-sur-Loire;43800;43;506;Retournac;10;55;65;direct;2;
+Saint-Julien-du-Pinet;43200;43;481;Retournac;10;55;65;direct;2;
+Sathonay-Camp;69580;69;7019;Sathonay - Rillieux;5;60;65;1 correspondance;4;Crépieux la Pape (20 min)
+Sathonay-Village;69580;69;2412;Sathonay - Rillieux;5;60;65;1 correspondance;4;Crépieux la Pape (20 min)
+Bron;69500;69;42982;Lyon Part Dieu;20;46;66;direct;4;Pierre-Bénite (20 min), Crépieux la Pape (20 min)
+Caluire-et-Cuire;69300;69;43597;Lyon Part Dieu;20;46;66;direct;4;Crépieux la Pape (15 min), Sathonay - Rillieux (15 min)
+Cordelle;42123;42;941;Saint-Jodard;15;51;66;direct;3;
+Francheville;69340;69;15604;Oullins;15;51;66;direct;5;Pierre-Bénite (20 min)
+Lyon;69001;69;519127;Lyon Part Dieu;20;46;66;direct;4;Lyon Perrache (15 min), Pierre-Bénite (20 min), Oullins (20 min)
+Sainte-Foy-lès-Lyon;69110;69;21692;Oullins;15;51;66;direct;5;Lyon Perrache (15 min), Pierre-Bénite (20 min)
+Neyron;01700;01;2421;Crépieux la Pape;10;58;68;direct;4;Sathonay - Rillieux (20 min)
+Rillieux-la-Pape;69140;69;31389;Crépieux la Pape;10;58;68;direct;4;Sathonay - Rillieux (10 min)
+Sail-sous-Couzan;42890;42;997;Boën-sur-Lignon;15;53;68;direct;2;
+Saint-Sixte;42130;42;669;Boën-sur-Lignon;15;53;68;direct;2;
+Solore-en-Forez;42130;42;507;Boën-sur-Lignon;15;53;68;direct;2;
+Beaux;43200;43;886;Retournac;15;55;70;direct;2;
+Champagne-au-Mont-d'Or;69410;69;6311;Lyon Perrache;15;55;70;direct;5;Pierre-Bénite (20 min), Oullins (20 min), Crépieux la Pape (20 min)
+Mézères;43800;43;178;Retournac;15;55;70;direct;2;
+Rosières;43800;43;1548;Retournac;15;55;70;direct;2;
+Solignac-sous-Roche;43130;43;270;Retournac;15;55;70;direct;2;
+Tassin-la-Demi-Lune;69160;69;23200;Lyon Perrache;15;55;70;direct;5;Pierre-Bénite (20 min), Oullins (20 min), Crépieux la Pape (20 min)
+Écully;69130;69;17944;Lyon Perrache;15;55;70;direct;5;Pierre-Bénite (20 min), Oullins (20 min), Crépieux la Pape (20 min)
+Bully;42260;42;451;Saint-Jodard;20;51;71;direct;3;
+Chaponost;69630;69;9382;Oullins;20;51;71;direct;5;
+Fourneaux;42470;42;563;Saint-Jodard;20;51;71;direct;3;
+Neaux;42470;42;485;Saint-Jodard;20;51;71;direct;3;
+Notre-Dame-de-Boisset;42120;42;571;Saint-Jodard;20;51;71;direct;3;
+Parigny;42120;42;629;Saint-Jodard;20;51;71;direct;3;
+Saint-Cyr-de-Favières;42123;42;1037;Saint-Jodard;20;51;71;direct;3;
+Saint-Julien-d'Oddes;42260;42;300;Saint-Jodard;20;51;71;direct;3;
+Saint-Polgues;42260;42;277;Saint-Jodard;20;51;71;direct;3;
+Saint-Symphorien-de-Lay;42470;42;1979;Saint-Jodard;20;51;71;direct;3;
+Ailleux;42130;42;175;Boën-sur-Lignon;20;53;73;direct;2;
+Cezay;42130;42;211;Boën-sur-Lignon;20;53;73;direct;2;
+Miribel;01700;01;10395;Crépieux la Pape;15;58;73;direct;4;
+Palogneux;42990;42;69;Boën-sur-Lignon;20;53;73;direct;2;
+Saint-Bonnet-le-Courreau;42940;42;677;Boën-sur-Lignon;20;53;73;direct;2;
+Saint-Georges-en-Couzan;42990;42;430;Boën-sur-Lignon;20;53;73;direct;2;
+Saint-Martin-la-Sauveté;42260;42;889;Boën-sur-Lignon;20;53;73;direct;2;
+Beaulieu;43800;43;1096;Retournac;20;55;75;direct;2;
+Bessamorel;43200;43;432;Retournac;20;55;75;direct;2;
+Cailloux-sur-Fontaines;69270;69;2989;Sathonay - Rillieux;15;60;75;1 correspondance;4;
+Charbonnières-les-Bains;69260;69;5383;Lyon Perrache;20;55;75;direct;5;
+Collonges-au-Mont-d'Or;69660;69;4669;Sathonay - Rillieux;15;60;75;1 correspondance;4;
+Dardilly;69570;69;9221;Lyon Perrache;20;55;75;direct;5;
+Fontaines-Saint-Martin;69270;69;3098;Sathonay - Rillieux;15;60;75;1 correspondance;4;
+Fontaines-sur-Saône;69270;69;6957;Sathonay - Rillieux;15;60;75;1 correspondance;4;
+La Tour-de-Salvagny;69890;69;4649;Lyon Perrache;20;55;75;direct;5;
+Le Pertuis;43200;43;576;Retournac;20;55;75;direct;2;
+Limonest;69760;69;4012;Lyon Perrache;20;55;75;direct;5;
+Lissieu;69380;69;3181;Lyon Perrache;20;55;75;direct;5;
+Malrevers;43800;43;763;Retournac;20;55;75;direct;2;
+Roche-en-Régnier;43810;43;476;Retournac;20;55;75;direct;2;
+Rochetaillée-sur-Saône;69270;69;1551;Sathonay - Rillieux;15;60;75;1 correspondance;4;
+Saint-André-de-Chalencon;43130;43;374;Retournac;20;55;75;direct;2;
+Saint-Pierre-du-Champ;43810;43;565;Retournac;20;55;75;direct;2;
+Saint-Romain-au-Mont-d'Or;69270;69;1247;Sathonay - Rillieux;15;60;75;1 correspondance;4;
+Tiranges;43530;43;453;Retournac;20;55;75;direct;2;
+Vorey;43800;43;1488;Retournac;20;55;75;direct;2;
+Yssingeaux;43200;43;7415;Retournac;20;55;75;direct;2;
+Saint-Maurice-de-Beynost;01700;01;4332;Crépieux la Pape;20;58;78;direct;4;
+Vaulx-en-Velin;69120;69;53069;Crépieux la Pape;20;58;78;direct;4;
+Couzon-au-Mont-d'Or;69270;69;2619;Sathonay - Rillieux;20;60;80;1 correspondance;4;
+Fleurieu-sur-Saône;69250;69;1597;Sathonay - Rillieux;20;60;80;1 correspondance;4;
+Mionnay;01390;01;2294;Sathonay - Rillieux;20;60;80;1 correspondance;4;

@@ -1,0 +1,622 @@
+﻿Commune;Code postal;Département;Habitants;Gare conseillée;Voiture (min max);Gare vers Dijon (min);Voiture + train (min max);Trajet;Départs utiles le matin;Autres gares à 20 min ou moins
+Ouges;21600;21;1402;Ouges;5;8;13;direct;3;Saulon (10 min), Gevrey-Chambertin (20 min), Longecourt-en-Plaine (20 min)
+Genlis;21110;21;5093;Genlis;5;12;17;direct;4;Collonges-lès-Premières (10 min), Saulon (20 min), Longecourt-en-Plaine (20 min), Aiserey (20 min)
+Bretenière;21110;21;959;Saulon;5;13;18;direct;3;Ouges (10 min), Longecourt-en-Plaine (15 min), Genlis (20 min), Aiserey (20 min)
+Brochon;21220;21;664;Gevrey-Chambertin;10;8;18;direct;4;Vougeot - Gilly-lès-Cîteaux (15 min), Ouges (20 min)
+Chambolle-Musigny;21220;21;264;Vougeot - Gilly-lès-Cîteaux;5;13;18;direct;4;Gevrey-Chambertin (15 min), Nuits-Saint-Georges (15 min)
+Fixin;21220;21;701;Gevrey-Chambertin;10;8;18;direct;4;Vougeot - Gilly-lès-Cîteaux (15 min), Ouges (20 min)
+Fénay;21600;21;1708;Ouges;10;8;18;direct;3;Gevrey-Chambertin (15 min), Saulon (15 min), Vougeot - Gilly-lès-Cîteaux (20 min), Longecourt-en-Plaine (20 min), Nuits-Saint-Georges (20 min)
+Gevrey-Chambertin;21220;21;2917;Gevrey-Chambertin;10;8;18;direct;4;Vougeot - Gilly-lès-Cîteaux (10 min), Ouges (20 min), Nuits-Saint-Georges (20 min)
+Gilly-lès-Cîteaux;21640;21;727;Vougeot - Gilly-lès-Cîteaux;5;13;18;direct;4;Gevrey-Chambertin (15 min), Nuits-Saint-Georges (15 min), Longecourt-en-Plaine (20 min)
+Longvic;21600;21;8896;Ouges;10;8;18;direct;3;Saulon (15 min), Gevrey-Chambertin (20 min)
+Morey-Saint-Denis;21220;21;597;Gevrey-Chambertin;10;8;18;direct;4;Vougeot - Gilly-lès-Cîteaux (10 min), Nuits-Saint-Georges (20 min)
+Ruffey-lès-Echirey;21490;21;1385;Ruffey-lès-Echirey;5;13;18;direct;2;Bretigny - Norges (10 min), Saint-Julien - Clénay (15 min)
+Saint-Philibert;21220;21;544;Gevrey-Chambertin;10;8;18;direct;4;Vougeot - Gilly-lès-Cîteaux (10 min), Saulon (15 min), Ouges (20 min), Longecourt-en-Plaine (20 min), Nuits-Saint-Georges (20 min)
+Saulon-la-Chapelle;21910;21;1031;Saulon;5;13;18;direct;3;Gevrey-Chambertin (15 min), Ouges (15 min), Longecourt-en-Plaine (15 min), Aiserey (20 min)
+Saulon-la-Rue;21910;21;701;Ouges;10;8;18;direct;3;Saulon (10 min), Gevrey-Chambertin (15 min), Longecourt-en-Plaine (15 min), Vougeot - Gilly-lès-Cîteaux (20 min), Aiserey (20 min)
+Thorey-en-Plaine;21110;21;1176;Ouges;10;8;18;direct;3;Saulon (10 min), Longecourt-en-Plaine (10 min), Genlis (20 min), Aiserey (15 min)
+Vougeot;21640;21;150;Vougeot - Gilly-lès-Cîteaux;5;13;18;direct;4;Gevrey-Chambertin (15 min), Nuits-Saint-Georges (15 min)
+Bretigny;21490;21;922;Bretigny - Norges;5;17;22;direct;2;Ruffey-lès-Echirey (10 min), Saint-Julien - Clénay (10 min), Gemeaux (20 min)
+Clénay;21490;21;891;Bretigny - Norges;5;17;22;direct;2;Saint-Julien - Clénay (5 min), Ruffey-lès-Echirey (10 min), Gemeaux (20 min)
+Fauverney;21110;21;651;Genlis;10;12;22;direct;4;Saulon (15 min), Ouges (20 min), Longecourt-en-Plaine (20 min), Aiserey (20 min), Collonges-lès-Premières (20 min)
+Izier;21110;21;783;Genlis;10;12;22;direct;4;Saulon (20 min), Collonges-lès-Premières (20 min)
+Labergement-Foigney;21110;21;375;Genlis;10;12;22;direct;4;Collonges-lès-Premières (15 min)
+Longeault-Pluvault;21110;21;1174;Genlis;10;12;22;direct;4;Collonges-lès-Premières (5 min), Auxonne (15 min)
+Longecourt-en-Plaine;21110;21;1177;Longecourt-en-Plaine;5;17;22;direct;3;Genlis (15 min), Saulon (15 min), Aiserey (10 min), Ouges (20 min), Collonges-lès-Premières (20 min), Brazey-en-Plaine (20 min)
+Nuits-Saint-Georges;21700;21;5235;Nuits-Saint-Georges;5;17;22;direct;4;Vougeot - Gilly-lès-Cîteaux (10 min), Gevrey-Chambertin (20 min), Corgoloin (15 min)
+Saint-Julien;21490;21;1864;Bretigny - Norges;5;17;22;direct;2;Saint-Julien - Clénay (5 min), Ruffey-lès-Echirey (10 min), Gemeaux (20 min)
+Varanges;21110;21;678;Genlis;10;12;22;direct;4;Saulon (15 min), Ouges (20 min), Longecourt-en-Plaine (15 min), Aiserey (15 min), Collonges-lès-Premières (15 min)
+Ahuy;21121;21;1718;Ruffey-lès-Echirey;10;13;23;direct;2;Bretigny - Norges (15 min), Saint-Julien - Clénay (20 min)
+Asnières-lès-Dijon;21380;21;1310;Ruffey-lès-Echirey;10;13;23;direct;2;Bretigny - Norges (15 min), Saint-Julien - Clénay (20 min), Gemeaux (20 min)
+Barges;21910;21;652;Saulon;10;13;23;direct;3;Gevrey-Chambertin (15 min), Ouges (15 min), Longecourt-en-Plaine (15 min), Vougeot - Gilly-lès-Cîteaux (20 min), Aiserey (20 min)
+Bellefond;21490;21;918;Ruffey-lès-Echirey;10;13;23;direct;2;Bretigny - Norges (10 min), Saint-Julien - Clénay (15 min), Gemeaux (20 min)
+Broindon;21220;21;203;Gevrey-Chambertin;15;8;23;direct;4;Saulon (15 min), Vougeot - Gilly-lès-Cîteaux (15 min), Ouges (20 min), Longecourt-en-Plaine (15 min), Aiserey (20 min)
+Chambœuf;21220;21;374;Gevrey-Chambertin;15;8;23;direct;4;Vougeot - Gilly-lès-Cîteaux (15 min)
+Couchey;21160;21;1103;Gevrey-Chambertin;15;8;23;direct;4;Ouges (20 min), Vougeot - Gilly-lès-Cîteaux (20 min)
+Flagey-Echézeaux;21640;21;485;Vougeot - Gilly-lès-Cîteaux;10;13;23;direct;4;Gevrey-Chambertin (20 min), Nuits-Saint-Georges (15 min)
+Marsannay-la-Côte;21160;21;5433;Gevrey-Chambertin;15;8;23;direct;4;Ouges (15 min), Vougeot - Gilly-lès-Cîteaux (20 min)
+Noiron-sous-Gevrey;21910;21;1134;Saulon;10;13;23;direct;3;Ouges (15 min), Longecourt-en-Plaine (10 min), Gevrey-Chambertin (20 min), Vougeot - Gilly-lès-Cîteaux (20 min), Aiserey (20 min)
+Perrigny-lès-Dijon;21160;21;2385;Gevrey-Chambertin;15;8;23;direct;4;Ouges (15 min), Saulon (20 min), Vougeot - Gilly-lès-Cîteaux (20 min), Nuits-Saint-Georges (20 min)
+Rouvres-en-Plaine;21110;21;1303;Saulon;10;13;23;direct;3;Ouges (15 min), Genlis (15 min), Longecourt-en-Plaine (15 min), Aiserey (20 min), Collonges-lès-Premières (20 min)
+Saint-Apollinaire;21850;21;7544;Ruffey-lès-Echirey;10;13;23;direct;2;Ouges (20 min), Bretigny - Norges (15 min), Saint-Julien - Clénay (20 min)
+Saint-Bernard;21700;21;464;Vougeot - Gilly-lès-Cîteaux;10;13;23;direct;4;Gevrey-Chambertin (20 min), Nuits-Saint-Georges (15 min), Longecourt-en-Plaine (20 min)
+Sennecey-lès-Dijon;21800;21;2151;Ouges;15;8;23;direct;3;Gevrey-Chambertin (20 min), Genlis (20 min), Ruffey-lès-Echirey (20 min), Saulon (20 min), Bretigny - Norges (20 min)
+Varois-et-Chaignot;21490;21;2094;Ruffey-lès-Echirey;10;13;23;direct;2;Bretigny - Norges (15 min), Saint-Julien - Clénay (20 min)
+Vosne-Romanée;21700;21;328;Vougeot - Gilly-lès-Cîteaux;10;13;23;direct;4;Gevrey-Chambertin (15 min), Nuits-Saint-Georges (10 min), Corgoloin (20 min)
+Épernay-sous-Gevrey;21220;21;151;Vougeot - Gilly-lès-Cîteaux;10;13;23;direct;4;Gevrey-Chambertin (15 min), Saulon (15 min), Longecourt-en-Plaine (15 min), Nuits-Saint-Georges (20 min), Aiserey (20 min)
+Beaune;21200;21;20352;Beaune;5;19;24;direct;8;Corgoloin (20 min), Meursault (15 min)
+Aiserey;21110;21;1500;Aiserey;5;21;26;direct;3;Longecourt-en-Plaine (10 min), Saulon (15 min), Ouges (20 min), Genlis (20 min), Brazey-en-Plaine (15 min), Collonges-lès-Premières (20 min), Saint-Jean-de-Losne (20 min)
+Agencourt;21700;21;416;Nuits-Saint-Georges;10;17;27;direct;4;Vougeot - Gilly-lès-Cîteaux (15 min), Corgoloin (20 min)
+Boncourt-le-Bois;21700;21;270;Nuits-Saint-Georges;10;17;27;direct;4;Vougeot - Gilly-lès-Cîteaux (15 min), Gevrey-Chambertin (20 min), Corgoloin (20 min)
+Bressey-sur-Tille;21560;21;1096;Genlis;15;12;27;direct;4;
+Brognon;21490;21;317;Bretigny - Norges;10;17;27;direct;2;Saint-Julien - Clénay (10 min), Ruffey-lès-Echirey (15 min), Gemeaux (20 min)
+Cessey-sur-Tille;21110;21;637;Genlis;15;12;27;direct;4;Collonges-lès-Premières (20 min)
+Chambeire;21110;21;420;Genlis;15;12;27;direct;4;Collonges-lès-Premières (15 min)
+Chaux;21700;21;483;Nuits-Saint-Georges;10;17;27;direct;4;Vougeot - Gilly-lès-Cîteaux (15 min), Corgoloin (15 min)
+Corcelles-lès-Cîteaux;21910;21;839;Longecourt-en-Plaine;10;17;27;direct;3;Saulon (15 min), Vougeot - Gilly-lès-Cîteaux (15 min), Gevrey-Chambertin (20 min), Ouges (20 min), Aiserey (15 min)
+Flacey;21490;21;219;Bretigny - Norges;10;17;27;direct;2;Saint-Julien - Clénay (10 min), Ruffey-lès-Echirey (15 min), Gemeaux (15 min), Is-sur-Tille (20 min)
+Izeure;21110;21;907;Longecourt-en-Plaine;10;17;27;direct;3;Aiserey (10 min), Genlis (20 min), Saulon (20 min), Brazey-en-Plaine (20 min)
+Longchamp;21110;21;1171;Genlis;15;12;27;direct;4;Collonges-lès-Premières (15 min)
+Magny-sur-Tille;21110;21;874;Genlis;15;12;27;direct;4;Saulon (20 min)
+Marliens;21110;21;607;Longecourt-en-Plaine;10;17;27;direct;3;Genlis (15 min), Saulon (15 min), Ouges (20 min), Aiserey (15 min), Collonges-lès-Premières (20 min), Brazey-en-Plaine (20 min)
+Norges-la-Ville;21490;21;961;Bretigny - Norges;10;17;27;direct;2;Ruffey-lès-Echirey (15 min), Saint-Julien - Clénay (15 min), Gemeaux (20 min)
+Orgeux;21490;21;466;Bretigny - Norges;10;17;27;direct;2;Ruffey-lès-Echirey (15 min), Saint-Julien - Clénay (15 min)
+Premeaux-Prissey;21700;21;377;Nuits-Saint-Georges;10;17;27;direct;4;Vougeot - Gilly-lès-Cîteaux (15 min), Corgoloin (10 min)
+Quincey;21700;21;495;Nuits-Saint-Georges;10;17;27;direct;4;Vougeot - Gilly-lès-Cîteaux (20 min), Corgoloin (15 min)
+Tart;21110;21;1517;Genlis;15;12;27;direct;4;Longecourt-en-Plaine (15 min), Saulon (20 min), Aiserey (15 min), Collonges-lès-Premières (15 min), Brazey-en-Plaine (20 min)
+Tart-le-Bas;21110;21;241;Genlis;15;12;27;direct;4;Collonges-lès-Premières (10 min), Saulon (20 min), Aiserey (15 min), Longecourt-en-Plaine (20 min), Auxonne (20 min), Brazey-en-Plaine (20 min)
+Tellecey;21270;21;143;Genlis;15;12;27;direct;4;Collonges-lès-Premières (20 min)
+Chenôve;21300;21;14244;Gevrey-Chambertin;20;8;28;direct;4;Ouges (20 min)
+Comblanchien;21700;21;608;Corgoloin;5;23;28;direct;6;Nuits-Saint-Georges (10 min), Vougeot - Gilly-lès-Cîteaux (20 min)
+Corcelles-les-Monts;21160;21;684;Gevrey-Chambertin;20;8;28;direct;4;
+Corgoloin;21700;21;982;Corgoloin;5;23;28;direct;6;Nuits-Saint-Georges (15 min), Beaune (20 min)
+Couternon;21560;21;1883;Ruffey-lès-Echirey;15;13;28;direct;2;Bretigny - Norges (20 min), Saint-Julien - Clénay (20 min)
+Curley;21220;21;142;Vougeot - Gilly-lès-Cîteaux;15;13;28;direct;4;Gevrey-Chambertin (20 min)
+Hauteville-lès-Dijon;21121;21;1195;Ruffey-lès-Echirey;15;13;28;direct;2;Bretigny - Norges (20 min)
+Messigny-et-Vantoux;21380;21;1720;Ruffey-lès-Echirey;15;13;28;direct;2;Bretigny - Norges (15 min), Saint-Julien - Clénay (20 min), Gemeaux (20 min)
+Meuilley;21700;21;411;Vougeot - Gilly-lès-Cîteaux;15;13;28;direct;4;Nuits-Saint-Georges (15 min), Corgoloin (20 min)
+Neuilly-Crimolois;21800;21;3588;Ouges;20;8;28;direct;3;Genlis (20 min), Ruffey-lès-Echirey (20 min), Saulon (20 min)
+Reulle-Vergy;21220;21;163;Vougeot - Gilly-lès-Cîteaux;15;13;28;direct;4;Gevrey-Chambertin (20 min), Nuits-Saint-Georges (20 min)
+Savigny-le-Sec;21380;21;901;Ruffey-lès-Echirey;15;13;28;direct;2;Bretigny - Norges (15 min), Gemeaux (15 min), Saint-Julien - Clénay (20 min), Is-sur-Tille (20 min)
+Savouges;21910;21;370;Saulon;15;13;28;direct;3;Vougeot - Gilly-lès-Cîteaux (15 min), Gevrey-Chambertin (20 min), Ouges (20 min), Longecourt-en-Plaine (15 min), Aiserey (20 min)
+Semezanges;21220;21;100;Gevrey-Chambertin;20;8;28;direct;4;Vougeot - Gilly-lès-Cîteaux (20 min)
+Valforêt;21220;21;331;Gevrey-Chambertin;20;8;28;direct;4;Vougeot - Gilly-lès-Cîteaux (20 min)
+Villars-Fontaine;21700;21;116;Vougeot - Gilly-lès-Cîteaux;15;13;28;direct;4;Nuits-Saint-Georges (15 min), Corgoloin (20 min)
+Villebichot;21700;21;403;Vougeot - Gilly-lès-Cîteaux;15;13;28;direct;4;Nuits-Saint-Georges (15 min), Saulon (20 min), Longecourt-en-Plaine (20 min), Aiserey (20 min)
+Beire-le-Fort;21110;21;339;Collonges-lès-Premières;5;24;29;direct;2;Genlis (15 min), Auxonne (20 min)
+Collonges-et-Premières;21110;21;1067;Collonges-lès-Premières;5;24;29;direct;2;Genlis (15 min), Auxonne (20 min)
+Levernois;21200;21;363;Beaune;10;19;29;direct;8;Meursault (20 min)
+Pluvet;21110;21;432;Collonges-lès-Premières;5;24;29;direct;2;Genlis (15 min), Auxonne (15 min), Brazey-en-Plaine (20 min)
+Ruffey-lès-Beaune;21200;21;740;Beaune;10;19;29;direct;8;Corgoloin (15 min)
+Soirans;21110;21;494;Collonges-lès-Premières;5;24;29;direct;2;Genlis (15 min), Auxonne (15 min)
+Vignoles;21200;21;907;Beaune;10;19;29;direct;8;Corgoloin (15 min)
+Athée;21130;21;815;Auxonne;10;20;30;direct;4;Collonges-lès-Premières (20 min)
+Auxonne;21130;21;7581;Auxonne;10;20;30;direct;4;Collonges-lès-Premières (15 min)
+Marsannay-le-Bois;21380;21;843;Saint-Julien - Clénay;10;20;30;direct;2;Bretigny - Norges (15 min), Ruffey-lès-Echirey (20 min), Gemeaux (15 min), Is-sur-Tille (20 min)
+Spoy;21120;21;386;Saint-Julien - Clénay;10;20;30;direct;2;Bretigny - Norges (15 min), Ruffey-lès-Echirey (20 min), Gemeaux (15 min), Is-sur-Tille (20 min)
+Tillenay;21130;21;743;Auxonne;10;20;30;direct;4;Collonges-lès-Premières (15 min)
+Villers-les-Pots;21130;21;1220;Auxonne;10;20;30;direct;4;Collonges-lès-Premières (15 min)
+Aubigny-en-Plaine;21170;21;541;Aiserey;10;21;31;direct;3;Brazey-en-Plaine (10 min), Longecourt-en-Plaine (20 min), Saint-Jean-de-Losne (15 min), Chaugey (20 min), Pagny-le-Château (20 min)
+Bessey-lès-Cîteaux;21110;21;679;Aiserey;10;21;31;direct;3;Longecourt-en-Plaine (15 min), Saulon (20 min), Brazey-en-Plaine (15 min), Saint-Jean-de-Losne (20 min)
+Brazey-en-Plaine;21470;21;2425;Brazey-en-Plaine;5;26;31;direct;3;Aiserey (15 min), Longecourt-en-Plaine (20 min), Saint-Jean-de-Losne (15 min), Collonges-lès-Premières (20 min), Chaugey (20 min)
+Gemeaux;21120;21;974;Gemeaux;5;26;31;direct;2;Saint-Julien - Clénay (15 min), Is-sur-Tille (10 min), Bretigny - Norges (20 min)
+Échigey;21110;21;316;Aiserey;10;21;31;direct;3;Longecourt-en-Plaine (15 min), Genlis (20 min), Saulon (20 min), Brazey-en-Plaine (15 min), Collonges-lès-Premières (20 min), Saint-Jean-de-Losne (20 min)
+Arceau;21310;21;980;Bretigny - Norges;15;17;32;direct;2;Saint-Julien - Clénay (15 min), Ruffey-lès-Echirey (20 min)
+Beire-le-Châtel;21310;21;921;Bretigny - Norges;15;17;32;direct;2;Saint-Julien - Clénay (15 min), Ruffey-lès-Echirey (20 min)
+Binges;21270;21;880;Genlis;20;12;32;direct;4;
+Cirey-lès-Pontailler;21270;21;181;Genlis;20;12;32;direct;4;Collonges-lès-Premières (20 min)
+Gerland;21700;21;443;Nuits-Saint-Georges;15;17;32;direct;4;Corgoloin (15 min)
+Magny-Montarlot;21130;21;262;Genlis;20;12;32;direct;4;Auxonne (20 min), Collonges-lès-Premières (20 min)
+Marey-lès-Fussey;21700;21;87;Nuits-Saint-Georges;15;17;32;direct;4;Vougeot - Gilly-lès-Cîteaux (20 min), Corgoloin (15 min)
+Pichanges;21120;21;285;Bretigny - Norges;15;17;32;direct;2;Gemeaux (10 min), Saint-Julien - Clénay (15 min), Ruffey-lès-Echirey (20 min), Is-sur-Tille (15 min)
+Remilly-sur-Tille;21560;21;1015;Genlis;20;12;32;direct;4;
+Saint-Nicolas-lès-Cîteaux;21700;21;385;Nuits-Saint-Georges;15;17;32;direct;4;Vougeot - Gilly-lès-Cîteaux (20 min), Longecourt-en-Plaine (20 min), Aiserey (20 min), Brazey-en-Plaine (20 min)
+Étevaux;21270;21;305;Genlis;20;12;32;direct;4;
+Arc-sur-Tille;21560;21;2584;Ruffey-lès-Echirey;20;13;33;direct;2;Bretigny - Norges (20 min), Saint-Julien - Clénay (20 min)
+Arcenant;21700;21;518;Vougeot - Gilly-lès-Cîteaux;20;13;33;direct;4;Nuits-Saint-Georges (20 min), Corgoloin (20 min)
+Bévy;21220;21;133;Vougeot - Gilly-lès-Cîteaux;20;13;33;direct;4;Nuits-Saint-Georges (20 min)
+Chevannes;21220;21;170;Vougeot - Gilly-lès-Cîteaux;20;13;33;direct;4;Nuits-Saint-Georges (20 min), Corgoloin (20 min)
+Chevigny-Saint-Sauveur;21800;21;11108;Ruffey-lès-Echirey;20;13;33;direct;2;
+Collonges-lès-Bévy;21220;21;93;Vougeot - Gilly-lès-Cîteaux;20;13;33;direct;4;Nuits-Saint-Georges (20 min)
+Curtil-Vergy;21220;21;163;Vougeot - Gilly-lès-Cîteaux;20;13;33;direct;4;Nuits-Saint-Georges (20 min)
+Daix;21121;21;1515;Ruffey-lès-Echirey;20;13;33;direct;2;Bretigny - Norges (20 min)
+Fontaine-lès-Dijon;21121;21;9252;Ruffey-lès-Echirey;20;13;33;direct;2;Bretigny - Norges (20 min)
+L'Étang-Vergy;21220;21;200;Vougeot - Gilly-lès-Cîteaux;20;13;33;direct;4;Nuits-Saint-Georges (20 min)
+Ladoix-Serrigny;21550;21;1770;Corgoloin;10;23;33;direct;6;Beaune (15 min), Nuits-Saint-Georges (20 min)
+Magny-lès-Villers;21700;21;229;Corgoloin;10;23;33;direct;6;Nuits-Saint-Georges (20 min), Beaune (20 min)
+Messanges;21220;21;250;Vougeot - Gilly-lès-Cîteaux;20;13;33;direct;4;Nuits-Saint-Georges (20 min), Corgoloin (20 min)
+Plombières-lès-Dijon;21370;21;2497;Ruffey-lès-Echirey;20;13;33;direct;2;
+Quetigny;21800;21;8971;Ruffey-lès-Echirey;20;13;33;direct;2;
+Segrois;21220;21;55;Vougeot - Gilly-lès-Cîteaux;20;13;33;direct;4;Nuits-Saint-Georges (20 min), Corgoloin (20 min)
+Talant;21240;21;11896;Ruffey-lès-Echirey;20;13;33;direct;2;
+Villers-la-Faye;21700;21;405;Corgoloin;10;23;33;direct;6;Nuits-Saint-Georges (15 min), Vougeot - Gilly-lès-Cîteaux (20 min), Beaune (20 min)
+Épagny;21380;21;328;Ruffey-lès-Echirey;20;13;33;direct;2;Bretigny - Norges (20 min), Gemeaux (15 min), Saint-Julien - Clénay (20 min), Is-sur-Tille (20 min)
+Étaules;21121;21;339;Ruffey-lès-Echirey;20;13;33;direct;2;
+Aloxe-Corton;21420;21;125;Beaune;15;19;34;direct;8;Corgoloin (15 min), Nuits-Saint-Georges (20 min)
+Bligny-lès-Beaune;21200;21;1288;Beaune;15;19;34;direct;8;Meursault (10 min)
+Bouze-lès-Beaune;21200;21;312;Beaune;15;19;34;direct;8;Meursault (20 min)
+Chagny;71150;71;5350;Chagny;5;29;34;direct;6;Santenay les Bains (10 min), Meursault (20 min), Rully (15 min), Cheilly-lès-Maranges (15 min), Fontaines - Mercurey (20 min)
+Champdôtre;21130;21;600;Collonges-lès-Premières;10;24;34;direct;2;Genlis (20 min), Auxonne (15 min), Brazey-en-Plaine (20 min), Saint-Jean-de-Losne (20 min)
+Chorey-les-Beaune;21200;21;592;Beaune;15;19;34;direct;8;Corgoloin (15 min), Nuits-Saint-Georges (20 min)
+Combertault;21200;21;527;Beaune;15;19;34;direct;8;
+Corberon;21250;21;425;Beaune;15;19;34;direct;8;Corgoloin (20 min), Seurre (20 min)
+Dole;39100;39;23840;Dole;5;29;34;direct;4;
+Marigny-lès-Reullée;21200;21;211;Beaune;15;19;34;direct;8;Corgoloin (20 min)
+Meursanges;21200;21;591;Beaune;15;19;34;direct;8;
+Montagny-lès-Beaune;21200;21;777;Beaune;15;19;34;direct;8;Nuits-Saint-Georges (20 min), Meursault (15 min)
+Monthelie;21190;21;144;Beaune;15;19;34;direct;8;Meursault (10 min), Chagny (20 min), Santenay les Bains (20 min), Cheilly-lès-Maranges (20 min)
+Pernand-Vergelesses;21420;21;237;Beaune;15;19;34;direct;8;Corgoloin (15 min)
+Pommard;21630;21;430;Beaune;15;19;34;direct;8;Meursault (10 min), Chagny (20 min), Santenay les Bains (20 min)
+Sainte-Marie-la-Blanche;21200;21;927;Beaune;15;19;34;direct;8;Meursault (20 min)
+Savigny-lès-Beaune;21420;21;1268;Beaune;15;19;34;direct;8;Corgoloin (20 min)
+Tréclun;21130;21;423;Collonges-lès-Premières;10;24;34;direct;2;Genlis (20 min), Auxonne (15 min), Brazey-en-Plaine (20 min)
+Volnay;21190;21;224;Beaune;15;19;34;direct;8;Meursault (10 min), Chagny (20 min), Santenay les Bains (20 min), Cheilly-lès-Maranges (20 min)
+Flagey-lès-Auxonne;21130;21;214;Auxonne;15;20;35;direct;4;Dole (20 min)
+Is-sur-Tille;21120;21;4302;Is-sur-Tille;5;30;35;direct;3;Gemeaux (15 min)
+Labergement-lès-Auxonne;21130;21;350;Auxonne;15;20;35;direct;4;
+Les Maillys;21130;21;803;Auxonne;15;20;35;direct;4;Collonges-lès-Premières (20 min), Brazey-en-Plaine (20 min), Saint-Jean-de-Losne (20 min), Chaugey (20 min)
+Losne;21170;21;1720;Saint-Jean-de-Losne;5;30;35;direct;3;Chaugey (5 min), Brazey-en-Plaine (20 min), Pagny-le-Château (15 min)
+Marcilly-sur-Tille;21120;21;1744;Is-sur-Tille;5;30;35;direct;3;Gemeaux (15 min)
+Poncey-lès-Athée;21130;21;577;Auxonne;15;20;35;direct;4;Collonges-lès-Premières (20 min)
+Pont;21130;21;157;Auxonne;15;20;35;direct;4;Collonges-lès-Premières (15 min), Brazey-en-Plaine (20 min)
+Saint-Jean-de-Losne;21170;21;990;Saint-Jean-de-Losne;5;30;35;direct;3;Chaugey (10 min), Brazey-en-Plaine (15 min), Pagny-le-Château (20 min)
+Villers-Rotin;21130;21;124;Auxonne;15;20;35;direct;4;Dole (20 min)
+Chaignay;21120;21;493;Gemeaux;10;26;36;direct;2;Ruffey-lès-Echirey (20 min), Bretigny - Norges (20 min), Saint-Julien - Clénay (20 min), Is-sur-Tille (15 min)
+Magny-lès-Aubigny;21170;21;219;Brazey-en-Plaine;10;26;36;direct;3;Aiserey (15 min), Longecourt-en-Plaine (20 min), Saint-Jean-de-Losne (15 min), Chaugey (20 min), Pagny-le-Château (20 min)
+Montot;21170;21;206;Brazey-en-Plaine;10;26;36;direct;3;Aiserey (15 min), Longecourt-en-Plaine (20 min), Saint-Jean-de-Losne (15 min), Collonges-lès-Premières (20 min), Chaugey (15 min)
+Bagnot;21700;21;154;Nuits-Saint-Georges;20;17;37;direct;4;Corgoloin (20 min), Seurre (20 min)
+Broin;21250;21;414;Longecourt-en-Plaine;20;17;37;direct;3;Aiserey (20 min), Brazey-en-Plaine (20 min), Saint-Jean-de-Losne (20 min), Pagny-le-Château (20 min), Seurre (20 min)
+Lux;21120;21;517;Bretigny - Norges;20;17;37;direct;2;Gemeaux (15 min), Saint-Julien - Clénay (20 min), Is-sur-Tille (15 min)
+Magny-Saint-Médard;21310;21;346;Bretigny - Norges;20;17;37;direct;2;Saint-Julien - Clénay (20 min)
+Tanay;21310;21;227;Bretigny - Norges;20;17;37;direct;2;Saint-Julien - Clénay (20 min)
+Viévigne;21310;21;243;Bretigny - Norges;20;17;37;direct;2;Saint-Julien - Clénay (20 min)
+Argilly;21700;21;542;Corgoloin;15;23;38;direct;6;Nuits-Saint-Georges (20 min)
+Fussey;21700;21;125;Corgoloin;15;23;38;direct;6;Nuits-Saint-Georges (20 min)
+Villy-le-Moutier;21250;21;337;Corgoloin;15;23;38;direct;6;Nuits-Saint-Georges (20 min), Beaune (20 min)
+Échevronne;21420;21;316;Corgoloin;15;23;38;direct;6;Nuits-Saint-Georges (20 min), Beaune (20 min)
+Alise-Sainte-Reine;21150;21;564;Les Laumes Alésia;10;29;39;direct;3;
+Authume;39100;39;906;Dole;10;29;39;direct;4;
+Auxey-Duresses;21190;21;290;Beaune;20;19;39;direct;8;Meursault (15 min), Chagny (20 min), Santenay les Bains (20 min), Cheilly-lès-Maranges (20 min)
+Bessey-en-Chaume;21360;21;119;Beaune;20;19;39;direct;8;
+Bouzeron;71150;71;143;Chagny;10;29;39;direct;6;Santenay les Bains (10 min), Rully (15 min), Cheilly-lès-Maranges (15 min), Fontaines - Mercurey (20 min), Saint-Léger-sur-Dheune (20 min)
+Brevans;39100;39;668;Dole;10;29;39;direct;4;
+Chassey-le-Camp;71150;71;366;Chagny;10;29;39;direct;6;Santenay les Bains (10 min), Meursault (20 min), Cheilly-lès-Maranges (10 min), Saint-Léger-sur-Dheune (15 min)
+Chaudenay;71150;71;1116;Chagny;10;29;39;direct;6;Meursault (20 min), Rully (20 min), Santenay les Bains (20 min), Cheilly-lès-Maranges (20 min)
+Chevigny-en-Valière;21200;21;417;Beaune;20;19;39;direct;8;
+Corgengoux;21250;21;389;Beaune;20;19;39;direct;8;
+Corpeau;21190;21;943;Chagny;10;29;39;direct;6;Beaune (20 min), Meursault (15 min), Santenay les Bains (10 min), Cheilly-lès-Maranges (10 min), Rully (20 min), Fontaines - Mercurey (20 min)
+Grésigny-Sainte-Reine;21150;21;147;Les Laumes Alésia;10;29;39;direct;3;
+Mavilly-Mandelot;21190;21;166;Beaune;20;19;39;direct;8;Meursault (20 min)
+Meloisey;21190;21;321;Beaune;20;19;39;direct;8;Meursault (20 min)
+Monnières;39100;39;387;Dole;10;29;39;direct;4;
+Ménétreux-le-Pitois;21150;21;389;Les Laumes Alésia;10;29;39;direct;3;
+Nantoux;21190;21;168;Beaune;20;19;39;direct;8;Meursault (15 min)
+Pouillenay;21150;21;605;Les Laumes Alésia;10;29;39;direct;3;
+Remigny;71150;71;404;Chagny;10;29;39;direct;6;Santenay les Bains (5 min), Meursault (20 min), Cheilly-lès-Maranges (10 min), Rully (20 min), Saint-Léger-sur-Dheune (20 min)
+Rully;71150;71;1609;Chagny;10;29;39;direct;6;Rully (10 min), Fontaines - Mercurey (15 min), Santenay les Bains (20 min), Cheilly-lès-Maranges (20 min), Saint-Léger-sur-Dheune (20 min)
+Saint-Loup-Géanges;71350;71;1633;Beaune;20;19;39;direct;8;Meursault (20 min)
+Saint-Romain;21190;21;197;Beaune;20;19;39;direct;8;Meursault (20 min)
+Seigny;21150;21;151;Les Laumes Alésia;10;29;39;direct;3;Montbard (20 min)
+Trouhans;21170;21;621;Collonges-lès-Premières;15;24;39;direct;2;Brazey-en-Plaine (15 min), Auxonne (20 min), Aiserey (20 min), Saint-Jean-de-Losne (15 min), Chaugey (15 min)
+Venarey-les-Laumes;21150;21;2747;Les Laumes Alésia;10;29;39;direct;3;
+Ébaty;21190;21;256;Chagny;10;29;39;direct;6;Meursault (15 min), Santenay les Bains (15 min), Cheilly-lès-Maranges (15 min), Rully (20 min)
+Biarne;39290;39;433;Auxonne;20;20;40;direct;4;Dole (15 min)
+Billey;21130;21;245;Auxonne;20;20;40;direct;4;Dole (20 min)
+Chevigny;39290;39;255;Auxonne;20;20;40;direct;4;Dole (20 min)
+Crécey-sur-Tille;21120;21;127;Is-sur-Tille;10;30;40;direct;3;
+Esbarres;21170;21;689;Saint-Jean-de-Losne;10;30;40;direct;3;Brazey-en-Plaine (15 min), Aiserey (20 min), Chaugey (15 min), Pagny-le-Château (20 min)
+Flammerans;21130;21;458;Auxonne;20;20;40;direct;4;
+Lamarche-sur-Saône;21760;21;1382;Auxonne;20;20;40;direct;4;
+Laperrière-sur-Saône;21170;21;432;Auxonne;20;20;40;direct;4;Chaugey (15 min), Saint-Jean-de-Losne (20 min)
+Peintre;39290;39;135;Auxonne;20;20;40;direct;4;Dole (20 min)
+Pointre;39290;39;127;Auxonne;20;20;40;direct;4;
+Rainans;39290;39;263;Auxonne;20;20;40;direct;4;Dole (15 min)
+Saint-Seine-en-Bâche;21130;21;407;Auxonne;20;20;40;direct;4;Dole (20 min), Saint-Jean-de-Losne (20 min), Chaugey (20 min)
+Saint-Usage;21170;21;1353;Saint-Jean-de-Losne;10;30;40;direct;3;Chaugey (10 min), Brazey-en-Plaine (15 min), Aiserey (20 min), Collonges-lès-Premières (20 min), Pagny-le-Château (20 min)
+Sampans;39100;39;1106;Auxonne;20;20;40;direct;4;Dole (15 min)
+Til-Châtel;21120;21;1113;Is-sur-Tille;10;30;40;direct;3;Bretigny - Norges (20 min), Gemeaux (15 min), Saint-Julien - Clénay (20 min)
+Villey-sur-Tille;21120;21;264;Is-sur-Tille;10;30;40;direct;3;
+Échevannes;21120;21;281;Is-sur-Tille;10;30;40;direct;3;Gemeaux (15 min)
+Auvillars-sur-Saône;21250;21;343;Aiserey;20;21;41;direct;3;Seurre (20 min)
+Bonnencontre;21250;21;432;Aiserey;20;21;41;direct;3;Saint-Jean-de-Losne (15 min), Brazey-en-Plaine (20 min), Pagny-le-Château (15 min)
+Charrey-sur-Saône;21170;21;331;Brazey-en-Plaine;15;26;41;direct;3;Aiserey (20 min), Saint-Jean-de-Losne (15 min), Pagny-le-Château (15 min), Chaugey (20 min)
+Diénay;21120;21;385;Gemeaux;15;26;41;direct;2;Is-sur-Tille (15 min)
+Échenon;21170;21;763;Brazey-en-Plaine;15;26;41;direct;3;Auxonne (20 min), Saint-Jean-de-Losne (15 min), Chaugey (15 min)
+Montbard;21500;21;4639;Montbard;5;37;42;direct;2;
+Franxault;21170;21;504;Chaugey;10;33;43;direct;3;Saint-Jean-de-Losne (15 min), Pagny-le-Château (15 min)
+Montmain;21250;21;137;Corgoloin;20;23;43;direct;6;Seurre (20 min)
+Pagny-le-Château;21250;21;477;Pagny-le-Château;5;38;43;direct;3;Chaugey (10 min), Saint-Jean-de-Losne (20 min), Seurre (15 min)
+Saint-Symphorien-sur-Saône;21170;21;322;Chaugey;10;33;43;direct;3;Saint-Jean-de-Losne (15 min), Pagny-le-Château (20 min)
+Archelange;39290;39;219;Dole;15;29;44;direct;4;
+Arnay-sous-Vitteaux;21350;21;113;Les Laumes Alésia;15;29;44;direct;3;
+Baverans;39100;39;498;Dole;15;29;44;direct;4;
+Benoisey;21500;21;95;Les Laumes Alésia;15;29;44;direct;3;Montbard (15 min)
+Brain;21350;21;36;Les Laumes Alésia;15;29;44;direct;3;
+Bussy-le-Grand;21150;21;308;Les Laumes Alésia;15;29;44;direct;3;
+Chalon-sur-Saône;71100;71;45102;Chalon-sur-Saône;5;39;44;direct;6;
+Chamilly;71510;71;146;Chagny;15;29;44;direct;6;Santenay les Bains (10 min), Cheilly-lès-Maranges (10 min), Saint-Léger-sur-Dheune (10 min)
+Champ-d'Oiseau;21500;21;113;Les Laumes Alésia;15;29;44;direct;3;Montbard (15 min)
+Champvans;39100;39;1460;Dole;15;29;44;direct;4;
+Chassagne-Montrachet;21190;21;261;Chagny;15;29;44;direct;6;Meursault (15 min), Santenay les Bains (10 min), Cheilly-lès-Maranges (10 min), Rully (20 min)
+Chassey;21150;21;95;Les Laumes Alésia;15;29;44;direct;3;
+Cheilly-lès-Maranges;71150;71;515;Chagny;15;29;44;direct;6;Cheilly-lès-Maranges (5 min), Santenay les Bains (10 min), Meursault (20 min), Saint-Léger-sur-Dheune (15 min)
+Choisey;39100;39;1021;Dole;15;29;44;direct;4;
+Corcelles-les-Arts;21190;21;425;Meursault;10;34;44;direct;4;Beaune (20 min), Chagny (15 min), Santenay les Bains (15 min), Cheilly-lès-Maranges (20 min)
+Courcelles-lès-Montbard;21500;21;85;Les Laumes Alésia;15;29;44;direct;3;Montbard (15 min)
+Crissey;39100;39;687;Dole;15;29;44;direct;4;
+Darcey;21150;21;330;Les Laumes Alésia;15;29;44;direct;3;
+Demigny;71150;71;1756;Meursault;10;34;44;direct;4;Chagny (20 min)
+Dennevy;71510;71;296;Chagny;15;29;44;direct;6;Cheilly-lès-Maranges (10 min), Santenay les Bains (15 min), Saint-Léger-sur-Dheune (10 min)
+Dezize-lès-Maranges;71150;71;162;Chagny;15;29;44;direct;6;Santenay les Bains (10 min), Cheilly-lès-Maranges (10 min), Saint-Léger-sur-Dheune (15 min)
+Fain-lès-Montbard;21500;21;269;Les Laumes Alésia;15;29;44;direct;3;Montbard (15 min)
+Falletans;39700;39;392;Dole;15;29;44;direct;4;
+Flavigny-sur-Ozerain;21150;21;274;Les Laumes Alésia;15;29;44;direct;3;
+Fontaines;71150;71;1841;Chagny;15;29;44;direct;6;Fontaines - Mercurey (5 min), Rully (15 min), Chalon-sur-Saône (20 min)
+Foucherans;39100;39;2284;Dole;15;29;44;direct;4;
+Gissey-sous-Flavigny;21150;21;98;Les Laumes Alésia;15;29;44;direct;3;
+Grignon;21150;21;186;Les Laumes Alésia;15;29;44;direct;3;Montbard (20 min)
+Hauteroche;21150;21;76;Les Laumes Alésia;15;29;44;direct;3;
+Jouhe;39100;39;531;Dole;15;29;44;direct;4;
+Juilly;21140;21;41;Les Laumes Alésia;15;29;44;direct;3;
+La Roche-Vanneau;21150;21;135;Les Laumes Alésia;15;29;44;direct;3;
+La Villeneuve-les-Convers;21450;21;56;Les Laumes Alésia;15;29;44;direct;3;
+Lantilly;21140;21;97;Les Laumes Alésia;15;29;44;direct;3;Montbard (20 min)
+Magny-la-Ville;21140;21;72;Les Laumes Alésia;15;29;44;direct;3;
+Marigny-le-Cahouët;21150;21;305;Les Laumes Alésia;15;29;44;direct;3;
+Massingy-lès-Semur;21140;21;151;Les Laumes Alésia;15;29;44;direct;3;
+Merceuil;21190;21;815;Meursault;10;34;44;direct;4;Beaune (20 min), Chagny (20 min)
+Meursault;21190;21;1363;Meursault;10;34;44;direct;4;Beaune (20 min), Chagny (20 min), Santenay les Bains (15 min), Cheilly-lès-Maranges (20 min)
+Mussy-la-Fosse;21150;21;96;Les Laumes Alésia;15;29;44;direct;3;
+Posanges;21350;21;51;Les Laumes Alésia;15;29;44;direct;3;
+Puligny-Montrachet;21190;21;340;Meursault;10;34;44;direct;4;Beaune (20 min), Chagny (15 min), Santenay les Bains (10 min), Cheilly-lès-Maranges (15 min), Rully (20 min)
+Rochefort-sur-Nenon;39700;39;700;Dole;15;29;44;direct;4;
+Saint-Aubin;21190;21;195;Chagny;15;29;44;direct;6;Meursault (15 min), Santenay les Bains (10 min), Cheilly-lès-Maranges (15 min)
+Saint-Gilles;71510;71;286;Chagny;15;29;44;direct;6;Cheilly-lès-Maranges (5 min), Santenay les Bains (10 min), Meursault (20 min), Saint-Léger-sur-Dheune (15 min)
+Santenay;21590;21;820;Chagny;15;29;44;direct;6;Santenay les Bains (5 min), Meursault (20 min), Cheilly-lès-Maranges (10 min), Saint-Léger-sur-Dheune (20 min)
+Souhey;21140;21;82;Les Laumes Alésia;15;29;44;direct;3;
+Tailly;21190;21;201;Meursault;10;34;44;direct;4;Beaune (20 min), Chagny (20 min), Santenay les Bains (20 min)
+Villars-et-Villenotte;21140;21;166;Les Laumes Alésia;15;29;44;direct;3;
+Villeferry;21350;21;22;Les Laumes Alésia;15;29;44;direct;3;
+Éringes;21500;21;56;Les Laumes Alésia;15;29;44;direct;3;Montbard (20 min)
+Marey-sur-Tille;21120;21;330;Is-sur-Tille;15;30;45;direct;3;
+Selongey;21260;21;2395;Is-sur-Tille;15;30;45;direct;3;
+Villecomte;21120;21;247;Is-sur-Tille;15;30;45;direct;3;Gemeaux (20 min)
+Bèze;21310;21;739;Gemeaux;20;26;46;direct;2;Is-sur-Tille (20 min)
+Courtivron;21120;21;167;Gemeaux;20;26;46;direct;2;Is-sur-Tille (20 min)
+Orville;21260;21;184;Gemeaux;20;26;46;direct;2;Is-sur-Tille (20 min)
+Saulx-le-Duc;21120;21;246;Gemeaux;20;26;46;direct;2;Is-sur-Tille (20 min)
+Tarsul;21120;21;166;Gemeaux;20;26;46;direct;2;Is-sur-Tille (20 min)
+Véronnes;21260;21;386;Gemeaux;20;26;46;direct;2;Is-sur-Tille (20 min)
+Crépand;21500;21;315;Montbard;10;37;47;direct;2;
+Marmagne;21500;21;195;Montbard;10;37;47;direct;2;Les Laumes Alésia (20 min)
+Nogent-lès-Montbard;21500;21;153;Montbard;10;37;47;direct;2;Les Laumes Alésia (20 min)
+Saint-Rémy;21500;21;673;Montbard;10;37;47;direct;2;Nuits sous Ravières (15 min)
+Aumur;39410;39;393;Chaugey;15;33;48;direct;3;Saint-Jean-de-Losne (20 min)
+Chamblanc;21250;21;456;Pagny-le-Château;10;38;48;direct;3;Chaugey (20 min), Seurre (15 min)
+Labruyère;21250;21;239;Pagny-le-Château;10;38;48;direct;3;Chaugey (20 min), Seurre (15 min)
+Montagny-lès-Seurre;21250;21;117;Pagny-le-Château;10;38;48;direct;3;Chaugey (15 min), Saint-Jean-de-Losne (20 min), Seurre (20 min)
+Pagny-la-Ville;21250;21;414;Pagny-le-Château;10;38;48;direct;3;Chaugey (15 min), Brazey-en-Plaine (20 min), Saint-Jean-de-Losne (20 min), Seurre (20 min)
+Saint-Aubin;39410;39;1871;Chaugey;15;33;48;direct;3;Saint-Jean-de-Losne (20 min), Pagny-le-Château (20 min)
+Samerey;21170;21;141;Chaugey;15;33;48;direct;3;Saint-Jean-de-Losne (20 min)
+Aluze;71510;71;255;Chagny;20;29;49;direct;6;Santenay les Bains (15 min), Cheilly-lès-Maranges (15 min), Rully (20 min), Fontaines - Mercurey (20 min), Saint-Léger-sur-Dheune (15 min)
+Amange;39700;39;428;Dole;20;29;49;direct;4;
+Audelange;39700;39;256;Dole;20;29;49;direct;4;
+Baigneux-les-Juifs;21450;21;198;Les Laumes Alésia;20;29;49;direct;3;
+Champforgeuil;71530;71;2637;Chagny;20;29;49;direct;6;Chalon-sur-Saône (15 min), Fontaines - Mercurey (15 min), Rully (20 min)
+Charrecey;71510;71;324;Chagny;20;29;49;direct;6;Saint-Léger-sur-Dheune (10 min), Cheilly-lès-Maranges (15 min), Rully (20 min), Santenay les Bains (20 min), Fontaines - Mercurey (20 min)
+Châtenois;39700;39;411;Dole;20;29;49;direct;4;
+Corpoyer-la-Chapelle;21150;21;38;Les Laumes Alésia;20;29;49;direct;3;
+Damparis;39500;39;2587;Dole;20;29;49;direct;4;
+Dampierre-en-Montagne;21350;21;64;Les Laumes Alésia;20;29;49;direct;3;
+Dracy-le-Fort;71640;71;1472;Chagny;20;29;49;direct;6;Chalon-sur-Saône (20 min), Fontaines - Mercurey (15 min), Rully (20 min)
+Farges-lès-Chalon;71150;71;829;Chagny;20;29;49;direct;6;Chalon-sur-Saône (15 min), Fontaines - Mercurey (10 min), Rully (20 min)
+Ferrières-les-Bois;25410;25;328;Saint-Vit;5;44;49;direct;3;
+Fragnes-La Loyère;71530;71;1411;Chagny;20;29;49;direct;6;Chalon-sur-Saône (20 min), Fontaines - Mercurey (15 min), Rully (20 min)
+Fresnes;21500;21;153;Les Laumes Alésia;20;29;49;direct;3;Montbard (15 min)
+Gevry;39100;39;721;Dole;20;29;49;direct;4;
+Givry;71640;71;3598;Chagny;20;29;49;direct;6;Rully (20 min), Fontaines - Mercurey (20 min)
+Gredisans;39290;39;136;Dole;20;29;49;direct;4;
+Jailly-les-Moulins;21150;21;76;Les Laumes Alésia;20;29;49;direct;3;
+La Loye;39380;39;518;Dole;20;29;49;direct;4;
+La Rochepot;21340;21;284;Chagny;20;29;49;direct;6;Meursault (20 min), Cheilly-lès-Maranges (15 min), Santenay les Bains (20 min)
+Lavangeot;39700;39;135;Dole;20;29;49;direct;4;
+Lessard-le-National;71530;71;662;Chagny;20;29;49;direct;6;Meursault (20 min), Rully (20 min), Fontaines - Mercurey (20 min)
+Lucenay-le-Duc;21150;21;196;Les Laumes Alésia;20;29;49;direct;3;
+Marcilly-et-Dracy;21350;21;84;Les Laumes Alésia;20;29;49;direct;3;
+Mellecey;71640;71;1348;Chagny;20;29;49;direct;6;Fontaines - Mercurey (15 min), Rully (20 min), Saint-Léger-sur-Dheune (20 min)
+Menotey;39290;39;293;Dole;20;29;49;direct;4;
+Mercurey;71640;71;1211;Chagny;20;29;49;direct;6;Fontaines - Mercurey (15 min), Rully (20 min), Santenay les Bains (20 min), Saint-Léger-sur-Dheune (15 min), Cheilly-lès-Maranges (20 min)
+Millery;21140;21;410;Les Laumes Alésia;20;29;49;direct;3;Montbard (20 min)
+Moissey;39290;39;567;Dole;20;29;49;direct;4;
+Montigny-Montfort;21500;21;268;Les Laumes Alésia;20;29;49;direct;3;Montbard (15 min)
+Paris-l'Hôpital;71150;71;285;Chagny;20;29;49;direct;6;Santenay les Bains (10 min), Cheilly-lès-Maranges (10 min), Saint-Léger-sur-Dheune (20 min)
+Romange;39700;39;204;Dole;20;29;49;direct;4;
+Saint-Euphrône;21140;21;225;Les Laumes Alésia;20;29;49;direct;3;
+Saint-Léger-sur-Dheune;71510;71;1533;Chagny;20;29;49;direct;6;Saint-Léger-sur-Dheune (5 min), Santenay les Bains (15 min), Cheilly-lès-Maranges (15 min)
+Saint-Marcel;71380;71;6211;Chalon-sur-Saône;10;39;49;direct;6;
+Saint-Martin-sous-Montaigu;71640;71;319;Chagny;20;29;49;direct;6;Fontaines - Mercurey (15 min), Rully (20 min), Saint-Léger-sur-Dheune (20 min)
+Saint-Rémy;71100;71;6410;Chalon-sur-Saône;10;39;49;direct;6;
+Saint-Sernin-du-Plain;71510;71;613;Chagny;20;29;49;direct;6;Cheilly-lès-Maranges (10 min), Santenay les Bains (15 min), Saint-Léger-sur-Dheune (15 min)
+Saint-Vit;25410;25;5133;Saint-Vit;5;44;49;direct;3;
+Sampigny-lès-Maranges;71150;71;131;Chagny;20;29;49;direct;6;Santenay les Bains (10 min), Cheilly-lès-Maranges (10 min), Saint-Léger-sur-Dheune (15 min)
+Thenissey;21150;21;93;Les Laumes Alésia;20;29;49;direct;3;
+Villaines-les-Prévôtes;21500;21;140;Les Laumes Alésia;20;29;49;direct;3;Montbard (20 min)
+Villette-lès-Dole;39100;39;806;Dole;20;29;49;direct;4;
+Virey-le-Grand;71530;71;1429;Chagny;20;29;49;direct;6;Chalon-sur-Saône (20 min), Fontaines - Mercurey (15 min), Rully (20 min)
+Vitteaux;21350;21;1054;Les Laumes Alésia;20;29;49;direct;3;
+Éclans-Nenon;39700;39;371;Dole;20;29;49;direct;4;
+Étormay;21450;21;66;Les Laumes Alésia;20;29;49;direct;3;
+Foncegrive;21260;21;126;Is-sur-Tille;20;30;50;direct;3;
+Vernot;21120;21;97;Is-sur-Tille;20;30;50;direct;3;
+Buffon;21500;21;152;Montbard;15;37;52;direct;2;Nuits sous Ravières (15 min)
+Quincerot;21500;21;77;Montbard;15;37;52;direct;2;
+Quincy-le-Vicomte;21500;21;207;Montbard;15;37;52;direct;2;
+Saint-Germain-lès-Senailly;21500;21;111;Montbard;15;37;52;direct;2;
+Étais;21500;21;75;Montbard;15;37;52;direct;2;
+Abergement-la-Ronce;39500;39;827;Chaugey;20;33;53;direct;3;
+Champdivers;39500;39;445;Chaugey;20;33;53;direct;3;
+Grosbois-lès-Tichey;21250;21;67;Pagny-le-Château;15;38;53;direct;3;Chaugey (20 min), Seurre (15 min)
+Jallanges;21250;21;310;Seurre;10;43;53;direct;3;Pagny-le-Château (15 min)
+Lanthes;21250;21;256;Seurre;10;43;53;direct;3;Pagny-le-Château (15 min)
+Lechâtelet;21250;21;228;Pagny-le-Château;15;38;53;direct;3;Chaugey (20 min), Seurre (20 min)
+Nuits;89390;89;362;Nuits sous Ravières;5;48;53;direct;2;
+Peseux;39120;39;293;Chaugey;20;33;53;direct;3;
+Pouilly-sur-Saône;21250;21;619;Seurre;10;43;53;direct;3;Pagny-le-Château (20 min)
+Saint-Loup;39120;39;248;Chaugey;20;33;53;direct;3;Pagny-le-Château (20 min)
+Seurre;21250;21;2352;Seurre;10;43;53;direct;3;Pagny-le-Château (15 min), Chaugey (20 min)
+Tichey;21250;21;208;Pagny-le-Château;15;38;53;direct;3;Chaugey (20 min), Seurre (20 min)
+Trugny;21250;21;124;Seurre;10;43;53;direct;3;Pagny-le-Château (15 min)
+Baubigny;21340;21;210;Meursault;20;34;54;direct;4;Santenay les Bains (20 min), Cheilly-lès-Maranges (20 min)
+Berthelange;25410;25;354;Saint-Vit;10;44;54;direct;3;
+Châtenoy-en-Bresse;71380;71;1144;Chalon-sur-Saône;15;39;54;direct;6;
+Châtenoy-le-Royal;71880;71;6267;Chalon-sur-Saône;15;39;54;direct;6;Fontaines - Mercurey (20 min)
+Corcelles-Ferrières;25410;25;214;Saint-Vit;10;44;54;direct;3;
+Dampierre;39350;39;1314;Saint-Vit;10;44;54;direct;3;
+Lux;71100;71;1885;Chalon-sur-Saône;15;39;54;direct;6;
+Oslon;71380;71;1220;Chalon-sur-Saône;15;39;54;direct;6;
+Pouilley-Français;25410;25;816;Saint-Vit;10;44;54;direct;3;
+Roset-Fluans;25410;25;599;Saint-Vit;10;44;54;direct;3;
+Salans;39700;39;658;Saint-Vit;10;44;54;direct;3;
+Épervans;71380;71;1667;Chalon-sur-Saône;15;39;54;direct;6;
+Évans;39700;39;651;Saint-Vit;10;44;54;direct;3;
+Montchanin;71210;71;4976;Montchanin;5;50;55;direct;4;Le Creusot (20 min)
+Arrans;21500;21;65;Montbard;20;37;57;direct;2;Nuits sous Ravières (20 min)
+Genay;21140;21;370;Montbard;20;37;57;direct;2;
+Puits;21400;21;137;Montbard;20;37;57;direct;2;
+Savoisy;21500;21;194;Montbard;20;37;57;direct;2;
+Senailly;21500;21;132;Montbard;20;37;57;direct;2;
+Touillon;21500;21;461;Montbard;20;37;57;direct;2;
+Tournus;71700;71;5701;Tournus;5;52;57;direct;2;Sennecey-le-Grand (20 min)
+Aisy-sur-Armançon;89390;89;232;Nuits sous Ravières;10;48;58;direct;2;Montbard (20 min)
+Bousselange;21250;21;58;Pagny-le-Château;20;38;58;direct;3;Seurre (20 min)
+Chivres;21820;21;273;Seurre;15;43;58;direct;3;Pagny-le-Château (20 min)
+Clux-Villeneuve;71270;71;303;Seurre;15;43;58;direct;3;
+Cry;89390;89;157;Nuits sous Ravières;10;48;58;direct;2;
+Culmont;52600;52;538;Culmont - Chalindrey;5;53;58;direct;2;
+Fulvy;89160;89;128;Nuits sous Ravières;10;48;58;direct;2;
+Labergement-lès-Seurre;21820;21;1006;Seurre;15;43;58;direct;3;Pagny-le-Château (20 min)
+Perrigny-sur-Armançon;89390;89;123;Nuits sous Ravières;10;48;58;direct;2;Montbard (20 min)
+Ravières;89390;89;735;Nuits sous Ravières;10;48;58;direct;2;
+Rougemont;21500;21;143;Nuits sous Ravières;10;48;58;direct;2;Montbard (20 min)
+Torcenay;52600;52;546;Culmont - Chalindrey;5;53;58;direct;2;
+Villiers-les-Hauts;89160;89;124;Nuits sous Ravières;10;48;58;direct;2;
+Étivey;89310;89;181;Nuits sous Ravières;10;48;58;direct;2;
+Allériot;71380;71;1165;Chalon-sur-Saône;20;39;59;direct;6;
+Bey;71620;71;870;Chalon-sur-Saône;20;39;59;direct;6;
+Corcondray;25410;25;148;Saint-Vit;15;44;59;direct;3;
+Courtefontaine;39700;39;258;Saint-Vit;15;44;59;direct;3;
+Crissey;71530;71;2485;Chalon-sur-Saône;20;39;59;direct;6;
+Dannemarie-sur-Crète;25410;25;1486;Saint-Vit;15;44;59;direct;3;
+Fraisans;39700;39;1160;Saint-Vit;15;44;59;direct;3;
+Grandfontaine;25320;25;1827;Saint-Vit;15;44;59;direct;3;
+La Charmée;71100;71;681;Chalon-sur-Saône;20;39;59;direct;6;
+Lans;71380;71;952;Chalon-sur-Saône;20;39;59;direct;6;
+Lantenne-Vertière;25170;25;562;Saint-Vit;15;44;59;direct;3;
+Lavernay;25170;25;589;Saint-Vit;15;44;59;direct;3;
+Montcoy;71620;71;234;Chalon-sur-Saône;20;39;59;direct;6;
+Osselle-Routelle;25320;25;961;Saint-Vit;15;44;59;direct;3;
+Ranchot;39700;39;517;Saint-Vit;15;44;59;direct;3;
+Rosey;71390;71;156;Chalon-sur-Saône;20;39;59;direct;6;Montchanin (20 min)
+Saint-Désert;71390;71;896;Chalon-sur-Saône;20;39;59;direct;6;Montchanin (20 min)
+Saint-Loup-de-Varennes;71240;71;1271;Chalon-sur-Saône;20;39;59;direct;6;Sennecey-le-Grand (15 min)
+Sennecey-le-Grand;71240;71;2895;Sennecey-le-Grand;5;54;59;1 correspondance;2;Tournus (15 min)
+Sevrey;71100;71;1201;Chalon-sur-Saône;20;39;59;direct;6;Sennecey-le-Grand (20 min)
+Torpes;25320;25;995;Saint-Vit;15;44;59;direct;3;
+Velesmes-Essarts;25410;25;369;Saint-Vit;15;44;59;direct;3;
+Villars-Saint-Georges;25410;25;283;Saint-Vit;15;44;59;direct;3;
+Villers-Buzon;25170;25;312;Saint-Vit;15;44;59;direct;3;
+Le Breuil;71670;71;3538;Montchanin;10;50;60;direct;4;Le Creusot (15 min), Saint-Léger-sur-Dheune (20 min)
+Saint-Eusèbe;71210;71;1147;Montchanin;10;50;60;direct;4;
+Saint-Laurent-d'Andenay;71210;71;961;Montchanin;10;50;60;direct;4;
+Écuisses;71210;71;1652;Montchanin;10;50;60;direct;4;Saint-Léger-sur-Dheune (20 min)
+Boyer;71700;71;725;Tournus;10;52;62;direct;2;Sennecey-le-Grand (15 min)
+Change;21340;71;217;Santenay les Bains;15;47;62;1 correspondance;3;Cheilly-lès-Maranges (15 min), Saint-Léger-sur-Dheune (20 min)
+Créot;71490;71;79;Santenay les Bains;15;47;62;1 correspondance;3;Cheilly-lès-Maranges (15 min), Saint-Léger-sur-Dheune (15 min)
+L'Abergement-de-Cuisery;71290;71;810;Tournus;10;52;62;direct;2;
+Lacrost;71700;71;690;Tournus;10;52;62;direct;2;
+Le Villars;71700;71;274;Tournus;10;52;62;direct;2;
+Préty;71290;71;582;Tournus;10;52;62;direct;2;
+Ancy-le-Franc;89160;89;834;Nuits sous Ravières;15;48;63;direct;2;
+Argenteuil-sur-Armançon;89160;89;219;Nuits sous Ravières;15;48;63;direct;2;
+Asnières-en-Montagne;21500;21;160;Nuits sous Ravières;15;48;63;direct;2;
+Censy;89310;89;51;Nuits sous Ravières;15;48;63;direct;2;
+Chalindrey;52600;52;2353;Culmont - Chalindrey;10;53;63;direct;2;
+Charnay-lès-Chalon;71350;71;197;Seurre;20;43;63;direct;3;
+Chassignelles;89160;89;289;Nuits sous Ravières;15;48;63;direct;2;
+Chaudenay;52600;52;338;Culmont - Chalindrey;10;53;63;direct;2;
+Frontenard;71270;71;212;Seurre;20;43;63;direct;3;
+Glanon;21250;21;272;Seurre;20;43;63;direct;3;
+Le Pailly;52600;52;270;Culmont - Chalindrey;10;53;63;direct;2;
+Longepierre;71270;71;161;Seurre;20;43;63;direct;3;
+Mont-lès-Seurre;71270;71;189;Seurre;20;43;63;direct;3;
+Navilly;71270;71;424;Seurre;20;43;63;direct;3;
+Pasilly;89310;89;54;Nuits sous Ravières;15;48;63;direct;2;
+Pourlans;71270;71;220;Seurre;20;43;63;direct;3;
+Sarry;89310;89;133;Nuits sous Ravières;15;48;63;direct;2;
+Stigny;89160;89;89;Nuits sous Ravières;15;48;63;direct;2;
+Écuelles;71350;71;252;Seurre;20;43;63;direct;3;
+Abbans-Dessous;25320;25;250;Saint-Vit;20;44;64;direct;3;
+Abbans-Dessus;25440;25;282;Saint-Vit;20;44;64;direct;3;
+Beaumont-sur-Grosne;71240;71;334;Sennecey-le-Grand;10;54;64;1 correspondance;2;
+Besançon;25000;25;118489;Besançon Viotte;10;54;64;direct;3;
+Boussières;25320;25;1208;Saint-Vit;20;44;64;direct;3;
+Byans-sur-Doubs;25320;25;613;Saint-Vit;20;44;64;direct;3;
+Chemaudin et Vaux;25320;25;2113;Saint-Vit;20;44;64;direct;3;
+Fourg;25440;25;370;Saint-Vit;20;44;64;direct;3;
+Franey;25170;25;263;Saint-Vit;20;44;64;direct;3;
+Franois;25770;25;2257;Saint-Vit;20;44;64;direct;3;
+Jugy;71240;71;332;Sennecey-le-Grand;10;54;64;1 correspondance;2;Tournus (15 min)
+La Barre;39700;39;236;Saint-Vit;20;44;64;direct;3;
+Laives;71240;71;986;Sennecey-le-Grand;10;54;64;1 correspondance;2;
+Le Creusot;71200;71;20509;Le Creusot;5;59;64;direct;2;Montchanin (20 min)
+Louvatange;39350;39;120;Saint-Vit;20;44;64;direct;3;
+Mazerolles-le-Salin;25170;25;218;Saint-Vit;20;44;64;direct;3;
+Mercey-le-Grand;25410;25;520;Saint-Vit;20;44;64;direct;3;
+Montceaux-Ragny;71240;71;35;Sennecey-le-Grand;10;54;64;1 correspondance;2;Tournus (20 min)
+Monteplain;39700;39;146;Saint-Vit;20;44;64;direct;3;
+Montferrand-le-Château;25320;25;2180;Saint-Vit;20;44;64;direct;3;
+Placey;25170;25;197;Saint-Vit;20;44;64;direct;3;
+Plumont;39700;39;105;Saint-Vit;20;44;64;direct;3;
+Rans;39700;39;540;Saint-Vit;20;44;64;direct;3;
+Recologne;25170;25;730;Saint-Vit;20;44;64;direct;3;
+Romain;39350;39;249;Saint-Vit;20;44;64;direct;3;
+Rouffange;39350;39;120;Saint-Vit;20;44;64;direct;3;
+Saint-Ambreuil;71240;71;523;Sennecey-le-Grand;10;54;64;1 correspondance;2;
+Saint-Cyr;71240;71;770;Sennecey-le-Grand;10;54;64;1 correspondance;2;
+Serre-les-Sapins;25770;25;2004;Saint-Vit;20;44;64;direct;3;
+Thoraise;25320;25;336;Saint-Vit;20;44;64;direct;3;
+Étrabonne;25170;25;182;Saint-Vit;20;44;64;direct;3;
+Étrepigney;39700;39;431;Saint-Vit;20;44;64;direct;3;
+Blanzy;71450;71;5955;Montchanin;15;50;65;direct;4;
+Les Bizots;71710;71;471;Montchanin;15;50;65;direct;4;Le Creusot (20 min)
+Marcilly-lès-Buxy;71390;71;704;Montchanin;15;50;65;direct;4;
+Montcenis;71710;71;1923;Montchanin;15;50;65;direct;4;Le Creusot (15 min)
+Moroges;71390;71;599;Montchanin;15;50;65;direct;4;
+Saint-Julien-sur-Dheune;71210;71;226;Montchanin;15;50;65;direct;4;Saint-Léger-sur-Dheune (15 min)
+Saint-Martin-d'Auxy;71390;71;149;Montchanin;15;50;65;direct;4;
+Sainte-Hélène;71390;71;511;Montchanin;15;50;65;direct;4;
+Torcy;71210;71;2678;Montchanin;15;50;65;direct;4;Le Creusot (10 min)
+Villeneuve-en-Montagne;71390;71;177;Montchanin;15;50;65;direct;4;Saint-Léger-sur-Dheune (20 min)
+Couches;71490;71;1213;Saint-Léger-sur-Dheune;10;56;66;1 correspondance;4;Cheilly-lès-Maranges (15 min), Santenay les Bains (20 min), Le Creusot (20 min)
+Perreuil;71510;71;550;Saint-Léger-sur-Dheune;10;56;66;1 correspondance;4;Montchanin (20 min), Cheilly-lès-Maranges (20 min), Le Creusot (20 min)
+Saint-Bérain-sur-Dheune;71510;71;538;Saint-Léger-sur-Dheune;10;56;66;1 correspondance;4;Santenay les Bains (20 min), Montchanin (20 min), Cheilly-lès-Maranges (20 min)
+Saint-Jean-de-Trézy;71490;71;372;Saint-Léger-sur-Dheune;10;56;66;1 correspondance;4;Cheilly-lès-Maranges (15 min), Santenay les Bains (20 min)
+Saint-Maurice-lès-Couches;71490;71;176;Saint-Léger-sur-Dheune;10;56;66;1 correspondance;4;Cheilly-lès-Maranges (15 min), Santenay les Bains (20 min)
+Chardonnay;71700;71;207;Tournus;15;52;67;direct;2;
+Cormot-Vauchignon;21340;21;210;Santenay les Bains;20;47;67;1 correspondance;3;Cheilly-lès-Maranges (20 min)
+Cuisery;71290;71;1576;Tournus;15;52;67;direct;2;
+Dracy-lès-Couches;71490;71;152;Santenay les Bains;20;47;67;1 correspondance;3;Saint-Léger-sur-Dheune (15 min), Cheilly-lès-Maranges (20 min)
+Farges-lès-Mâcon;71700;71;223;Tournus;15;52;67;direct;2;
+La Truchère;71290;71;200;Tournus;15;52;67;direct;2;
+Mancey;71240;71;392;Tournus;15;52;67;direct;2;Sennecey-le-Grand (20 min)
+Nolay;21340;21;1409;Santenay les Bains;20;47;67;1 correspondance;3;Cheilly-lès-Maranges (20 min), Saint-Léger-sur-Dheune (20 min)
+Ozenay;71700;71;237;Tournus;15;52;67;direct;2;Sennecey-le-Grand (20 min)
+Plottes;71700;71;558;Tournus;15;52;67;direct;2;
+Ratenelle;71290;71;363;Tournus;15;52;67;direct;2;
+Royer;71700;71;138;Tournus;15;52;67;direct;2;Sennecey-le-Grand (20 min)
+Saint-Gervais-sur-Couches;71490;71;209;Santenay les Bains;20;47;67;1 correspondance;3;Cheilly-lès-Maranges (20 min), Saint-Léger-sur-Dheune (20 min)
+Saint-Mard-de-Vaux;71640;71;264;Santenay les Bains;20;47;67;1 correspondance;3;Fontaines - Mercurey (20 min), Saint-Léger-sur-Dheune (15 min), Cheilly-lès-Maranges (20 min)
+Uchizy;71700;71;831;Tournus;15;52;67;direct;2;
+Vers;71240;71;234;Tournus;15;52;67;direct;2;Sennecey-le-Grand (15 min)
+Épertully;71360;71;66;Santenay les Bains;20;47;67;1 correspondance;3;Cheilly-lès-Maranges (20 min), Saint-Léger-sur-Dheune (20 min)
+Annoux;89440;89;85;Nuits sous Ravières;20;48;68;direct;2;
+Barizey;71640;71;139;Fontaines - Mercurey;20;48;68;direct;4;Saint-Léger-sur-Dheune (20 min)
+Bierry-les-Belles-Fontaines;89420;89;163;Nuits sous Ravières;20;48;68;direct;2;
+Celsoy;52600;52;87;Culmont - Chalindrey;15;53;68;direct;2;
+Chatenay-Mâcheron;52200;52;97;Culmont - Chalindrey;15;53;68;direct;2;
+Chatenay-Vaudin;52360;52;46;Culmont - Chalindrey;15;53;68;direct;2;
+Châtel-Gérard;89310;89;199;Nuits sous Ravières;20;48;68;direct;2;
+Fontaines-les-Sèches;21330;21;26;Nuits sous Ravières;20;48;68;direct;2;
+Gigny;89160;89;83;Nuits sous Ravières;20;48;68;direct;2;
+Jouancy;89310;89;29;Nuits sous Ravières;20;48;68;direct;2;
+Jully;89160;89;127;Nuits sous Ravières;20;48;68;direct;2;
+Lecey;52360;52;196;Culmont - Chalindrey;15;53;68;direct;2;
+Les Loges;52500;52;124;Culmont - Chalindrey;15;53;68;direct;2;
+Moulins-en-Tonnerrois;89310;89;111;Nuits sous Ravières;20;48;68;direct;2;
+Noidant-Chatenoy;52600;52;79;Culmont - Chalindrey;15;53;68;direct;2;
+Noyers;89310;89;587;Nuits sous Ravières;20;48;68;direct;2;
+Pacy-sur-Armançon;89160;89;178;Nuits sous Ravières;20;48;68;direct;2;
+Palaiseul;52600;52;52;Culmont - Chalindrey;15;53;68;direct;2;
+Rougeux;52500;52;116;Culmont - Chalindrey;15;53;68;direct;2;
+Saint-Denis-de-Vaux;71640;71;275;Fontaines - Mercurey;20;48;68;direct;4;Saint-Léger-sur-Dheune (20 min)
+Saint-Jean-de-Vaux;71640;71;387;Fontaines - Mercurey;20;48;68;direct;4;Cheilly-lès-Maranges (20 min), Saint-Léger-sur-Dheune (20 min)
+Saint-Maurice;52200;52;125;Culmont - Chalindrey;15;53;68;direct;2;
+Saint-Vallier-sur-Marne;52200;52;173;Culmont - Chalindrey;15;53;68;direct;2;
+Sennevoy-le-Bas;89160;89;75;Nuits sous Ravières;20;48;68;direct;2;
+Sennevoy-le-Haut;89160;89;121;Nuits sous Ravières;20;48;68;direct;2;
+Verdonnet;21330;21;62;Nuits sous Ravières;20;48;68;direct;2;
+Violot;52600;52;63;Culmont - Chalindrey;15;53;68;direct;2;
+Chalezeule;25220;25;1335;Besançon Viotte;15;54;69;direct;3;
+Gigny-sur-Saône;71240;71;580;Sennecey-le-Grand;15;54;69;1 correspondance;2;Tournus (20 min)
+Lalheue;71240;71;363;Sennecey-le-Grand;15;54;69;1 correspondance;2;
+Morre;25660;25;1303;Besançon Viotte;15;54;69;direct;3;
+Nanton;71240;71;666;Sennecey-le-Grand;15;54;69;1 correspondance;2;
+Saint-Firmin;71670;71;773;Le Creusot;10;59;69;direct;2;Montchanin (20 min), Saint-Léger-sur-Dheune (20 min)
+Varennes-le-Grand;71240;71;2293;Sennecey-le-Grand;15;54;69;1 correspondance;2;
+École-Valentin;25480;25;2579;Besançon Viotte;15;54;69;direct;3;
+Bissey-sous-Cruchaud;71390;71;333;Montchanin;20;50;70;direct;4;
+Cersot;71390;71;142;Montchanin;20;50;70;direct;4;
+Jambles;71640;71;471;Montchanin;20;50;70;direct;4;
+Le Puley;71460;71;79;Montchanin;20;50;70;direct;4;
+Marigny;71300;71;166;Montchanin;20;50;70;direct;4;
+Montagny-lès-Buxy;71390;71;197;Montchanin;20;50;70;direct;4;
+Montceau-les-Mines;71300;71;17064;Montchanin;20;50;70;direct;4;
+Saint-Micaud;71460;71;269;Montchanin;20;50;70;direct;4;
+Saint-Privé;71390;71;100;Montchanin;20;50;70;direct;4;
+Sassangy;71390;71;141;Montchanin;20;50;70;direct;4;
+Savianges;71460;71;80;Montchanin;20;50;70;direct;4;
+Châtel-Moron;71510;71;83;Saint-Léger-sur-Dheune;15;56;71;1 correspondance;4;Cheilly-lès-Maranges (20 min)
+Essertenne;71510;71;483;Saint-Léger-sur-Dheune;15;56;71;1 correspondance;4;Montchanin (20 min), Le Creusot (20 min)
+Morey;71510;71;190;Saint-Léger-sur-Dheune;15;56;71;1 correspondance;4;Montchanin (20 min)
+Saint-Pierre-de-Varennes;71670;71;836;Saint-Léger-sur-Dheune;15;56;71;1 correspondance;4;Montchanin (20 min), Le Creusot (15 min)
+Brienne;71290;71;488;Tournus;20;52;72;direct;2;
+Fleurville;71260;71;492;Tournus;20;52;72;direct;2;
+Grevilly;71700;71;27;Tournus;20;52;72;direct;2;
+La Chapelle-sous-Brancion;71700;71;145;Tournus;20;52;72;direct;2;Sennecey-le-Grand (20 min)
+Loisy;71290;71;693;Tournus;20;52;72;direct;2;
+Martailly-lès-Brancion;71700;71;123;Tournus;20;52;72;direct;2;
+Montbellet;71260;71;870;Tournus;20;52;72;direct;2;
+Ormes;71290;71;507;Tournus;20;52;72;direct;2;
+Saint-Albain;71260;71;550;Tournus;20;52;72;direct;2;
+Simandre;71290;71;1750;Tournus;20;52;72;direct;2;
+Champsevraine;52500;52;719;Culmont - Chalindrey;20;53;73;direct;2;
+Cohons;52600;52;207;Culmont - Chalindrey;20;53;73;direct;2;
+Fayl-Billot;52500;52;1296;Culmont - Chalindrey;20;53;73;direct;2;
+Grandchamp;52600;52;64;Culmont - Chalindrey;20;53;73;direct;2;
+Grenant;52500;52;148;Culmont - Chalindrey;20;53;73;direct;2;
+Haute-Amance;52600;52;952;Culmont - Chalindrey;20;53;73;direct;2;
+Heuilley-le-Grand;52600;52;188;Culmont - Chalindrey;20;53;73;direct;2;
+Orbigny-au-Mont;52360;52;138;Culmont - Chalindrey;20;53;73;direct;2;
+Orbigny-au-Val;52360;52;95;Culmont - Chalindrey;20;53;73;direct;2;
+Peigney;52200;52;381;Culmont - Chalindrey;20;53;73;direct;2;
+Plesnoy;52360;52;106;Culmont - Chalindrey;20;53;73;direct;2;
+Rivières-le-Bois;52600;52;64;Culmont - Chalindrey;20;53;73;direct;2;
+Saint-Broingt-le-Bois;52190;52;72;Culmont - Chalindrey;20;53;73;direct;2;
+Baudrières;71370;71;1044;Sennecey-le-Grand;20;54;74;1 correspondance;2;
+Beure;25720;25;1305;Besançon Viotte;20;54;74;direct;3;
+Braillans;25640;25;203;Besançon Viotte;20;54;74;direct;3;
+Chalèze;25220;25;366;Besançon Viotte;20;54;74;direct;3;
+Devecey;25870;25;1296;Besançon Viotte;20;54;74;direct;3;
+Geneuille;25870;25;1280;Besançon Viotte;20;54;74;direct;3;
+La Chapelle-de-Bragny;71240;71;241;Sennecey-le-Grand;20;54;74;1 correspondance;2;
+La Vèze;25660;25;493;Besançon Viotte;20;54;74;direct;3;
+Les Auxons;25870;25;2533;Besançon Viotte;20;54;74;direct;3;
+Marmagne;71710;71;1283;Le Creusot;15;59;74;direct;2;
+Marnay;71240;71;533;Sennecey-le-Grand;20;54;74;1 correspondance;2;
+Messey-sur-Grosne;71390;71;742;Sennecey-le-Grand;20;54;74;1 correspondance;2;
+Miserey-Salines;25480;25;2661;Besançon Viotte;20;54;74;direct;3;
+Montfaucon;25660;25;1622;Besançon Viotte;20;54;74;direct;3;
+Ouroux-sur-Saône;71370;71;3214;Sennecey-le-Grand;20;54;74;1 correspondance;2;
+Pirey;25480;25;2156;Besançon Viotte;20;54;74;direct;3;
+Pouilley-les-Vignes;25115;25;2195;Besançon Viotte;20;54;74;direct;3;
+Roche-lez-Beaupré;25220;25;2158;Besançon Viotte;20;54;74;direct;3;
+Saint-Germain-lès-Buxy;71390;71;260;Sennecey-le-Grand;20;54;74;1 correspondance;2;
+Saint-Sernin-du-Bois;71200;71;1734;Le Creusot;15;59;74;direct;2;
+Thise;25220;25;2994;Besançon Viotte;20;54;74;direct;3;
+Étrigny;71240;71;482;Sennecey-le-Grand;20;54;74;1 correspondance;2;
+Collonge-la-Madeleine;71360;71;38;Saint-Léger-sur-Dheune;20;56;76;1 correspondance;4;
+Saint-Martin-de-Commune;71490;71;101;Saint-Léger-sur-Dheune;20;56;76;1 correspondance;4;
+Saint-Émiland;71490;71;317;Saint-Léger-sur-Dheune;20;56;76;1 correspondance;4;Le Creusot (20 min)
+Tintry;71490;71;80;Saint-Léger-sur-Dheune;20;56;76;1 correspondance;4;
+Charmoy;71710;71;276;Le Creusot;20;59;79;direct;2;
+Saint-Symphorien-de-Marmagne;71710;71;827;Le Creusot;20;59;79;direct;2;
