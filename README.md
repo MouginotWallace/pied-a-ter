@@ -141,8 +141,37 @@ Ajoutez une ligne dans `VILLES` (`scripts/lib.py`) et ses départements dans `DE
 
 </details>
 
-## Licences et sources
+## Auteur
 
-Le code est sous licence MIT ([LICENSE](LICENSE)). Les données sont sous ODbL, avec les crédits détaillés dans [DONNEES.md](DONNEES.md) : SNCF Open Data, Transitous, IGN, geo.api.gouv.fr et OpenStreetMap.
+Pied-à-TER est un projet imaginé et publié par [MouginotWallace](https://github.com/MouginotWallace).
+
+## Droits d'utilisation
+
+Tout est ouvert : vous pouvez utiliser, copier, modifier et republier ce projet gratuitement, aux conditions ci-dessous.
+
+| Élément | Licence | Ce qu'elle demande |
+|---|---|---|
+| Code, textes, logo et illustrations | [MIT](LICENSE) | Garder la mention de l'auteur et le texte de la licence |
+| Données et tableaux de `docs/villes` | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | Citer les sources et partager les données modifiées sous la même licence |
+| Polices Outfit et Hanken Grotesk | [OFL 1.1](docs/polices) | Garder leur licence et ne pas les vendre seules |
+
+Pour citer les données, vous pouvez recopier cette ligne :
+
+> Pied-à-TER par MouginotWallace, d'après SNCF Open Data, Transitous, IGN, geo.api.gouv.fr et © les contributeurs OpenStreetMap. Données sous licence ODbL.
+
+Si vous relancez les scripts, les services interrogés ont leurs propres règles. Transitous, par exemple, interdit l'usage commercial de son API.
+
+Le projet est fourni tel quel, sans garantie. Vérifiez les horaires et les temps de trajet avant de décider.
+
+## Sources et remerciements
+
+- [SNCF Open Data](https://data.sncf.com/) pour les gares, les voies et les horaires ;
+- [Transitous](https://transitous.org/), service tenu par des bénévoles, et les réseaux de transport [dont il réunit les horaires](https://transitous.org/sources/) ;
+- [IGN Géoplateforme](https://geoservices.ign.fr/) pour les zones et les temps de route ;
+- [geo.api.gouv.fr](https://geo.api.gouv.fr/) pour les communes ;
+- les [contributeurs OpenStreetMap](https://www.openstreetmap.org/copyright) ;
+- [Leaflet](https://leafletjs.com/) pour l'affichage de la carte.
+
+Le détail, donnée par donnée, est dans [DONNEES.md](DONNEES.md).
 
 Projet personnel, sans lien avec la SNCF, les réseaux de transport ou l'IGN.

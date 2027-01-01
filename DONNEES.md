@@ -2,6 +2,10 @@
 
 Les fichiers du dossier `docs/villes/` sont mis à disposition sous [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/), car ils dérivent de bases sous cette licence.
 
+Vous pouvez les réutiliser, à condition de citer les sources et de partager vos versions modifiées sous la même licence. Les conditions propres à chaque source, dans le tableau ci-dessous, s'appliquent aussi. Exemple de mention :
+
+> Pied-à-TER par MouginotWallace, d'après SNCF Open Data, Transitous, IGN, geo.api.gouv.fr et © les contributeurs OpenStreetMap. Données sous licence ODbL.
+
 | Donnée | Source | Conditions |
 |---|---|---|
 | Gares, tracé des voies | [SNCF Open Data](https://data.sncf.com/) | ODbL |
