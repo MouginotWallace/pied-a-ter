@@ -74,6 +74,8 @@ function arret(r){
  const li=el('li',null,r.c===dernier?'choisi':''),d=el('div'),b=el('button',r.c.nom,'nom');b.type='button';b.onclick=()=>pick(r.c,b);
  d.append(b,el('small',`Gare ${de(G[r.i].nom)}, ${how(G[r.i])}`),el('small',`${r.d} min en voiture, ${G[r.i].t} min en train`));
  if(avecPrix()){const p=prixDe(r.c),[nom]=BIEN[$('bien').value];d.append(el('small',p?`${nom}\u00a0: ${euros(p)}`:`${nom}\u00a0: prix inconnu`))}
+ // La commune survolée dans la liste se voit sur la carte
+ li.onmouseenter=b.onfocus=()=>teinte(r.c,true);li.onmouseleave=b.onblur=()=>teinte(r.c);
  li.append(el('i'),d,etiquette(r.t));return li;
 }
 function liste(){
@@ -101,9 +103,36 @@ function secours(){
  }
 }
 
-function peindre(){
- C.forEach(c=>{const r=par.get(c),s=c===sel;c.l.setStyle({fillColor:r?P['c'+classe(r.t)]:P.zone,fillOpacity:r?1:0,color:P.encre,weight:s?4:.6,opacity:s?1:r?.45:0})});
- if(sel)sel.l.bringToFront();
+let vague=Infinity,image=0,garantie=0;// vague : temps jusqu'où la carte est déjà coloriée
+function teinte(c,fort=c===sel){const r=par.get(c),v=r&&r.t<=vague;c.l.setStyle({fillColor:v?P['c'+classe(r.t)]:P.zone,fillOpacity:v?1:0,color:P.encre,weight:fort?4:.6,opacity:fort?1:v?.45:0});if(fort)c.l.bringToFront()}
+function peindre(){C.forEach(c=>teinte(c));if(sel)sel.l.bringToFront()}
+// Les couleurs partent de la gare d'arrivée et gagnent les communes, de la plus proche à la plus lointaine
+function finir(){cancelAnimationFrame(image);clearTimeout(garantie);if(vague<Infinity){vague=Infinity;peindre()}}
+function deployer(){
+ if(calme.matches||document.hidden||!rows.length)return;
+ const L=rows.slice().sort((a,b)=>a.t-b.t),max=L[L.length-1].t,t0=performance.now();let k=0;vague=0;peindre();
+ const pas=t=>{vague=Math.max(0,(t-t0)/1100*max);while(k<L.length&&L[k].t<=vague)teinte(L[k++].c);if(k<L.length)image=requestAnimationFrame(pas);else finir()};
+ image=requestAnimationFrame(pas);garantie=setTimeout(finir,2500);
+}
+// Repère de la gare d'arrivée
+let pin;
+function reperer(){
+ const e=el('div'),p=el('span',null,'plaque');p.append(ico('train'),ARR[A].nom);e.append(el('span',null,'rond'),p);
+ pin?.remove();pin=L.marker([ARR[A].xy[1],ARR[A].xy[0]],{pane:'arrivee',interactive:false,keyboard:false,icon:L.divIcon({className:'pin',iconSize:[0,0],html:e})}).addTo(map);
+}
+// Trajet de la fiche ouverte : pointillés pour la voiture, trait plein pour le train. Un repère, pas le tracé exact.
+let trait;
+function tracer(c,cadre){
+ trait?.remove();trait=null;if(!c)return;
+ const ll=p=>L.latLng(p[1],p[0]),a=ll(c.xy),b=ll(G[c.o[0][0]].xy),d=ll(ARR[A].xy),p=map.project(b,12),q=map.project(d,12),m=p.add(q).divideBy(2).add([(q.y-p.y)*.16,(p.x-q.x)*.16]);
+ const arc=Array.from({length:33},(_,k)=>{const t=k/32,u=1-t;return map.unproject(p.multiplyBy(u*u).add(m.multiplyBy(2*u*t)).add(q.multiplyBy(t*t)),12)});
+ const T=(pts,color,weight,className,dashArray)=>L.polyline(pts,{renderer:R.trajet,pane:'trajet',interactive:false,noClip:true,smoothFactor:0,color,weight,opacity:1,className,dashArray});
+ const train=[T(arc,css('--sur-tuile'),9,'trace'),T(arc,css('--tuile'),5,'trace')];
+ trait=L.layerGroup([T([a,b],P.surface,8,'route'),T([a,b],css('--sur-tuile'),4,'route','1 8'),...train,L.circleMarker(b,{renderer:R.trajet,pane:'trajet',interactive:false,radius:7,weight:3,color:css('--sur-tuile'),fillColor:css('--colza'),fillOpacity:1})]).addTo(map);
+ train.forEach(l=>l.getElement()?.setAttribute('pathLength',1));
+ if(!cadre)return;
+ const r=$('map').getBoundingClientRect(),bas=large.matches&&r.top>0?Math.max(0,r.bottom-innerHeight):0;
+ map.fitBounds(L.latLngBounds([a,b,d]),{paddingTopLeft:[60,70],paddingBottomRight:[60,50+bas],maxZoom:11.5,animate:!calme.matches});
 }
 
 // Bulle au survol : à côté du pointeur, jamais coupée par le bord de la carte ou de l'écran
@@ -169,7 +198,7 @@ function fiche(){
  im.src=`paysages/${PAYSAGE[classe(T)-1]}.svg`;im.alt='';haut.append(im,r);
  const tete=el('div',null,'entete'),n=el('div'),h=el('h2',c.nom),m=el('p',String(T),'minutes');h.tabIndex=-1;h.id='tfiche';m.append(el('small',' min'));n.append(h,el('small',`${c.cp}, ${fr(c.pop||0)} habitants`));tete.append(n,m);
  const dl=el('dl');[['Gare conseillée',g.nom],['Trajet en train',how(g)[0].toUpperCase()+how(g).slice(1)],['Le matin',g.n+' départs'],['Gares à 20 min ou moins',c.o.length],...Object.keys(BIEN).map(b=>[BIEN[b][0]+' au m²',prixDe(c,b)?euros(prixDe(c,b)):inconnu(c)])].forEach(([a,b])=>{const x=el('div');x.append(el('dt',a),el('dd',b));dl.append(x)});
- F.replaceChildren(haut,tete,porte(d,g.t),el('p',`${T} min de voiture et de train, jusqu'à ${ARR[A].nom}. Ajoutez le stationnement, l'attente et la marche.`,'doux petit'),dl);
+ F.replaceChildren(haut,tete,porte(d,g.t),el('p',`${T} min de voiture et de train, jusqu'à ${ARR[A].nom}. Ajoutez le stationnement, l'attente et la marche. Le trait sur la carte est un repère, pas le tracé exact.`,'doux petit'),dl);
  if(c.p){const v=Object.keys(BIEN).filter(b=>prixDe(c,b)).map(b=>`${fr(c.p[BIEN[b][1]+1])} ${BIEN[b][2]}`);F.append(el('p',`Prix médians des ventes de juillet 2021 à juin 2026 : ${v.join(' et ')}. Le prix d'un bien dépend de son état et de son terrain.`,'doux petit'))}
  // Les défauts se disent avant le bouton
  if(g.corr)F.append(alerte(g.corr>1?`Il faut changer ${g.corr} fois en route.`:'Il faut changer une fois en route.'));
@@ -189,12 +218,11 @@ function pick(c,source){
  if($('fiche').hidden)retour={nom:c,y:scrollY,source:!!source};
  sel=dernier=c;fiche();$('liste').hidden=true;$('fiche').hidden=false;$('resultats').setAttribute('aria-labelledby','tfiche');
  peindre();$('tfiche').focus({preventScroll:true});montrer($('resultats'));
- // Centre la commune dans la partie visible de la carte
- auto=false;
- if(source){const z=Math.max(map.getZoom(),10.5),b=$('map').getBoundingClientRect(),bas=large.matches&&b.top>0?Math.max(0,b.bottom-innerHeight):0;map.setView(map.unproject(map.project([c.xy[1],c.xy[0]],z).add([0,bas/2]),z),z,{animate:!calme.matches})}
+ // Depuis la liste, la carte montre tout le trajet ; depuis la carte, elle ne bouge pas
+ auto=false;tracer(c,!!source);
 }
 function fermer(rendre){
- if($('fiche').hidden)return;const c=sel;sel=null;if(rendre)liste();$('fiche').hidden=true;$('fiche').replaceChildren();$('liste').hidden=false;$('resultats').setAttribute('aria-labelledby','res');peindre();
+ if($('fiche').hidden)return;const c=sel;sel=null;tracer(null);if(rendre)liste();$('fiche').hidden=true;$('fiche').replaceChildren();$('liste').hidden=false;$('resultats').setAttribute('aria-labelledby','res');peindre();
  if(!rendre)return;
  const k=rows.findIndex(r=>r.c===c),b=k>=0&&$('ligne').children[k+1]?.querySelector('button');
  if(retour?.source&&b){scrollTo({top:retour.y,behavior:'instant'});b.focus({preventScroll:true})}else{$('res').focus({preventScroll:true});montrer($('resultats'))}
@@ -205,7 +233,7 @@ function trouver(T){
  C.forEach(c=>{const o=best(c),p=m&&prixDe(c);if(!o||m&&!(p&&p<=m)||E.some(i=>km(c.e[i])>loin))return;const t=o[1]+G[o[0]].t;if(t<=T&&(!q||c.key.includes(q)))L.push({c,i:o[0],d:o[1],t})});return L;
 }
 function run(){
- curseur();if(!C)return;notePrix();
+ curseur();if(!C)return;finir();notePrix();
  const s=$('tri').value,nom=(x,y)=>x.c.nom.localeCompare(y.c.nom,'fr');
  rows=trouver(total()).sort((x,y)=>(s==='nom'?0:s==='pop'?y.c.pop-x.c.pop:s==='prix'?(prixDe(x.c)||1e9)-(prixDe(y.c)||1e9):s==='d'?x.d-y.d||x.t-y.t:x.t-y.t)||nom(x,y));
  par=new Map(rows.map(r=>[r.c,r]));shown=PAGE;$('lc4').hidden=total()<999&&total()<=60;
@@ -237,8 +265,8 @@ function arrivee(id){
  $('csv').href=`villes/${V.id}/communes${A?'-'+ARR[A].id:''}.csv`;$('csv').textContent=`télécharger la liste de ${V.nom}, arrivée ${d} (CSV)`;
  $('mtrain').textContent=ARR[A].trains?`C'est la durée habituelle des trajets les plus rapides pour arriver entre ${debut()} et 9 h 30, le mardi 12 janvier 2027, d'après les horaires de la SNCF. Seuls les trains régionaux comptent : ni métro, ni tram, ni car, ni TGV.`:(precis()?'C\'est la durée habituelle des trajets les plus rapides entre 6 h et 9 h 30, le mardi 12 janvier 2027.':'C\'est la durée habituelle des trajets les plus rapides pour arriver entre 7 h 30 et 9 h 30, le mardi 12 janvier 2027. Ces temps sont estimés\u00a0: comptez quelques minutes d\'écart.')+` Le métro ou le tram est compté quand le train n'arrive pas à ${d}.`;
  $('ligne').classList.add('neuf');setTimeout(()=>$('ligne').classList.remove('neuf'),700);
- theme();run();
- if(garde?.o.length){sel=garde;fiche();$('liste').hidden=true;$('fiche').hidden=false;$('resultats').setAttribute('aria-labelledby','tfiche');peindre()}
+ theme();run();reperer();deployer();
+ if(garde?.o.length){sel=garde;tracer(garde);fiche();$('liste').hidden=true;$('fiche').hidden=false;$('resultats').setAttribute('aria-labelledby','tfiche');peindre()}
 }
 
 function cadrer(){
@@ -269,11 +297,13 @@ async function ville(id,arr){
  // Voies ferrées : trait foncé bordé de clair, lisible sur toutes les couleurs de temps, en clair comme en sombre
  const rail=geo.rail.map(flip);[['--chaux',5],['--sur-tuile',2.5]].forEach(([c,weight])=>add(L.polyline(rail,{renderer:R.rail,pane:'rail',color:css(c),weight,opacity:1,interactive:false})));
  const dense=G.length>150;
- gm=G.map((x,i)=>L.circleMarker([x.xy[1],x.xy[0]],{renderer:R.gares,pane:'gares',radius:dense?3:5,weight:dense?1.5:2.5,fillOpacity:1}).bindTooltip(bulle(()=>bulleGare(i))).on('click',()=>{$('gare').value=$('gare').value===String(i)?'':i;run()}));
+ gm=G.map((x,i)=>L.circleMarker([x.xy[1],x.xy[0]],{renderer:R.gares,pane:'gares',radius:dense?3:5,weight:dense?1.5:2.5,fillOpacity:1}).bindTooltip(bulle(()=>bulleGare(i))).on('click',()=>{$('gare').value=$('gare').value===String(i)?'':i;run()}).on('mouseover',e=>e.target.setRadius(dense?6:8)).on('mouseout',e=>e.target.setRadius(dense?3:5)));
  // Quelques noms de villes, les plus peuplées, assez loin les unes des autres
  const pts=[{nom:v.nom,xy:v.xy}],w=(B.getEast()-B.getWest())*.17,h=(B.getNorth()-B.getSouth())*.09;
  for(const c of C.slice().sort((a,b)=>b.pop-a.pop)){if(pts.length>10)break;if(pts.every(p=>Math.abs(p.xy[0]-c.xy[0])>w||Math.abs(p.xy[1]-c.xy[1])>h))pts.push(c)}
- pts.forEach(p=>add(L.tooltip({permanent:true,direction:'top',className:'v',offset:[0,-4],interactive:false}).setLatLng([p.xy[1],p.xy[0]]).setContent(el('span',p.nom))));
+ // « Toulouse » est inutile sous le repère « Toulouse Matabiau »
+ const double=ARR.every(a=>a.nom.includes(v.nom));
+ pts.forEach((p,i)=>i||!double?add(L.tooltip({pane:'noms',permanent:true,direction:i?'top':'bottom',className:'v',offset:[0,i?-4:12],interactive:false}).setLatLng([p.xy[1],p.xy[0]]).setContent(el('span',p.nom))):0);
  $('resultats').removeAttribute('aria-busy');arrivee(arr);
 }
 const rate=e=>{const t="Les données ne répondent pas. Vérifiez votre connexion, puis rechargez la page.";$('resultats').removeAttribute('aria-busy');$('res').textContent=t;dire(t,0);console.error(e)};
@@ -289,8 +319,8 @@ async function start(){
  map=L.map('map',{zoomSnap:.25,minZoom:6,maxZoom:14,attributionControl:false,zoomControl:false,zoomAnimation:bouge,fadeAnimation:bouge,inertia:bouge}).setView([45.76,4.86],8);
  L.control.zoom({zoomInTitle:'Zoomer',zoomOutTitle:'Dézoomer'}).addTo(map);
  map.getPane('mapPane').setAttribute('aria-hidden','true');
- ['zone','com','rail','gares'].forEach((n,i)=>map.createPane(n).style.zIndex=300+i*50);map.getPane('rail').style.pointerEvents='none';map.getPane('zone').style.pointerEvents='none';
- R={zone:L.canvas({pane:'zone'}),com:L.canvas({pane:'com'}),rail:L.svg({pane:'rail'}),gares:L.svg({pane:'gares'})};
+ ['zone','com','rail','gares','trajet','noms','arrivee'].forEach((n,i)=>{const p=map.createPane(n);p.style.zIndex=300+i*50;if(n!=='com'&&n!=='gares')p.style.pointerEvents='none'});
+ R={zone:L.canvas({pane:'zone'}),com:L.canvas({pane:'com'}),rail:L.svg({pane:'rail'}),gares:L.svg({pane:'gares'}),trajet:L.svg({pane:'trajet',padding:1})};
  ['wheel','pointerdown','keydown'].forEach(t=>$('map').addEventListener(t,e=>{if(e.key!=='Tab')auto=false},{passive:true}));
  let pause;addEventListener('scroll',()=>{clearTimeout(pause);pause=setTimeout(()=>{if(auto&&large.matches)cadrer()},120)},{passive:true});
  ['car','gare','corr','tri','prix','bien','loin'].forEach(i=>$(i).addEventListener('change',run));document.querySelectorAll('[name=eq]').forEach(e=>e.addEventListener('change',run));['tot','q'].forEach(i=>$(i).addEventListener('input',run));

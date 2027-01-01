@@ -67,7 +67,8 @@ def ville(v):
     noms=sorted({e[0] for c in C for e in EQUIP.get(c['code'],[]) if isinstance(e,list)});rang={n:i for i,n in enumerate(noms)}
     for c,s in zip(C,cs):
         if c['code'] in EQUIP: s['e']=[[rang[e[0]],e[1]] if isinstance(e,list) else e for e in EQUIP[c['code']]]
-    with open(d+'data.json','w',encoding='utf8',newline='\n') as f: f.write('[\n'+',\n'.join(json.dumps(o,ensure_ascii=False,separators=(',',':')) for o in [{'arrivees':[{'id':a,'nom':n}|({'trains':1} if par_fichier(v,a) else {}) for a,n in S['arrivees']],'gares':gs,'noms':noms}]+cs)+'\n]')
+    XY={a:[lo,la] for a,_,la,lo in VILLES[v][2]}
+    with open(d+'data.json','w',encoding='utf8',newline='\n') as f: f.write('[\n'+',\n'.join(json.dumps(o,ensure_ascii=False,separators=(',',':')) for o in [{'arrivees':[{'id':a,'nom':n,'xy':XY[a]}|({'trains':1} if par_fichier(v,a) else {}) for a,n in S['arrivees']],'gares':gs,'noms':noms}]+cs)+'\n]')
     nb=[]
     for i,(a,dest) in enumerate(S['arrivees']):
         L=sorted(((choix(c,gs,i),c) for c in cs if choix(c,gs,i)),key=lambda t:(t[0][0][1]+gs[t[0][0][0]]['a'][i][0],t[1]['nom']));nb.append(f'{a} {len(L)}')
