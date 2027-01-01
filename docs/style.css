@@ -57,8 +57,8 @@ h1{font-size:clamp(2.25rem,4.9vw,4rem);line-height:1;letter-spacing:-.02em}
 .ligne2{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px}
 #totv{font:600 1.25rem/1.2 var(--titre);white-space:nowrap}
 input[type=range]{display:block;width:100%;height:24px;margin:2px 0 0;accent-color:var(--tuile);cursor:pointer;outline:0}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:11px 24px;border:2px solid transparent;border-radius:999px;background:var(--tuile);color:var(--sur-tuile);font:700 1rem/1.25 var(--corps);cursor:pointer;transition:background .15s}
-.btn:hover{background:#FF7653}.btn:active{background:#E95D3A}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:11px 24px;border:2px solid transparent;border-radius:999px;background:var(--tuile);color:var(--sur-tuile);font:700 1rem/1.25 var(--corps);cursor:pointer;transition:background .15s,transform .15s}
+.btn:hover{background:#FF7653}.btn:active{background:#E95D3A;transform:scale(.97)}
 .btn:focus-visible{border-radius:999px}
 .second{background:none;color:var(--encre);border-color:var(--encre)}
 .texte.btn{background:none;color:var(--encre-tuile);padding:11px 12px}
@@ -88,6 +88,7 @@ form{position:relative;margin-top:-48px;margin-inline:var(--marge);container-typ
 .legende i{display:inline-block;width:18px;height:14px;margin-right:7px;border-radius:4px;border:1px solid var(--encre);vertical-align:-1.5px}
 .legende .z{background:var(--surface)}
 .legende .g{width:15px;height:15px;border:3px solid var(--encre);border-radius:50%;background:var(--surface)}
+.legende .a{width:16px;height:16px;border:3px solid var(--surface);border-radius:50%;background:var(--tuile);box-shadow:0 0 0 2px var(--encre);margin-left:2px}
 .c1{background:var(--t1)}.c2{background:var(--t2)}.c3{background:var(--t3)}.c4{background:var(--t4)}
 #map{flex:1;background:var(--surface-douce);z-index:0;font:inherit}
 #map:focus-visible{outline-offset:-4px;border-radius:0}
@@ -105,6 +106,13 @@ form{position:relative;margin-top:-48px;margin-inline:var(--marge);container-typ
 .bulle p{margin:0}.bulle .motif{font-weight:700;padding-bottom:2px}.bulle .geste{margin-top:10px;font-size:.8125rem;color:var(--encre-douce)}
 @media(hover:none){.bulle .geste{display:none}}
 .leaflet-tooltip.v{background:none;box-shadow:none;font-weight:700;text-shadow:0 0 3px var(--fond),0 0 3px var(--fond),0 0 4px var(--fond),0 0 6px var(--fond);padding:0}.leaflet-tooltip::before{display:none}
+/* Gare d'arrivée : un point et son nom, au-dessus de tout le reste de la carte */
+.pin .rond{position:absolute;left:-10px;top:-10px;width:20px;height:20px;border-radius:50%;background:var(--tuile);border:4px solid var(--surface);box-shadow:0 0 0 2px var(--encre)}
+.pin .rond::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:3px solid var(--encre);opacity:0;animation:echo 1.2s .5s ease-out 3}
+.pin .plaque{position:absolute;left:0;bottom:20px;transform:translateX(-50%);display:flex;align-items:center;gap:6px;padding:6px 14px 6px 9px;border:2px solid var(--surface);border-radius:999px;background:var(--sapin);color:var(--chaux);font:700 .9375rem/1.2 var(--corps);white-space:nowrap;box-shadow:0 4px 14px rgba(11,37,34,.3);animation:pose .5s cubic-bezier(.3,1.5,.5,1)}
+.pin .plaque::after{content:"";position:absolute;left:50%;bottom:-8px;margin-left:-6px;border:6px solid transparent;border-bottom:0;border-top:7px solid var(--sapin)}
+.pin .ico{width:20px;height:20px;color:#FF8A6B}
+.trace{stroke-dasharray:1;animation:trace .9s .25s ease-in-out both}.route{animation:parait .3s both}
 #resultats{min-height:100vh;padding:24px 24px 48px}
 #source{margin-top:6px}
 .outils{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:12px;margin:18px 0 12px}
@@ -117,7 +125,7 @@ form{position:relative;margin-top:-48px;margin-inline:var(--marge);container-typ
 .ligne li::before{content:"";position:absolute;left:10px;top:0;bottom:0;width:8px;background:var(--tuile)}
 .ligne li:first-child::before{top:50%}.ligne li:last-child::before{bottom:50%}
 .ligne i{position:relative;width:20px;height:20px;margin-left:4px;border-radius:50%;background:var(--surface);border:4px solid var(--encre)}
-.ligne .depart i{width:28px;height:28px;margin-left:0;background:var(--encre)}
+.ligne .depart i{width:24px;height:24px;margin-left:2px;background:var(--tuile);border:5px solid var(--surface);box-shadow:0 0 0 2px var(--encre)}
 .ligne b,.nom{font:600 1.125rem/1.25 var(--titre);color:var(--encre)}
 .nom{display:inline;padding:0;border:0;background:none;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-color:var(--trait-fort);text-decoration-thickness:1px;text-underline-offset:4px}
 .nom::after{content:"";position:absolute;inset:0;border-radius:var(--r-m)}
@@ -128,6 +136,7 @@ form{position:relative;margin-top:-48px;margin-inline:var(--marge);container-typ
 .libre li::before,.libre .depart{display:none}
 .neuf li::before{transform-origin:top;animation:avance .4s ease-out}
 @keyframes avance{from{transform:scaleY(0)}}
+.neuf li{animation:monte .3s ease-out both}.neuf li:nth-child(2){animation-delay:.04s}.neuf li:nth-child(3){animation-delay:.08s}.neuf li:nth-child(4){animation-delay:.12s}.neuf li:nth-child(5){animation-delay:.16s}.neuf li:nth-child(6){animation-delay:.2s}.neuf li:nth-child(n+7){animation-delay:.24s}
 .etq{display:inline-block;padding:4px 10px;border-radius:var(--r-s);font-weight:700;font-size:.875rem;line-height:1.4;color:var(--sur-tuile);white-space:nowrap}
 
 /* Fiche d'une ville ou d'un village */
@@ -160,6 +169,23 @@ section.texte>p{max-width:65ch}section.texte p+p{margin-top:12px}
 #methode{background:var(--surface)}
 .frise{display:block;order:1;width:100%;height:auto;border-radius:var(--r-l)}
 footer{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px 48px;align-items:center;padding-block:48px}footer p{max-width:80ch}footer p+p{margin-top:12px}
+
+/* Animations : toutes s'arrêtent seules en moins de 5 secondes, et aucune ne joue si l'appareil demande moins de mouvement */
+@keyframes monte{from{opacity:0;transform:translateY(10px)}}
+@keyframes parait{from{opacity:0}}
+@keyframes pose{from{opacity:0;transform:translate(-50%,-22px)}}
+@keyframes echo{from{opacity:.9;transform:scale(.6)}to{opacity:0;transform:scale(3)}}
+@keyframes trace{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes pousse{from{clip-path:inset(0 100% 0 0 round 8px)}to{clip-path:inset(0 0 0 0 round 8px)}}
+@keyframes coche{from{transform:scale(.8)}}
+.champ{transition:border-color .15s}.champ:hover{border-color:var(--encre)}
+.plus summary .ico{transition:transform .2s}.plus[open] .affiner{animation:monte .25s ease-out}
+.case input:checked{animation:coche .2s ease-out}
+.etq{transition:transform .15s}.ligne li:hover .etq{transform:scale(1.06)}
+.ligne i{transition:transform .15s}.ligne li:hover:not(.depart) i{transform:scale(1.2)}
+.bulle{animation:parait .12s}
+#fiche>*{animation:monte .35s ease-out both}#fiche>:nth-child(2){animation-delay:.05s}#fiche>:nth-child(3){animation-delay:.1s}#fiche>:nth-child(n+4){animation-delay:.15s}
+.porte span{animation:pousse .45s .2s ease-out both}.porte .train{animation-duration:.7s;animation-delay:.55s}
 
 /* En em : les colonnes suivent la largeur et la taille du texte choisie */
 @container(max-width:66em){.choix{grid-template-columns:repeat(2,minmax(0,1fr))}.choix .btn{min-width:0}}
