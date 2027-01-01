@@ -62,8 +62,8 @@ Les tableaux utilisent le point-virgule comme séparateur. Une commune entre deu
 
 1. Choisissez en haut votre métropole et votre gare d'arrivée.
 2. Fixez votre temps total maximum, par exemple 50 minutes.
-3. Limitez si besoin le temps de voiture, ou gardez seulement les trains directs.
-4. Touchez une commune pour voir ses gares, le temps de train et le nombre de départs le matin.
+3. Ouvrez « Affiner » pour fixer un prix au m², limiter le temps de voiture ou garder seulement les trains directs.
+4. Touchez une commune pour voir ses gares, le temps de train, le nombre de départs le matin et les prix au m².
 5. Copiez la liste des communes et utilisez-la sur votre site d'annonces.
 
 ## Accessibilité
@@ -96,6 +96,16 @@ Les polices [Outfit](https://github.com/Outfitio/Outfit-Fonts) et [Hanken Grotes
 **Précision de la voiture.** Sur 108 trajets recalculés avec un autre moteur dans 7 villes, 91 respectent leur palier à 1,5 minute près. Les autres le dépassent de 2 à 4 minutes environ, surtout près de Marseille et de Nice, avec un cas à 9 minutes dans l'arrière-pays niçois. Le même contrôle sur 120 trajets dans les 10 dernières villes ajoutées en donne 106 dans leur palier, et un écart maximal de 5 minutes.
 
 Les horaires ne se mettent pas à jour seuls : vérifiez-les avant de décider.
+
+## Les prix au m²
+
+Le prix affiché est la médiane des ventes de maisons, ou d'appartements, enregistrées par l'État dans la commune de juillet 2021 à juin 2026. Il vient des [Statistiques DVF](https://www.data.gouv.fr/datasets/statistiques-dvf) de data.gouv.fr.
+
+- **Cinq ans de ventes** : le prix d'aujourd'hui peut être différent.
+- **Cinq ventes au moins** : en dessous, aucun prix n'est affiché. Dans les petites communes, quelques ventes suffisent à faire bouger le chiffre ; la fiche indique leur nombre.
+- **Alsace et Moselle** : ces ventes ne sont pas publiées. Le critère est donc désactivé à Strasbourg, et partiel à Metz et à Nancy.
+- **Appartements** : beaucoup de villages n'en ont pas assez de vendus pour donner un prix.
+- **Avec un prix maximum**, les communes sans prix connu sont masquées, et la page dit combien.
 
 ## Une erreur, une idée, une autre ville ?
 
@@ -133,6 +143,7 @@ python scripts/prep.py lille
 - Pour n'ajouter qu'une gare d'arrivée : `python scripts/arrivees.py lyon/vaise`, puis les scripts suivants avec `lyon`.
 - Quand le métro et le tram ne comptent pas, préférez `horaires_sncf.py`, qui calcule tout sur place. Téléchargez [le fichier d'horaires de la SNCF](https://eu.ftp.opendatasoft.com/sncf/plandata/Export_OpenData_SNCF_GTFS_NewTripId.zip) dans `data/gtfs/sncf.zip`, ajoutez la gare d'arrivée à `SNCF` dans `scripts/lib.py`, puis lancez-le à la place de `arrivees.py`.
 - Pour Lyon Part-Dieu, `trains.py` remplace `arrivees.py` : environ 230 requêtes et une dizaine de minutes.
+- `prix.py` récupère en une minute les prix de toutes les communes. Lancez-le avant `prep.py`, sinon la ville n'aura pas de prix.
 - `verif_train.py` et `verif_route.py` contrôlent un échantillon des résultats.
 
 ### Ajouter une ville ou une gare d'arrivée
@@ -157,7 +168,7 @@ Tout est ouvert : vous pouvez utiliser, copier, modifier et republier ce projet 
 
 Pour citer les données, vous pouvez recopier cette ligne :
 
-> Pied-à-TER par MouginotWallace, d'après SNCF Open Data, Transitous, IGN, geo.api.gouv.fr et © les contributeurs OpenStreetMap. Données sous licence ODbL.
+> Pied-à-TER par MouginotWallace, d'après SNCF Open Data, Transitous, IGN, geo.api.gouv.fr, Statistiques DVF (data.gouv.fr, DGFiP) et © les contributeurs OpenStreetMap. Données sous licence ODbL.
 
 Si vous relancez les scripts, les services interrogés ont leurs propres règles. Transitous, par exemple, interdit l'usage commercial de son API.
 
@@ -169,6 +180,7 @@ Le projet est fourni tel quel, sans garantie. Vérifiez les horaires et les temp
 - [Transitous](https://transitous.org/), service tenu par des bénévoles, et les réseaux de transport [dont il réunit les horaires](https://transitous.org/sources/) ;
 - [IGN Géoplateforme](https://geoservices.ign.fr/) pour les zones et les temps de route ;
 - [geo.api.gouv.fr](https://geo.api.gouv.fr/) pour les communes ;
+- [Statistiques DVF](https://www.data.gouv.fr/datasets/statistiques-dvf), de data.gouv.fr et de la DGFiP, pour les prix ;
 - les [contributeurs OpenStreetMap](https://www.openstreetmap.org/copyright) ;
 - [Leaflet](https://leafletjs.com/) pour l'affichage de la carte.
 

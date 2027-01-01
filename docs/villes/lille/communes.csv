@@ -1,754 +1,754 @@
-﻿Commune;Code postal;Département;Habitants;Gare conseillée;Voiture (min max);Gare vers Lille Flandres (min);Voiture + train (min max);Trajet;Départs utiles le matin;Autres gares à 20 min ou moins
-Villeneuve-d'Ascq;59491;59;62868;Pont de Bois;5;7;12;direct;25;Ascq (10 min), Ronchin (15 min), Croix - Wasquehal (15 min), Lesquin (15 min), La Madeleine (20 min), Saint-André-lez-Lille (20 min), Wattignies - Templemars (20 min), Annappes (10 min), Croix L'Allumette (20 min), Seclin (20 min), Loos lez Lille (20 min), Baisieux (20 min), Orchies (20 min)
-Faches-Thumesnil;59155;59;18619;Ronchin;5;9;14;direct;5;Lesquin (15 min), Wattignies - Templemars (15 min), Pont de Bois (20 min), La Madeleine (20 min), Loos lez Lille (15 min), Croix - Wasquehal (20 min), Saint-André-lez-Lille (20 min), Ascq (20 min), Seclin (20 min), Haubourdin (20 min), Annappes (20 min)
-La Madeleine;59110;59;21790;La Madeleine;5;9;14;direct;5;Saint-André-lez-Lille (10 min), Pont de Bois (20 min), Ronchin (20 min), Croix - Wasquehal (20 min), Lesquin (20 min), Loos lez Lille (20 min)
-Ronchin;59790;59;19787;Ronchin;5;9;14;direct;5;Lesquin (15 min), Wattignies - Templemars (15 min), Pont de Bois (20 min), La Madeleine (20 min), Loos lez Lille (15 min), Croix - Wasquehal (20 min), Saint-André-lez-Lille (20 min), Ascq (20 min), Seclin (20 min), Haubourdin (20 min), Annappes (20 min)
-Lesquin;59810;59;9600;Lesquin;5;12;17;direct;5;Pont de Bois (15 min), Ronchin (15 min), Fretin (15 min), Wattignies - Templemars (20 min), Ascq (20 min), Seclin (20 min), Templeuve (20 min), Loos lez Lille (20 min), Annappes (15 min)
-Lezennes;59260;59;2978;Pont de Bois;10;7;17;direct;25;Lesquin (10 min), Ronchin (15 min), Ascq (15 min), La Madeleine (20 min), Croix - Wasquehal (20 min), Saint-André-lez-Lille (20 min), Wattignies - Templemars (20 min), Annappes (10 min), Seclin (20 min), Loos lez Lille (20 min), Baisieux (20 min), Orchies (20 min)
-Mons-en-Barœul;59370;59;21105;Pont de Bois;10;7;17;direct;25;La Madeleine (15 min), Croix - Wasquehal (15 min), Ronchin (20 min), Lesquin (20 min), Saint-André-lez-Lille (20 min), Ascq (20 min), Croix L'Allumette (20 min), Loos lez Lille (20 min), Roubaix (20 min), Annappes (15 min)
-Saint-André-lez-Lille;59350;59;13233;Saint-André-lez-Lille;5;12;17;direct;5;La Madeleine (10 min), Croix - Wasquehal (20 min), Loos lez Lille (20 min), Pérenchies (20 min)
-Wasquehal;59290;59;20726;Croix - Wasquehal;5;12;17;direct;2;Croix L'Allumette (10 min), Pont de Bois (20 min), La Madeleine (20 min), Roubaix (15 min), Saint-André-lez-Lille (20 min), Tourcoing (20 min), Annappes (20 min)
-Templemars;59175;59;3669;Wattignies - Templemars;5;13;18;direct;5;Seclin (10 min), Ronchin (15 min), Pont de Bois (20 min), Lesquin (20 min), Loos lez Lille (20 min), Haubourdin (20 min), Phalempin (20 min), Libercourt (20 min), Santes (20 min)
-Wattignies;59139;59;15525;Wattignies - Templemars;5;13;18;direct;5;Ronchin (15 min), Pont de Bois (20 min), Seclin (15 min), Loos lez Lille (15 min), Lesquin (20 min), Haubourdin (15 min), Santes (20 min), Annappes (20 min)
-Marcq-en-Barœul;59700;59;40184;La Madeleine;10;9;19;direct;5;Croix - Wasquehal (15 min), Saint-André-lez-Lille (15 min), Pont de Bois (20 min), Croix L'Allumette (20 min), Loos lez Lille (20 min), Roubaix (20 min), Tourcoing (20 min)
-Marquette-lez-Lille;59520;59;12622;La Madeleine;10;9;19;direct;5;Croix - Wasquehal (15 min), Saint-André-lez-Lille (15 min), Pont de Bois (20 min), Croix L'Allumette (20 min), Pérenchies (20 min), Roubaix (20 min), Tourcoing (20 min)
-Croix;59170;59;20566;Croix L'Allumette;5;15;20;direct;2;Croix - Wasquehal (10 min), Roubaix (10 min), Pont de Bois (20 min), Tourcoing (20 min)
-Seclin;59113;59;13261;Seclin;5;15;20;direct;9;Wattignies - Templemars (15 min), Phalempin (10 min), Pont de Bois (20 min), Ronchin (20 min), Lesquin (20 min), Haubourdin (20 min), Libercourt (20 min), Santes (20 min), Wavrin (20 min), Bauvin - Provin (20 min), Pont-à-Vendin (20 min), Meurchin (20 min)
-Fretin;59273;59;3214;Fretin;5;16;21;direct;5;Lesquin (15 min), Pont de Bois (20 min), Templeuve (15 min), Ronchin (20 min), Seclin (20 min), Annappes (20 min)
-Péronne-en-Mélantois;59273;59;1025;Fretin;5;16;21;direct;5;Lesquin (15 min), Pont de Bois (20 min), Templeuve (15 min), Ascq (20 min), Annappes (20 min)
-Anstaing;59152;59;1631;Pont de Bois;15;7;22;direct;25;Ascq (15 min), Baisieux (15 min), Lesquin (20 min), Fretin (20 min), Annappes (15 min)
-Armentières;59280;59;26998;Armentières;5;17;22;direct;10;Nieppe (15 min)
-Avelin;59710;59;2561;Pont de Bois;15;7;22;direct;25;Lesquin (15 min), Wattignies - Templemars (15 min), Seclin (15 min), Fretin (15 min), Ronchin (20 min), Ascq (20 min), Libercourt (15 min), Templeuve (20 min), Loos lez Lille (20 min), Phalempin (20 min), Annappes (20 min)
-Camphin-en-Pévèle;59780;59;2518;Pont de Bois;15;7;22;direct;25;Lesquin (15 min), Ronchin (20 min), Baisieux (15 min), Ascq (20 min), Loos lez Lille (20 min), Annappes (15 min)
-Hem;59510;59;18582;Pont de Bois;15;7;22;direct;25;Croix - Wasquehal (15 min), Ascq (15 min), La Madeleine (20 min), Baisieux (15 min), Lesquin (20 min), Croix L'Allumette (20 min), Roubaix (20 min), Annappes (15 min)
-Lambersart;59130;59;27090;Saint-André-lez-Lille;10;12;22;direct;5;La Madeleine (15 min), Pérenchies (15 min), Croix - Wasquehal (20 min), Loos lez Lille (20 min), Santes (20 min), Wavrin (20 min), La Fontaine (20 min)
-Loos;59120;59;22567;Loos lez Lille;5;17;22;direct;5;Haubourdin (10 min), Pont de Bois (20 min), La Madeleine (20 min), Ronchin (20 min), Lesquin (20 min), Saint-André-lez-Lille (20 min), Wattignies - Templemars (20 min), Ascq (20 min), Seclin (20 min), Santes (20 min), Wavrin (20 min), Annappes (20 min), La Fontaine (20 min)
-Pérenchies;59840;59;8455;Pérenchies;5;17;22;direct;5;Saint-André-lez-Lille (20 min)
-Sainghin-en-Mélantois;59262;59;2840;Pont de Bois;15;7;22;direct;25;Lesquin (15 min), Ascq (15 min), Fretin (15 min), Ronchin (20 min), Templeuve (20 min), Loos lez Lille (20 min), Baisieux (20 min), Annappes (15 min)
-Noyelles-lès-Seclin;59139;59;838;Wattignies - Templemars;10;13;23;direct;5;Seclin (10 min), Haubourdin (10 min), Ronchin (20 min), Loos lez Lille (15 min), Santes (15 min), Wavrin (15 min), Phalempin (20 min), La Fontaine (20 min)
-Roubaix;59100;59;98286;Roubaix;5;18;23;direct;23;Croix L'Allumette (10 min), Croix - Wasquehal (15 min), Tourcoing (15 min)
-Vendeville;59175;59;1654;Wattignies - Templemars;10;13;23;direct;5;Pont de Bois (15 min), Seclin (10 min), Ronchin (15 min), Lesquin (15 min), La Madeleine (20 min), Ascq (20 min), Fretin (20 min), Loos lez Lille (20 min), Phalempin (20 min), Annappes (15 min), Libercourt (20 min)
-Baisieux;59780;59;5545;Baisieux;5;19;24;direct;4;Pont de Bois (20 min), Lesquin (20 min), Annappes (20 min)
-Bondues;59910;59;9747;La Madeleine;15;9;24;direct;5;Croix - Wasquehal (15 min), Saint-André-lez-Lille (20 min), Croix L'Allumette (20 min), Tourcoing (20 min)
-Forest-sur-Marque;59510;59;1662;Ascq;10;14;24;direct;4;Pont de Bois (20 min), Baisieux (15 min), Croix - Wasquehal (20 min), Lesquin (20 min), Annappes (15 min)
-Wambrechies;59118;59;11012;La Madeleine;15;9;24;direct;5;Croix - Wasquehal (15 min), Saint-André-lez-Lille (15 min), Croix L'Allumette (20 min), Pérenchies (20 min)
-Camphin-en-Carembault;59133;59;1737;Seclin;10;15;25;direct;9;Phalempin (10 min), Wattignies - Templemars (20 min), Libercourt (15 min), Bauvin - Provin (15 min), Don - Sainghin (20 min), Dourges (20 min), Pont-à-Vendin (15 min), Meurchin (15 min)
-Chemy;59147;59;766;Seclin;10;15;25;direct;9;Phalempin (10 min), Pont de Bois (20 min), Lesquin (20 min), Wattignies - Templemars (20 min), Libercourt (15 min), Wavrin (20 min), La Fontaine (20 min), Bauvin - Provin (20 min), Meurchin (15 min), Pont-à-Vendin (20 min)
-Haubourdin;59320;59;15074;Haubourdin;5;20;25;direct;5;Loos lez Lille (10 min), Santes (10 min), Ronchin (20 min), Wattignies - Templemars (20 min), Seclin (20 min), Pérenchies (20 min), Wavrin (15 min), Nieppe (20 min), La Fontaine (20 min)
-Houplin-Ancoisne;59263;59;3326;Seclin;10;15;25;direct;9;Wattignies - Templemars (15 min), Haubourdin (15 min), Santes (15 min), Loos lez Lille (20 min), Wavrin (15 min), Phalempin (20 min), Don - Sainghin (20 min), La Fontaine (20 min)
-Bouvines;59830;59;766;Fretin;10;16;26;direct;5;Pont de Bois (20 min), Templeuve (15 min), Lesquin (20 min), Ascq (20 min), Baisieux (20 min), Annappes (20 min)
-Cappelle-en-Pévèle;59242;59;2257;Templeuve;10;16;26;direct;7;Orchies (15 min), Fretin (20 min)
-Ennevelin;59710;59;2416;Fretin;10;16;26;direct;5;Templeuve (15 min), Lesquin (20 min), Seclin (20 min)
-Genech;59242;59;2803;Templeuve;10;16;26;direct;7;Orchies (15 min), Fretin (20 min), Baisieux (20 min), Landas (20 min)
-Louvil;59830;59;922;Templeuve;10;16;26;direct;7;Fretin (15 min), Baisieux (20 min)
-Orchies;59310;59;8396;Orchies;5;21;26;direct;8;Pont de Bois (20 min), Templeuve (20 min), Landas (15 min), Rosult (20 min), Wallers (20 min)
-Phalempin;59133;59;4847;Phalempin;5;21;26;direct;9;Seclin (10 min), Wattignies - Templemars (20 min), Libercourt (15 min), Ostricourt (20 min), Bauvin - Provin (20 min), Pont-à-Vendin (20 min), Meurchin (20 min)
-Templeuve-en-Pévèle;59242;59;7202;Templeuve;10;16;26;direct;7;Fretin (15 min), Lesquin (20 min), Orchies (20 min)
-Capinghem;59160;59;2728;Saint-André-lez-Lille;15;12;27;direct;5;Pont de Bois (20 min), La Madeleine (20 min), Loos lez Lille (15 min), Pérenchies (15 min), Croix - Wasquehal (20 min), Santes (15 min), Armentières (20 min), Wavrin (15 min), Haubourdin (20 min), La Fontaine (15 min), Don - Sainghin (20 min), Nieppe (20 min), Marquillies (20 min), Salomé (20 min)
-Emmerin;59320;59;3026;Loos lez Lille;10;17;27;direct;5;Haubourdin (10 min), Wattignies - Templemars (15 min), Seclin (15 min), Ronchin (20 min), Santes (15 min), Wavrin (20 min), La Fontaine (20 min)
-Englos;59320;59;618;Pont de Bois;20;7;27;direct;25;Ronchin (20 min), Loos lez Lille (15 min), Pérenchies (15 min), Croix - Wasquehal (20 min), Lesquin (20 min), Saint-André-lez-Lille (20 min), Haubourdin (15 min), Santes (15 min), Armentières (20 min), Wavrin (15 min), La Fontaine (15 min), Don - Sainghin (20 min), Nieppe (20 min), Annappes (20 min), Marquillies (20 min), Salomé (20 min)
-Erquinghem-Lys;59193;59;5341;Armentières;10;17;27;direct;10;Nieppe (10 min), Steenwerck (15 min), Bailleul (20 min), Wavrin (20 min)
-Gruson;59152;59;1207;Pont de Bois;20;7;27;direct;25;Fretin (15 min), Baisieux (15 min), Ascq (20 min), Templeuve (20 min), Annappes (20 min)
-Houplines;59116;59;7921;Armentières;10;17;27;direct;10;Pérenchies (15 min), Nieppe (20 min)
-La Chapelle-d'Armentières;59930;59;8754;Armentières;10;17;27;direct;10;Pérenchies (15 min), Loos lez Lille (20 min), Nieppe (15 min), Haubourdin (20 min), Bailleul (20 min), Wavrin (20 min), La Fontaine (20 min), Steenwerck (20 min)
-Libercourt;62820;62;7973;Libercourt;5;22;27;direct;9;Phalempin (15 min), Seclin (20 min), Ostricourt (15 min), Dourges (20 min), Bauvin - Provin (20 min), Hénin-Beaumont (20 min), Leforest (20 min), Pont-à-Vendin (20 min), Meurchin (20 min)
-Lompret;59840;59;2155;Pérenchies;10;17;27;direct;5;Saint-André-lez-Lille (15 min), La Madeleine (20 min), Croix - Wasquehal (20 min), Wavrin (20 min), La Fontaine (20 min)
-Pont-à-Marcq;59710;59;3016;Pont de Bois;20;7;27;direct;25;Fretin (15 min), Templeuve (15 min), Ronchin (20 min), Lesquin (20 min), Wattignies - Templemars (20 min), Seclin (20 min), Phalempin (20 min), Libercourt (20 min)
-Prémesques;59840;59;2031;Pérenchies;10;17;27;direct;5;Saint-André-lez-Lille (20 min), Armentières (20 min), Loos lez Lille (20 min), Haubourdin (20 min), Santes (20 min), Nieppe (20 min), Wavrin (20 min), La Fontaine (20 min)
-Sequedin;59320;59;4675;Loos lez Lille;10;17;27;direct;5;Haubourdin (10 min), La Madeleine (20 min), Croix - Wasquehal (20 min), Saint-André-lez-Lille (20 min), Wattignies - Templemars (20 min), Santes (15 min), Pérenchies (20 min), Wavrin (20 min), La Fontaine (20 min)
-Tourcoing;59200;59;98772;Tourcoing;5;22;27;direct;4;Roubaix (15 min), Croix - Wasquehal (20 min), Croix L'Allumette (20 min)
-Verlinghem;59237;59;2682;Pérenchies;10;17;27;direct;5;Saint-André-lez-Lille (15 min), La Madeleine (20 min), Croix - Wasquehal (20 min), Wavrin (20 min)
-Wannehain;59830;59;1338;Pont de Bois;20;7;27;direct;25;Baisieux (20 min)
-Mouvaux;59420;59;13369;Roubaix;10;18;28;direct;23;Croix - Wasquehal (15 min), Tourcoing (10 min), Pont de Bois (20 min), Croix L'Allumette (15 min), La Madeleine (20 min)
-Chéreng;59152;59;3078;Baisieux;10;19;29;direct;4;Ascq (15 min), Pont de Bois (20 min), Lesquin (20 min), Fretin (20 min), Annappes (15 min)
-Sailly-lez-Lannoy;59390;59;1923;Baisieux;10;19;29;direct;4;Pont de Bois (20 min), Croix - Wasquehal (20 min), Ascq (20 min), Annappes (20 min)
-Santes;59211;59;5652;Santes;5;24;29;direct;5;Wavrin (10 min), Haubourdin (15 min), Wattignies - Templemars (20 min), Seclin (20 min), Loos lez Lille (20 min), La Fontaine (15 min), Don - Sainghin (20 min), Marquillies (20 min), Salomé (20 min)
-Tressin;59152;59;1386;Baisieux;10;19;29;direct;4;Ascq (15 min), Pont de Bois (20 min), Lesquin (20 min), Fretin (20 min), Annappes (15 min)
-Willems;59780;59;2941;Baisieux;10;19;29;direct;4;Pont de Bois (20 min), Ascq (20 min)
-Bailleul;59270;59;14732;Bailleul;5;25;30;direct;10;Nieppe (15 min), Steenwerck (15 min), Strazeele (15 min)
-Carnin;59112;59;1105;Seclin;15;15;30;direct;9;Phalempin (15 min), Libercourt (15 min), Don - Sainghin (15 min), Bauvin - Provin (15 min), Wavrin (20 min), Pont-à-Vendin (15 min), La Fontaine (20 min), Meurchin (15 min)
-Gondecourt;59147;59;4148;Seclin;15;15;30;direct;9;Wattignies - Templemars (20 min), Phalempin (15 min), Wavrin (15 min), Haubourdin (20 min), Libercourt (20 min), La Fontaine (15 min), Santes (20 min), Don - Sainghin (20 min), Bauvin - Provin (20 min), Pont-à-Vendin (20 min), Meurchin (20 min)
-Hallennes-lez-Haubourdin;59320;59;4683;Haubourdin;10;20;30;direct;5;Pont de Bois (20 min), Santes (10 min), Ronchin (20 min), Loos lez Lille (15 min), Lesquin (20 min), Saint-André-lez-Lille (20 min), Armentières (20 min), Pérenchies (20 min), Wavrin (15 min), La Fontaine (15 min), Don - Sainghin (20 min), Nieppe (20 min), Annappes (20 min), Marquillies (20 min), Salomé (20 min)
-Herrin;59147;59;425;Seclin;15;15;30;direct;9;Phalempin (15 min), Wavrin (15 min), Libercourt (20 min), La Fontaine (15 min), Santes (20 min), Don - Sainghin (20 min), Bauvin - Provin (20 min), Pont-à-Vendin (20 min), Meurchin (20 min)
-Aix-en-Pévèle;59310;59;1338;Orchies;10;21;31;direct;8;Landas (10 min), Rosult (15 min), Saint-Amand-les-Eaux (20 min)
-Attiches;59551;59;2245;Phalempin;10;21;31;direct;9;Pont de Bois (20 min), Seclin (15 min), Lesquin (20 min), Wattignies - Templemars (20 min), Fretin (20 min), Templeuve (20 min), Libercourt (20 min)
-Auchy-lez-Orchies;59310;59;1599;Templeuve;15;16;31;direct;7;Orchies (15 min), Fretin (20 min), Landas (20 min), Rosult (20 min), Wallers (20 min)
-Cobrieux;59830;59;563;Templeuve;15;16;31;direct;7;Orchies (20 min), Landas (20 min)
-Cysoing;59830;59;4839;Templeuve;15;16;31;direct;7;Fretin (20 min), Baisieux (20 min)
-La Neuville;59239;59;593;Phalempin;10;21;31;direct;9;Libercourt (15 min), Seclin (20 min), Ostricourt (20 min)
-Nomain;59310;59;2651;Orchies;10;21;31;direct;8;Templeuve (15 min), Landas (15 min), Rosult (20 min)
-Wahagnies;59261;59;2613;Phalempin;10;21;31;direct;9;Libercourt (10 min), Seclin (20 min), Ostricourt (15 min), Dourges (20 min), Leforest (20 min)
-Bois-Grenier;59280;59;1775;Armentières;15;17;32;direct;10;Loos lez Lille (20 min), Pérenchies (20 min), Nieppe (15 min), Haubourdin (20 min), Santes (20 min), Bailleul (20 min), Wavrin (20 min), La Fontaine (20 min), Steenwerck (20 min)
-Deûlémont;59890;59;1778;Pérenchies;15;17;32;direct;5;Armentières (20 min)
-Don;59272;59;1387;Don - Sainghin;5;27;32;direct;7;Wavrin (10 min), La Fontaine (10 min), Libercourt (20 min), Santes (20 min), Bauvin - Provin (15 min), Marquillies (20 min), Salomé (20 min), Meurchin (20 min)
-Ennetières-en-Weppes;59320;59;1280;Pérenchies;15;17;32;direct;5;Haubourdin (15 min), Santes (15 min), Armentières (20 min), Loos lez Lille (20 min), Wavrin (15 min), La Fontaine (15 min), Don - Sainghin (20 min), Nieppe (20 min), Marquillies (20 min), Salomé (20 min)
-Fleurbaix;62840;62;2947;Armentières;15;17;32;direct;10;Nieppe (15 min), Wavrin (20 min), La Fontaine (20 min), Steenwerck (20 min)
-Frelinghien;59236;59;2609;Pérenchies;15;17;32;direct;5;Saint-André-lez-Lille (20 min), Armentières (20 min)
-Neuville-en-Ferrain;59960;59;10002;Croix - Wasquehal;20;12;32;direct;2;Tourcoing (15 min)
-Nieppe;59850;59;7764;Nieppe;5;27;32;direct;6;Armentières (15 min), Steenwerck (10 min), Bailleul (20 min)
-Oignies;62590;62;10323;Libercourt;10;22;32;direct;9;Seclin (20 min), Phalempin (20 min), Dourges (15 min), Ostricourt (15 min), Bauvin - Provin (20 min), Hénin-Beaumont (20 min), Leforest (20 min), Billy-Montigny (20 min), Pont-à-Vendin (20 min), Meurchin (20 min), Loison-sous-Lens (20 min)
-Quesnoy-sur-Deûle;59890;59;6805;Pérenchies;15;17;32;direct;5;Saint-André-lez-Lille (20 min)
-Roncq;59223;59;14075;Croix - Wasquehal;20;12;32;direct;2;Tourcoing (20 min)
-Wavrin;59136;59;7758;Wavrin;5;27;32;direct;5;La Fontaine (5 min), Don - Sainghin (10 min), Santes (15 min), Loos lez Lille (20 min), Haubourdin (20 min), Marquillies (15 min), La Bassée - Violaines (20 min), Salomé (15 min)
-Douai;59500;59;40250;Douai;10;23;33;direct;9;Pont de la Deûle (15 min), Sin-le-Noble (15 min), Montigny-en-Ostrevent (20 min), Corbehem (15 min), Brebières (20 min), Cantin (20 min), Brunémont (20 min)
-Lambres-lez-Douai;59552;59;4883;Douai;10;23;33;direct;9;Corbehem (10 min), Dourges (20 min), Sin-le-Noble (15 min), Pont de la Deûle (20 min), Brebières (15 min), Cantin (15 min), Vitry-en-Artois (20 min), Arleux (20 min), Brunémont (20 min), Aubigny-au-Bac (20 min)
-Sin-le-Noble;59450;59;16076;Douai;10;23;33;direct;9;Sin-le-Noble (5 min), Montigny-en-Ostrevent (15 min), Pont de la Deûle (15 min), Cantin (15 min), Corbehem (20 min), Brunémont (20 min)
-Wattrelos;59150;59;40847;Roubaix;15;18;33;direct;23;Tourcoing (15 min), Croix L'Allumette (20 min)
-Waziers;59119;59;7266;Douai;10;23;33;direct;9;Pont de la Deûle (10 min), Montigny-en-Ostrevent (15 min), Dourges (20 min), Sin-le-Noble (15 min), Leforest (20 min), Cantin (20 min)
-Dourges;62119;62;6139;Dourges;5;29;34;direct;5;Libercourt (15 min), Ostricourt (10 min), Hénin-Beaumont (10 min), Leforest (20 min), Pont de la Deûle (20 min), Billy-Montigny (20 min), Lens (20 min), Loison-sous-Lens (20 min)
-Erquinghem-le-Sec;59320;59;620;Santes;10;24;34;direct;5;Wavrin (10 min), Haubourdin (15 min), La Fontaine (10 min), Armentières (20 min), Loos lez Lille (20 min), Pérenchies (20 min), Don - Sainghin (15 min), Nieppe (20 min), Marquillies (20 min), Salomé (20 min)
-Escobecques;59320;59;302;Santes;10;24;34;direct;5;Wavrin (10 min), Haubourdin (15 min), Loos lez Lille (20 min), Pérenchies (20 min), La Fontaine (15 min), Don - Sainghin (20 min), Nieppe (20 min), Marquillies (20 min), Salomé (20 min)
-Lys-lez-Lannoy;59390;59;14050;Ascq;20;14;34;direct;4;Croix L'Allumette (20 min), Roubaix (20 min), Baisieux (20 min)
-Toufflers;59390;59;3957;Baisieux;15;19;34;direct;4;Ascq (20 min)
-Allennes-les-Marais;59251;59;3545;Seclin;20;15;35;direct;9;Don - Sainghin (15 min), Wavrin (15 min), Phalempin (20 min), Libercourt (20 min), La Fontaine (15 min), Santes (20 min), Bauvin - Provin (15 min), Meurchin (15 min), Pont-à-Vendin (20 min)
-Lannoy;59390;59;1812;Croix L'Allumette;20;15;35;direct;2;Roubaix (20 min), Baisieux (20 min)
-Meurchin;62410;62;3691;Seclin;20;15;35;direct;9;Bauvin - Provin (10 min), Phalempin (20 min), Meurchin (5 min), Libercourt (20 min), Pont-à-Vendin (10 min), La Bassée - Violaines (20 min), Salomé (15 min), Marquillies (20 min), Lens (20 min), Loison-sous-Lens (15 min)
-Mérignies;59710;59;3527;Seclin;20;15;35;direct;9;Fretin (20 min), Templeuve (20 min), Phalempin (20 min)
-Méteren;59270;59;2231;Bailleul;10;25;35;direct;10;Steenwerck (15 min), Nieppe (20 min), Strazeele (15 min), Hazebrouck (20 min)
-Ostricourt;59162;59;6097;Ostricourt;5;30;35;direct;7;Libercourt (15 min), Leforest (10 min), Phalempin (20 min), Dourges (15 min), Hénin-Beaumont (20 min), Pont de la Deûle (20 min)
-Pont-à-Vendin;62880;62;3062;Seclin;20;15;35;direct;9;Pont-à-Vendin (5 min), Phalempin (20 min), Libercourt (20 min), Bauvin - Provin (15 min), Meurchin (10 min), La Bassée - Violaines (20 min), Salomé (20 min), Lens (20 min), Loison-sous-Lens (15 min)
-Évin-Malmaison;62141;62;4628;Ostricourt;5;30;35;direct;7;Libercourt (15 min), Leforest (10 min), Dourges (15 min), Pont de la Deûle (15 min), Hénin-Beaumont (20 min), Billy-Montigny (20 min), Corbehem (20 min), Loison-sous-Lens (20 min)
-Bachy;59830;59;1898;Templeuve;20;16;36;direct;7;Orchies (20 min), Landas (20 min)
-Bersée;59235;59;2318;Templeuve;20;16;36;direct;7;Orchies (20 min)
-Beuvry-la-Forêt;59310;59;2861;Landas;5;31;36;direct;5;Orchies (15 min), Rosult (10 min), Saint-Amand-les-Eaux (20 min), Wallers (20 min)
-Bourghelles;59830;59;1682;Fretin;20;16;36;direct;5;Templeuve (20 min), Baisieux (20 min), Orchies (20 min)
-Bouvignies;59870;59;1580;Orchies;15;21;36;direct;8;Landas (15 min), Rosult (20 min), Somain (20 min)
-Carvin;62220;62;17909;Phalempin;15;21;36;direct;9;Libercourt (15 min), Seclin (20 min), Bauvin - Provin (15 min), Don - Sainghin (20 min), Dourges (20 min), Pont-à-Vendin (15 min), Meurchin (15 min), Loison-sous-Lens (20 min)
-Coutiches;59310;59;3436;Orchies;15;21;36;direct;8;Templeuve (20 min), Rosult (15 min), Landas (20 min), Wallers (20 min)
-Landas;59310;59;2518;Landas;5;31;36;direct;5;Orchies (15 min), Rosult (10 min), Wallers (20 min)
-Mons-en-Pévèle;59246;59;2075;Phalempin;15;21;36;direct;9;Libercourt (20 min), Ostricourt (20 min), Leforest (20 min)
-Mouchin;59310;59;1491;Orchies;15;21;36;direct;8;Templeuve (20 min), Landas (15 min), Rosult (20 min)
-Sainghin-en-Weppes;59184;59;5638;La Fontaine;5;31;36;direct;3;Don - Sainghin (10 min), Wavrin (10 min), Santes (15 min), Haubourdin (20 min), Marquillies (10 min), La Bassée - Violaines (20 min), Salomé (15 min)
-Sars-et-Rosières;59230;59;620;Orchies;15;21;36;direct;8;Landas (10 min), Rosult (10 min), Saint-Amand-les-Eaux (20 min), Valenciennes (20 min), Wallers (15 min)
-Steenwerck;59181;59;3450;Steenwerck;5;31;36;direct;6;Nieppe (10 min), Armentières (20 min), Bailleul (15 min), Strazeele (20 min)
-Thumeries;59239;59;4170;Phalempin;15;21;36;direct;9;Libercourt (15 min), Ostricourt (15 min), Dourges (20 min), Leforest (20 min)
-Tourmignies;59551;59;936;Phalempin;15;21;36;direct;9;Seclin (20 min), Fretin (20 min), Libercourt (20 min), Ostricourt (20 min)
-Annœullin;59112;59;10847;Don - Sainghin;10;27;37;direct;7;Libercourt (15 min), Seclin (20 min), Bauvin - Provin (10 min), Wavrin (15 min), Phalempin (20 min), La Fontaine (15 min), Meurchin (15 min), Pont-à-Vendin (20 min)
-Beaucamps-Ligny;59134;59;845;Wavrin;10;27;37;direct;5;Haubourdin (15 min), La Fontaine (10 min), Santes (15 min), Loos lez Lille (20 min), Pérenchies (20 min), Don - Sainghin (15 min), Marquillies (15 min), Salomé (15 min)
-Estevelles;62880;62;1979;Libercourt;15;22;37;direct;9;Seclin (20 min), Phalempin (20 min), Pont-à-Vendin (10 min), Bauvin - Provin (15 min), Meurchin (10 min), Billy-Montigny (20 min), Lens (20 min), Loison-sous-Lens (15 min)
-Fournes-en-Weppes;59134;59;2179;Wavrin;10;27;37;direct;5;La Fontaine (10 min), Santes (15 min), Loos lez Lille (20 min), Pérenchies (20 min), Don - Sainghin (15 min), Haubourdin (20 min), Marquillies (15 min), La Bassée - Violaines (20 min), Salomé (15 min)
-Fromelles;59249;59;1161;Armentières;20;17;37;direct;10;Santes (20 min), Don - Sainghin (20 min), Nieppe (20 min), Wavrin (20 min), La Fontaine (20 min), La Bassée - Violaines (20 min), Salomé (15 min), Marquillies (20 min)
-Montigny-en-Ostrevent;59182;59;4495;Montigny-en-Ostrevent;5;32;37;direct;5;Douai (20 min), Sin-le-Noble (15 min), Pont de la Deûle (20 min), Somain (20 min), Cantin (20 min)
-Warneton;59560;59;231;Pérenchies;20;17;37;direct;5;
-Wicres;59134;59;581;Wavrin;10;27;37;direct;5;La Fontaine (10 min), Santes (15 min), Don - Sainghin (15 min), Haubourdin (20 min), Marquillies (10 min), La Bassée - Violaines (15 min), Salomé (10 min)
-Bauvin;59221;59;5249;Bauvin - Provin;5;33;38;direct;5;Libercourt (20 min), Don - Sainghin (20 min), Meurchin (10 min), Pont-à-Vendin (15 min)
-Courchelettes;59552;59;2855;Douai;15;23;38;direct;9;Corbehem (10 min), Sin-le-Noble (15 min), Brebières (15 min), Cantin (15 min), Vitry-en-Artois (20 min), Arleux (20 min), Brunémont (20 min), Aubigny-au-Bac (20 min)
-Cuincy;59553;59;6467;Douai;15;23;38;direct;9;Pont de la Deûle (15 min), Dourges (20 min), Ostricourt (20 min), Corbehem (15 min), Leforest (20 min), Brebières (15 min), Sin-le-Noble (20 min), Cantin (20 min), Vitry-en-Artois (20 min)
-Dechy;59187;59;5338;Douai;15;23;38;direct;9;Sin-le-Noble (5 min), Montigny-en-Ostrevent (15 min), Pont de la Deûle (15 min), Cantin (10 min), Corbehem (20 min), Brebières (20 min), Brunémont (15 min), Arleux (20 min), Aubigny-au-Bac (20 min)
-Flers-en-Escrebieux;59128;59;5424;Douai;15;23;38;direct;9;Pont de la Deûle (10 min), Dourges (15 min), Libercourt (20 min), Ostricourt (15 min), Leforest (15 min), Montigny-en-Ostrevent (20 min), Hénin-Beaumont (20 min), Sin-le-Noble (20 min), Corbehem (20 min), Brebières (20 min), Cantin (20 min)
-Férin;59169;59;1432;Douai;15;23;38;direct;9;Cantin (10 min), Sin-le-Noble (15 min), Montigny-en-Ostrevent (20 min), Corbehem (15 min), Arleux (15 min), Brebières (20 min), Brunémont (15 min), Aubigny-au-Bac (15 min), Vitry-en-Artois (20 min)
-Guesnain;59287;59;4635;Douai;15;23;38;direct;9;Sin-le-Noble (10 min), Montigny-en-Ostrevent (15 min), Pont de la Deûle (20 min), Cantin (15 min), Corbehem (20 min), Arleux (20 min), Brunémont (20 min), Aubigny-au-Bac (20 min)
-Hénin-Beaumont;62110;62;25688;Hénin-Beaumont;5;33;38;direct;5;Dourges (15 min), Billy-Montigny (10 min), Libercourt (20 min), Ostricourt (20 min), Pont de la Deûle (20 min), Coron de Méricourt (15 min), Lens (20 min), Biache-Saint-Vaast (20 min), Loison-sous-Lens (20 min), Avion (20 min), Pont de Sallaumines (20 min), Sallaumines (20 min)
-La Bassée;59480;59;6650;La Bassée - Violaines;5;33;38;direct;7;Wavrin (20 min), Salomé (10 min), La Fontaine (20 min), Marquillies (15 min), Pont-à-Vendin (20 min), Cuinchy (15 min), Meurchin (20 min), Loison-sous-Lens (20 min), Beuvry lès Béthune (20 min)
-Leers;59115;59;9521;Roubaix;20;18;38;direct;23;
-Leforest;62790;62;7060;Leforest;5;33;38;direct;7;Ostricourt (10 min), Dourges (15 min), Libercourt (20 min), Pont de la Deûle (15 min)
-Provin;59185;59;4428;Bauvin - Provin;5;33;38;direct;5;Seclin (20 min), Phalempin (20 min), Libercourt (20 min), Don - Sainghin (20 min), Meurchin (10 min), Pont-à-Vendin (15 min), La Fontaine (20 min)
-Courcelles-lès-Lens;62970;62;7830;Dourges;10;29;39;direct;5;Libercourt (20 min), Ostricourt (15 min), Hénin-Beaumont (15 min), Pont de la Deûle (15 min), Leforest (20 min), Billy-Montigny (20 min), Corbehem (20 min), Brebières (20 min), Lens (20 min), Loison-sous-Lens (20 min)
-Le Maisnil;59134;59;628;Santes;15;24;39;direct;5;Armentières (20 min), Pérenchies (20 min), Wavrin (15 min), Haubourdin (20 min), La Fontaine (15 min), Don - Sainghin (20 min), Nieppe (20 min), Marquillies (20 min), Salomé (20 min)
-Noyelles-Godault;62950;62;5994;Dourges;10;29;39;direct;5;Libercourt (20 min), Ostricourt (15 min), Hénin-Beaumont (15 min), Pont de la Deûle (15 min), Leforest (20 min), Billy-Montigny (20 min), Corbehem (20 min), Brebières (20 min), Lens (20 min), Vitry-en-Artois (20 min), Biache-Saint-Vaast (20 min), Coron de Méricourt (20 min), Loison-sous-Lens (20 min), Rœux (20 min), Pont de Sallaumines (20 min), Sallaumines (20 min)
-Radinghem-en-Weppes;59320;59;1410;Santes;15;24;39;direct;5;Armentières (20 min), Loos lez Lille (20 min), Pérenchies (20 min), Wavrin (15 min), Haubourdin (20 min), La Fontaine (15 min), Don - Sainghin (20 min), Nieppe (20 min), Marquillies (20 min), Salomé (20 min)
-Berthen;59270;59;627;Bailleul;15;25;40;direct;10;Steenwerck (20 min), Strazeele (15 min)
-Flêtre;59270;59;923;Bailleul;15;25;40;direct;10;Steenwerck (15 min), Strazeele (10 min), Nieppe (20 min), Hazebrouck (20 min)
-Merris;59270;59;1106;Bailleul;15;25;40;direct;10;Steenwerck (15 min), Strazeele (10 min), Nieppe (20 min), Hazebrouck (20 min)
-Millonfosse;59178;59;705;Saint-Amand-les-Eaux;10;30;40;direct;8;Rosult (10 min), Orchies (20 min), Landas (20 min), Wallers (10 min), Valenciennes (20 min), Le Poirier Université (20 min), Trith-Saint-Léger (20 min), Beuvrages (20 min)
-Pradelles;59190;59;399;Bailleul;15;25;40;direct;10;Strazeele (10 min), Nieppe (20 min), Hazebrouck (15 min), Steenwerck (20 min), Cassel (20 min)
-Rosult;59230;59;2022;Rosult;5;35;40;direct;5;Orchies (20 min), Saint-Amand-les-Eaux (15 min), Landas (15 min), Wallers (20 min)
-Saint-Amand-les-Eaux;59230;59;15974;Saint-Amand-les-Eaux;10;30;40;direct;8;Rosult (15 min), Wallers (20 min)
-Saint-Jans-Cappel;59270;59;1598;Bailleul;15;25;40;direct;10;Steenwerck (20 min), Strazeele (15 min)
-Strazeele;59270;59;942;Bailleul;15;25;40;direct;10;Strazeele (5 min), Steenwerck (15 min), Nieppe (20 min), Hazebrouck (15 min), Cassel (20 min)
-Vieux-Berquin;59232;59;2628;Bailleul;15;25;40;direct;10;Strazeele (5 min), Steenwerck (20 min), Hazebrouck (20 min)
-Faumont;59310;59;2278;Orchies;20;21;41;direct;8;Pont de la Deûle (20 min)
-Flines-lez-Raches;59148;59;5745;Orchies;20;21;41;direct;8;Montigny-en-Ostrevent (20 min), Pont de la Deûle (20 min)
-Herlies;59134;59;2267;La Fontaine;10;31;41;direct;3;Santes (15 min), Don - Sainghin (15 min), Wavrin (15 min), Haubourdin (20 min), Marquillies (10 min), La Bassée - Violaines (15 min), Salomé (10 min)
-Le Doulieu;59940;59;1436;Steenwerck;10;31;41;direct;6;Bailleul (15 min), Nieppe (15 min), Strazeele (15 min)
-Marchiennes;59870;59;4507;Orchies;20;21;41;direct;8;Landas (20 min), Somain (15 min), Montigny-en-Ostrevent (20 min), Pont de la Deûle (20 min), Rosult (20 min)
-Marquillies;59274;59;1961;La Fontaine;10;31;41;direct;3;Marquillies (5 min), Santes (15 min), Don - Sainghin (15 min), Wavrin (15 min), Haubourdin (20 min), La Bassée - Violaines (15 min), Salomé (10 min)
-Moncheaux;59283;59;1663;Phalempin;20;21;41;direct;9;Libercourt (20 min), Ostricourt (15 min), Leforest (15 min), Dourges (20 min), Pont de la Deûle (20 min)
-Rumegies;59226;59;1722;Orchies;20;21;41;direct;8;Landas (15 min), Rosult (15 min), Saint-Amand-les-Eaux (20 min)
-Saméon;59310;59;1704;Landas;10;31;41;direct;5;Rosult (10 min), Orchies (20 min), Saint-Amand-les-Eaux (20 min), Wallers (20 min)
-Tilloy-lez-Marchiennes;59870;59;536;Orchies;20;21;41;direct;8;Landas (15 min), Rosult (15 min), Saint-Amand-les-Eaux (20 min), Wallers (20 min)
-Billy-Montigny;62420;62;7937;Billy-Montigny;5;37;42;direct;5;Hénin-Beaumont (10 min), Dourges (15 min), Libercourt (20 min), Coron de Méricourt (10 min), Lens (20 min), Loison-sous-Lens (15 min), Pont de Sallaumines (15 min), Sallaumines (15 min), Avion (20 min), Vimy (20 min)
-Bénifontaine;62410;62;330;Libercourt;20;22;42;direct;9;Pont-à-Vendin (10 min), Bauvin - Provin (15 min), La Bassée - Violaines (15 min), Meurchin (10 min), Salomé (15 min), Billy-Montigny (20 min), Lens (15 min), Loison-sous-Lens (10 min), Marquillies (20 min), Cuinchy (20 min), Coron de Méricourt (20 min), Avion (20 min), Pont de Sallaumines (20 min), Sallaumines (20 min)
-Hazebrouck;59190;59;21912;Hazebrouck;5;37;42;direct;10;Strazeele (20 min), Cassel (20 min), Ebblinghem (20 min), Renescure (20 min)
-Illies;59480;59;1712;Wavrin;15;27;42;direct;5;Salomé (5 min), La Fontaine (15 min), Marquillies (10 min), Santes (20 min), La Bassée - Violaines (15 min), Don - Sainghin (20 min), Pont-à-Vendin (20 min), Meurchin (20 min), Cuinchy (20 min), Loison-sous-Lens (20 min)
-Lallaing;59167;59;6287;Montigny-en-Ostrevent;10;32;42;direct;5;Douai (20 min), Pont de la Deûle (15 min), Sin-le-Noble (20 min), Somain (20 min)
-Loffre;59182;59;712;Montigny-en-Ostrevent;10;32;42;direct;5;Douai (20 min), Sin-le-Noble (15 min), Pont de la Deûle (20 min), Cantin (15 min), Somain (20 min), Arleux (20 min), Brunémont (20 min), Aubigny-au-Bac (20 min)
-Masny;59176;59;3999;Montigny-en-Ostrevent;10;32;42;direct;5;Somain (15 min), Pont de la Deûle (20 min), Cantin (15 min), Sin-le-Noble (20 min), Arleux (20 min), Brunémont (20 min), Aubigny-au-Bac (20 min)
-Pecquencourt;59146;59;6092;Montigny-en-Ostrevent;10;32;42;direct;5;Douai (20 min), Pont de la Deûle (15 min), Somain (15 min), Sin-le-Noble (20 min)
-Raimbeaucourt;59283;59;4000;Libercourt;20;22;42;direct;9;Leforest (15 min), Pont de la Deûle (15 min), Ostricourt (20 min)
-Sailly-sur-la-Lys;62840;62;3981;Nieppe;15;27;42;direct;6;Steenwerck (15 min), Bailleul (20 min), Strazeele (20 min)
-Wingles;62410;62;8720;Libercourt;20;22;42;direct;9;Bauvin - Provin (15 min), La Bassée - Violaines (15 min), Meurchin (10 min), Pont-à-Vendin (15 min), Marquillies (15 min), Salomé (15 min), Lens (20 min), Loison-sous-Lens (15 min), Cuinchy (20 min), Avion (20 min), Pont de Sallaumines (20 min)
-Écaillon;59176;59;1869;Montigny-en-Ostrevent;10;32;42;direct;5;Somain (15 min), Sin-le-Noble (20 min), Cantin (20 min), Brunémont (20 min)
-Annay;62880;62;4571;Pont-à-Vendin;5;38;43;direct;5;Libercourt (20 min), Bauvin - Provin (20 min), La Bassée - Violaines (20 min), Meurchin (15 min), Billy-Montigny (20 min), Loison-sous-Lens (10 min), Salomé (20 min), Lens (20 min), Coron de Méricourt (20 min), Avion (20 min), Pont de Sallaumines (20 min), Sallaumines (20 min)
-Auby;59950;59;7083;Leforest;10;33;43;direct;7;Pont de la Deûle (10 min), Ostricourt (15 min), Dourges (20 min), Corbehem (20 min)
-Auchy-les-Mines;62138;62;4625;La Bassée - Violaines;10;33;43;direct;7;Cuinchy (10 min), Pont-à-Vendin (20 min), Salomé (20 min), Meurchin (20 min), Beuvry lès Béthune (20 min)
-Cambrin;62149;62;1263;La Bassée - Violaines;10;33;43;direct;7;Cuinchy (5 min), Béthune (20 min), Salomé (20 min), Beuvry lès Béthune (15 min)
-Douvrin;62138;62;5867;La Bassée - Violaines;10;33;43;direct;7;Bauvin - Provin (20 min), Salomé (15 min), Meurchin (15 min), Pont-à-Vendin (20 min), Marquillies (20 min), Lens (20 min), Cuinchy (20 min), Loison-sous-Lens (20 min)
-Esquerchin;59553;59;893;Douai;20;23;43;direct;9;Corbehem (10 min), Dourges (20 min), Ostricourt (20 min), Hénin-Beaumont (20 min), Leforest (20 min), Pont de la Deûle (20 min), Brebières (15 min), Billy-Montigny (20 min), Cantin (15 min), Vitry-en-Artois (15 min), Sin-le-Noble (20 min), Brunémont (20 min)
-Givenchy-lès-la-Bassée;62149;62;982;La Bassée - Violaines;10;33;43;direct;7;Cuinchy (5 min), Salomé (15 min), Marquillies (20 min), Beuvry lès Béthune (15 min)
-Gouy-sous-Bellonne;62112;62;1391;Douai;20;23;43;direct;9;Corbehem (10 min), Brebières (15 min), Cantin (15 min), Sin-le-Noble (20 min), Arleux (15 min), Vitry-en-Artois (20 min), Brunémont (20 min), Aubigny-au-Bac (20 min)
-Gœulzin;59169;59;1070;Douai;20;23;43;direct;9;Cantin (10 min), Sin-le-Noble (15 min), Montigny-en-Ostrevent (20 min), Corbehem (15 min), Arleux (15 min), Brebières (20 min), Brunémont (15 min), Aubigny-au-Bac (15 min)
-Haisnes;62138;62;4396;La Bassée - Violaines;10;33;43;direct;7;Salomé (15 min), Pont-à-Vendin (20 min), Marquillies (20 min), Cuinchy (15 min), Meurchin (20 min), Loison-sous-Lens (20 min), Beuvry lès Béthune (20 min)
-Lauwin-Planque;59553;59;1608;Douai;20;23;43;direct;9;Pont de la Deûle (15 min), Dourges (20 min), Ostricourt (20 min), Corbehem (15 min), Hénin-Beaumont (20 min), Leforest (20 min), Brebières (20 min), Cantin (20 min)
-Lewarde;59287;59;2353;Douai;20;23;43;direct;9;Montigny-en-Ostrevent (15 min), Cantin (10 min), Sin-le-Noble (15 min), Somain (20 min), Corbehem (20 min), Arleux (15 min), Brunémont (15 min), Aubigny-au-Bac (15 min)
-Montigny-en-Gohelle;62640;62;9743;Hénin-Beaumont;10;33;43;direct;5;Dourges (15 min), Billy-Montigny (10 min), Libercourt (20 min), Ostricourt (20 min), Pont de la Deûle (20 min), Lens (15 min), Pont-à-Vendin (20 min), Coron de Méricourt (15 min), Loison-sous-Lens (15 min), Pont de Sallaumines (15 min), Sallaumines (15 min), Biache-Saint-Vaast (20 min), Avion (20 min)
-Roost-Warendin;59286;59;5956;Leforest;10;33;43;direct;7;Pont de la Deûle (10 min), Douai (20 min), Dourges (20 min), Ostricourt (20 min), Montigny-en-Ostrevent (20 min), Sin-le-Noble (20 min)
-Râches;59194;59;2672;Douai;20;23;43;direct;9;Pont de la Deûle (15 min), Dourges (20 min), Montigny-en-Ostrevent (20 min), Leforest (20 min), Sin-le-Noble (20 min)
-Salomé;59496;59;3182;La Bassée - Violaines;10;33;43;direct;7;Wavrin (15 min), Salomé (5 min), La Fontaine (15 min), Marquillies (10 min), Santes (20 min), Don - Sainghin (20 min), Pont-à-Vendin (20 min), Meurchin (20 min), Lens (20 min), Cuinchy (20 min), Loison-sous-Lens (20 min)
-Vendin-le-Vieil;62880;62;8536;Pont-à-Vendin;5;38;43;direct;5;Libercourt (20 min), Bauvin - Provin (15 min), La Bassée - Violaines (15 min), Meurchin (10 min), Salomé (15 min), Marquillies (20 min), Lens (20 min), Loison-sous-Lens (15 min), Avion (20 min), Pont de Sallaumines (20 min), Sallaumines (20 min)
-Violaines;62138;62;3839;La Bassée - Violaines;10;33;43;direct;7;La Fontaine (20 min), Salomé (15 min), Cuinchy (10 min), Marquillies (20 min), Beuvry lès Béthune (20 min)
-Arras;62000;62;42875;Arras;5;39;44;direct;3;Vimy (20 min)
-Courrières;62710;62;10176;Dourges;15;29;44;direct;5;Libercourt (20 min), Hénin-Beaumont (15 min), Ostricourt (20 min), Bauvin - Provin (20 min), Billy-Montigny (20 min), Pont-à-Vendin (20 min), Meurchin (20 min), Lens (20 min), Coron de Méricourt (20 min), Loison-sous-Lens (20 min)
-Fouquières-lès-Lens;62740;62;6087;Dourges;15;29;44;direct;5;Billy-Montigny (10 min), Libercourt (20 min), Hénin-Beaumont (15 min), Ostricourt (20 min), Pont de la Deûle (20 min), Coron de Méricourt (10 min), Pont-à-Vendin (20 min), Lens (20 min), Loison-sous-Lens (15 min), Pont de Sallaumines (15 min), Sallaumines (15 min), Avion (20 min)
-Fresnes-lès-Montauban;62490;62;604;Dourges;15;29;44;direct;5;Libercourt (20 min), Biache-Saint-Vaast (5 min), Ostricourt (20 min), Vitry-en-Artois (10 min), Corbehem (15 min), Hénin-Beaumont (20 min), Pont de la Deûle (20 min), Brebières (15 min), Rœux (10 min), Vimy (20 min)
-Somain;59490;59;11766;Somain;5;39;44;direct;5;Montigny-en-Ostrevent (20 min), Pont de la Deûle (20 min), Wallers (20 min)
-Boeschepe;59299;59;2244;Bailleul;20;25;45;direct;10;Strazeele (20 min)
-Bousignies;59178;59;339;Rosult;10;35;45;direct;5;Orchies (20 min), Saint-Amand-les-Eaux (15 min), Landas (15 min), Wallers (15 min)
-Brebières;62117;62;5283;Corbehem;5;40;45;1 correspondance;3;Brebières (5 min), Douai (20 min), Vitry-en-Artois (10 min), Cantin (15 min), Sin-le-Noble (20 min), Arleux (20 min), Biache-Saint-Vaast (20 min), Brunémont (20 min), Rœux (20 min)
-Brillon;59178;59;771;Rosult;10;35;45;direct;5;Orchies (20 min), Landas (15 min), Saint-Amand-les-Eaux (20 min), Wallers (20 min)
-Bruille-Saint-Amand;59199;59;1698;Saint-Amand-les-Eaux;15;30;45;direct;8;
-Caëstre;59190;59;1951;Bailleul;20;25;45;direct;10;Strazeele (10 min), Hazebrouck (15 min), Steenwerck (20 min), Cassel (20 min), Ebblinghem (20 min)
-Corbehem;62112;62;2258;Corbehem;5;40;45;1 correspondance;3;Douai (20 min), Brebières (10 min), Vitry-en-Artois (15 min), Sin-le-Noble (20 min), Cantin (20 min), Biache-Saint-Vaast (20 min), Brunémont (20 min)
-Estaires;59940;59;6525;Bailleul;20;25;45;direct;10;Nieppe (20 min), Steenwerck (20 min), Strazeele (20 min)
-Fréthun;62185;62;1403;Calais - Fréthun;5;40;45;direct;3;
-Godewaersvelde;59270;59;2024;Bailleul;20;25;45;direct;10;Steenwerck (20 min), Strazeele (15 min)
-Hasnon;59178;59;3849;Rosult;10;35;45;direct;5;Orchies (20 min), Saint-Amand-les-Eaux (15 min), Landas (20 min), Wallers (10 min), Valenciennes (20 min), Le Poirier Université (20 min), Trith-Saint-Léger (20 min), Beuvrages (20 min)
-Lecelles;59226;59;3046;Rosult;10;35;45;direct;5;Saint-Amand-les-Eaux (15 min), Landas (20 min)
-Maulde;59158;59;949;Saint-Amand-les-Eaux;15;30;45;direct;8;Rosult (20 min)
-Neuf-Berquin;59940;59;1417;Bailleul;20;25;45;direct;10;Steenwerck (20 min), Strazeele (15 min)
-Nivelle;59230;59;1406;Saint-Amand-les-Eaux;15;30;45;direct;8;Rosult (20 min)
-Peuplingues;62231;62;789;Calais - Fréthun;5;40;45;direct;3;
-Thun-Saint-Amand;59158;59;1106;Saint-Amand-les-Eaux;15;30;45;direct;8;Rosult (20 min)
-Valenciennes;59300;59;43468;Valenciennes;5;40;45;direct;8;Le Poirier Université (15 min), Trith-Saint-Léger (20 min), Beuvrages (20 min)
-Anhiers;59194;59;888;Montigny-en-Ostrevent;15;32;47;direct;5;Pont de la Deûle (20 min)
-Auberchicourt;59165;59;4626;Montigny-en-Ostrevent;15;32;47;direct;5;Somain (15 min), Cantin (20 min), Aubigny-au-Bac (20 min)
-Aubers;59249;59;1749;Wavrin;20;27;47;direct;5;La Fontaine (20 min), La Bassée - Violaines (20 min), Salomé (15 min), Marquillies (20 min), Cuinchy (20 min)
-Borre;59190;59;553;Hazebrouck;10;37;47;direct;10;Bailleul (20 min), Strazeele (10 min), Steenwerck (20 min), Cassel (20 min), Ebblinghem (20 min)
-Drocourt;62320;62;2939;Billy-Montigny;10;37;47;direct;5;Hénin-Beaumont (15 min), Dourges (20 min), Vitry-en-Artois (15 min), Brebières (20 min), Coron de Méricourt (15 min), Pont de Sallaumines (15 min), Biache-Saint-Vaast (20 min), Vimy (15 min), Avion (20 min), Rœux (20 min), Sallaumines (20 min)
-Erchin;59169;59;670;Montigny-en-Ostrevent;15;32;47;direct;5;Cantin (10 min), Sin-le-Noble (20 min), Somain (20 min), Corbehem (20 min), Arleux (15 min), Brunémont (15 min), Aubigny-au-Bac (15 min)
-Laventie;62840;62;5044;Nieppe;20;27;47;direct;6;Steenwerck (20 min), La Bassée - Violaines (20 min), Salomé (20 min)
-Rieulay;59870;59;1261;Montigny-en-Ostrevent;15;32;47;direct;5;Somain (15 min), Pont de la Deûle (20 min), Sin-le-Noble (20 min)
-Rouvroy;62320;62;8552;Billy-Montigny;10;37;47;direct;5;Hénin-Beaumont (20 min), Coron de Méricourt (10 min), Pont de Sallaumines (10 min), Brebières (20 min), Vimy (10 min), Lens (20 min), Vitry-en-Artois (20 min), Avion (15 min), Sallaumines (15 min), Loison-sous-Lens (20 min), Rœux (20 min)
-Vred;59870;59;1302;Montigny-en-Ostrevent;15;32;47;direct;5;Pont de la Deûle (15 min), Landas (20 min), Somain (15 min), Sin-le-Noble (20 min)
-Wallon-Cappel;59190;59;808;Hazebrouck;10;37;47;direct;10;Ebblinghem (10 min), Cassel (15 min), Strazeele (20 min), Renescure (15 min), Arnèke (20 min)
-Annequin;62149;62;2133;La Bassée - Violaines;15;33;48;direct;7;Béthune (15 min), Cuinchy (10 min), Beuvry lès Béthune (10 min), Salomé (20 min)
-Bois-Bernard;62320;62;839;Hénin-Beaumont;15;33;48;direct;5;Dourges (20 min), Billy-Montigny (15 min), Vitry-en-Artois (15 min), Brebières (20 min), Coron de Méricourt (15 min), Pont de Sallaumines (15 min), Biache-Saint-Vaast (20 min), Vimy (15 min), Avion (20 min), Rœux (20 min), Sallaumines (20 min)
-Béthune;62400;62;25224;Béthune;5;43;48;direct;7;Beuvry lès Béthune (10 min), Cuinchy (20 min)
-Cuinchy;62149;62;1784;La Bassée - Violaines;15;33;48;direct;7;Cuinchy (5 min), Beuvry lès Béthune (10 min), Béthune (20 min), Salomé (20 min)
-Festubert;62149;62;1242;La Bassée - Violaines;15;33;48;direct;7;Cuinchy (10 min), Béthune (20 min), Salomé (20 min), Beuvry lès Béthune (15 min)
-Hulluch;62410;62;3371;La Bassée - Violaines;15;33;48;direct;7;Pont-à-Vendin (15 min), Bauvin - Provin (20 min), Salomé (15 min), Meurchin (15 min), Lens (15 min), Marquillies (20 min), Loison-sous-Lens (15 min), Cuinchy (20 min), Avion (20 min), Pont de Sallaumines (20 min), Sallaumines (20 min)
-Lorgies;62840;62;1651;La Bassée - Violaines;15;33;48;direct;7;Wavrin (20 min), La Fontaine (20 min), Salomé (15 min), Marquillies (20 min), Cuinchy (15 min), Beuvry lès Béthune (20 min)
-Neuve-Chapelle;62840;62;1409;La Bassée - Violaines;15;33;48;direct;7;Marquillies (20 min), Salomé (20 min), Cuinchy (15 min), Beuvry lès Béthune (20 min)
-Quiéry-la-Motte;62490;62;702;Hénin-Beaumont;15;33;48;direct;5;Brebières (10 min), Dourges (20 min), Vitry-en-Artois (10 min), Corbehem (15 min), Billy-Montigny (20 min), Biache-Saint-Vaast (15 min), Rœux (20 min)
-Vermelles;62980;62;4729;La Bassée - Violaines;15;33;48;direct;7;Cuinchy (10 min), Salomé (20 min), Lens (20 min), Beuvry lès Béthune (15 min), Loison-sous-Lens (20 min)
-Achicourt;62217;62;7873;Arras;10;39;49;direct;3;
-Beaurains;62217;62;5559;Arras;10;39;49;direct;3;
-Billy-Berclau;62138;62;5093;Marquillies;10;39;49;direct;3;La Bassée - Violaines (15 min), La Fontaine (20 min), Bauvin - Provin (20 min), Salomé (15 min), Meurchin (15 min), Pont-à-Vendin (20 min), Loison-sous-Lens (20 min)
-Bruille-lez-Marchiennes;59490;59;1340;Somain;10;39;49;direct;5;Montigny-en-Ostrevent (15 min), Pont de la Deûle (20 min), Cantin (20 min)
-Erre;59171;59;1586;Somain;10;39;49;direct;5;Montigny-en-Ostrevent (20 min), Pont de la Deûle (20 min), Wallers (15 min)
-Fenain;59179;59;5441;Somain;10;39;49;direct;5;Montigny-en-Ostrevent (20 min), Wallers (20 min)
-Gavrelle;62580;62;768;Dourges;20;29;49;direct;5;Hénin-Beaumont (20 min), Biache-Saint-Vaast (10 min), Brebières (15 min), Vitry-en-Artois (15 min), Rœux (10 min), Arras (20 min), Corbehem (20 min), Vimy (20 min)
-Hantay;59496;59;1244;Marquillies;10;39;49;direct;3;La Bassée - Violaines (15 min), Don - Sainghin (20 min), Wavrin (20 min), Salomé (10 min), La Fontaine (20 min), Pont-à-Vendin (20 min), Meurchin (20 min), Loison-sous-Lens (20 min)
-Harnes;62440;62;12247;Dourges;20;29;49;direct;5;Billy-Montigny (15 min), Pont-à-Vendin (15 min), Hénin-Beaumont (20 min), Meurchin (20 min), Coron de Méricourt (15 min), Lens (20 min), Loison-sous-Lens (15 min), Pont de Sallaumines (15 min), Sallaumines (15 min), Avion (20 min)
-Loison-sous-Lens;62218;62;5169;Dourges;20;29;49;direct;5;Loison-sous-Lens (5 min), Pont-à-Vendin (15 min), Hénin-Beaumont (20 min), La Bassée - Violaines (20 min), Billy-Montigny (20 min), Lens (15 min), Salomé (20 min), Meurchin (20 min), Coron de Méricourt (15 min), Pont de Sallaumines (15 min), Sallaumines (15 min), Avion (20 min)
-Neuvireuil;62580;62;570;Dourges;20;29;49;direct;5;Hénin-Beaumont (20 min), Billy-Montigny (20 min), Vitry-en-Artois (15 min), Corbehem (20 min), Biache-Saint-Vaast (15 min), Brebières (20 min), Rœux (15 min), Coron de Méricourt (20 min), Pont de Sallaumines (20 min), Vimy (20 min)
-Noyelles-sous-Lens;62221;62;6854;Dourges;20;29;49;direct;5;Billy-Montigny (15 min), Pont-à-Vendin (15 min), Hénin-Beaumont (20 min), Coron de Méricourt (10 min), Lens (15 min), Loison-sous-Lens (10 min), Pont de Sallaumines (10 min), Sallaumines (10 min), Salomé (20 min), Meurchin (20 min), Avion (15 min), Vimy (20 min)
-Oppy;62580;62;418;Dourges;20;29;49;direct;5;Hénin-Beaumont (20 min), Billy-Montigny (20 min), Vitry-en-Artois (15 min), Rœux (10 min), Biache-Saint-Vaast (15 min), Brebières (20 min), Vimy (15 min), Coron de Méricourt (20 min), Avion (20 min), Pont de Sallaumines (20 min)
-Saint-Laurent-Blangy;62223;62;6459;Arras;10;39;49;direct;3;Biache-Saint-Vaast (20 min), Rœux (20 min), Vimy (20 min)
-Saint-Nicolas;62223;62;4494;Arras;10;39;49;direct;3;Avion (20 min), Vimy (20 min)
-Sainte-Catherine;62223;62;3471;Arras;10;39;49;direct;3;Avion (20 min), Vimy (20 min)
-Sallaumines;62430;62;9414;Dourges;20;29;49;direct;5;Billy-Montigny (15 min), Lens (10 min), Pont de Sallaumines (5 min), Hénin-Beaumont (20 min), Sallaumines (5 min), Coron de Méricourt (10 min), Avion (10 min), Loison-sous-Lens (15 min), Vimy (20 min)
-Tilloy-lès-Mofflaines;62217;62;1616;Arras;10;39;49;direct;3;Biache-Saint-Vaast (20 min), Rœux (20 min)
-Éleu-dit-Leauwette;62300;62;2805;Dourges;20;29;49;direct;5;Lens (10 min), Hénin-Beaumont (20 min), La Bassée - Violaines (20 min), Billy-Montigny (20 min), Loison-sous-Lens (10 min), Pont-à-Vendin (20 min), Avion (10 min), Salomé (20 min), Meurchin (20 min), Coron de Méricourt (15 min), Pont de Sallaumines (15 min), Sallaumines (15 min), Vimy (15 min)
-Anzin;59410;59;13183;Valenciennes;10;40;50;direct;8;Rosult (20 min), Beuvrages (10 min), Le Poirier Université (20 min), Wallers (20 min), Trith-Saint-Léger (20 min)
-Aubry-du-Hainaut;59494;59;1705;Saint-Amand-les-Eaux;20;30;50;direct;8;Valenciennes (15 min), Rosult (20 min), Wallers (15 min), Le Poirier Université (20 min), Trith-Saint-Léger (20 min), Beuvrages (20 min)
-Bellaing;59135;59;1301;Saint-Amand-les-Eaux;20;30;50;direct;8;Rosult (20 min), Wallers (10 min), Valenciennes (20 min), Le Poirier Université (20 min), Beuvrages (20 min)
-Bonningues-lès-Calais;62340;62;597;Calais - Fréthun;10;40;50;direct;3;
-Cantin;59169;59;1741;Cantin;5;45;50;1 correspondance;4;Douai (20 min), Sin-le-Noble (15 min), Montigny-en-Ostrevent (20 min), Corbehem (15 min), Arleux (10 min), Brunémont (10 min), Aubigny-au-Bac (10 min), Brebières (20 min)
-Château-l'Abbaye;59230;59;917;Saint-Amand-les-Eaux;20;30;50;direct;8;
-Coquelles;62231;62;2638;Calais - Fréthun;10;40;50;direct;3;
-Flines-lès-Mortagne;59158;59;1685;Saint-Amand-les-Eaux;20;30;50;direct;8;
-Hames-Boucres;62340;62;1439;Calais - Fréthun;10;40;50;direct;3;
-Hergnies;59199;59;4479;Saint-Amand-les-Eaux;20;30;50;direct;8;
-La Sentinelle;59174;59;3103;Valenciennes;10;40;50;direct;8;Saint-Amand-les-Eaux (20 min), Rosult (20 min), Le Poirier Université (15 min), Trith-Saint-Léger (10 min), Wallers (20 min), Beuvrages (20 min)
-Lens;62300;62;32920;Lens;5;45;50;direct;9;Dourges (20 min), Hénin-Beaumont (20 min), La Bassée - Violaines (20 min), Billy-Montigny (20 min), Loison-sous-Lens (10 min), Pont-à-Vendin (20 min), Avion (10 min), Pont de Sallaumines (10 min), Sallaumines (10 min), Salomé (20 min), Meurchin (20 min), Coron de Méricourt (15 min), Vimy (20 min)
-Mortagne-du-Nord;59158;59;1599;Saint-Amand-les-Eaux;20;30;50;direct;8;
-Nielles-lès-Calais;62185;62;280;Calais - Fréthun;10;40;50;direct;3;
-Noyelles-sous-Bellonne;62490;62;848;Corbehem;10;40;50;1 correspondance;3;Brebières (10 min), Vitry-en-Artois (10 min), Cantin (15 min), Biache-Saint-Vaast (15 min), Arleux (20 min), Brunémont (20 min)
-Odomez;59970;59;945;Saint-Amand-les-Eaux;20;30;50;direct;8;
-Petite-Forêt;59494;59;5054;Saint-Amand-les-Eaux;20;30;50;direct;8;Valenciennes (15 min), Rosult (20 min), Le Poirier Université (15 min), Trith-Saint-Léger (15 min), Wallers (20 min), Beuvrages (20 min)
-Pihen-lès-Guînes;62340;62;545;Calais - Fréthun;10;40;50;direct;3;
-Raismes;59590;59;12199;Rosult;15;35;50;direct;5;Saint-Amand-les-Eaux (20 min), Valenciennes (20 min), Beuvrages (10 min), Le Poirier Université (20 min), Wallers (20 min), Trith-Saint-Léger (20 min)
-Roucourt;59169;59;456;Cantin;5;45;50;1 correspondance;4;Douai (20 min), Montigny-en-Ostrevent (15 min), Sin-le-Noble (15 min), Corbehem (15 min), Arleux (10 min), Brunémont (10 min), Brebières (20 min), Aubigny-au-Bac (15 min)
-Saint-Inglevert;62250;62;821;Calais - Fréthun;10;40;50;direct;3;
-Saint-Saulve;59880;59;10947;Valenciennes;10;40;50;direct;8;Le Poirier Université (20 min), Beuvrages (20 min)
-Saint-Tricat;62185;62;773;Calais - Fréthun;10;40;50;direct;3;
-Wallers;59135;59;5633;Rosult;15;35;50;direct;5;Saint-Amand-les-Eaux (20 min), Wallers (5 min), Somain (20 min)
-Warlaing;59870;59;603;Saint-Amand-les-Eaux;20;30;50;direct;8;Landas (20 min), Rosult (20 min), Somain (20 min), Wallers (20 min)
-Steenvoorde;59114;59;4332;Steenwerck;20;31;51;direct;6;Hazebrouck (20 min), Cassel (15 min), Strazeele (20 min), Arnèke (20 min)
-Vitry-en-Artois;62490;62;4849;Vitry-en-Artois;5;46;51;1 correspondance;3;Brebières (10 min), Corbehem (15 min), Biache-Saint-Vaast (10 min), Rœux (15 min)
-Acheville;62320;62;576;Billy-Montigny;15;37;52;direct;5;Hénin-Beaumont (20 min), Vimy (10 min), Coron de Méricourt (15 min), Lens (20 min), Vitry-en-Artois (20 min), Avion (15 min), Pont de Sallaumines (15 min), Biache-Saint-Vaast (20 min), Rœux (20 min), Sallaumines (20 min)
-Fresnoy-en-Gohelle;62580;62;233;Billy-Montigny;15;37;52;direct;5;Hénin-Beaumont (20 min), Biache-Saint-Vaast (15 min), Brebières (20 min), Vimy (10 min), Coron de Méricourt (15 min), Vitry-en-Artois (20 min), Avion (15 min), Rœux (15 min), Pont de Sallaumines (15 min), Sallaumines (20 min)
-Hondeghem;59190;59;916;Hazebrouck;15;37;52;direct;10;Strazeele (15 min), Cassel (15 min), Ebblinghem (15 min), Arnèke (20 min), Renescure (20 min)
-Monchecourt;59234;59;2516;Montigny-en-Ostrevent;20;32;52;direct;5;Somain (20 min), Cantin (20 min), Aubigny-au-Bac (15 min), Arleux (20 min), Brunémont (20 min)
-Morbecque;59190;59;2573;Hazebrouck;15;37;52;direct;10;Strazeele (20 min), Ebblinghem (15 min), Cassel (20 min), Renescure (20 min)
-Méricourt;62680;62;11619;Billy-Montigny;15;37;52;direct;5;Coron de Méricourt (10 min), Lens (15 min), Avion (10 min), Pont de Sallaumines (10 min), Vimy (10 min), Sallaumines (15 min), Loison-sous-Lens (20 min)
-Saint-Sylvestre-Cappel;59114;59;1144;Hazebrouck;15;37;52;direct;10;Strazeele (15 min), Cassel (15 min), Arnèke (20 min), Ebblinghem (20 min)
-Sercus;59173;59;486;Hazebrouck;15;37;52;direct;10;Ebblinghem (10 min), Cassel (20 min), Renescure (15 min)
-Staple;59190;59;756;Hazebrouck;15;37;52;direct;10;Cassel (10 min), Ebblinghem (10 min), Strazeele (20 min), Renescure (10 min), Arnèke (20 min)
-Villers-au-Tertre;59234;59;670;Montigny-en-Ostrevent;20;32;52;direct;5;Brunémont (10 min), Cantin (15 min), Sin-le-Noble (20 min), Corbehem (20 min), Arleux (15 min), Aubigny-au-Bac (15 min)
-Annezin;62232;62;5825;Béthune;10;43;53;direct;7;Beuvry lès Béthune (20 min), Vis à Marles (20 min)
-La Couture;62136;62;2590;La Bassée - Violaines;20;33;53;direct;7;Beuvry lès Béthune (15 min), Cuinchy (20 min)
-Loos-en-Gohelle;62750;62;6799;La Bassée - Violaines;20;33;53;direct;7;Lens (15 min), Pont-à-Vendin (20 min), Salomé (20 min), Meurchin (20 min), Loison-sous-Lens (15 min), Cuinchy (20 min), Coron de Méricourt (20 min), Avion (20 min), Pont de Sallaumines (20 min), Sallaumines (20 min)
-Noyelles-lès-Vermelles;62980;62;2273;La Bassée - Violaines;20;33;53;direct;7;Cuinchy (10 min), Béthune (20 min), Beuvry lès Béthune (15 min)
-Richebourg;62136;62;2687;La Bassée - Violaines;20;33;53;direct;7;Salomé (20 min), Cuinchy (20 min), Beuvry lès Béthune (20 min)
-Sailly-Labourse;62113;62;2493;La Bassée - Violaines;20;33;53;direct;7;Béthune (15 min), Cuinchy (15 min), Beuvry lès Béthune (15 min)
-Trith-Saint-Léger;59125;59;6019;Le Poirier Université;5;48;53;direct;4;Trith-Saint-Léger (5 min), Valenciennes (20 min)
-Vaudricourt;62131;62;1138;Béthune;10;43;53;direct;7;Cuinchy (20 min), Beuvry lès Béthune (20 min), Vis à Marles (20 min)
-Verquigneul;62113;62;1978;Béthune;10;43;53;direct;7;Beuvry lès Béthune (15 min), Cuinchy (20 min)
-Verquin;62131;62;3445;Béthune;10;43;53;direct;7;Cuinchy (20 min), Beuvry lès Béthune (20 min), Vis à Marles (20 min)
-Vieille-Chapelle;62136;62;882;La Bassée - Violaines;20;33;53;direct;7;Cuinchy (20 min), Beuvry lès Béthune (20 min)
-Abscon;59215;59;4108;Somain;15;39;54;direct;5;Montigny-en-Ostrevent (20 min), Wallers (20 min)
-Agny;62217;62;1871;Arras;15;39;54;direct;3;
-Aniche;59580;59;9963;Somain;15;39;54;direct;5;Montigny-en-Ostrevent (20 min), Cantin (20 min)
-Anzin-Saint-Aubin;62223;62;2833;Arras;15;39;54;direct;3;Avion (20 min), Vimy (20 min)
-Arleux;59151;59;3125;Arleux;5;49;54;1 correspondance;4;Cantin (10 min), Brunémont (10 min), Aubigny-au-Bac (10 min), Sin-le-Noble (20 min)
-Athies;62223;62;1038;Arras;15;39;54;direct;3;Rœux (10 min), Biache-Saint-Vaast (15 min), Brebières (20 min), Vitry-en-Artois (20 min)
-Bavinchove;59670;59;1045;Cassel;5;49;54;direct;5;Hazebrouck (20 min), Arnèke (10 min), Ebblinghem (15 min), Renescure (15 min)
-Boiry-Sainte-Rictrude;62175;62;389;Arras;15;39;54;direct;3;
-Cassel;59670;59;2198;Cassel;5;49;54;direct;5;Hazebrouck (20 min), Arnèke (10 min), Renescure (15 min), Ebblinghem (20 min)
-Dainville;62000;62;5683;Arras;15;39;54;direct;3;
-Escaudain;59124;59;9039;Somain;15;39;54;direct;5;Montigny-en-Ostrevent (20 min), Le Poirier Université (20 min), Wallers (20 min)
-Feuchy;62223;62;991;Arras;15;39;54;direct;3;Rœux (15 min), Biache-Saint-Vaast (20 min)
-Ficheux;62173;62;496;Arras;15;39;54;direct;3;
-Hornaing;59171;59;3496;Somain;15;39;54;direct;5;Wallers (15 min)
-Mercatel;62217;62;730;Arras;15;39;54;direct;3;
-Neuville-Saint-Vaast;62580;62;1628;Arras;15;39;54;direct;3;Lens (20 min), Avion (15 min), Vimy (15 min)
-Neuville-Vitasse;62217;62;481;Arras;15;39;54;direct;3;Rœux (20 min)
-Oxelaëre;59670;59;540;Cassel;5;49;54;direct;5;Hazebrouck (20 min), Strazeele (20 min), Arnèke (15 min), Ebblinghem (15 min), Renescure (15 min)
-Roclincourt;62223;62;794;Arras;15;39;54;direct;3;Lens (20 min), Biache-Saint-Vaast (20 min), Vimy (15 min), Avion (20 min), Rœux (20 min)
-Thélus;62580;62;1310;Arras;15;39;54;direct;3;Vimy (10 min), Lens (20 min), Avion (15 min), Biache-Saint-Vaast (20 min), Loison-sous-Lens (20 min), Rœux (20 min)
-Wailly;62217;62;1062;Arras;15;39;54;direct;3;
-Wandignies-Hamage;59870;59;1301;Somain;15;39;54;direct;5;Montigny-en-Ostrevent (20 min), Pont de la Deûle (20 min)
-Écurie;62223;62;370;Arras;15;39;54;direct;3;Lens (20 min), Vitry-en-Artois (20 min), Avion (15 min), Biache-Saint-Vaast (20 min), Vimy (15 min), Loison-sous-Lens (20 min)
-Audembert;62250;62;424;Calais - Fréthun;15;40;55;direct;3;
-Aulnoy-lez-Valenciennes;59300;59;7080;Valenciennes;15;40;55;direct;8;Le Poirier Université (10 min), Trith-Saint-Léger (15 min)
-Avion;62210;62;17435;Lens;10;45;55;direct;9;Avion (5 min), Hénin-Beaumont (20 min), Billy-Montigny (20 min), Pont de Sallaumines (10 min), Sallaumines (10 min), Coron de Méricourt (15 min), Loison-sous-Lens (15 min), Vimy (15 min)
-Bazinghen;62250;62;410;Calais - Fréthun;15;40;55;direct;3;
-Bellonne;62490;62;212;Corbehem;15;40;55;1 correspondance;3;Brebières (15 min), Cantin (15 min), Vitry-en-Artois (15 min), Sin-le-Noble (20 min), Arleux (15 min), Biache-Saint-Vaast (20 min), Brunémont (20 min), Aubigny-au-Bac (20 min)
-Beuvrages;59192;59;6796;Rosult;20;35;55;direct;5;Beuvrages (5 min), Valenciennes (20 min), Wallers (20 min)
-Biache-Saint-Vaast;62118;62;4568;Biache-Saint-Vaast;5;50;55;1 correspondance;3;Dourges (20 min), Vitry-en-Artois (10 min), Brebières (15 min), Rœux (10 min), Corbehem (20 min)
-Bruay-sur-l'Escaut;59860;59;11644;Valenciennes;15;40;55;direct;8;Beuvrages (10 min)
-Caffiers;62132;62;734;Calais - Fréthun;15;40;55;direct;3;
-Calais;62100;62;67571;Calais - Fréthun;15;40;55;direct;3;
-Coulogne;62137;62;5438;Calais - Fréthun;15;40;55;direct;3;
-Escalles;62179;62;223;Calais - Fréthun;15;40;55;direct;3;
-Estrées;59151;59;1134;Cantin;10;45;55;1 correspondance;4;Corbehem (15 min), Vitry-en-Artois (15 min), Sin-le-Noble (20 min), Arleux (15 min), Brebières (20 min), Brunémont (15 min), Aubigny-au-Bac (20 min)
-Fiennes;62132;62;850;Calais - Fréthun;15;40;55;direct;3;
-Guînes;62340;62;5479;Calais - Fréthun;15;40;55;direct;3;
-Haveluy;59255;59;3222;Rosult;20;35;55;direct;5;Wallers (10 min)
-Hervelinghen;62179;62;215;Calais - Fréthun;15;40;55;direct;3;
-Hélesmes;59171;59;1907;Rosult;20;35;55;direct;5;Somain (20 min), Wallers (10 min)
-Hérin;59195;59;4169;Valenciennes;15;40;55;direct;8;Rosult (20 min), Wallers (15 min), Le Poirier Université (20 min), Trith-Saint-Léger (15 min), Beuvrages (20 min)
-Landrethun-le-Nord;62250;62;1242;Calais - Fréthun;15;40;55;direct;3;
-Leubringhen;62250;62;293;Calais - Fréthun;15;40;55;direct;3;
-Leulinghen-Bernes;62250;62;540;Calais - Fréthun;15;40;55;direct;3;
-Marly;59770;59;11995;Valenciennes;15;40;55;direct;8;Le Poirier Université (15 min), Trith-Saint-Léger (20 min), Beuvrages (20 min)
-Marquise;62250;62;5217;Calais - Fréthun;15;40;55;direct;3;
-Offrethun;62250;62;276;Calais - Fréthun;15;40;55;direct;3;
-Plouvain;62118;62;452;Biache-Saint-Vaast;5;50;55;1 correspondance;3;Dourges (20 min), Rœux (5 min), Hénin-Beaumont (20 min), Brebières (15 min), Vitry-en-Artois (15 min), Corbehem (20 min)
-Sangatte;62231;62;4668;Calais - Fréthun;15;40;55;direct;3;
-Saultain;59990;59;2499;Valenciennes;15;40;55;direct;8;Le Poirier Université (15 min), Le Quesnoy (20 min), Trith-Saint-Léger (20 min)
-Tortequesne;62490;62;907;Corbehem;15;40;55;1 correspondance;3;Brebières (15 min), Cantin (15 min), Vitry-en-Artois (15 min), Sin-le-Noble (20 min), Arleux (15 min), Biache-Saint-Vaast (20 min), Brunémont (20 min), Aubigny-au-Bac (20 min)
-Wacquinghen;62250;62;259;Calais - Fréthun;15;40;55;direct;3;
-Brunémont;59151;59;704;Brunémont;5;51;56;1 correspondance;2;Arleux (10 min), Cantin (15 min), Aubigny-au-Bac (10 min), Sin-le-Noble (20 min)
-Bugnicourt;59151;59;1095;Brunémont;5;51;56;1 correspondance;2;Cantin (10 min), Aubigny-au-Bac (5 min), Arleux (10 min), Sin-le-Noble (20 min), Corbehem (20 min), Brebières (20 min)
-Hamblain-les-Prés;62118;62;454;Vitry-en-Artois;10;46;56;1 correspondance;3;Biache-Saint-Vaast (10 min), Brebières (15 min), Corbehem (20 min), Rœux (15 min)
-Izel-lès-Équerchin;62490;62;1040;Vitry-en-Artois;10;46;56;1 correspondance;3;Hénin-Beaumont (20 min), Brebières (15 min), Billy-Montigny (20 min), Corbehem (20 min), Biache-Saint-Vaast (15 min), Coron de Méricourt (20 min), Rœux (20 min), Pont de Sallaumines (20 min), Vimy (20 min)
-Sailly-en-Ostrevent;62490;62;665;Vitry-en-Artois;10;46;56;1 correspondance;3;Brebières (15 min), Corbehem (20 min), Biache-Saint-Vaast (15 min), Cantin (20 min), Arleux (20 min), Rœux (20 min)
-Saint-Omer;62500;62;14382;Saint-Omer;5;51;56;direct;6;Watten - Éperlecques (20 min)
-Arleux-en-Gohelle;62580;62;960;Billy-Montigny;20;37;57;direct;5;Vimy (10 min), Vitry-en-Artois (20 min), Rœux (15 min), Biache-Saint-Vaast (20 min), Coron de Méricourt (20 min), Avion (20 min), Pont de Sallaumines (20 min)
-Blaringhem;59173;59;2008;Hazebrouck;20;37;57;direct;10;Renescure (10 min), Ebblinghem (15 min), Cassel (20 min)
-Boëseghem;59189;59;766;Hazebrouck;20;37;57;direct;10;Ebblinghem (15 min), Cassel (20 min), Renescure (20 min)
-Eecke;59114;59;1213;Strazeele;15;42;57;direct;6;Hazebrouck (20 min), Cassel (20 min)
-Haverskerque;59660;59;1376;Hazebrouck;20;37;57;direct;10;
-Merville;59660;59;9808;Strazeele;15;42;57;direct;6;
-Steenbecque;59189;59;1602;Hazebrouck;20;37;57;direct;10;Ebblinghem (15 min), Cassel (20 min), Renescure (20 min)
-Terdeghem;59114;59;519;Hazebrouck;20;37;57;direct;10;Cassel (15 min), Strazeele (20 min), Arnèke (15 min)
-Thiennes;59189;59;920;Hazebrouck;20;37;57;direct;10;Ebblinghem (20 min), Renescure (20 min)
-Willerval;62580;62;660;Billy-Montigny;20;37;57;direct;5;Arras (20 min), Vimy (10 min), Biache-Saint-Vaast (20 min), Coron de Méricourt (20 min), Avion (20 min), Rœux (20 min), Pont de Sallaumines (20 min), Sallaumines (20 min)
-Aubencheul-au-Bac;59265;59;549;Aubigny-au-Bac;5;53;58;1 correspondance;4;Arleux (10 min), Brunémont (10 min), Cantin (15 min)
-Aubigny-au-Bac;59265;59;1143;Aubigny-au-Bac;5;53;58;1 correspondance;4;Arleux (10 min), Brunémont (10 min), Cantin (15 min), Sin-le-Noble (20 min)
-Beuvry;62660;62;9189;Béthune;15;43;58;direct;7;Cuinchy (10 min), Beuvry lès Béthune (10 min)
-Chocques;62920;62;2785;Béthune;15;43;58;direct;7;Vis à Marles (15 min)
-Drouvin-le-Marais;62131;62;622;Béthune;15;43;58;direct;7;Beuvry lès Béthune (20 min), Vis à Marles (20 min)
-Essars;62400;62;1753;Béthune;15;43;58;direct;7;Beuvry lès Béthune (10 min), Cuinchy (20 min)
-Famars;59300;59;2474;Le Poirier Université;10;48;58;direct;4;Valenciennes (20 min), Trith-Saint-Léger (15 min)
-Fouquereuil;62232;62;1632;Béthune;15;43;58;direct;7;Vis à Marles (15 min), Beuvry lès Béthune (20 min)
-Fouquières-lès-Béthune;62232;62;1108;Béthune;15;43;58;direct;7;Cuinchy (20 min), Beuvry lès Béthune (20 min), Vis à Marles (20 min)
-Gosnay;62199;62;941;Béthune;15;43;58;direct;7;Vis à Marles (15 min), Beuvry lès Béthune (20 min)
-Haillicourt;62940;62;5064;Béthune;15;43;58;direct;7;Vis à Marles (15 min), Beuvry lès Béthune (20 min)
-Hesdigneul-lès-Béthune;62196;62;828;Béthune;15;43;58;direct;7;Vis à Marles (15 min), Beuvry lès Béthune (20 min)
-Houchin;62620;62;738;Béthune;15;43;58;direct;7;Vis à Marles (20 min)
-Labeuvrière;62122;62;1648;Béthune;15;43;58;direct;7;Vis à Marles (10 min)
-Labourse;62113;62;2858;Béthune;15;43;58;direct;7;Cuinchy (15 min), Beuvry lès Béthune (15 min)
-Le Quesnoy;59530;59;4878;Le Quesnoy;5;53;58;direct;5;
-Locon;62400;62;2324;Béthune;15;43;58;direct;7;Beuvry lès Béthune (15 min), Cuinchy (20 min)
-Maing;59233;59;3954;Le Poirier Université;10;48;58;direct;4;Valenciennes (20 min), Trith-Saint-Léger (10 min)
-Nœux-les-Mines;62290;62;11590;Béthune;15;43;58;direct;7;Beuvry lès Béthune (20 min)
-Oblinghem;62920;62;384;Béthune;15;43;58;direct;7;Beuvry lès Béthune (20 min), Vis à Marles (20 min)
-Thiant;59224;59;2914;Le Poirier Université;10;48;58;direct;4;Valenciennes (20 min), Trith-Saint-Léger (10 min)
-Vendin-lès-Béthune;62232;62;2374;Béthune;15;43;58;direct;7;Beuvry lès Béthune (20 min), Vis à Marles (20 min)
-Acq;62144;62;783;Arras;20;39;59;direct;3;
-Adinfer;62116;62;287;Arras;20;39;59;direct;3;
-Ayette;62116;62;330;Arras;20;39;59;direct;3;
-Bailleul-Sir-Berthoult;62580;62;1429;Arras;20;39;59;direct;3;Biache-Saint-Vaast (15 min), Brebières (20 min), Vitry-en-Artois (20 min), Rœux (15 min), Vimy (15 min), Coron de Méricourt (20 min), Avion (20 min), Pont de Sallaumines (20 min)
-Beaumetz-lès-Loges;62123;62;1003;Arras;20;39;59;direct;3;
-Berneville;62123;62;485;Arras;20;39;59;direct;3;
-Blairville;62173;62;304;Arras;20;39;59;direct;3;
-Boiry-Becquerelle;62128;62;478;Arras;20;39;59;direct;3;
-Boiry-Saint-Martin;62175;62;255;Arras;20;39;59;direct;3;
-Boisleux-Saint-Marc;62175;62;254;Arras;20;39;59;direct;3;
-Boisleux-au-Mont;62175;62;514;Arras;20;39;59;direct;3;
-Bouchain;59111;59;4113;Somain;20;39;59;direct;5;
-Boyelles;62128;62;366;Arras;20;39;59;direct;3;
-Chérisy;62128;62;293;Arras;20;39;59;direct;3;Rœux (20 min)
-Denain;59220;59;20665;Somain;20;39;59;direct;5;Le Poirier Université (20 min), Wallers (20 min), Trith-Saint-Léger (20 min)
-Duisans;62161;62;1399;Arras;20;39;59;direct;3;
-Fampoux;62118;62;1267;Rœux;5;54;59;1 correspondance;3;Arras (20 min), Biache-Saint-Vaast (15 min), Vitry-en-Artois (20 min)
-Farbus;62580;62;629;Arras;20;39;59;direct;3;Vimy (10 min), Lens (20 min), Biache-Saint-Vaast (20 min), Coron de Méricourt (20 min), Avion (20 min), Rœux (20 min), Pont de Sallaumines (20 min)
-Givenchy-en-Gohelle;62580;62;2072;Arras;20;39;59;direct;3;Lens (20 min), Avion (15 min), Vimy (15 min), Loison-sous-Lens (20 min), Pont de Sallaumines (20 min), Sallaumines (20 min)
-Guémappe;62128;62;408;Arras;20;39;59;direct;3;Vitry-en-Artois (20 min), Rœux (15 min), Biache-Saint-Vaast (20 min)
-Hamel;59151;59;797;Arleux;10;49;59;1 correspondance;4;Cantin (15 min), Corbehem (20 min), Brebières (20 min), Brunémont (15 min), Aubigny-au-Bac (15 min), Vitry-en-Artois (20 min)
-Hardifort;59670;59;385;Cassel;10;49;59;direct;5;Arnèke (10 min), Ebblinghem (20 min), Renescure (20 min)
-Haulchin;59121;59;2281;Somain;20;39;59;direct;5;Valenciennes (20 min), Le Poirier Université (15 min), Trith-Saint-Léger (15 min)
-Hendecourt-lès-Ransart;62175;62;143;Arras;20;39;59;direct;3;
-Hénin-sur-Cojeul;62128;62;528;Arras;20;39;59;direct;3;Rœux (20 min)
-Héninel;62128;62;187;Arras;20;39;59;direct;3;Rœux (15 min), Biache-Saint-Vaast (20 min)
-Lourches;59156;59;3734;Somain;20;39;59;direct;5;Le Poirier Université (20 min)
-Marquette-en-Ostrevant;59252;59;1943;Somain;20;39;59;direct;5;Aubigny-au-Bac (20 min)
-Marœuil;62161;62;2422;Arras;20;39;59;direct;3;
-Mastaing;59172;59;911;Somain;20;39;59;direct;5;
-Mont-Saint-Éloi;62144;62;1022;Arras;20;39;59;direct;3;Vimy (20 min)
-Neuville-sur-Escaut;59293;59;2901;Somain;20;39;59;direct;5;
-Ochtezeele;59670;59;351;Cassel;10;49;59;direct;5;Arnèke (10 min), Ebblinghem (20 min), Watten - Éperlecques (20 min), Renescure (20 min)
-Palluel;62860;62;566;Arleux;10;49;59;1 correspondance;4;Cantin (15 min), Brunémont (15 min), Aubigny-au-Bac (15 min)
-Rouvignies;59220;59;655;Somain;20;39;59;direct;5;Valenciennes (20 min), Le Poirier Université (15 min), Trith-Saint-Léger (15 min), Wallers (20 min)
-Rœulx;59172;59;3743;Somain;20;39;59;direct;5;
-Rœux;62118;62;1381;Rœux;5;54;59;1 correspondance;3;Biache-Saint-Vaast (10 min), Brebières (20 min), Vitry-en-Artois (20 min)
-Saint-Martin-sur-Cojeul;62128;62;216;Arras;20;39;59;direct;3;Rœux (20 min)
-Sainte-Marie-Cappel;59670;59;825;Cassel;10;49;59;direct;5;Hazebrouck (20 min), Strazeele (20 min), Arnèke (15 min), Ebblinghem (20 min), Renescure (20 min)
-Souchez;62153;62;2663;Arras;20;39;59;direct;3;Vimy (20 min)
-Villers-au-Bois;62144;62;607;Arras;20;39;59;direct;3;
-Vis-en-Artois;62156;62;632;Arras;20;39;59;direct;3;Vitry-en-Artois (20 min), Rœux (15 min), Biache-Saint-Vaast (20 min)
-Wancourt;62128;62;626;Arras;20;39;59;direct;3;Vitry-en-Artois (20 min), Rœux (15 min), Biache-Saint-Vaast (20 min)
-Warlus;62123;62;377;Arras;20;39;59;direct;3;
-Wavrechain-sous-Denain;59220;59;1599;Somain;20;39;59;direct;5;Valenciennes (20 min), Le Poirier Université (20 min), Wallers (20 min), Trith-Saint-Léger (20 min)
-Wemaers-Cappel;59670;59;225;Cassel;10;49;59;direct;5;Arnèke (10 min), Ebblinghem (15 min), Renescure (15 min)
-Zermezeele;59670;59;252;Cassel;10;49;59;direct;5;Arnèke (10 min), Ebblinghem (20 min), Renescure (20 min)
-Zuytpeene;59670;59;557;Cassel;10;49;59;direct;5;Hazebrouck (20 min), Arnèke (10 min), Ebblinghem (15 min), Renescure (15 min)
-Émerchicourt;59580;59;804;Somain;20;39;59;direct;5;Aubigny-au-Bac (20 min)
-Étrun;62161;62;327;Arras;20;39;59;direct;3;
-Andres;62340;62;1523;Calais - Fréthun;20;40;60;direct;3;
-Arnèke;59285;59;1594;Arnèke;5;55;60;direct;5;Cassel (15 min), Renescure (20 min)
-Audinghen;62179;62;617;Calais - Fréthun;20;40;60;direct;3;
-Audresselles;62164;62;608;Calais - Fréthun;20;40;60;direct;3;
-Balinghem;62610;62;1220;Calais - Fréthun;20;40;60;direct;3;
-Beuvrequen;62250;62;458;Calais - Fréthun;20;40;60;direct;3;
-Bouquehault;62340;62;788;Calais - Fréthun;20;40;60;direct;3;
-Brêmes;62610;62;1324;Calais - Fréthun;20;40;60;direct;3;
-Campagne-lès-Guines;62340;62;407;Calais - Fréthun;20;40;60;direct;3;
-Condé-sur-l'Escaut;59163;59;9253;Valenciennes;20;40;60;direct;8;Beuvrages (20 min)
-Curgies;59990;59;1333;Valenciennes;20;40;60;direct;8;Le Poirier Université (15 min), Le Quesnoy (20 min), Trith-Saint-Léger (20 min)
-Ebblinghem;59173;59;660;Ebblinghem;5;55;60;1 correspondance;3;Hazebrouck (20 min), Cassel (15 min), Renescure (10 min), Arnèke (20 min)
-Escautpont;59278;59;4202;Valenciennes;20;40;60;direct;8;Beuvrages (20 min)
-Estreux;59990;59;937;Valenciennes;20;40;60;direct;8;Le Poirier Université (15 min), Le Quesnoy (20 min), Trith-Saint-Léger (20 min)
-Ferques;62250;62;1770;Calais - Fréthun;20;40;60;direct;3;
-Fresnes-sur-Escaut;59970;59;7354;Valenciennes;20;40;60;direct;8;Beuvrages (20 min)
-Hardinghen;62132;62;1270;Calais - Fréthun;20;40;60;direct;3;
-Hermelinghen;62132;62;407;Calais - Fréthun;20;40;60;direct;3;
-Jenlain;59144;59;1115;Valenciennes;20;40;60;direct;8;Le Quesnoy (15 min), Le Poirier Université (20 min), Trith-Saint-Léger (20 min)
-Les Attaques;62730;62;2064;Calais - Fréthun;20;40;60;direct;3;
-Liévin;62800;62;30063;Lens;15;45;60;direct;9;Avion (15 min), Loison-sous-Lens (20 min), Pont de Sallaumines (20 min), Sallaumines (20 min), Vimy (20 min)
-Lynde;59173;59;783;Ebblinghem;5;55;60;1 correspondance;3;Hazebrouck (20 min), Cassel (15 min), Renescure (10 min)
-Lécluse;59259;59;1346;Corbehem;20;40;60;1 correspondance;3;Brebières (20 min), Cantin (20 min), Vitry-en-Artois (20 min), Arleux (20 min), Biache-Saint-Vaast (20 min), Brunémont (20 min)
-Maninghen-Henne;62250;62;336;Calais - Fréthun;20;40;60;direct;3;
-Marck;62730;62;10467;Calais - Fréthun;20;40;60;direct;3;
-Nouvelle-Église;62370;62;709;Calais - Fréthun;20;40;60;direct;3;
-Oisy;59195;59;699;Valenciennes;20;40;60;direct;8;Wallers (15 min), Trith-Saint-Léger (20 min), Beuvrages (20 min)
-Onnaing;59264;59;8479;Valenciennes;20;40;60;direct;8;Le Poirier Université (15 min), Trith-Saint-Léger (20 min), Beuvrages (20 min)
-Pernes-lès-Boulogne;62126;62;422;Calais - Fréthun;20;40;60;direct;3;
-Pittefaux;62126;62;114;Calais - Fréthun;20;40;60;direct;3;
-Prouvy;59121;59;2178;Valenciennes;20;40;60;direct;8;Le Poirier Université (15 min), Trith-Saint-Léger (15 min)
-Préseau;59990;59;2100;Valenciennes;20;40;60;direct;8;Le Poirier Université (15 min), Le Quesnoy (20 min), Trith-Saint-Léger (20 min)
-Quérénaing;59269;59;865;Valenciennes;20;40;60;direct;8;Le Poirier Université (15 min), Trith-Saint-Léger (15 min)
-Rinxent;62720;62;2987;Calais - Fréthun;20;40;60;direct;3;
-Rodelinghem;62610;62;558;Calais - Fréthun;20;40;60;direct;3;
-Rombies-et-Marchipont;59990;59;741;Valenciennes;20;40;60;direct;8;Le Poirier Université (20 min)
-Sebourg;59990;59;1967;Valenciennes;20;40;60;direct;8;Le Poirier Université (20 min), Le Quesnoy (20 min)
-Tardinghen;62179;62;150;Calais - Fréthun;20;40;60;direct;3;
-Thivencelle;59163;59;817;Valenciennes;20;40;60;direct;8;
-Vicq;59970;59;1464;Valenciennes;20;40;60;direct;8;Le Poirier Université (20 min), Beuvrages (20 min)
-Wargnies-le-Grand;59144;59;1125;Valenciennes;20;40;60;direct;8;Le Quesnoy (15 min), Le Poirier Université (20 min)
-Wimille;62126;62;3866;Calais - Fréthun;20;40;60;direct;3;
-Wissant;62179;62;835;Calais - Fréthun;20;40;60;direct;3;
-Boiry-Notre-Dame;62156;62;450;Vitry-en-Artois;15;46;61;1 correspondance;3;Arras (20 min), Biache-Saint-Vaast (15 min), Brebières (20 min), Rœux (15 min)
-Clairmarais;62500;62;593;Saint-Omer;10;51;61;direct;6;Ebblinghem (15 min), Cassel (20 min), Renescure (15 min), Arnèke (20 min)
-Fressain;59234;59;919;Brunémont;10;51;61;1 correspondance;2;Cantin (15 min), Aubigny-au-Bac (10 min), Arleux (15 min)
-Oisy-le-Verger;62860;62;1213;Brunémont;10;51;61;1 correspondance;2;Aubigny-au-Bac (10 min), Arleux (15 min), Cantin (20 min)
-Pelves;62118;62;770;Vitry-en-Artois;15;46;61;1 correspondance;3;Rœux (10 min), Arras (20 min), Biache-Saint-Vaast (15 min), Brebières (20 min)
-Saint-Martin-lez-Tatinghem;62500;62;5843;Saint-Omer;10;51;61;direct;6;Watten - Éperlecques (20 min)
-Étaing;62156;62;476;Vitry-en-Artois;15;46;61;1 correspondance;3;Corbehem (20 min), Biache-Saint-Vaast (15 min), Brebières (20 min), Rœux (20 min)
-Éterpigny;62156;62;252;Vitry-en-Artois;15;46;61;1 correspondance;3;Biache-Saint-Vaast (20 min), Rœux (20 min)
-La Gorgue;59253;59;5616;Strazeele;20;42;62;direct;6;
-Winnezeele;59670;59;1261;Strazeele;20;42;62;direct;6;Cassel (20 min), Arnèke (20 min)
-Abancourt;59268;59;441;Aubigny-au-Bac;10;53;63;1 correspondance;4;Brunémont (15 min), Cantin (20 min), Arleux (20 min)
-Artres;59269;59;1082;Le Poirier Université;15;48;63;direct;4;Trith-Saint-Léger (15 min)
-Barlin;62620;62;7331;Béthune;20;43;63;direct;7;
-Beaudignies;59530;59;574;Le Quesnoy;10;53;63;direct;5;
-Frasnoy;59530;59;389;Le Quesnoy;10;53;63;direct;5;
-Fressies;59268;59;571;Aubigny-au-Bac;10;53;63;1 correspondance;4;Arleux (15 min), Brunémont (15 min), Cantin (20 min)
-Féchain;59247;59;1635;Aubigny-au-Bac;10;53;63;1 correspondance;4;Arleux (15 min), Brunémont (15 min), Cantin (20 min)
-Ghissignies;59530;59;505;Le Quesnoy;10;53;63;direct;5;
-Gommegnies;59144;59;2264;Le Quesnoy;10;53;63;direct;5;
-Gonnehem;62920;62;2525;Béthune;20;43;63;direct;7;Beuvry lès Béthune (20 min), Vis à Marles (20 min)
-Hersin-Coupigny;62530;62;6082;Béthune;20;43;63;direct;7;Loison-sous-Lens (20 min)
-Hinges;62232;62;2485;Béthune;20;43;63;direct;7;Beuvry lès Béthune (20 min)
-Houdain;62150;62;6945;Béthune;20;43;63;direct;7;Vis à Marles (20 min)
-Jolimetz;59530;59;856;Le Quesnoy;10;53;63;direct;5;
-Lapugnoy;62122;62;3481;Vis à Marles;5;58;63;direct;3;Béthune (20 min)
-Louvignies-Quesnoy;59530;59;899;Le Quesnoy;10;53;63;direct;5;
-Maisnil-lès-Ruitz;62620;62;1678;Béthune;20;43;63;direct;7;Vis à Marles (20 min)
-Marles-les-Mines;62540;62;5411;Vis à Marles;5;58;63;direct;3;
-Monchaux-sur-Écaillon;59224;59;616;Le Poirier Université;15;48;63;direct;4;Trith-Saint-Léger (15 min)
-Mont-Bernanchon;62350;62;1317;Béthune;20;43;63;direct;7;Beuvry lès Béthune (20 min)
-Orsinval;59530;59;564;Le Quesnoy;10;53;63;direct;5;Le Poirier Université (20 min)
-Potelle;59530;59;439;Le Quesnoy;10;53;63;direct;5;
-Preux-au-Sart;59144;59;300;Le Quesnoy;10;53;63;direct;5;
-Ruitz;62620;62;1478;Béthune;20;43;63;direct;7;Vis à Marles (20 min)
-Villereau;59530;59;1084;Le Quesnoy;10;53;63;direct;5;
-Watten;59143;59;2564;Watten - Éperlecques;5;58;63;direct;5;Saint-Omer (20 min)
-Épinoy;62860;62;491;Aubigny-au-Bac;10;53;63;1 correspondance;4;Arleux (15 min), Brunémont (15 min), Cantin (20 min)
-Monchy-le-Preux;62118;62;679;Rœux;10;54;64;1 correspondance;3;Arras (20 min), Biache-Saint-Vaast (15 min), Vitry-en-Artois (20 min)
-Oudezeele;59670;59;690;Cassel;15;49;64;direct;5;Arnèke (15 min)
-Renescure;59173;59;2113;Renescure;5;59;64;1 correspondance;4;Hazebrouck (20 min), Ebblinghem (10 min), Cassel (15 min), Arnèke (20 min)
-Vimy;62580;62;4270;Vimy;5;59;64;1 correspondance;3;Billy-Montigny (20 min), Lens (15 min), Arras (20 min), Avion (15 min), Coron de Méricourt (20 min), Loison-sous-Lens (20 min), Pont de Sallaumines (20 min), Sallaumines (20 min)
-Wormhout;59470;59;5584;Cassel;15;49;64;direct;5;Arnèke (15 min)
-Aix-Noulette;62160;62;3902;Lens;20;45;65;direct;9;Loison-sous-Lens (15 min)
-Albert;80300;80;9521;Albert;5;60;65;direct;3;
-Angres;62143;62;4641;Lens;20;45;65;direct;9;Loison-sous-Lens (20 min), Avion (20 min), Vimy (20 min)
-Bollezeele;59470;59;1445;Arnèke;10;55;65;direct;5;Cassel (20 min), Watten - Éperlecques (20 min)
-Bouvigny-Boyeffles;62172;62;2398;Lens;20;45;65;direct;9;Loison-sous-Lens (20 min)
-Bully-les-Mines;62160;62;12146;Lens;20;45;65;direct;9;Loison-sous-Lens (20 min)
-Grenay;62160;62;6644;Lens;20;45;65;direct;9;Loison-sous-Lens (15 min)
-Haynecourt;59268;59;307;Cantin;20;45;65;1 correspondance;4;Aubigny-au-Bac (15 min), Arleux (20 min), Brunémont (20 min)
-Ledringhem;59470;59;611;Arnèke;10;55;65;direct;5;Cassel (15 min)
-Marcq-en-Ostrevent;59252;59;741;Cantin;20;45;65;1 correspondance;4;Aubigny-au-Bac (15 min), Arleux (20 min), Brunémont (20 min)
-Noordpeene;59670;59;825;Arnèke;10;55;65;direct;5;Cassel (15 min), Ebblinghem (15 min), Renescure (15 min)
-Rubrouck;59285;59;899;Arnèke;10;55;65;direct;5;Cassel (20 min), Ebblinghem (20 min), Watten - Éperlecques (20 min), Renescure (20 min)
-Récourt;62860;62;318;Cantin;20;45;65;1 correspondance;4;Vitry-en-Artois (20 min), Biache-Saint-Vaast (20 min)
-Sains-en-Gohelle;62114;62;5948;Lens;20;45;65;direct;9;Loison-sous-Lens (20 min)
-Sancourt;59268;59;190;Cantin;20;45;65;1 correspondance;4;Aubigny-au-Bac (15 min), Arleux (20 min), Brunémont (20 min)
-Wardrecques;62120;62;1328;Ebblinghem;10;55;65;1 correspondance;3;Renescure (10 min), Cassel (20 min), Saint-Omer (20 min)
-Écourt-Saint-Quentin;62860;62;1706;Cantin;20;45;65;1 correspondance;4;Arleux (20 min), Brunémont (20 min), Aubigny-au-Bac (20 min)
-Arques;62510;62;9431;Saint-Omer;15;51;66;direct;6;Cassel (20 min), Renescure (15 min), Ebblinghem (20 min)
-Blendecques;62575;62;4859;Saint-Omer;15;51;66;direct;6;Renescure (15 min), Ebblinghem (20 min)
-Dury;62156;62;301;Vitry-en-Artois;20;46;66;1 correspondance;3;Biache-Saint-Vaast (20 min), Rœux (20 min)
-Haucourt;62156;62;206;Vitry-en-Artois;20;46;66;1 correspondance;3;Biache-Saint-Vaast (20 min), Rœux (20 min)
-Longuenesse;62219;62;10548;Saint-Omer;15;51;66;direct;6;Watten - Éperlecques (20 min), Renescure (20 min)
-Nieurlet;59143;59;908;Saint-Omer;15;51;66;direct;6;Cassel (20 min), Watten - Éperlecques (15 min), Arnèke (20 min)
-Rémy;62156;62;394;Vitry-en-Artois;20;46;66;1 correspondance;3;Rœux (15 min), Biache-Saint-Vaast (20 min)
-Saint-Momelin;59143;59;410;Saint-Omer;15;51;66;direct;6;Watten - Éperlecques (15 min), Arnèke (20 min)
-Salperwick;62500;62;521;Saint-Omer;15;51;66;direct;6;Watten - Éperlecques (15 min)
-Sauchy-Cauchy;62860;62;390;Brunémont;15;51;66;1 correspondance;2;Cantin (20 min), Aubigny-au-Bac (15 min), Arleux (20 min)
-Sauchy-Lestrée;62860;62;438;Brunémont;15;51;66;1 correspondance;2;Aubigny-au-Bac (15 min), Arleux (20 min)
-Saudemont;62860;62;409;Vitry-en-Artois;20;46;66;1 correspondance;3;Arleux (20 min)
-Wisques;62219;62;222;Saint-Omer;15;51;66;direct;6;Watten - Éperlecques (20 min)
-Allouagne;62157;62;2823;Vis à Marles;10;58;68;direct;3;
-Bantigny;59554;59;494;Aubigny-au-Bac;15;53;68;1 correspondance;4;Arleux (20 min), Brunémont (20 min)
-Bermerain;59213;59;778;Le Quesnoy;15;53;68;direct;5;Le Poirier Université (20 min)
-Blécourt;59268;59;313;Aubigny-au-Bac;15;53;68;1 correspondance;4;Arleux (20 min), Brunémont (20 min)
-Bruay-la-Buissière;62700;62;21424;Vis à Marles;10;58;68;direct;3;
-Calonne-Ricouart;62470;62;5369;Vis à Marles;10;58;68;direct;3;
-Capelle;59213;59;135;Le Quesnoy;15;53;68;direct;5;
-Cuvillers;59268;59;177;Aubigny-au-Bac;15;53;68;1 correspondance;4;Arleux (20 min), Brunémont (20 min)
-Douchy-les-Mines;59282;59;10109;Le Poirier Université;20;48;68;direct;4;Trith-Saint-Léger (20 min)
-Englefontaine;59530;59;1291;Le Quesnoy;15;53;68;direct;5;
-Escarmain;59213;59;479;Le Quesnoy;15;53;68;direct;5;
-Haspres;59198;59;2626;Le Poirier Université;20;48;68;direct;4;Trith-Saint-Léger (20 min)
-Hem-Lenglet;59247;59;565;Aubigny-au-Bac;15;53;68;1 correspondance;4;Arleux (20 min), Brunémont (20 min)
-Holque;59143;59;837;Watten - Éperlecques;10;58;68;direct;5;
-L'Orée de Mormal;59144;59;619;Le Quesnoy;15;53;68;direct;5;
-La Flamengrie;59570;59;431;Le Poirier Université;20;48;68;direct;4;Le Quesnoy (20 min)
-Locquignol;59530;59;301;Le Quesnoy;15;53;68;direct;5;
-Lozinghem;62540;62;1256;Vis à Marles;10;58;68;direct;3;
-Maresches;59990;59;808;Le Poirier Université;20;48;68;direct;4;Le Quesnoy (20 min), Trith-Saint-Léger (20 min)
-Moulle;62910;62;1170;Watten - Éperlecques;10;58;68;direct;5;Saint-Omer (20 min)
-Quarouble;59243;59;3145;Le Poirier Université;20;48;68;direct;4;
-Raucourt-au-Bois;59530;59;150;Le Quesnoy;15;53;68;direct;5;
-Ruesnes;59530;59;448;Le Quesnoy;15;53;68;direct;5;Le Poirier Université (20 min)
-Sailly-lez-Cambrai;59554;59;409;Aubigny-au-Bac;15;53;68;1 correspondance;4;Arleux (20 min), Brunémont (20 min)
-Saint-Aybert;59163;59;328;Le Poirier Université;20;48;68;direct;4;
-Saint-Martin-sur-Écaillon;59213;59;483;Le Poirier Université;20;48;68;direct;4;Le Quesnoy (20 min)
-Salesches;59218;59;327;Le Quesnoy;15;53;68;direct;5;
-Sepmeries;59269;59;640;Le Quesnoy;15;53;68;direct;5;Le Poirier Université (20 min), Trith-Saint-Léger (20 min)
-Serques;62910;62;1210;Watten - Éperlecques;10;58;68;direct;5;Saint-Omer (20 min)
-Sommaing;59213;59;397;Le Poirier Université;20;48;68;direct;4;Trith-Saint-Léger (20 min)
-Tilloy-lez-Cambrai;59554;59;695;Aubigny-au-Bac;15;53;68;1 correspondance;4;Brunémont (20 min)
-Vendegies-sur-Écaillon;59213;59;1123;Le Poirier Université;20;48;68;direct;4;Le Quesnoy (20 min), Trith-Saint-Léger (20 min)
-Verchain-Maugré;59227;59;1103;Le Poirier Université;20;48;68;direct;4;Trith-Saint-Léger (20 min)
-Villers-Pol;59530;59;1197;Le Quesnoy;15;53;68;direct;5;Le Poirier Université (20 min)
-Wargnies-le-Petit;59144;59;771;Le Quesnoy;15;53;68;direct;5;Le Poirier Université (20 min)
-Wasnes-au-Bac;59252;59;604;Aubigny-au-Bac;15;53;68;1 correspondance;4;Brunémont (20 min)
-Wulverdinghe;59143;59;334;Watten - Éperlecques;10;58;68;direct;5;Saint-Omer (20 min), Arnèke (20 min)
-Campagne-lès-Wardrecques;62120;62;1301;Renescure;10;59;69;1 correspondance;4;Ebblinghem (15 min), Cassel (20 min), Saint-Omer (20 min)
-Herzeele;59470;59;1638;Cassel;20;49;69;direct;5;Arnèke (20 min)
-Marquion;62860;62;1039;Arleux;20;49;69;1 correspondance;4;Brunémont (20 min), Aubigny-au-Bac (20 min)
-Racquinghem;62120;62;2257;Renescure;10;59;69;1 correspondance;4;Ebblinghem (15 min), Cassel (20 min)
-Rumaucourt;62860;62;691;Arleux;20;49;69;1 correspondance;4;Brunémont (20 min), Aubigny-au-Bac (20 min)
-Aveluy;80300;80;540;Albert;10;60;70;direct;3;
-Bissezeele;59380;59;239;Arnèke;15;55;70;direct;5;Cassel (20 min)
-Bouzincourt;80300;80;528;Albert;10;60;70;direct;3;
-Broxeele;59470;59;425;Arnèke;15;55;70;direct;5;Cassel (20 min), Saint-Omer (20 min), Watten - Éperlecques (20 min)
-Buysscheure;59285;59;582;Arnèke;15;55;70;direct;5;Cassel (20 min), Saint-Omer (20 min), Ebblinghem (20 min), Watten - Éperlecques (20 min), Renescure (20 min)
-Bécordel-Bécourt;80300;80;153;Albert;10;60;70;direct;3;
-Dernancourt;80300;80;517;Albert;10;60;70;direct;3;
-Drincham;59630;59;281;Arnèke;15;55;70;direct;5;
-Eringhem;59470;59;462;Arnèke;15;55;70;direct;5;
-Esquelbecq;59470;59;2137;Arnèke;15;55;70;direct;5;Cassel (20 min)
-Laviéville;80300;80;170;Albert;10;60;70;direct;3;
-Lederzeele;59143;59;703;Arnèke;15;55;70;direct;5;Cassel (20 min), Watten - Éperlecques (15 min), Saint-Omer (20 min)
-Merckeghem;59470;59;615;Arnèke;15;55;70;direct;5;Watten - Éperlecques (15 min)
-Millencourt;80300;80;202;Albert;10;60;70;direct;3;
-Méaulte;80300;80;1285;Albert;10;60;70;direct;3;
-Ovillers-la-Boisselle;80300;80;431;Albert;10;60;70;direct;3;
-Volckerinckhove;59470;59;573;Arnèke;15;55;70;direct;5;Cassel (20 min), Watten - Éperlecques (15 min)
-Wittes;62120;62;973;Ebblinghem;15;55;70;1 correspondance;3;Renescure (15 min)
-Zegerscappel;59470;59;1562;Arnèke;15;55;70;direct;5;Cassel (20 min)
-Esquerdes;62380;62;1594;Saint-Omer;20;51;71;direct;6;
-Hallines;62570;62;1196;Saint-Omer;20;51;71;direct;6;
-Helfaut;62570;62;1724;Saint-Omer;20;51;71;direct;6;Renescure (20 min)
-Heuringhem;62575;62;1389;Saint-Omer;20;51;71;direct;6;Ebblinghem (20 min), Renescure (20 min)
-Leulinghem;62500;62;269;Saint-Omer;20;51;71;direct;6;Watten - Éperlecques (20 min)
-Mazingarbe;62670;62;8217;Cuinchy;20;51;71;direct;4;
-Setques;62380;62;594;Saint-Omer;20;51;71;direct;6;Watten - Éperlecques (20 min)
-Wizernes;62570;62;3321;Saint-Omer;20;51;71;direct;6;
-Auchel;62260;62;10051;Vis à Marles;15;58;73;direct;3;
-Bavay;59570;59;3249;Le Quesnoy;20;53;73;direct;5;
-Bayenghem-lès-Éperlecques;62910;62;1018;Watten - Éperlecques;15;58;73;direct;5;
-Beaurain;59730;59;234;Le Quesnoy;20;53;73;direct;5;
-Bettrechies;59570;59;253;Le Quesnoy;20;53;73;direct;5;
-Bousies;59222;59;1769;Le Quesnoy;20;53;73;direct;5;
-Bry;59144;59;390;Le Quesnoy;20;53;73;direct;5;
-Burbure;62151;62;2834;Vis à Marles;15;58;73;direct;3;
-Camblain-Châtelain;62470;62;1762;Vis à Marles;15;58;73;direct;3;
-Cappelle-Brouck;59630;59;1169;Watten - Éperlecques;15;58;73;direct;5;
-Cauchy-à-la-Tour;62260;62;2593;Vis à Marles;15;58;73;direct;3;
-Croix-Caluyau;59222;59;238;Le Quesnoy;20;53;73;direct;5;
-Divion;62460;62;6766;Vis à Marles;15;58;73;direct;3;
-Eswars;59161;59;363;Aubigny-au-Bac;20;53;73;1 correspondance;4;
-Eth;59144;59;328;Le Quesnoy;20;53;73;direct;5;
-Fontaine-Notre-Dame;59400;59;1754;Aubigny-au-Bac;20;53;73;1 correspondance;4;
-Hecq;59530;59;353;Le Quesnoy;20;53;73;direct;5;
-Houdain-lez-Bavay;59570;59;902;Le Quesnoy;20;53;73;direct;5;
-Houlle;62910;62;1116;Watten - Éperlecques;15;58;73;direct;5;
-Millam;59143;59;838;Watten - Éperlecques;15;58;73;direct;5;Arnèke (20 min)
-Neuville-Saint-Rémy;59554;59;4012;Aubigny-au-Bac;20;53;73;1 correspondance;4;
-Neuville-en-Avesnois;59218;59;298;Le Quesnoy;20;53;73;direct;5;
-Obies;59570;59;660;Le Quesnoy;20;53;73;direct;5;
-Paillencourt;59295;59;1030;Aubigny-au-Bac;20;53;73;1 correspondance;4;
-Poix-du-Nord;59218;59;2126;Le Quesnoy;20;53;73;direct;5;
-Preux-au-Bois;59288;59;832;Le Quesnoy;20;53;73;direct;5;
-Raillencourt-Sainte-Olle;59554;59;2127;Aubigny-au-Bac;20;53;73;1 correspondance;4;
-Ramillies;59161;59;579;Aubigny-au-Bac;20;53;73;1 correspondance;4;
-Robersart;59550;59;201;Le Quesnoy;20;53;73;direct;5;
-Romeries;59730;59;471;Le Quesnoy;20;53;73;direct;5;
-Ruminghem;62370;62;1614;Watten - Éperlecques;15;58;73;direct;5;
-Sains-lès-Marquion;62860;62;310;Aubigny-au-Bac;20;53;73;1 correspondance;4;
-Saint-Pierre-Brouck;59630;59;989;Watten - Éperlecques;15;58;73;direct;5;
-Saint-Waast;59570;59;686;Le Quesnoy;20;53;73;direct;5;
-Tilques;62500;62;1072;Watten - Éperlecques;15;58;73;direct;5;Saint-Omer (20 min)
-Vendegies-au-Bois;59218;59;482;Le Quesnoy;20;53;73;direct;5;
-Vertain;59730;59;535;Le Quesnoy;20;53;73;direct;5;
-Wavrechain-sous-Faulx;59111;59;440;Aubigny-au-Bac;20;53;73;1 correspondance;4;
-Zudausques;62500;62;1084;Watten - Éperlecques;15;58;73;direct;5;Saint-Omer (20 min)
-Éperlecques;62910;62;3737;Watten - Éperlecques;15;58;73;direct;5;
-Fontaine-lès-Croisilles;62128;62;273;Rœux;20;54;74;1 correspondance;3;
-Quiestède;62120;62;663;Renescure;15;59;74;1 correspondance;4;Ebblinghem (20 min)
-Roquetoire;62120;62;1970;Renescure;15;59;74;1 correspondance;4;Ebblinghem (20 min)
-Authuille;80300;80;154;Albert;15;60;75;direct;3;
-Baizieux;80300;80;243;Albert;15;60;75;direct;3;
-Beaucourt-sur-l'Ancre;80300;80;89;Albert;15;60;75;direct;3;
-Bresle;80300;80;120;Albert;15;60;75;direct;3;
-Buire-sur-l'Ancre;80300;80;294;Albert;15;60;75;direct;3;
-Carnoy-Mametz;80300;80;255;Albert;15;60;75;direct;3;
-Contalmaison;80300;80;122;Albert;15;60;75;direct;3;
-Crochte;59380;59;659;Arnèke;20;55;75;direct;5;
-Ecques;62129;62;2181;Ebblinghem;20;55;75;1 correspondance;3;Renescure (20 min)
-Englebelmer;80300;80;282;Albert;15;60;75;direct;3;
-Forceville;80560;80;163;Albert;15;60;75;direct;3;
-Franvillers;80800;80;558;Albert;15;60;75;direct;3;
-Fricourt;80300;80;457;Albert;15;60;75;direct;3;
-Heilly;80800;80;438;Albert;15;60;75;direct;3;
-Hédauville;80560;80;106;Albert;15;60;75;direct;3;
-Hénencourt;80300;80;194;Albert;15;60;75;direct;3;
-Looberghe;59630;59;1228;Arnèke;20;55;75;direct;5;Watten - Éperlecques (20 min)
-Mesnil-Martinsart;80300;80;237;Albert;15;60;75;direct;3;
-Morlancourt;80300;80;382;Albert;15;60;75;direct;3;
-Pitgam;59284;59;1007;Arnèke;20;55;75;direct;5;
-Pozières;80300;80;263;Albert;15;60;75;direct;3;
-Ribemont-sur-Ancre;80800;80;609;Albert;15;60;75;direct;3;
-Senlis-le-Sec;80300;80;324;Albert;15;60;75;direct;3;
-Socx;59380;59;869;Arnèke;20;55;75;direct;5;
-Steene;59380;59;1405;Arnèke;20;55;75;direct;5;
-Thiepval;80300;80;124;Albert;15;60;75;direct;3;
-Treux;80300;80;220;Albert;15;60;75;direct;3;
-Ville-sur-Ancre;80300;80;281;Albert;15;60;75;direct;3;
-Wylder;59380;59;298;Arnèke;20;55;75;direct;5;
-Boisdinghem;62500;62;260;Watten - Éperlecques;20;58;78;direct;5;
-Bourbourg;59630;59;6931;Watten - Éperlecques;20;58;78;direct;5;
-Ferfay;62260;62;861;Vis à Marles;20;58;78;direct;3;
-Floringhem;62550;62;877;Vis à Marles;20;58;78;direct;3;
-Lillers;62190;62;10193;Vis à Marles;20;58;78;direct;3;
-Marest;62550;62;279;Vis à Marles;20;58;78;direct;3;
-Mentque-Nortbécourt;62890;62;649;Watten - Éperlecques;20;58;78;direct;5;
-Moringhem;62910;62;557;Watten - Éperlecques;20;58;78;direct;5;
-Muncq-Nieurlet;62890;62;673;Watten - Éperlecques;20;58;78;direct;5;
-Nordausques;62890;62;1271;Watten - Éperlecques;20;58;78;direct;5;
-Nort-Leulinghem;62890;62;261;Watten - Éperlecques;20;58;78;direct;5;
-Ourton;62460;62;719;Vis à Marles;20;58;78;direct;3;
-Pernes;62550;62;1574;Vis à Marles;20;58;78;direct;3;
-Polincove;62370;62;867;Watten - Éperlecques;20;58;78;direct;5;
-Quelmes;62500;62;529;Watten - Éperlecques;20;58;78;direct;5;
-Recques-sur-Hem;62890;62;675;Watten - Éperlecques;20;58;78;direct;5;
-Aire-sur-la-Lys;62120;62;9598;Renescure;20;59;79;1 correspondance;4;
-Carency;62144;62;819;Vimy;20;59;79;1 correspondance;3;
-Saint-Augustin;62120;62;880;Renescure;20;59;79;1 correspondance;4;
-Acheux-en-Amiénois;80560;80;590;Albert;20;60;80;direct;3;
-Auchonvillers;80560;80;125;Albert;20;60;80;direct;3;
-Bazentin;80300;80;79;Albert;20;60;80;direct;3;
-Beaumont-Hamel;80300;80;200;Albert;20;60;80;direct;3;
-Bertrancourt;80560;80;220;Albert;20;60;80;direct;3;
-Bonnay;80800;80;247;Albert;20;60;80;direct;3;
-Bray-sur-Somme;80340;80;1184;Albert;20;60;80;direct;3;
-Chipilly;80800;80;172;Albert;20;60;80;direct;3;
-Contay;80560;80;305;Albert;20;60;80;direct;3;
-Courcelette;80300;80;152;Albert;20;60;80;direct;3;
-Curlu;80360;80;152;Albert;20;60;80;direct;3;
-Grandcourt;80300;80;178;Albert;20;60;80;direct;3;
-Hardecourt-aux-Bois;80360;80;84;Albert;20;60;80;direct;3;
-Lahoussoye;80800;80;442;Albert;20;60;80;direct;3;
-Léalvillers;80560;80;156;Albert;20;60;80;direct;3;
-Mailly-Maillet;80560;80;628;Albert;20;60;80;direct;3;
-Maricourt;80360;80;184;Albert;20;60;80;direct;3;
-Martinpuich;62450;62;173;Albert;20;60;80;direct;3;
-Miraumont;80300;80;620;Albert;20;60;80;direct;3;
-Montauban-de-Picardie;80300;80;217;Albert;20;60;80;direct;3;
-Méricourt-l'Abbé;80800;80;587;Albert;20;60;80;direct;3;
-Pont-Noyelles;80115;80;826;Albert;20;60;80;direct;3;
-Sailly-Laurette;80800;80;333;Albert;20;60;80;direct;3;
-Suzanne;80340;80;190;Albert;20;60;80;direct;3;
-Varennes;80560;80;222;Albert;20;60;80;direct;3;
-Warloy-Baillon;80300;80;743;Albert;20;60;80;direct;3;
-Éclusier-Vaux;80340;80;85;Albert;20;60;80;direct;3;
-Étinehem-Méricourt;80340;80;589;Albert;20;60;80;direct;3;
+﻿Commune;Code postal;Département;Habitants;Gare conseillée;Voiture (min max);Gare vers Lille Flandres (min);Voiture + train (min max);Trajet;Départs utiles le matin;Autres gares à 20 min ou moins;Prix médian maison (€/m²);Ventes de maisons;Prix médian appartement (€/m²);Ventes d'appartements
+Villeneuve-d'Ascq;59491;59;62868;Pont de Bois;5;7;12;direct;25;Ascq (10 min), Ronchin (15 min), Croix - Wasquehal (15 min), Lesquin (15 min), La Madeleine (20 min), Saint-André-lez-Lille (20 min), Wattignies - Templemars (20 min), Annappes (10 min), Croix L'Allumette (20 min), Seclin (20 min), Loos lez Lille (20 min), Baisieux (20 min), Orchies (20 min);3133;1880;2763;1322
+Faches-Thumesnil;59155;59;18619;Ronchin;5;9;14;direct;5;Lesquin (15 min), Wattignies - Templemars (15 min), Pont de Bois (20 min), La Madeleine (20 min), Loos lez Lille (15 min), Croix - Wasquehal (20 min), Saint-André-lez-Lille (20 min), Ascq (20 min), Seclin (20 min), Haubourdin (20 min), Annappes (20 min);2519;952;2632;267
+La Madeleine;59110;59;21790;La Madeleine;5;9;14;direct;5;Saint-André-lez-Lille (10 min), Pont de Bois (20 min), Ronchin (20 min), Croix - Wasquehal (20 min), Lesquin (20 min), Loos lez Lille (20 min);3721;752;3333;1521
+Ronchin;59790;59;19787;Ronchin;5;9;14;direct;5;Lesquin (15 min), Wattignies - Templemars (15 min), Pont de Bois (20 min), La Madeleine (20 min), Loos lez Lille (15 min), Croix - Wasquehal (20 min), Saint-André-lez-Lille (20 min), Ascq (20 min), Seclin (20 min), Haubourdin (20 min), Annappes (20 min);2391;847;2531;380
+Lesquin;59810;59;9600;Lesquin;5;12;17;direct;5;Pont de Bois (15 min), Ronchin (15 min), Fretin (15 min), Wattignies - Templemars (20 min), Ascq (20 min), Seclin (20 min), Templeuve (20 min), Loos lez Lille (20 min), Annappes (15 min);3072;371;3634;118
+Lezennes;59260;59;2978;Pont de Bois;10;7;17;direct;25;Lesquin (10 min), Ronchin (15 min), Ascq (15 min), La Madeleine (20 min), Croix - Wasquehal (20 min), Saint-André-lez-Lille (20 min), Wattignies - Templemars (20 min), Annappes (10 min), Seclin (20 min), Loos lez Lille (20 min), Baisieux (20 min), Orchies (20 min);2856;162;4636;19
+Mons-en-Barœul;59370;59;21105;Pont de Bois;10;7;17;direct;25;La Madeleine (15 min), Croix - Wasquehal (15 min), Ronchin (20 min), Lesquin (20 min), Saint-André-lez-Lille (20 min), Ascq (20 min), Croix L'Allumette (20 min), Loos lez Lille (20 min), Roubaix (20 min), Annappes (15 min);2852;653;1816;639
+Saint-André-lez-Lille;59350;59;13233;Saint-André-lez-Lille;5;12;17;direct;5;La Madeleine (10 min), Croix - Wasquehal (20 min), Loos lez Lille (20 min), Pérenchies (20 min);3373;588;3600;596
+Wasquehal;59290;59;20726;Croix - Wasquehal;5;12;17;direct;2;Croix L'Allumette (10 min), Pont de Bois (20 min), La Madeleine (20 min), Roubaix (15 min), Saint-André-lez-Lille (20 min), Tourcoing (20 min), Annappes (20 min);3260;1026;3200;341
+Templemars;59175;59;3669;Wattignies - Templemars;5;13;18;direct;5;Seclin (10 min), Ronchin (15 min), Pont de Bois (20 min), Lesquin (20 min), Loos lez Lille (20 min), Haubourdin (20 min), Phalempin (20 min), Libercourt (20 min), Santes (20 min);2755;195;3188;53
+Wattignies;59139;59;15525;Wattignies - Templemars;5;13;18;direct;5;Ronchin (15 min), Pont de Bois (20 min), Seclin (15 min), Loos lez Lille (15 min), Lesquin (20 min), Haubourdin (15 min), Santes (20 min), Annappes (20 min);2471;537;2290;458
+Marcq-en-Barœul;59700;59;40184;La Madeleine;10;9;19;direct;5;Croix - Wasquehal (15 min), Saint-André-lez-Lille (15 min), Pont de Bois (20 min), Croix L'Allumette (20 min), Loos lez Lille (20 min), Roubaix (20 min), Tourcoing (20 min);4112;1735;3467;1446
+Marquette-lez-Lille;59520;59;12622;La Madeleine;10;9;19;direct;5;Croix - Wasquehal (15 min), Saint-André-lez-Lille (15 min), Pont de Bois (20 min), Croix L'Allumette (20 min), Pérenchies (20 min), Roubaix (20 min), Tourcoing (20 min);3254;550;3786;362
+Croix;59170;59;20566;Croix L'Allumette;5;15;20;direct;2;Croix - Wasquehal (10 min), Roubaix (10 min), Pont de Bois (20 min), Tourcoing (20 min);2596;1129;2868;869
+Seclin;59113;59;13261;Seclin;5;15;20;direct;9;Wattignies - Templemars (15 min), Phalempin (10 min), Pont de Bois (20 min), Ronchin (20 min), Lesquin (20 min), Haubourdin (20 min), Libercourt (20 min), Santes (20 min), Wavrin (20 min), Bauvin - Provin (20 min), Pont-à-Vendin (20 min), Meurchin (20 min);2433;607;2863;258
+Fretin;59273;59;3214;Fretin;5;16;21;direct;5;Lesquin (15 min), Pont de Bois (20 min), Templeuve (15 min), Ronchin (20 min), Seclin (20 min), Annappes (20 min);2881;200;;3
+Péronne-en-Mélantois;59273;59;1025;Fretin;5;16;21;direct;5;Lesquin (15 min), Pont de Bois (20 min), Templeuve (15 min), Ascq (20 min), Annappes (20 min);3050;73;;0
+Anstaing;59152;59;1631;Pont de Bois;15;7;22;direct;25;Ascq (15 min), Baisieux (15 min), Lesquin (20 min), Fretin (20 min), Annappes (15 min);3217;88;3819;6
+Armentières;59280;59;26998;Armentières;5;17;22;direct;10;Nieppe (15 min);1889;1378;2186;771
+Avelin;59710;59;2561;Pont de Bois;15;7;22;direct;25;Lesquin (15 min), Wattignies - Templemars (15 min), Seclin (15 min), Fretin (15 min), Ronchin (20 min), Ascq (20 min), Libercourt (15 min), Templeuve (20 min), Loos lez Lille (20 min), Phalempin (20 min), Annappes (20 min);2955;98;2389;17
+Camphin-en-Pévèle;59780;59;2518;Pont de Bois;15;7;22;direct;25;Lesquin (15 min), Ronchin (20 min), Baisieux (15 min), Ascq (20 min), Loos lez Lille (20 min), Annappes (15 min);3360;98;;0
+Hem;59510;59;18582;Pont de Bois;15;7;22;direct;25;Croix - Wasquehal (15 min), Ascq (15 min), La Madeleine (20 min), Baisieux (15 min), Lesquin (20 min), Croix L'Allumette (20 min), Roubaix (20 min), Annappes (15 min);2778;827;3246;64
+Lambersart;59130;59;27090;Saint-André-lez-Lille;10;12;22;direct;5;La Madeleine (15 min), Pérenchies (15 min), Croix - Wasquehal (20 min), Loos lez Lille (20 min), Santes (20 min), Wavrin (20 min), La Fontaine (20 min);3753;1381;3125;802
+Loos;59120;59;22567;Loos lez Lille;5;17;22;direct;5;Haubourdin (10 min), Pont de Bois (20 min), La Madeleine (20 min), Ronchin (20 min), Lesquin (20 min), Saint-André-lez-Lille (20 min), Wattignies - Templemars (20 min), Ascq (20 min), Seclin (20 min), Santes (20 min), Wavrin (20 min), Annappes (20 min), La Fontaine (20 min);2362;723;2735;779
+Pérenchies;59840;59;8455;Pérenchies;5;17;22;direct;5;Saint-André-lez-Lille (20 min);2654;466;3244;106
+Sainghin-en-Mélantois;59262;59;2840;Pont de Bois;15;7;22;direct;25;Lesquin (15 min), Ascq (15 min), Fretin (15 min), Ronchin (20 min), Templeuve (20 min), Loos lez Lille (20 min), Baisieux (20 min), Annappes (15 min);3325;147;3509;7
+Noyelles-lès-Seclin;59139;59;838;Wattignies - Templemars;10;13;23;direct;5;Seclin (10 min), Haubourdin (10 min), Ronchin (20 min), Loos lez Lille (15 min), Santes (15 min), Wavrin (15 min), Phalempin (20 min), La Fontaine (20 min);2518;46;;0
+Roubaix;59100;59;98286;Roubaix;5;18;23;direct;23;Croix L'Allumette (10 min), Croix - Wasquehal (15 min), Tourcoing (15 min);1412;2976;2106;1676
+Vendeville;59175;59;1654;Wattignies - Templemars;10;13;23;direct;5;Pont de Bois (15 min), Seclin (10 min), Ronchin (15 min), Lesquin (15 min), La Madeleine (20 min), Ascq (20 min), Fretin (20 min), Loos lez Lille (20 min), Phalempin (20 min), Annappes (15 min), Libercourt (20 min);2905;78;3415;30
+Baisieux;59780;59;5545;Baisieux;5;19;24;direct;4;Pont de Bois (20 min), Lesquin (20 min), Annappes (20 min);2870;266;3636;17
+Bondues;59910;59;9747;La Madeleine;15;9;24;direct;5;Croix - Wasquehal (15 min), Saint-André-lez-Lille (20 min), Croix L'Allumette (20 min), Tourcoing (20 min);4186;535;4404;49
+Forest-sur-Marque;59510;59;1662;Ascq;10;14;24;direct;4;Pont de Bois (20 min), Baisieux (15 min), Croix - Wasquehal (20 min), Lesquin (20 min), Annappes (15 min);3218;93;;2
+Wambrechies;59118;59;11012;La Madeleine;15;9;24;direct;5;Croix - Wasquehal (15 min), Saint-André-lez-Lille (15 min), Croix L'Allumette (20 min), Pérenchies (20 min);3436;540;3609;261
+Camphin-en-Carembault;59133;59;1737;Seclin;10;15;25;direct;9;Phalempin (10 min), Wattignies - Templemars (20 min), Libercourt (15 min), Bauvin - Provin (15 min), Don - Sainghin (20 min), Dourges (20 min), Pont-à-Vendin (15 min), Meurchin (15 min);2407;90;;2
+Chemy;59147;59;766;Seclin;10;15;25;direct;9;Phalempin (10 min), Pont de Bois (20 min), Lesquin (20 min), Wattignies - Templemars (20 min), Libercourt (15 min), Wavrin (20 min), La Fontaine (20 min), Bauvin - Provin (20 min), Meurchin (15 min), Pont-à-Vendin (20 min);2775;31;;0
+Haubourdin;59320;59;15074;Haubourdin;5;20;25;direct;5;Loos lez Lille (10 min), Santes (10 min), Ronchin (20 min), Wattignies - Templemars (20 min), Seclin (20 min), Pérenchies (20 min), Wavrin (15 min), Nieppe (20 min), La Fontaine (20 min);2262;678;2520;330
+Houplin-Ancoisne;59263;59;3326;Seclin;10;15;25;direct;9;Wattignies - Templemars (15 min), Haubourdin (15 min), Santes (15 min), Loos lez Lille (20 min), Wavrin (15 min), Phalempin (20 min), Don - Sainghin (20 min), La Fontaine (20 min);2535;194;;0
+Bouvines;59830;59;766;Fretin;10;16;26;direct;5;Pont de Bois (20 min), Templeuve (15 min), Lesquin (20 min), Ascq (20 min), Baisieux (20 min), Annappes (20 min);3037;51;;2
+Cappelle-en-Pévèle;59242;59;2257;Templeuve;10;16;26;direct;7;Orchies (15 min), Fretin (20 min);2872;111;;0
+Ennevelin;59710;59;2416;Fretin;10;16;26;direct;5;Templeuve (15 min), Lesquin (20 min), Seclin (20 min);3011;118;;0
+Genech;59242;59;2803;Templeuve;10;16;26;direct;7;Orchies (15 min), Fretin (20 min), Baisieux (20 min), Landas (20 min);3004;141;1956;6
+Louvil;59830;59;922;Templeuve;10;16;26;direct;7;Fretin (15 min), Baisieux (20 min);3248;50;;3
+Orchies;59310;59;8396;Orchies;5;21;26;direct;8;Pont de Bois (20 min), Templeuve (20 min), Landas (15 min), Rosult (20 min), Wallers (20 min);2235;401;2225;81
+Phalempin;59133;59;4847;Phalempin;5;21;26;direct;9;Seclin (10 min), Wattignies - Templemars (20 min), Libercourt (15 min), Ostricourt (20 min), Bauvin - Provin (20 min), Pont-à-Vendin (20 min), Meurchin (20 min);2576;237;3020;110
+Templeuve-en-Pévèle;59242;59;7202;Templeuve;10;16;26;direct;7;Fretin (15 min), Lesquin (20 min), Orchies (20 min);2764;384;3577;132
+Capinghem;59160;59;2728;Saint-André-lez-Lille;15;12;27;direct;5;Pont de Bois (20 min), La Madeleine (20 min), Loos lez Lille (15 min), Pérenchies (15 min), Croix - Wasquehal (20 min), Santes (15 min), Armentières (20 min), Wavrin (15 min), Haubourdin (20 min), La Fontaine (15 min), Don - Sainghin (20 min), Nieppe (20 min), Marquillies (20 min), Salomé (20 min);3330;101;3182;46
+Emmerin;59320;59;3026;Loos lez Lille;10;17;27;direct;5;Haubourdin (10 min), Wattignies - Templemars (15 min), Seclin (15 min), Ronchin (20 min), Santes (15 min), Wavrin (20 min), La Fontaine (20 min);2531;197;4095;58
+Englos;59320;59;618;Pont de Bois;20;7;27;direct;25;Ronchin (20 min), Loos lez Lille (15 min), Pérenchies (15 min), Croix - Wasquehal (20 min), Lesquin (20 min), Saint-André-lez-Lille (20 min), Haubourdin (15 min), Santes (15 min), Armentières (20 min), Wavrin (15 min), La Fontaine (15 min), Don - Sainghin (20 min), Nieppe (20 min), Annappes (20 min), Marquillies (20 min), Salomé (20 min);3504;45;;0
+Erquinghem-Lys;59193;59;5341;Armentières;10;17;27;direct;10;Nieppe (10 min), Steenwerck (15 min), Bailleul (20 min), Wavrin (20 min);2274;276;2826;65
+Gruson;59152;59;1207;Pont de Bois;20;7;27;direct;25;Fretin (15 min), Baisieux (15 min), Ascq (20 min), Templeuve (20 min), Annappes (20 min);3887;69;;2
+Houplines;59116;59;7921;Armentières;10;17;27;direct;10;Pérenchies (15 min), Nieppe (20 min);2257;527;1692;5
+La Chapelle-d'Armentières;59930;59;8754;Armentières;10;17;27;direct;10;Pérenchies (15 min), Loos lez Lille (20 min), Nieppe (15 min), Haubourdin (20 min), Bailleul (20 min), Wavrin (20 min), La Fontaine (20 min), Steenwerck (20 min);2482;490;3023;83
+Libercourt;62820;62;7973;Libercourt;5;22;27;direct;9;Phalempin (15 min), Seclin (20 min), Ostricourt (15 min), Dourges (20 min), Bauvin - Provin (20 min), Hénin-Beaumont (20 min), Leforest (20 min), Pont-à-Vendin (20 min), Meurchin (20 min);1657;263;1719;6
+Lompret;59840;59;2155;Pérenchies;10;17;27;direct;5;Saint-André-lez-Lille (15 min), La Madeleine (20 min), Croix - Wasquehal (20 min), Wavrin (20 min), La Fontaine (20 min);3750;111;;1
+Pont-à-Marcq;59710;59;3016;Pont de Bois;20;7;27;direct;25;Fretin (15 min), Templeuve (15 min), Ronchin (20 min), Lesquin (20 min), Wattignies - Templemars (20 min), Seclin (20 min), Phalempin (20 min), Libercourt (20 min);2759;161;3016;57
+Prémesques;59840;59;2031;Pérenchies;10;17;27;direct;5;Saint-André-lez-Lille (20 min), Armentières (20 min), Loos lez Lille (20 min), Haubourdin (20 min), Santes (20 min), Nieppe (20 min), Wavrin (20 min), La Fontaine (20 min);3087;114;3943;10
+Sequedin;59320;59;4675;Loos lez Lille;10;17;27;direct;5;Haubourdin (10 min), La Madeleine (20 min), Croix - Wasquehal (20 min), Saint-André-lez-Lille (20 min), Wattignies - Templemars (20 min), Santes (15 min), Pérenchies (20 min), Wavrin (20 min), La Fontaine (20 min);2882;214;3139;27
+Tourcoing;59200;59;98772;Tourcoing;5;22;27;direct;4;Roubaix (15 min), Croix - Wasquehal (20 min), Croix L'Allumette (20 min);1837;4152;1830;2404
+Verlinghem;59237;59;2682;Pérenchies;10;17;27;direct;5;Saint-André-lez-Lille (15 min), La Madeleine (20 min), Croix - Wasquehal (20 min), Wavrin (20 min);3629;136;4031;5
+Wannehain;59830;59;1338;Pont de Bois;20;7;27;direct;25;Baisieux (20 min);3272;58;;0
+Mouvaux;59420;59;13369;Roubaix;10;18;28;direct;23;Croix - Wasquehal (15 min), Tourcoing (10 min), Pont de Bois (20 min), Croix L'Allumette (15 min), La Madeleine (20 min);3361;826;3801;277
+Chéreng;59152;59;3078;Baisieux;10;19;29;direct;4;Ascq (15 min), Pont de Bois (20 min), Lesquin (20 min), Fretin (20 min), Annappes (15 min);3443;179;2534;14
+Sailly-lez-Lannoy;59390;59;1923;Baisieux;10;19;29;direct;4;Pont de Bois (20 min), Croix - Wasquehal (20 min), Ascq (20 min), Annappes (20 min);3278;122;;0
+Santes;59211;59;5652;Santes;5;24;29;direct;5;Wavrin (10 min), Haubourdin (15 min), Wattignies - Templemars (20 min), Seclin (20 min), Loos lez Lille (20 min), La Fontaine (15 min), Don - Sainghin (20 min), Marquillies (20 min), Salomé (20 min);2700;312;3516;7
+Tressin;59152;59;1386;Baisieux;10;19;29;direct;4;Ascq (15 min), Pont de Bois (20 min), Lesquin (20 min), Fretin (20 min), Annappes (15 min);3299;70;;3
+Willems;59780;59;2941;Baisieux;10;19;29;direct;4;Pont de Bois (20 min), Ascq (20 min);2875;160;3933;21
+Bailleul;59270;59;14732;Bailleul;5;25;30;direct;10;Nieppe (15 min), Steenwerck (15 min), Strazeele (15 min);2299;642;2625;276
+Carnin;59112;59;1105;Seclin;15;15;30;direct;9;Phalempin (15 min), Libercourt (15 min), Don - Sainghin (15 min), Bauvin - Provin (15 min), Wavrin (20 min), Pont-à-Vendin (15 min), La Fontaine (20 min), Meurchin (15 min);2727;67;1985;9
+Gondecourt;59147;59;4148;Seclin;15;15;30;direct;9;Wattignies - Templemars (20 min), Phalempin (15 min), Wavrin (15 min), Haubourdin (20 min), Libercourt (20 min), La Fontaine (15 min), Santes (20 min), Don - Sainghin (20 min), Bauvin - Provin (20 min), Pont-à-Vendin (20 min), Meurchin (20 min);2585;195;2246;5
+Hallennes-lez-Haubourdin;59320;59;4683;Haubourdin;10;20;30;direct;5;Pont de Bois (20 min), Santes (10 min), Ronchin (20 min), Loos lez Lille (15 min), Lesquin (20 min), Saint-André-lez-Lille (20 min), Armentières (20 min), Pérenchies (20 min), Wavrin (15 min), La Fontaine (15 min), Don - Sainghin (20 min), Nieppe (20 min), Annappes (20 min), Marquillies (20 min), Salomé (20 min);2667;255;2823;26
+Herrin;59147;59;425;Seclin;15;15;30;direct;9;Phalempin (15 min), Wavrin (15 min), Libercourt (20 min), La Fontaine (15 min), Santes (20 min), Don - Sainghin (20 min), Bauvin - Provin (20 min), Pont-à-Vendin (20 min), Meurchin (20 min);2570;16;;0
+Aix-en-Pévèle;59310;59;1338;Orchies;10;21;31;direct;8;Landas (10 min), Rosult (15 min), Saint-Amand-les-Eaux (20 min);2484;57;;0
+Attiches;59551;59;2245;Phalempin;10;21;31;direct;9;Pont de Bois (20 min), Seclin (15 min), Lesquin (20 min), Wattignies - Templemars (20 min), Fretin (20 min), Templeuve (20 min), Libercourt (20 min);2696;134;;0
+Auchy-lez-Orchies;59310;59;1599;Templeuve;15;16;31;direct;7;Orchies (15 min), Fretin (20 min), Landas (20 min), Rosult (20 min), Wallers (20 min);2428;79;;0
+Cobrieux;59830;59;563;Templeuve;15;16;31;direct;7;Orchies (20 min), Landas (20 min);3081;31;;0
+Cysoing;59830;59;4839;Templeuve;15;16;31;direct;7;Fretin (20 min), Baisieux (20 min);2812;293;3613;41
+La Neuville;59239;59;593;Phalempin;10;21;31;direct;9;Libercourt (15 min), Seclin (20 min), Ostricourt (20 min);2647;36;;1
+Nomain;59310;59;2651;Orchies;10;21;31;direct;8;Templeuve (15 min), Landas (15 min), Rosult (20 min);2560;134;;1
+Wahagnies;59261;59;2613;Phalempin;10;21;31;direct;9;Libercourt (10 min), Seclin (20 min), Ostricourt (15 min), Dourges (20 min), Leforest (20 min);2258;166;;0
+Bois-Grenier;59280;59;1775;Armentières;15;17;32;direct;10;Loos lez Lille (20 min), Pérenchies (20 min), Nieppe (15 min), Haubourdin (20 min), Santes (20 min), Bailleul (20 min), Wavrin (20 min), La Fontaine (20 min), Steenwerck (20 min);3000;91;2783;8
+Deûlémont;59890;59;1778;Pérenchies;15;17;32;direct;5;Armentières (20 min);2955;67;;4
+Don;59272;59;1387;Don - Sainghin;5;27;32;direct;7;Wavrin (10 min), La Fontaine (10 min), Libercourt (20 min), Santes (20 min), Bauvin - Provin (15 min), Marquillies (20 min), Salomé (20 min), Meurchin (20 min);2300;67;;4
+Ennetières-en-Weppes;59320;59;1280;Pérenchies;15;17;32;direct;5;Haubourdin (15 min), Santes (15 min), Armentières (20 min), Loos lez Lille (20 min), Wavrin (15 min), La Fontaine (15 min), Don - Sainghin (20 min), Nieppe (20 min), Marquillies (20 min), Salomé (20 min);3342;74;3439;5
+Fleurbaix;62840;62;2947;Armentières;15;17;32;direct;10;Nieppe (15 min), Wavrin (20 min), La Fontaine (20 min), Steenwerck (20 min);2861;154;;1
+Frelinghien;59236;59;2609;Pérenchies;15;17;32;direct;5;Saint-André-lez-Lille (20 min), Armentières (20 min);2656;146;;4
+Neuville-en-Ferrain;59960;59;10002;Croix - Wasquehal;20;12;32;direct;2;Tourcoing (15 min);2680;513;3040;56
+Nieppe;59850;59;7764;Nieppe;5;27;32;direct;6;Armentières (15 min), Steenwerck (10 min), Bailleul (20 min);2354;407;3689;63
+Oignies;62590;62;10323;Libercourt;10;22;32;direct;9;Seclin (20 min), Phalempin (20 min), Dourges (15 min), Ostricourt (15 min), Bauvin - Provin (20 min), Hénin-Beaumont (20 min), Leforest (20 min), Billy-Montigny (20 min), Pont-à-Vendin (20 min), Meurchin (20 min), Loison-sous-Lens (20 min);1819;354;1451;37
+Quesnoy-sur-Deûle;59890;59;6805;Pérenchies;15;17;32;direct;5;Saint-André-lez-Lille (20 min);2914;317;3302;63
+Roncq;59223;59;14075;Croix - Wasquehal;20;12;32;direct;2;Tourcoing (20 min);2772;752;3083;167
+Wavrin;59136;59;7758;Wavrin;5;27;32;direct;5;La Fontaine (5 min), Don - Sainghin (10 min), Santes (15 min), Loos lez Lille (20 min), Haubourdin (20 min), Marquillies (15 min), La Bassée - Violaines (20 min), Salomé (15 min);2541;397;2231;13
+Douai;59500;59;40250;Douai;10;23;33;direct;9;Pont de la Deûle (15 min), Sin-le-Noble (15 min), Montigny-en-Ostrevent (20 min), Corbehem (15 min), Brebières (20 min), Cantin (20 min), Brunémont (20 min);1567;1224;1628;1168
+Lambres-lez-Douai;59552;59;4883;Douai;10;23;33;direct;9;Corbehem (10 min), Dourges (20 min), Sin-le-Noble (15 min), Pont de la Deûle (20 min), Brebières (15 min), Cantin (15 min), Vitry-en-Artois (20 min), Arleux (20 min), Brunémont (20 min), Aubigny-au-Bac (20 min);1642;267;1689;24
+Sin-le-Noble;59450;59;16076;Douai;10;23;33;direct;9;Sin-le-Noble (5 min), Montigny-en-Ostrevent (15 min), Pont de la Deûle (15 min), Cantin (15 min), Corbehem (20 min), Brunémont (20 min);1425;738;528;123
+Wattrelos;59150;59;40847;Roubaix;15;18;33;direct;23;Tourcoing (15 min), Croix L'Allumette (20 min);1957;1948;2078;305
+Waziers;59119;59;7266;Douai;10;23;33;direct;9;Pont de la Deûle (10 min), Montigny-en-Ostrevent (15 min), Dourges (20 min), Sin-le-Noble (15 min), Leforest (20 min), Cantin (20 min);1277;303;;2
+Dourges;62119;62;6139;Dourges;5;29;34;direct;5;Libercourt (15 min), Ostricourt (10 min), Hénin-Beaumont (10 min), Leforest (20 min), Pont de la Deûle (20 min), Billy-Montigny (20 min), Lens (20 min), Loison-sous-Lens (20 min);1793;302;;3
+Erquinghem-le-Sec;59320;59;620;Santes;10;24;34;direct;5;Wavrin (10 min), Haubourdin (15 min), La Fontaine (10 min), Armentières (20 min), Loos lez Lille (20 min), Pérenchies (20 min), Don - Sainghin (15 min), Nieppe (20 min), Marquillies (20 min), Salomé (20 min);2813;20;;0
+Escobecques;59320;59;302;Santes;10;24;34;direct;5;Wavrin (10 min), Haubourdin (15 min), Loos lez Lille (20 min), Pérenchies (20 min), La Fontaine (15 min), Don - Sainghin (20 min), Nieppe (20 min), Marquillies (20 min), Salomé (20 min);3240;15;;0
+Lys-lez-Lannoy;59390;59;14050;Ascq;20;14;34;direct;4;Croix L'Allumette (20 min), Roubaix (20 min), Baisieux (20 min);2360;653;2084;250
+Toufflers;59390;59;3957;Baisieux;15;19;34;direct;4;Ascq (20 min);2654;210;3130;8
+Allennes-les-Marais;59251;59;3545;Seclin;20;15;35;direct;9;Don - Sainghin (15 min), Wavrin (15 min), Phalempin (20 min), Libercourt (20 min), La Fontaine (15 min), Santes (20 min), Bauvin - Provin (15 min), Meurchin (15 min), Pont-à-Vendin (20 min);2282;189;;0
+Lannoy;59390;59;1812;Croix L'Allumette;20;15;35;direct;2;Roubaix (20 min), Baisieux (20 min);1750;67;2213;104
+Meurchin;62410;62;3691;Seclin;20;15;35;direct;9;Bauvin - Provin (10 min), Phalempin (20 min), Meurchin (5 min), Libercourt (20 min), Pont-à-Vendin (10 min), La Bassée - Violaines (20 min), Salomé (15 min), Marquillies (20 min), Lens (20 min), Loison-sous-Lens (15 min);1786;210;;2
+Mérignies;59710;59;3527;Seclin;20;15;35;direct;9;Fretin (20 min), Templeuve (20 min), Phalempin (20 min);3492;204;3577;5
+Méteren;59270;59;2231;Bailleul;10;25;35;direct;10;Steenwerck (15 min), Nieppe (20 min), Strazeele (15 min), Hazebrouck (20 min);2190;97;;1
+Ostricourt;59162;59;6097;Ostricourt;5;30;35;direct;7;Libercourt (15 min), Leforest (10 min), Phalempin (20 min), Dourges (15 min), Hénin-Beaumont (20 min), Pont de la Deûle (20 min);1901;245;;0
+Pont-à-Vendin;62880;62;3062;Seclin;20;15;35;direct;9;Pont-à-Vendin (5 min), Phalempin (20 min), Libercourt (20 min), Bauvin - Provin (15 min), Meurchin (10 min), La Bassée - Violaines (20 min), Salomé (20 min), Lens (20 min), Loison-sous-Lens (15 min);1475;169;;0
+Évin-Malmaison;62141;62;4628;Ostricourt;5;30;35;direct;7;Libercourt (15 min), Leforest (10 min), Dourges (15 min), Pont de la Deûle (15 min), Hénin-Beaumont (20 min), Billy-Montigny (20 min), Corbehem (20 min), Loison-sous-Lens (20 min);1821;213;;1
+Bachy;59830;59;1898;Templeuve;20;16;36;direct;7;Orchies (20 min), Landas (20 min);3000;93;2008;8
+Bersée;59235;59;2318;Templeuve;20;16;36;direct;7;Orchies (20 min);2703;117;;1
+Beuvry-la-Forêt;59310;59;2861;Landas;5;31;36;direct;5;Orchies (15 min), Rosult (10 min), Saint-Amand-les-Eaux (20 min), Wallers (20 min);2220;153;;0
+Bourghelles;59830;59;1682;Fretin;20;16;36;direct;5;Templeuve (20 min), Baisieux (20 min), Orchies (20 min);2952;99;;0
+Bouvignies;59870;59;1580;Orchies;15;21;36;direct;8;Landas (15 min), Rosult (20 min), Somain (20 min);1944;71;;1
+Carvin;62220;62;17909;Phalempin;15;21;36;direct;9;Libercourt (15 min), Seclin (20 min), Bauvin - Provin (15 min), Don - Sainghin (20 min), Dourges (20 min), Pont-à-Vendin (15 min), Meurchin (15 min), Loison-sous-Lens (20 min);1764;893;1867;53
+Coutiches;59310;59;3436;Orchies;15;21;36;direct;8;Templeuve (20 min), Rosult (15 min), Landas (20 min), Wallers (20 min);2598;174;;0
+Landas;59310;59;2518;Landas;5;31;36;direct;5;Orchies (15 min), Rosult (10 min), Wallers (20 min);2543;97;;0
+Mons-en-Pévèle;59246;59;2075;Phalempin;15;21;36;direct;9;Libercourt (20 min), Ostricourt (20 min), Leforest (20 min);2598;120;;0
+Mouchin;59310;59;1491;Orchies;15;21;36;direct;8;Templeuve (20 min), Landas (15 min), Rosult (20 min);2625;80;;4
+Sainghin-en-Weppes;59184;59;5638;La Fontaine;5;31;36;direct;3;Don - Sainghin (10 min), Wavrin (10 min), Santes (15 min), Haubourdin (20 min), Marquillies (10 min), La Bassée - Violaines (20 min), Salomé (15 min);2500;354;2314;9
+Sars-et-Rosières;59230;59;620;Orchies;15;21;36;direct;8;Landas (10 min), Rosult (10 min), Saint-Amand-les-Eaux (20 min), Valenciennes (20 min), Wallers (15 min);2588;32;;0
+Steenwerck;59181;59;3450;Steenwerck;5;31;36;direct;6;Nieppe (10 min), Armentières (20 min), Bailleul (15 min), Strazeele (20 min);2136;151;2078;5
+Thumeries;59239;59;4170;Phalempin;15;21;36;direct;9;Libercourt (15 min), Ostricourt (15 min), Dourges (20 min), Leforest (20 min);2214;266;2086;8
+Tourmignies;59551;59;936;Phalempin;15;21;36;direct;9;Seclin (20 min), Fretin (20 min), Libercourt (20 min), Ostricourt (20 min);3039;44;;0
+Annœullin;59112;59;10847;Don - Sainghin;10;27;37;direct;7;Libercourt (15 min), Seclin (20 min), Bauvin - Provin (10 min), Wavrin (15 min), Phalempin (20 min), La Fontaine (15 min), Meurchin (15 min), Pont-à-Vendin (20 min);2233;499;2572;58
+Beaucamps-Ligny;59134;59;845;Wavrin;10;27;37;direct;5;Haubourdin (15 min), La Fontaine (10 min), Santes (15 min), Loos lez Lille (20 min), Pérenchies (20 min), Don - Sainghin (15 min), Marquillies (15 min), Salomé (15 min);3147;38;3176;6
+Estevelles;62880;62;1979;Libercourt;15;22;37;direct;9;Seclin (20 min), Phalempin (20 min), Pont-à-Vendin (10 min), Bauvin - Provin (15 min), Meurchin (10 min), Billy-Montigny (20 min), Lens (20 min), Loison-sous-Lens (15 min);1854;85;;0
+Fournes-en-Weppes;59134;59;2179;Wavrin;10;27;37;direct;5;La Fontaine (10 min), Santes (15 min), Loos lez Lille (20 min), Pérenchies (20 min), Don - Sainghin (15 min), Haubourdin (20 min), Marquillies (15 min), La Bassée - Violaines (20 min), Salomé (15 min);2879;135;2337;5
+Fromelles;59249;59;1161;Armentières;20;17;37;direct;10;Santes (20 min), Don - Sainghin (20 min), Nieppe (20 min), Wavrin (20 min), La Fontaine (20 min), La Bassée - Violaines (20 min), Salomé (15 min), Marquillies (20 min);2945;60;;0
+Montigny-en-Ostrevent;59182;59;4495;Montigny-en-Ostrevent;5;32;37;direct;5;Douai (20 min), Sin-le-Noble (15 min), Pont de la Deûle (20 min), Somain (20 min), Cantin (20 min);1732;156;;2
+Warneton;59560;59;231;Pérenchies;20;17;37;direct;5;;1975;10;;0
+Wicres;59134;59;581;Wavrin;10;27;37;direct;5;La Fontaine (10 min), Santes (15 min), Don - Sainghin (15 min), Haubourdin (20 min), Marquillies (10 min), La Bassée - Violaines (15 min), Salomé (10 min);2364;19;;0
+Bauvin;59221;59;5249;Bauvin - Provin;5;33;38;direct;5;Libercourt (20 min), Don - Sainghin (20 min), Meurchin (10 min), Pont-à-Vendin (15 min);2024;286;;2
+Courchelettes;59552;59;2855;Douai;15;23;38;direct;9;Corbehem (10 min), Sin-le-Noble (15 min), Brebières (15 min), Cantin (15 min), Vitry-en-Artois (20 min), Arleux (20 min), Brunémont (20 min), Aubigny-au-Bac (20 min);1620;123;2297;27
+Cuincy;59553;59;6467;Douai;15;23;38;direct;9;Pont de la Deûle (15 min), Dourges (20 min), Ostricourt (20 min), Corbehem (15 min), Leforest (20 min), Brebières (15 min), Sin-le-Noble (20 min), Cantin (20 min), Vitry-en-Artois (20 min);1786;341;;4
+Dechy;59187;59;5338;Douai;15;23;38;direct;9;Sin-le-Noble (5 min), Montigny-en-Ostrevent (15 min), Pont de la Deûle (15 min), Cantin (10 min), Corbehem (20 min), Brebières (20 min), Brunémont (15 min), Arleux (20 min), Aubigny-au-Bac (20 min);1336;218;;0
+Flers-en-Escrebieux;59128;59;5424;Douai;15;23;38;direct;9;Pont de la Deûle (10 min), Dourges (15 min), Libercourt (20 min), Ostricourt (15 min), Leforest (15 min), Montigny-en-Ostrevent (20 min), Hénin-Beaumont (20 min), Sin-le-Noble (20 min), Corbehem (20 min), Brebières (20 min), Cantin (20 min);1553;214;;2
+Férin;59169;59;1432;Douai;15;23;38;direct;9;Cantin (10 min), Sin-le-Noble (15 min), Montigny-en-Ostrevent (20 min), Corbehem (15 min), Arleux (15 min), Brebières (20 min), Brunémont (15 min), Aubigny-au-Bac (15 min), Vitry-en-Artois (20 min);1852;63;;1
+Guesnain;59287;59;4635;Douai;15;23;38;direct;9;Sin-le-Noble (10 min), Montigny-en-Ostrevent (15 min), Pont de la Deûle (20 min), Cantin (15 min), Corbehem (20 min), Arleux (20 min), Brunémont (20 min), Aubigny-au-Bac (20 min);1543;130;;0
+Hénin-Beaumont;62110;62;25688;Hénin-Beaumont;5;33;38;direct;5;Dourges (15 min), Billy-Montigny (10 min), Libercourt (20 min), Ostricourt (20 min), Pont de la Deûle (20 min), Coron de Méricourt (15 min), Lens (20 min), Biache-Saint-Vaast (20 min), Loison-sous-Lens (20 min), Avion (20 min), Pont de Sallaumines (20 min), Sallaumines (20 min);1414;1275;1450;201
+La Bassée;59480;59;6650;La Bassée - Violaines;5;33;38;direct;7;Wavrin (20 min), Salomé (10 min), La Fontaine (20 min), Marquillies (15 min), Pont-à-Vendin (20 min), Cuinchy (15 min), Meurchin (20 min), Loison-sous-Lens (20 min), Beuvry lès Béthune (20 min);1927;365;2112;41
+Leers;59115;59;9521;Roubaix;20;18;38;direct;23;;2643;489;3208;35
+Leforest;62790;62;7060;Leforest;5;33;38;direct;7;Ostricourt (10 min), Dourges (15 min), Libercourt (20 min), Pont de la Deûle (15 min);1777;298;2132;7
+Provin;59185;59;4428;Bauvin - Provin;5;33;38;direct;5;Seclin (20 min), Phalempin (20 min), Libercourt (20 min), Don - Sainghin (20 min), Meurchin (10 min), Pont-à-Vendin (15 min), La Fontaine (20 min);2191;256;2597;5
+Courcelles-lès-Lens;62970;62;7830;Dourges;10;29;39;direct;5;Libercourt (20 min), Ostricourt (15 min), Hénin-Beaumont (15 min), Pont de la Deûle (15 min), Leforest (20 min), Billy-Montigny (20 min), Corbehem (20 min), Brebières (20 min), Lens (20 min), Loison-sous-Lens (20 min);1752;338;;0
+Le Maisnil;59134;59;628;Santes;15;24;39;direct;5;Armentières (20 min), Pérenchies (20 min), Wavrin (15 min), Haubourdin (20 min), La Fontaine (15 min), Don - Sainghin (20 min), Nieppe (20 min), Marquillies (20 min), Salomé (20 min);3288;34;;0
+Noyelles-Godault;62950;62;5994;Dourges;10;29;39;direct;5;Libercourt (20 min), Ostricourt (15 min), Hénin-Beaumont (15 min), Pont de la Deûle (15 min), Leforest (20 min), Billy-Montigny (20 min), Corbehem (20 min), Brebières (20 min), Lens (20 min), Vitry-en-Artois (20 min), Biache-Saint-Vaast (20 min), Coron de Méricourt (20 min), Loison-sous-Lens (20 min), Rœux (20 min), Pont de Sallaumines (20 min), Sallaumines (20 min);1735;187;1607;11
+Radinghem-en-Weppes;59320;59;1410;Santes;15;24;39;direct;5;Armentières (20 min), Loos lez Lille (20 min), Pérenchies (20 min), Wavrin (15 min), Haubourdin (20 min), La Fontaine (15 min), Don - Sainghin (20 min), Nieppe (20 min), Marquillies (20 min), Salomé (20 min);3310;65;3683;5
+Berthen;59270;59;627;Bailleul;15;25;40;direct;10;Steenwerck (20 min), Strazeele (15 min);2474;41;;0
+Flêtre;59270;59;923;Bailleul;15;25;40;direct;10;Steenwerck (15 min), Strazeele (10 min), Nieppe (20 min), Hazebrouck (20 min);1991;48;;0
+Merris;59270;59;1106;Bailleul;15;25;40;direct;10;Steenwerck (15 min), Strazeele (10 min), Nieppe (20 min), Hazebrouck (20 min);2289;52;;0
+Millonfosse;59178;59;705;Saint-Amand-les-Eaux;10;30;40;direct;8;Rosult (10 min), Orchies (20 min), Landas (20 min), Wallers (10 min), Valenciennes (20 min), Le Poirier Université (20 min), Trith-Saint-Léger (20 min), Beuvrages (20 min);2225;43;;0
+Pradelles;59190;59;399;Bailleul;15;25;40;direct;10;Strazeele (10 min), Nieppe (20 min), Hazebrouck (15 min), Steenwerck (20 min), Cassel (20 min);2457;22;;0
+Rosult;59230;59;2022;Rosult;5;35;40;direct;5;Orchies (20 min), Saint-Amand-les-Eaux (15 min), Landas (15 min), Wallers (20 min);2493;101;;0
+Saint-Amand-les-Eaux;59230;59;15974;Saint-Amand-les-Eaux;10;30;40;direct;8;Rosult (15 min), Wallers (20 min);1708;804;1966;50
+Saint-Jans-Cappel;59270;59;1598;Bailleul;15;25;40;direct;10;Steenwerck (20 min), Strazeele (15 min);2327;70;;0
+Strazeele;59270;59;942;Bailleul;15;25;40;direct;10;Strazeele (5 min), Steenwerck (15 min), Nieppe (20 min), Hazebrouck (15 min), Cassel (20 min);2343;39;;0
+Vieux-Berquin;59232;59;2628;Bailleul;15;25;40;direct;10;Strazeele (5 min), Steenwerck (20 min), Hazebrouck (20 min);1979;139;;0
+Faumont;59310;59;2278;Orchies;20;21;41;direct;8;Pont de la Deûle (20 min);2536;130;;2
+Flines-lez-Raches;59148;59;5745;Orchies;20;21;41;direct;8;Montigny-en-Ostrevent (20 min), Pont de la Deûle (20 min);2057;289;;4
+Herlies;59134;59;2267;La Fontaine;10;31;41;direct;3;Santes (15 min), Don - Sainghin (15 min), Wavrin (15 min), Haubourdin (20 min), Marquillies (10 min), La Bassée - Violaines (15 min), Salomé (10 min);2752;104;;0
+Le Doulieu;59940;59;1436;Steenwerck;10;31;41;direct;6;Bailleul (15 min), Nieppe (15 min), Strazeele (15 min);2244;60;;0
+Marchiennes;59870;59;4507;Orchies;20;21;41;direct;8;Landas (20 min), Somain (15 min), Montigny-en-Ostrevent (20 min), Pont de la Deûle (20 min), Rosult (20 min);1926;262;;1
+Marquillies;59274;59;1961;La Fontaine;10;31;41;direct;3;Marquillies (5 min), Santes (15 min), Don - Sainghin (15 min), Wavrin (15 min), Haubourdin (20 min), La Bassée - Violaines (15 min), Salomé (10 min);2520;110;;0
+Moncheaux;59283;59;1663;Phalempin;20;21;41;direct;9;Libercourt (20 min), Ostricourt (15 min), Leforest (15 min), Dourges (20 min), Pont de la Deûle (20 min);2196;87;;0
+Rumegies;59226;59;1722;Orchies;20;21;41;direct;8;Landas (15 min), Rosult (15 min), Saint-Amand-les-Eaux (20 min);2269;85;;1
+Saméon;59310;59;1704;Landas;10;31;41;direct;5;Rosult (10 min), Orchies (20 min), Saint-Amand-les-Eaux (20 min), Wallers (20 min);2528;75;;0
+Tilloy-lez-Marchiennes;59870;59;536;Orchies;20;21;41;direct;8;Landas (15 min), Rosult (15 min), Saint-Amand-les-Eaux (20 min), Wallers (20 min);2301;26;;0
+Billy-Montigny;62420;62;7937;Billy-Montigny;5;37;42;direct;5;Hénin-Beaumont (10 min), Dourges (15 min), Libercourt (20 min), Coron de Méricourt (10 min), Lens (20 min), Loison-sous-Lens (15 min), Pont de Sallaumines (15 min), Sallaumines (15 min), Avion (20 min), Vimy (20 min);1343;276;1286;12
+Bénifontaine;62410;62;330;Libercourt;20;22;42;direct;9;Pont-à-Vendin (10 min), Bauvin - Provin (15 min), La Bassée - Violaines (15 min), Meurchin (10 min), Salomé (15 min), Billy-Montigny (20 min), Lens (15 min), Loison-sous-Lens (10 min), Marquillies (20 min), Cuinchy (20 min), Coron de Méricourt (20 min), Avion (20 min), Pont de Sallaumines (20 min), Sallaumines (20 min);1439;9;;0
+Hazebrouck;59190;59;21912;Hazebrouck;5;37;42;direct;10;Strazeele (20 min), Cassel (20 min), Ebblinghem (20 min), Renescure (20 min);1895;1145;2465;218
+Illies;59480;59;1712;Wavrin;15;27;42;direct;5;Salomé (5 min), La Fontaine (15 min), Marquillies (10 min), Santes (20 min), La Bassée - Violaines (15 min), Don - Sainghin (20 min), Pont-à-Vendin (20 min), Meurchin (20 min), Cuinchy (20 min), Loison-sous-Lens (20 min);2345;80;;0
+Lallaing;59167;59;6287;Montigny-en-Ostrevent;10;32;42;direct;5;Douai (20 min), Pont de la Deûle (15 min), Sin-le-Noble (20 min), Somain (20 min);1686;248;1449;13
+Loffre;59182;59;712;Montigny-en-Ostrevent;10;32;42;direct;5;Douai (20 min), Sin-le-Noble (15 min), Pont de la Deûle (20 min), Cantin (15 min), Somain (20 min), Arleux (20 min), Brunémont (20 min), Aubigny-au-Bac (20 min);1891;31;;0
+Masny;59176;59;3999;Montigny-en-Ostrevent;10;32;42;direct;5;Somain (15 min), Pont de la Deûle (20 min), Cantin (15 min), Sin-le-Noble (20 min), Arleux (20 min), Brunémont (20 min), Aubigny-au-Bac (20 min);1452;130;;1
+Pecquencourt;59146;59;6092;Montigny-en-Ostrevent;10;32;42;direct;5;Douai (20 min), Pont de la Deûle (15 min), Somain (15 min), Sin-le-Noble (20 min);1713;216;1400;21
+Raimbeaucourt;59283;59;4000;Libercourt;20;22;42;direct;9;Leforest (15 min), Pont de la Deûle (15 min), Ostricourt (20 min);1840;208;;1
+Sailly-sur-la-Lys;62840;62;3981;Nieppe;15;27;42;direct;6;Steenwerck (15 min), Bailleul (20 min), Strazeele (20 min);2279;214;1815;5
+Wingles;62410;62;8720;Libercourt;20;22;42;direct;9;Bauvin - Provin (15 min), La Bassée - Violaines (15 min), Meurchin (10 min), Pont-à-Vendin (15 min), Marquillies (15 min), Salomé (15 min), Lens (20 min), Loison-sous-Lens (15 min), Cuinchy (20 min), Avion (20 min), Pont de Sallaumines (20 min);1647;380;1861;30
+Écaillon;59176;59;1869;Montigny-en-Ostrevent;10;32;42;direct;5;Somain (15 min), Sin-le-Noble (20 min), Cantin (20 min), Brunémont (20 min);1443;61;;0
+Annay;62880;62;4571;Pont-à-Vendin;5;38;43;direct;5;Libercourt (20 min), Bauvin - Provin (20 min), La Bassée - Violaines (20 min), Meurchin (15 min), Billy-Montigny (20 min), Loison-sous-Lens (10 min), Salomé (20 min), Lens (20 min), Coron de Méricourt (20 min), Avion (20 min), Pont de Sallaumines (20 min), Sallaumines (20 min);1764;207;;1
+Auby;59950;59;7083;Leforest;10;33;43;direct;7;Pont de la Deûle (10 min), Ostricourt (15 min), Dourges (20 min), Corbehem (20 min);1404;282;;0
+Auchy-les-Mines;62138;62;4625;La Bassée - Violaines;10;33;43;direct;7;Cuinchy (10 min), Pont-à-Vendin (20 min), Salomé (20 min), Meurchin (20 min), Beuvry lès Béthune (20 min);1860;212;;1
+Cambrin;62149;62;1263;La Bassée - Violaines;10;33;43;direct;7;Cuinchy (5 min), Béthune (20 min), Salomé (20 min), Beuvry lès Béthune (15 min);1990;45;;0
+Douvrin;62138;62;5867;La Bassée - Violaines;10;33;43;direct;7;Bauvin - Provin (20 min), Salomé (15 min), Meurchin (15 min), Pont-à-Vendin (20 min), Marquillies (20 min), Lens (20 min), Cuinchy (20 min), Loison-sous-Lens (20 min);1912;328;;4
+Esquerchin;59553;59;893;Douai;20;23;43;direct;9;Corbehem (10 min), Dourges (20 min), Ostricourt (20 min), Hénin-Beaumont (20 min), Leforest (20 min), Pont de la Deûle (20 min), Brebières (15 min), Billy-Montigny (20 min), Cantin (15 min), Vitry-en-Artois (15 min), Sin-le-Noble (20 min), Brunémont (20 min);1643;34;;0
+Givenchy-lès-la-Bassée;62149;62;982;La Bassée - Violaines;10;33;43;direct;7;Cuinchy (5 min), Salomé (15 min), Marquillies (20 min), Beuvry lès Béthune (15 min);1818;36;;0
+Gouy-sous-Bellonne;62112;62;1391;Douai;20;23;43;direct;9;Corbehem (10 min), Brebières (15 min), Cantin (15 min), Sin-le-Noble (20 min), Arleux (15 min), Vitry-en-Artois (20 min), Brunémont (20 min), Aubigny-au-Bac (20 min);1852;77;;0
+Gœulzin;59169;59;1070;Douai;20;23;43;direct;9;Cantin (10 min), Sin-le-Noble (15 min), Montigny-en-Ostrevent (20 min), Corbehem (15 min), Arleux (15 min), Brebières (20 min), Brunémont (15 min), Aubigny-au-Bac (15 min);1959;72;;0
+Haisnes;62138;62;4396;La Bassée - Violaines;10;33;43;direct;7;Salomé (15 min), Pont-à-Vendin (20 min), Marquillies (20 min), Cuinchy (15 min), Meurchin (20 min), Loison-sous-Lens (20 min), Beuvry lès Béthune (20 min);1874;234;;0
+Lauwin-Planque;59553;59;1608;Douai;20;23;43;direct;9;Pont de la Deûle (15 min), Dourges (20 min), Ostricourt (20 min), Corbehem (15 min), Hénin-Beaumont (20 min), Leforest (20 min), Brebières (20 min), Cantin (20 min);1831;73;;4
+Lewarde;59287;59;2353;Douai;20;23;43;direct;9;Montigny-en-Ostrevent (15 min), Cantin (10 min), Sin-le-Noble (15 min), Somain (20 min), Corbehem (20 min), Arleux (15 min), Brunémont (15 min), Aubigny-au-Bac (15 min);1481;117;;3
+Montigny-en-Gohelle;62640;62;9743;Hénin-Beaumont;10;33;43;direct;5;Dourges (15 min), Billy-Montigny (10 min), Libercourt (20 min), Ostricourt (20 min), Pont de la Deûle (20 min), Lens (15 min), Pont-à-Vendin (20 min), Coron de Méricourt (15 min), Loison-sous-Lens (15 min), Pont de Sallaumines (15 min), Sallaumines (15 min), Biache-Saint-Vaast (20 min), Avion (20 min);1572;360;1357;80
+Roost-Warendin;59286;59;5956;Leforest;10;33;43;direct;7;Pont de la Deûle (10 min), Douai (20 min), Dourges (20 min), Ostricourt (20 min), Montigny-en-Ostrevent (20 min), Sin-le-Noble (20 min);1622;295;;3
+Râches;59194;59;2672;Douai;20;23;43;direct;9;Pont de la Deûle (15 min), Dourges (20 min), Montigny-en-Ostrevent (20 min), Leforest (20 min), Sin-le-Noble (20 min);1528;150;2647;7
+Salomé;59496;59;3182;La Bassée - Violaines;10;33;43;direct;7;Wavrin (15 min), Salomé (5 min), La Fontaine (15 min), Marquillies (10 min), Santes (20 min), Don - Sainghin (20 min), Pont-à-Vendin (20 min), Meurchin (20 min), Lens (20 min), Cuinchy (20 min), Loison-sous-Lens (20 min);2093;223;;0
+Vendin-le-Vieil;62880;62;8536;Pont-à-Vendin;5;38;43;direct;5;Libercourt (20 min), Bauvin - Provin (15 min), La Bassée - Violaines (15 min), Meurchin (10 min), Salomé (15 min), Marquillies (20 min), Lens (20 min), Loison-sous-Lens (15 min), Avion (20 min), Pont de Sallaumines (20 min), Sallaumines (20 min);1767;343;1549;30
+Violaines;62138;62;3839;La Bassée - Violaines;10;33;43;direct;7;La Fontaine (20 min), Salomé (15 min), Cuinchy (10 min), Marquillies (20 min), Beuvry lès Béthune (20 min);1992;148;;0
+Arras;62000;62;42875;Arras;5;39;44;direct;3;Vimy (20 min);1934;1152;2429;1630
+Courrières;62710;62;10176;Dourges;15;29;44;direct;5;Libercourt (20 min), Hénin-Beaumont (15 min), Ostricourt (20 min), Bauvin - Provin (20 min), Billy-Montigny (20 min), Pont-à-Vendin (20 min), Meurchin (20 min), Lens (20 min), Coron de Méricourt (20 min), Loison-sous-Lens (20 min);1740;462;1942;12
+Fouquières-lès-Lens;62740;62;6087;Dourges;15;29;44;direct;5;Billy-Montigny (10 min), Libercourt (20 min), Hénin-Beaumont (15 min), Ostricourt (20 min), Pont de la Deûle (20 min), Coron de Méricourt (10 min), Pont-à-Vendin (20 min), Lens (20 min), Loison-sous-Lens (15 min), Pont de Sallaumines (15 min), Sallaumines (15 min), Avion (20 min);1445;236;;3
+Fresnes-lès-Montauban;62490;62;604;Dourges;15;29;44;direct;5;Libercourt (20 min), Biache-Saint-Vaast (5 min), Ostricourt (20 min), Vitry-en-Artois (10 min), Corbehem (15 min), Hénin-Beaumont (20 min), Pont de la Deûle (20 min), Brebières (15 min), Rœux (10 min), Vimy (20 min);2094;34;;0
+Somain;59490;59;11766;Somain;5;39;44;direct;5;Montigny-en-Ostrevent (20 min), Pont de la Deûle (20 min), Wallers (20 min);1410;584;1286;64
+Boeschepe;59299;59;2244;Bailleul;20;25;45;direct;10;Strazeele (20 min);2117;123;;0
+Bousignies;59178;59;339;Rosult;10;35;45;direct;5;Orchies (20 min), Saint-Amand-les-Eaux (15 min), Landas (15 min), Wallers (15 min);2210;23;;0
+Brebières;62117;62;5283;Corbehem;5;40;45;1 correspondance;3;Brebières (5 min), Douai (20 min), Vitry-en-Artois (10 min), Cantin (15 min), Sin-le-Noble (20 min), Arleux (20 min), Biache-Saint-Vaast (20 min), Brunémont (20 min), Rœux (20 min);1791;292;;1
+Brillon;59178;59;771;Rosult;10;35;45;direct;5;Orchies (20 min), Landas (15 min), Saint-Amand-les-Eaux (20 min), Wallers (20 min);2135;42;;0
+Bruille-Saint-Amand;59199;59;1698;Saint-Amand-les-Eaux;15;30;45;direct;8;;2002;94;;1
+Caëstre;59190;59;1951;Bailleul;20;25;45;direct;10;Strazeele (10 min), Hazebrouck (15 min), Steenwerck (20 min), Cassel (20 min), Ebblinghem (20 min);2053;105;;0
+Corbehem;62112;62;2258;Corbehem;5;40;45;1 correspondance;3;Douai (20 min), Brebières (10 min), Vitry-en-Artois (15 min), Sin-le-Noble (20 min), Cantin (20 min), Biache-Saint-Vaast (20 min), Brunémont (20 min);1632;133;;0
+Estaires;59940;59;6525;Bailleul;20;25;45;direct;10;Nieppe (20 min), Steenwerck (20 min), Strazeele (20 min);2028;347;2188;29
+Fréthun;62185;62;1403;Calais - Fréthun;5;40;45;direct;3;;1854;48;;0
+Godewaersvelde;59270;59;2024;Bailleul;20;25;45;direct;10;Steenwerck (20 min), Strazeele (15 min);2139;136;;0
+Hasnon;59178;59;3849;Rosult;10;35;45;direct;5;Orchies (20 min), Saint-Amand-les-Eaux (15 min), Landas (20 min), Wallers (10 min), Valenciennes (20 min), Le Poirier Université (20 min), Trith-Saint-Léger (20 min), Beuvrages (20 min);1864;232;1742;17
+Lecelles;59226;59;3046;Rosult;10;35;45;direct;5;Saint-Amand-les-Eaux (15 min), Landas (20 min);2366;137;;3
+Maulde;59158;59;949;Saint-Amand-les-Eaux;15;30;45;direct;8;Rosult (20 min);1703;42;;1
+Neuf-Berquin;59940;59;1417;Bailleul;20;25;45;direct;10;Steenwerck (20 min), Strazeele (15 min);2277;67;;0
+Nivelle;59230;59;1406;Saint-Amand-les-Eaux;15;30;45;direct;8;Rosult (20 min);2146;74;;0
+Peuplingues;62231;62;789;Calais - Fréthun;5;40;45;direct;3;;2374;27;;0
+Thun-Saint-Amand;59158;59;1106;Saint-Amand-les-Eaux;15;30;45;direct;8;Rosult (20 min);1976;61;;0
+Valenciennes;59300;59;43468;Valenciennes;5;40;45;direct;8;Le Poirier Université (15 min), Trith-Saint-Léger (20 min), Beuvrages (20 min);1649;1597;2226;2287
+Anhiers;59194;59;888;Montigny-en-Ostrevent;15;32;47;direct;5;Pont de la Deûle (20 min);1622;40;;0
+Auberchicourt;59165;59;4626;Montigny-en-Ostrevent;15;32;47;direct;5;Somain (15 min), Cantin (20 min), Aubigny-au-Bac (20 min);1304;264;;4
+Aubers;59249;59;1749;Wavrin;20;27;47;direct;5;La Fontaine (20 min), La Bassée - Violaines (20 min), Salomé (15 min), Marquillies (20 min), Cuinchy (20 min);2770;101;;3
+Borre;59190;59;553;Hazebrouck;10;37;47;direct;10;Bailleul (20 min), Strazeele (10 min), Steenwerck (20 min), Cassel (20 min), Ebblinghem (20 min);1959;35;;0
+Drocourt;62320;62;2939;Billy-Montigny;10;37;47;direct;5;Hénin-Beaumont (15 min), Dourges (20 min), Vitry-en-Artois (15 min), Brebières (20 min), Coron de Méricourt (15 min), Pont de Sallaumines (15 min), Biache-Saint-Vaast (20 min), Vimy (15 min), Avion (20 min), Rœux (20 min), Sallaumines (20 min);1663;139;;3
+Erchin;59169;59;670;Montigny-en-Ostrevent;15;32;47;direct;5;Cantin (10 min), Sin-le-Noble (20 min), Somain (20 min), Corbehem (20 min), Arleux (15 min), Brunémont (15 min), Aubigny-au-Bac (15 min);1548;28;;0
+Laventie;62840;62;5044;Nieppe;20;27;47;direct;6;Steenwerck (20 min), La Bassée - Violaines (20 min), Salomé (20 min);2261;292;2521;9
+Rieulay;59870;59;1261;Montigny-en-Ostrevent;15;32;47;direct;5;Somain (15 min), Pont de la Deûle (20 min), Sin-le-Noble (20 min);1780;86;;0
+Rouvroy;62320;62;8552;Billy-Montigny;10;37;47;direct;5;Hénin-Beaumont (20 min), Coron de Méricourt (10 min), Pont de Sallaumines (10 min), Brebières (20 min), Vimy (10 min), Lens (20 min), Vitry-en-Artois (20 min), Avion (15 min), Sallaumines (15 min), Loison-sous-Lens (20 min), Rœux (20 min);1621;254;;1
+Vred;59870;59;1302;Montigny-en-Ostrevent;15;32;47;direct;5;Pont de la Deûle (15 min), Landas (20 min), Somain (15 min), Sin-le-Noble (20 min);1872;92;;0
+Wallon-Cappel;59190;59;808;Hazebrouck;10;37;47;direct;10;Ebblinghem (10 min), Cassel (15 min), Strazeele (20 min), Renescure (15 min), Arnèke (20 min);2237;50;;2
+Annequin;62149;62;2133;La Bassée - Violaines;15;33;48;direct;7;Béthune (15 min), Cuinchy (10 min), Beuvry lès Béthune (10 min), Salomé (20 min);1634;101;;1
+Bois-Bernard;62320;62;839;Hénin-Beaumont;15;33;48;direct;5;Dourges (20 min), Billy-Montigny (15 min), Vitry-en-Artois (15 min), Brebières (20 min), Coron de Méricourt (15 min), Pont de Sallaumines (15 min), Biache-Saint-Vaast (20 min), Vimy (15 min), Avion (20 min), Rœux (20 min), Sallaumines (20 min);1875;43;;0
+Béthune;62400;62;25224;Béthune;5;43;48;direct;7;Beuvry lès Béthune (10 min), Cuinchy (20 min);1512;1091;1714;659
+Cuinchy;62149;62;1784;La Bassée - Violaines;15;33;48;direct;7;Cuinchy (5 min), Beuvry lès Béthune (10 min), Béthune (20 min), Salomé (20 min);1829;86;;0
+Festubert;62149;62;1242;La Bassée - Violaines;15;33;48;direct;7;Cuinchy (10 min), Béthune (20 min), Salomé (20 min), Beuvry lès Béthune (15 min);2245;78;;0
+Hulluch;62410;62;3371;La Bassée - Violaines;15;33;48;direct;7;Pont-à-Vendin (15 min), Bauvin - Provin (20 min), Salomé (15 min), Meurchin (15 min), Lens (15 min), Marquillies (20 min), Loison-sous-Lens (15 min), Cuinchy (20 min), Avion (20 min), Pont de Sallaumines (20 min), Sallaumines (20 min);1984;154;;0
+Lorgies;62840;62;1651;La Bassée - Violaines;15;33;48;direct;7;Wavrin (20 min), La Fontaine (20 min), Salomé (15 min), Marquillies (20 min), Cuinchy (15 min), Beuvry lès Béthune (20 min);2540;74;;0
+Neuve-Chapelle;62840;62;1409;La Bassée - Violaines;15;33;48;direct;7;Marquillies (20 min), Salomé (20 min), Cuinchy (15 min), Beuvry lès Béthune (20 min);2416;63;;0
+Quiéry-la-Motte;62490;62;702;Hénin-Beaumont;15;33;48;direct;5;Brebières (10 min), Dourges (20 min), Vitry-en-Artois (10 min), Corbehem (15 min), Billy-Montigny (20 min), Biache-Saint-Vaast (15 min), Rœux (20 min);1744;18;;0
+Vermelles;62980;62;4729;La Bassée - Violaines;15;33;48;direct;7;Cuinchy (10 min), Salomé (20 min), Lens (20 min), Beuvry lès Béthune (15 min), Loison-sous-Lens (20 min);1546;197;;0
+Achicourt;62217;62;7873;Arras;10;39;49;direct;3;;1913;332;2354;109
+Beaurains;62217;62;5559;Arras;10;39;49;direct;3;;2012;231;2091;51
+Billy-Berclau;62138;62;5093;Marquillies;10;39;49;direct;3;La Bassée - Violaines (15 min), La Fontaine (20 min), Bauvin - Provin (20 min), Salomé (15 min), Meurchin (15 min), Pont-à-Vendin (20 min), Loison-sous-Lens (20 min);1935;277;;0
+Bruille-lez-Marchiennes;59490;59;1340;Somain;10;39;49;direct;5;Montigny-en-Ostrevent (15 min), Pont de la Deûle (20 min), Cantin (20 min);1653;62;;0
+Erre;59171;59;1586;Somain;10;39;49;direct;5;Montigny-en-Ostrevent (20 min), Pont de la Deûle (20 min), Wallers (15 min);1731;83;;1
+Fenain;59179;59;5441;Somain;10;39;49;direct;5;Montigny-en-Ostrevent (20 min), Wallers (20 min);1573;257;;2
+Gavrelle;62580;62;768;Dourges;20;29;49;direct;5;Hénin-Beaumont (20 min), Biache-Saint-Vaast (10 min), Brebières (15 min), Vitry-en-Artois (15 min), Rœux (10 min), Arras (20 min), Corbehem (20 min), Vimy (20 min);2077;39;;0
+Hantay;59496;59;1244;Marquillies;10;39;49;direct;3;La Bassée - Violaines (15 min), Don - Sainghin (20 min), Wavrin (20 min), Salomé (10 min), La Fontaine (20 min), Pont-à-Vendin (20 min), Meurchin (20 min), Loison-sous-Lens (20 min);2500;66;;0
+Harnes;62440;62;12247;Dourges;20;29;49;direct;5;Billy-Montigny (15 min), Pont-à-Vendin (15 min), Hénin-Beaumont (20 min), Meurchin (20 min), Coron de Méricourt (15 min), Lens (20 min), Loison-sous-Lens (15 min), Pont de Sallaumines (15 min), Sallaumines (15 min), Avion (20 min);1506;520;1435;20
+Loison-sous-Lens;62218;62;5169;Dourges;20;29;49;direct;5;Loison-sous-Lens (5 min), Pont-à-Vendin (15 min), Hénin-Beaumont (20 min), La Bassée - Violaines (20 min), Billy-Montigny (20 min), Lens (15 min), Salomé (20 min), Meurchin (20 min), Coron de Méricourt (15 min), Pont de Sallaumines (15 min), Sallaumines (15 min), Avion (20 min);1574;284;;3
+Neuvireuil;62580;62;570;Dourges;20;29;49;direct;5;Hénin-Beaumont (20 min), Billy-Montigny (20 min), Vitry-en-Artois (15 min), Corbehem (20 min), Biache-Saint-Vaast (15 min), Brebières (20 min), Rœux (15 min), Coron de Méricourt (20 min), Pont de Sallaumines (20 min), Vimy (20 min);1857;24;;1
+Noyelles-sous-Lens;62221;62;6854;Dourges;20;29;49;direct;5;Billy-Montigny (15 min), Pont-à-Vendin (15 min), Hénin-Beaumont (20 min), Coron de Méricourt (10 min), Lens (15 min), Loison-sous-Lens (10 min), Pont de Sallaumines (10 min), Sallaumines (10 min), Salomé (20 min), Meurchin (20 min), Avion (15 min), Vimy (20 min);1429;225;1685;12
+Oppy;62580;62;418;Dourges;20;29;49;direct;5;Hénin-Beaumont (20 min), Billy-Montigny (20 min), Vitry-en-Artois (15 min), Rœux (10 min), Biache-Saint-Vaast (15 min), Brebières (20 min), Vimy (15 min), Coron de Méricourt (20 min), Avion (20 min), Pont de Sallaumines (20 min);2234;17;;0
+Saint-Laurent-Blangy;62223;62;6459;Arras;10;39;49;direct;3;Biache-Saint-Vaast (20 min), Rœux (20 min), Vimy (20 min);1943;277;2677;112
+Saint-Nicolas;62223;62;4494;Arras;10;39;49;direct;3;Avion (20 min), Vimy (20 min);1759;181;3875;41
+Sainte-Catherine;62223;62;3471;Arras;10;39;49;direct;3;Avion (20 min), Vimy (20 min);2150;186;2459;65
+Sallaumines;62430;62;9414;Dourges;20;29;49;direct;5;Billy-Montigny (15 min), Lens (10 min), Pont de Sallaumines (5 min), Hénin-Beaumont (20 min), Sallaumines (5 min), Coron de Méricourt (10 min), Avion (10 min), Loison-sous-Lens (15 min), Vimy (20 min);1460;212;1459;10
+Tilloy-lès-Mofflaines;62217;62;1616;Arras;10;39;49;direct;3;Biache-Saint-Vaast (20 min), Rœux (20 min);1972;46;2356;7
+Éleu-dit-Leauwette;62300;62;2805;Dourges;20;29;49;direct;5;Lens (10 min), Hénin-Beaumont (20 min), La Bassée - Violaines (20 min), Billy-Montigny (20 min), Loison-sous-Lens (10 min), Pont-à-Vendin (20 min), Avion (10 min), Salomé (20 min), Meurchin (20 min), Coron de Méricourt (15 min), Pont de Sallaumines (15 min), Sallaumines (15 min), Vimy (15 min);1562;150;1489;22
+Anzin;59410;59;13183;Valenciennes;10;40;50;direct;8;Rosult (20 min), Beuvrages (10 min), Le Poirier Université (20 min), Wallers (20 min), Trith-Saint-Léger (20 min);1130;564;1548;151
+Aubry-du-Hainaut;59494;59;1705;Saint-Amand-les-Eaux;20;30;50;direct;8;Valenciennes (15 min), Rosult (20 min), Wallers (15 min), Le Poirier Université (20 min), Trith-Saint-Léger (20 min), Beuvrages (20 min);1954;75;;0
+Bellaing;59135;59;1301;Saint-Amand-les-Eaux;20;30;50;direct;8;Rosult (20 min), Wallers (10 min), Valenciennes (20 min), Le Poirier Université (20 min), Beuvrages (20 min);1760;46;;0
+Bonningues-lès-Calais;62340;62;597;Calais - Fréthun;10;40;50;direct;3;;2526;30;;0
+Cantin;59169;59;1741;Cantin;5;45;50;1 correspondance;4;Douai (20 min), Sin-le-Noble (15 min), Montigny-en-Ostrevent (20 min), Corbehem (15 min), Arleux (10 min), Brunémont (10 min), Aubigny-au-Bac (10 min), Brebières (20 min);1686;98;;0
+Château-l'Abbaye;59230;59;917;Saint-Amand-les-Eaux;20;30;50;direct;8;;1892;52;;0
+Coquelles;62231;62;2638;Calais - Fréthun;10;40;50;direct;3;;2303;115;2388;45
+Flines-lès-Mortagne;59158;59;1685;Saint-Amand-les-Eaux;20;30;50;direct;8;;1834;82;;0
+Hames-Boucres;62340;62;1439;Calais - Fréthun;10;40;50;direct;3;;1852;68;;0
+Hergnies;59199;59;4479;Saint-Amand-les-Eaux;20;30;50;direct;8;;1645;204;;1
+La Sentinelle;59174;59;3103;Valenciennes;10;40;50;direct;8;Saint-Amand-les-Eaux (20 min), Rosult (20 min), Le Poirier Université (15 min), Trith-Saint-Léger (10 min), Wallers (20 min), Beuvrages (20 min);1427;142;1241;14
+Lens;62300;62;32920;Lens;5;45;50;direct;9;Dourges (20 min), Hénin-Beaumont (20 min), La Bassée - Violaines (20 min), Billy-Montigny (20 min), Loison-sous-Lens (10 min), Pont-à-Vendin (20 min), Avion (10 min), Pont de Sallaumines (10 min), Sallaumines (10 min), Salomé (20 min), Meurchin (20 min), Coron de Méricourt (15 min), Vimy (20 min);1433;895;1678;580
+Mortagne-du-Nord;59158;59;1599;Saint-Amand-les-Eaux;20;30;50;direct;8;;1321;59;;2
+Nielles-lès-Calais;62185;62;280;Calais - Fréthun;10;40;50;direct;3;;2483;7;;0
+Noyelles-sous-Bellonne;62490;62;848;Corbehem;10;40;50;1 correspondance;3;Brebières (10 min), Vitry-en-Artois (10 min), Cantin (15 min), Biache-Saint-Vaast (15 min), Arleux (20 min), Brunémont (20 min);2111;41;;0
+Odomez;59970;59;945;Saint-Amand-les-Eaux;20;30;50;direct;8;;1905;33;;0
+Petite-Forêt;59494;59;5054;Saint-Amand-les-Eaux;20;30;50;direct;8;Valenciennes (15 min), Rosult (20 min), Le Poirier Université (15 min), Trith-Saint-Léger (15 min), Wallers (20 min), Beuvrages (20 min);1646;217;1258;23
+Pihen-lès-Guînes;62340;62;545;Calais - Fréthun;10;40;50;direct;3;;2478;14;;0
+Raismes;59590;59;12199;Rosult;15;35;50;direct;5;Saint-Amand-les-Eaux (20 min), Valenciennes (20 min), Beuvrages (10 min), Le Poirier Université (20 min), Wallers (20 min), Trith-Saint-Léger (20 min);1318;516;1403;60
+Roucourt;59169;59;456;Cantin;5;45;50;1 correspondance;4;Douai (20 min), Montigny-en-Ostrevent (15 min), Sin-le-Noble (15 min), Corbehem (15 min), Arleux (10 min), Brunémont (10 min), Brebières (20 min), Aubigny-au-Bac (15 min);1972;18;;0
+Saint-Inglevert;62250;62;821;Calais - Fréthun;10;40;50;direct;3;;2106;43;;0
+Saint-Saulve;59880;59;10947;Valenciennes;10;40;50;direct;8;Le Poirier Université (20 min), Beuvrages (20 min);1897;455;1961;148
+Saint-Tricat;62185;62;773;Calais - Fréthun;10;40;50;direct;3;;2256;38;;0
+Wallers;59135;59;5633;Rosult;15;35;50;direct;5;Saint-Amand-les-Eaux (20 min), Wallers (5 min), Somain (20 min);1634;249;;3
+Warlaing;59870;59;603;Saint-Amand-les-Eaux;20;30;50;direct;8;Landas (20 min), Rosult (20 min), Somain (20 min), Wallers (20 min);1831;19;;0
+Steenvoorde;59114;59;4332;Steenwerck;20;31;51;direct;6;Hazebrouck (20 min), Cassel (15 min), Strazeele (20 min), Arnèke (20 min);1970;198;;3
+Vitry-en-Artois;62490;62;4849;Vitry-en-Artois;5;46;51;1 correspondance;3;Brebières (10 min), Corbehem (15 min), Biache-Saint-Vaast (10 min), Rœux (15 min);1782;201;;1
+Acheville;62320;62;576;Billy-Montigny;15;37;52;direct;5;Hénin-Beaumont (20 min), Vimy (10 min), Coron de Méricourt (15 min), Lens (20 min), Vitry-en-Artois (20 min), Avion (15 min), Pont de Sallaumines (15 min), Biache-Saint-Vaast (20 min), Rœux (20 min), Sallaumines (20 min);2049;26;1641;8
+Fresnoy-en-Gohelle;62580;62;233;Billy-Montigny;15;37;52;direct;5;Hénin-Beaumont (20 min), Biache-Saint-Vaast (15 min), Brebières (20 min), Vimy (10 min), Coron de Méricourt (15 min), Vitry-en-Artois (20 min), Avion (15 min), Rœux (15 min), Pont de Sallaumines (15 min), Sallaumines (20 min);;;;
+Hondeghem;59190;59;916;Hazebrouck;15;37;52;direct;10;Strazeele (15 min), Cassel (15 min), Ebblinghem (15 min), Arnèke (20 min), Renescure (20 min);2226;50;;0
+Monchecourt;59234;59;2516;Montigny-en-Ostrevent;20;32;52;direct;5;Somain (20 min), Cantin (20 min), Aubigny-au-Bac (15 min), Arleux (20 min), Brunémont (20 min);1326;134;;0
+Morbecque;59190;59;2573;Hazebrouck;15;37;52;direct;10;Strazeele (20 min), Ebblinghem (15 min), Cassel (20 min), Renescure (20 min);1989;163;;0
+Méricourt;62680;62;11619;Billy-Montigny;15;37;52;direct;5;Coron de Méricourt (10 min), Lens (15 min), Avion (10 min), Pont de Sallaumines (10 min), Vimy (10 min), Sallaumines (15 min), Loison-sous-Lens (20 min);1568;415;1064;7
+Saint-Sylvestre-Cappel;59114;59;1144;Hazebrouck;15;37;52;direct;10;Strazeele (15 min), Cassel (15 min), Arnèke (20 min), Ebblinghem (20 min);1797;63;;0
+Sercus;59173;59;486;Hazebrouck;15;37;52;direct;10;Ebblinghem (10 min), Cassel (20 min), Renescure (15 min);1854;19;;0
+Staple;59190;59;756;Hazebrouck;15;37;52;direct;10;Cassel (10 min), Ebblinghem (10 min), Strazeele (20 min), Renescure (10 min), Arnèke (20 min);1835;43;;0
+Villers-au-Tertre;59234;59;670;Montigny-en-Ostrevent;20;32;52;direct;5;Brunémont (10 min), Cantin (15 min), Sin-le-Noble (20 min), Corbehem (20 min), Arleux (15 min), Aubigny-au-Bac (15 min);1678;37;;0
+Annezin;62232;62;5825;Béthune;10;43;53;direct;7;Beuvry lès Béthune (20 min), Vis à Marles (20 min);1587;391;;0
+La Couture;62136;62;2590;La Bassée - Violaines;20;33;53;direct;7;Beuvry lès Béthune (15 min), Cuinchy (20 min);2154;127;;1
+Loos-en-Gohelle;62750;62;6799;La Bassée - Violaines;20;33;53;direct;7;Lens (15 min), Pont-à-Vendin (20 min), Salomé (20 min), Meurchin (20 min), Loison-sous-Lens (15 min), Cuinchy (20 min), Coron de Méricourt (20 min), Avion (20 min), Pont de Sallaumines (20 min), Sallaumines (20 min);1625;297;1987;8
+Noyelles-lès-Vermelles;62980;62;2273;La Bassée - Violaines;20;33;53;direct;7;Cuinchy (10 min), Béthune (20 min), Beuvry lès Béthune (15 min);1813;73;;0
+Richebourg;62136;62;2687;La Bassée - Violaines;20;33;53;direct;7;Salomé (20 min), Cuinchy (20 min), Beuvry lès Béthune (20 min);2122;116;;0
+Sailly-Labourse;62113;62;2493;La Bassée - Violaines;20;33;53;direct;7;Béthune (15 min), Cuinchy (15 min), Beuvry lès Béthune (15 min);1767;125;;0
+Trith-Saint-Léger;59125;59;6019;Le Poirier Université;5;48;53;direct;4;Trith-Saint-Léger (5 min), Valenciennes (20 min);1380;279;1614;24
+Vaudricourt;62131;62;1138;Béthune;10;43;53;direct;7;Cuinchy (20 min), Beuvry lès Béthune (20 min), Vis à Marles (20 min);2053;64;;2
+Verquigneul;62113;62;1978;Béthune;10;43;53;direct;7;Beuvry lès Béthune (15 min), Cuinchy (20 min);1696;80;;2
+Verquin;62131;62;3445;Béthune;10;43;53;direct;7;Cuinchy (20 min), Beuvry lès Béthune (20 min), Vis à Marles (20 min);1573;153;1625;21
+Vieille-Chapelle;62136;62;882;La Bassée - Violaines;20;33;53;direct;7;Cuinchy (20 min), Beuvry lès Béthune (20 min);2357;40;;0
+Abscon;59215;59;4108;Somain;15;39;54;direct;5;Montigny-en-Ostrevent (20 min), Wallers (20 min);1253;225;;4
+Agny;62217;62;1871;Arras;15;39;54;direct;3;;1934;85;;0
+Aniche;59580;59;9963;Somain;15;39;54;direct;5;Montigny-en-Ostrevent (20 min), Cantin (20 min);1162;484;;4
+Anzin-Saint-Aubin;62223;62;2833;Arras;15;39;54;direct;3;Avion (20 min), Vimy (20 min);2441;140;3115;26
+Arleux;59151;59;3125;Arleux;5;49;54;1 correspondance;4;Cantin (10 min), Brunémont (10 min), Aubigny-au-Bac (10 min), Sin-le-Noble (20 min);1581;149;;1
+Athies;62223;62;1038;Arras;15;39;54;direct;3;Rœux (10 min), Biache-Saint-Vaast (15 min), Brebières (20 min), Vitry-en-Artois (20 min);2000;49;;1
+Bavinchove;59670;59;1045;Cassel;5;49;54;direct;5;Hazebrouck (20 min), Arnèke (10 min), Ebblinghem (15 min), Renescure (15 min);1920;60;;1
+Boiry-Sainte-Rictrude;62175;62;389;Arras;15;39;54;direct;3;;1576;28;;0
+Cassel;59670;59;2198;Cassel;5;49;54;direct;5;Hazebrouck (20 min), Arnèke (10 min), Renescure (15 min), Ebblinghem (20 min);1750;143;;4
+Dainville;62000;62;5683;Arras;15;39;54;direct;3;;1988;279;2231;17
+Escaudain;59124;59;9039;Somain;15;39;54;direct;5;Montigny-en-Ostrevent (20 min), Le Poirier Université (20 min), Wallers (20 min);1265;414;;3
+Feuchy;62223;62;991;Arras;15;39;54;direct;3;Rœux (15 min), Biache-Saint-Vaast (20 min);1758;59;;0
+Ficheux;62173;62;496;Arras;15;39;54;direct;3;;1837;24;;0
+Hornaing;59171;59;3496;Somain;15;39;54;direct;5;Wallers (15 min);1627;128;;0
+Mercatel;62217;62;730;Arras;15;39;54;direct;3;;1891;34;;0
+Neuville-Saint-Vaast;62580;62;1628;Arras;15;39;54;direct;3;Lens (20 min), Avion (15 min), Vimy (15 min);2425;64;;1
+Neuville-Vitasse;62217;62;481;Arras;15;39;54;direct;3;Rœux (20 min);1814;22;;0
+Oxelaëre;59670;59;540;Cassel;5;49;54;direct;5;Hazebrouck (20 min), Strazeele (20 min), Arnèke (15 min), Ebblinghem (15 min), Renescure (15 min);1944;32;1156;8
+Roclincourt;62223;62;794;Arras;15;39;54;direct;3;Lens (20 min), Biache-Saint-Vaast (20 min), Vimy (15 min), Avion (20 min), Rœux (20 min);2205;51;;0
+Thélus;62580;62;1310;Arras;15;39;54;direct;3;Vimy (10 min), Lens (20 min), Avion (15 min), Biache-Saint-Vaast (20 min), Loison-sous-Lens (20 min), Rœux (20 min);1965;78;;4
+Wailly;62217;62;1062;Arras;15;39;54;direct;3;;1875;45;;0
+Wandignies-Hamage;59870;59;1301;Somain;15;39;54;direct;5;Montigny-en-Ostrevent (20 min), Pont de la Deûle (20 min);2092;85;;0
+Écurie;62223;62;370;Arras;15;39;54;direct;3;Lens (20 min), Vitry-en-Artois (20 min), Avion (15 min), Biache-Saint-Vaast (20 min), Vimy (15 min), Loison-sous-Lens (20 min);2244;11;;1
+Audembert;62250;62;424;Calais - Fréthun;15;40;55;direct;3;;2827;18;;0
+Aulnoy-lez-Valenciennes;59300;59;7080;Valenciennes;15;40;55;direct;8;Le Poirier Université (10 min), Trith-Saint-Léger (15 min);1573;293;2811;87
+Avion;62210;62;17435;Lens;10;45;55;direct;9;Avion (5 min), Hénin-Beaumont (20 min), Billy-Montigny (20 min), Pont de Sallaumines (10 min), Sallaumines (10 min), Coron de Méricourt (15 min), Loison-sous-Lens (15 min), Vimy (15 min);1462;592;1444;217
+Bazinghen;62250;62;410;Calais - Fréthun;15;40;55;direct;3;;2633;19;;0
+Bellonne;62490;62;212;Corbehem;15;40;55;1 correspondance;3;Brebières (15 min), Cantin (15 min), Vitry-en-Artois (15 min), Sin-le-Noble (20 min), Arleux (15 min), Biache-Saint-Vaast (20 min), Brunémont (20 min), Aubigny-au-Bac (20 min);1888;12;;0
+Beuvrages;59192;59;6796;Rosult;20;35;55;direct;5;Beuvrages (5 min), Valenciennes (20 min), Wallers (20 min);1493;245;1383;37
+Biache-Saint-Vaast;62118;62;4568;Biache-Saint-Vaast;5;50;55;1 correspondance;3;Dourges (20 min), Vitry-en-Artois (10 min), Brebières (15 min), Rœux (10 min), Corbehem (20 min);1726;234;;0
+Bruay-sur-l'Escaut;59860;59;11644;Valenciennes;15;40;55;direct;8;Beuvrages (10 min);1324;523;;3
+Caffiers;62132;62;734;Calais - Fréthun;15;40;55;direct;3;;1524;18;;0
+Calais;62100;62;67571;Calais - Fréthun;15;40;55;direct;3;;1519;3300;1947;1069
+Coulogne;62137;62;5438;Calais - Fréthun;15;40;55;direct;3;;1857;335;1702;19
+Escalles;62179;62;223;Calais - Fréthun;15;40;55;direct;3;;2807;11;;0
+Estrées;59151;59;1134;Cantin;10;45;55;1 correspondance;4;Corbehem (15 min), Vitry-en-Artois (15 min), Sin-le-Noble (20 min), Arleux (15 min), Brebières (20 min), Brunémont (15 min), Aubigny-au-Bac (20 min);1897;59;;0
+Fiennes;62132;62;850;Calais - Fréthun;15;40;55;direct;3;;1743;41;;0
+Guînes;62340;62;5479;Calais - Fréthun;15;40;55;direct;3;;1572;312;1395;5
+Haveluy;59255;59;3222;Rosult;20;35;55;direct;5;Wallers (10 min);1216;136;;1
+Hervelinghen;62179;62;215;Calais - Fréthun;15;40;55;direct;3;;2714;12;;0
+Hélesmes;59171;59;1907;Rosult;20;35;55;direct;5;Somain (20 min), Wallers (10 min);1540;114;;0
+Hérin;59195;59;4169;Valenciennes;15;40;55;direct;8;Rosult (20 min), Wallers (15 min), Le Poirier Université (20 min), Trith-Saint-Léger (15 min), Beuvrages (20 min);1545;192;;2
+Landrethun-le-Nord;62250;62;1242;Calais - Fréthun;15;40;55;direct;3;;1900;59;;0
+Leubringhen;62250;62;293;Calais - Fréthun;15;40;55;direct;3;;2571;11;;0
+Leulinghen-Bernes;62250;62;540;Calais - Fréthun;15;40;55;direct;3;;2088;15;;0
+Marly;59770;59;11995;Valenciennes;15;40;55;direct;8;Le Poirier Université (15 min), Trith-Saint-Léger (20 min), Beuvrages (20 min);1511;586;1777;112
+Marquise;62250;62;5217;Calais - Fréthun;15;40;55;direct;3;;1818;282;2730;23
+Offrethun;62250;62;276;Calais - Fréthun;15;40;55;direct;3;;2428;10;;0
+Plouvain;62118;62;452;Biache-Saint-Vaast;5;50;55;1 correspondance;3;Dourges (20 min), Rœux (5 min), Hénin-Beaumont (20 min), Brebières (15 min), Vitry-en-Artois (15 min), Corbehem (20 min);2011;21;;0
+Sangatte;62231;62;4668;Calais - Fréthun;15;40;55;direct;3;;2412;196;2542;18
+Saultain;59990;59;2499;Valenciennes;15;40;55;direct;8;Le Poirier Université (15 min), Le Quesnoy (20 min), Trith-Saint-Léger (20 min);2078;131;2053;29
+Tortequesne;62490;62;907;Corbehem;15;40;55;1 correspondance;3;Brebières (15 min), Cantin (15 min), Vitry-en-Artois (15 min), Sin-le-Noble (20 min), Arleux (15 min), Biache-Saint-Vaast (20 min), Brunémont (20 min), Aubigny-au-Bac (20 min);1640;31;;0
+Wacquinghen;62250;62;259;Calais - Fréthun;15;40;55;direct;3;;2465;6;;0
+Brunémont;59151;59;704;Brunémont;5;51;56;1 correspondance;2;Arleux (10 min), Cantin (15 min), Aubigny-au-Bac (10 min), Sin-le-Noble (20 min);1754;36;;0
+Bugnicourt;59151;59;1095;Brunémont;5;51;56;1 correspondance;2;Cantin (10 min), Aubigny-au-Bac (5 min), Arleux (10 min), Sin-le-Noble (20 min), Corbehem (20 min), Brebières (20 min);1448;44;;0
+Hamblain-les-Prés;62118;62;454;Vitry-en-Artois;10;46;56;1 correspondance;3;Biache-Saint-Vaast (10 min), Brebières (15 min), Corbehem (20 min), Rœux (15 min);1465;16;;0
+Izel-lès-Équerchin;62490;62;1040;Vitry-en-Artois;10;46;56;1 correspondance;3;Hénin-Beaumont (20 min), Brebières (15 min), Billy-Montigny (20 min), Corbehem (20 min), Biache-Saint-Vaast (15 min), Coron de Méricourt (20 min), Rœux (20 min), Pont de Sallaumines (20 min), Vimy (20 min);1875;35;;0
+Sailly-en-Ostrevent;62490;62;665;Vitry-en-Artois;10;46;56;1 correspondance;3;Brebières (15 min), Corbehem (20 min), Biache-Saint-Vaast (15 min), Cantin (20 min), Arleux (20 min), Rœux (20 min);1591;39;;0
+Saint-Omer;62500;62;14382;Saint-Omer;5;51;56;direct;6;Watten - Éperlecques (20 min);1450;580;1745;360
+Arleux-en-Gohelle;62580;62;960;Billy-Montigny;20;37;57;direct;5;Vimy (10 min), Vitry-en-Artois (20 min), Rœux (15 min), Biache-Saint-Vaast (20 min), Coron de Méricourt (20 min), Avion (20 min), Pont de Sallaumines (20 min);1965;42;;0
+Blaringhem;59173;59;2008;Hazebrouck;20;37;57;direct;10;Renescure (10 min), Ebblinghem (15 min), Cassel (20 min);1899;90;;0
+Boëseghem;59189;59;766;Hazebrouck;20;37;57;direct;10;Ebblinghem (15 min), Cassel (20 min), Renescure (20 min);1809;32;;0
+Eecke;59114;59;1213;Strazeele;15;42;57;direct;6;Hazebrouck (20 min), Cassel (20 min);2156;60;;0
+Haverskerque;59660;59;1376;Hazebrouck;20;37;57;direct;10;;1846;85;;0
+Merville;59660;59;9808;Strazeele;15;42;57;direct;6;;1760;543;1992;27
+Steenbecque;59189;59;1602;Hazebrouck;20;37;57;direct;10;Ebblinghem (15 min), Cassel (20 min), Renescure (20 min);1632;88;;0
+Terdeghem;59114;59;519;Hazebrouck;20;37;57;direct;10;Cassel (15 min), Strazeele (20 min), Arnèke (15 min);1756;20;;0
+Thiennes;59189;59;920;Hazebrouck;20;37;57;direct;10;Ebblinghem (20 min), Renescure (20 min);1473;44;;0
+Willerval;62580;62;660;Billy-Montigny;20;37;57;direct;5;Arras (20 min), Vimy (10 min), Biache-Saint-Vaast (20 min), Coron de Méricourt (20 min), Avion (20 min), Rœux (20 min), Pont de Sallaumines (20 min), Sallaumines (20 min);2000;32;;1
+Aubencheul-au-Bac;59265;59;549;Aubigny-au-Bac;5;53;58;1 correspondance;4;Arleux (10 min), Brunémont (10 min), Cantin (15 min);1636;42;;0
+Aubigny-au-Bac;59265;59;1143;Aubigny-au-Bac;5;53;58;1 correspondance;4;Arleux (10 min), Brunémont (10 min), Cantin (15 min), Sin-le-Noble (20 min);1472;61;;0
+Beuvry;62660;62;9189;Béthune;15;43;58;direct;7;Cuinchy (10 min), Beuvry lès Béthune (10 min);1602;407;1539;59
+Chocques;62920;62;2785;Béthune;15;43;58;direct;7;Vis à Marles (15 min);1410;167;;0
+Drouvin-le-Marais;62131;62;622;Béthune;15;43;58;direct;7;Beuvry lès Béthune (20 min), Vis à Marles (20 min);2039;30;;0
+Essars;62400;62;1753;Béthune;15;43;58;direct;7;Beuvry lès Béthune (10 min), Cuinchy (20 min);1751;83;;0
+Famars;59300;59;2474;Le Poirier Université;10;48;58;direct;4;Valenciennes (20 min), Trith-Saint-Léger (15 min);1870;89;2079;52
+Fouquereuil;62232;62;1632;Béthune;15;43;58;direct;7;Vis à Marles (15 min), Beuvry lès Béthune (20 min);1706;90;;0
+Fouquières-lès-Béthune;62232;62;1108;Béthune;15;43;58;direct;7;Cuinchy (20 min), Beuvry lès Béthune (20 min), Vis à Marles (20 min);1763;44;;0
+Gosnay;62199;62;941;Béthune;15;43;58;direct;7;Vis à Marles (15 min), Beuvry lès Béthune (20 min);1328;39;;0
+Haillicourt;62940;62;5064;Béthune;15;43;58;direct;7;Vis à Marles (15 min), Beuvry lès Béthune (20 min);1417;173;;1
+Hesdigneul-lès-Béthune;62196;62;828;Béthune;15;43;58;direct;7;Vis à Marles (15 min), Beuvry lès Béthune (20 min);1658;44;;4
+Houchin;62620;62;738;Béthune;15;43;58;direct;7;Vis à Marles (20 min);1834;36;;0
+Labeuvrière;62122;62;1648;Béthune;15;43;58;direct;7;Vis à Marles (10 min);1423;101;;0
+Labourse;62113;62;2858;Béthune;15;43;58;direct;7;Cuinchy (15 min), Beuvry lès Béthune (15 min);1821;132;;0
+Le Quesnoy;59530;59;4878;Le Quesnoy;5;53;58;direct;5;;1538;213;;0
+Locon;62400;62;2324;Béthune;15;43;58;direct;7;Beuvry lès Béthune (15 min), Cuinchy (20 min);2032;86;;0
+Maing;59233;59;3954;Le Poirier Université;10;48;58;direct;4;Valenciennes (20 min), Trith-Saint-Léger (10 min);1566;205;1795;8
+Nœux-les-Mines;62290;62;11590;Béthune;15;43;58;direct;7;Beuvry lès Béthune (20 min);1394;533;1633;71
+Oblinghem;62920;62;384;Béthune;15;43;58;direct;7;Beuvry lès Béthune (20 min), Vis à Marles (20 min);1765;11;;0
+Thiant;59224;59;2914;Le Poirier Université;10;48;58;direct;4;Valenciennes (20 min), Trith-Saint-Léger (10 min);1615;137;;1
+Vendin-lès-Béthune;62232;62;2374;Béthune;15;43;58;direct;7;Beuvry lès Béthune (20 min), Vis à Marles (20 min);1583;118;;0
+Acq;62144;62;783;Arras;20;39;59;direct;3;;2148;41;;0
+Adinfer;62116;62;287;Arras;20;39;59;direct;3;;1495;14;;0
+Ayette;62116;62;330;Arras;20;39;59;direct;3;;1552;18;;0
+Bailleul-Sir-Berthoult;62580;62;1429;Arras;20;39;59;direct;3;Biache-Saint-Vaast (15 min), Brebières (20 min), Vitry-en-Artois (20 min), Rœux (15 min), Vimy (15 min), Coron de Méricourt (20 min), Avion (20 min), Pont de Sallaumines (20 min);2000;71;;0
+Beaumetz-lès-Loges;62123;62;1003;Arras;20;39;59;direct;3;;2014;61;;0
+Berneville;62123;62;485;Arras;20;39;59;direct;3;;1729;27;;0
+Blairville;62173;62;304;Arras;20;39;59;direct;3;;1541;9;;0
+Boiry-Becquerelle;62128;62;478;Arras;20;39;59;direct;3;;1849;22;;0
+Boiry-Saint-Martin;62175;62;255;Arras;20;39;59;direct;3;;1609;15;;0
+Boisleux-Saint-Marc;62175;62;254;Arras;20;39;59;direct;3;;2042;9;;0
+Boisleux-au-Mont;62175;62;514;Arras;20;39;59;direct;3;;1746;24;;0
+Bouchain;59111;59;4113;Somain;20;39;59;direct;5;;1516;235;;2
+Boyelles;62128;62;366;Arras;20;39;59;direct;3;;2148;26;;0
+Chérisy;62128;62;293;Arras;20;39;59;direct;3;Rœux (20 min);1709;11;;0
+Denain;59220;59;20665;Somain;20;39;59;direct;5;Le Poirier Université (20 min), Wallers (20 min), Trith-Saint-Léger (20 min);866;904;1231;40
+Duisans;62161;62;1399;Arras;20;39;59;direct;3;;2189;46;;0
+Fampoux;62118;62;1267;Rœux;5;54;59;1 correspondance;3;Arras (20 min), Biache-Saint-Vaast (15 min), Vitry-en-Artois (20 min);2153;77;;1
+Farbus;62580;62;629;Arras;20;39;59;direct;3;Vimy (10 min), Lens (20 min), Biache-Saint-Vaast (20 min), Coron de Méricourt (20 min), Avion (20 min), Rœux (20 min), Pont de Sallaumines (20 min);1969;37;;0
+Givenchy-en-Gohelle;62580;62;2072;Arras;20;39;59;direct;3;Lens (20 min), Avion (15 min), Vimy (15 min), Loison-sous-Lens (20 min), Pont de Sallaumines (20 min), Sallaumines (20 min);1818;120;;0
+Guémappe;62128;62;408;Arras;20;39;59;direct;3;Vitry-en-Artois (20 min), Rœux (15 min), Biache-Saint-Vaast (20 min);1925;12;;0
+Hamel;59151;59;797;Arleux;10;49;59;1 correspondance;4;Cantin (15 min), Corbehem (20 min), Brebières (20 min), Brunémont (15 min), Aubigny-au-Bac (15 min), Vitry-en-Artois (20 min);1687;30;;0
+Hardifort;59670;59;385;Cassel;10;49;59;direct;5;Arnèke (10 min), Ebblinghem (20 min), Renescure (20 min);1728;24;;0
+Haulchin;59121;59;2281;Somain;20;39;59;direct;5;Valenciennes (20 min), Le Poirier Université (15 min), Trith-Saint-Léger (15 min);1397;138;;0
+Hendecourt-lès-Ransart;62175;62;143;Arras;20;39;59;direct;3;;;;;
+Hénin-sur-Cojeul;62128;62;528;Arras;20;39;59;direct;3;Rœux (20 min);1667;27;;0
+Héninel;62128;62;187;Arras;20;39;59;direct;3;Rœux (15 min), Biache-Saint-Vaast (20 min);1519;10;;0
+Lourches;59156;59;3734;Somain;20;39;59;direct;5;Le Poirier Université (20 min);956;175;;2
+Marquette-en-Ostrevant;59252;59;1943;Somain;20;39;59;direct;5;Aubigny-au-Bac (20 min);1305;105;;0
+Marœuil;62161;62;2422;Arras;20;39;59;direct;3;;2246;106;;0
+Mastaing;59172;59;911;Somain;20;39;59;direct;5;;1400;29;;0
+Mont-Saint-Éloi;62144;62;1022;Arras;20;39;59;direct;3;Vimy (20 min);2047;49;;2
+Neuville-sur-Escaut;59293;59;2901;Somain;20;39;59;direct;5;;1425;160;;0
+Ochtezeele;59670;59;351;Cassel;10;49;59;direct;5;Arnèke (10 min), Ebblinghem (20 min), Watten - Éperlecques (20 min), Renescure (20 min);2220;15;;0
+Palluel;62860;62;566;Arleux;10;49;59;1 correspondance;4;Cantin (15 min), Brunémont (15 min), Aubigny-au-Bac (15 min);1609;30;;0
+Rouvignies;59220;59;655;Somain;20;39;59;direct;5;Valenciennes (20 min), Le Poirier Université (15 min), Trith-Saint-Léger (15 min), Wallers (20 min);1447;23;;0
+Rœulx;59172;59;3743;Somain;20;39;59;direct;5;;1319;191;;1
+Rœux;62118;62;1381;Rœux;5;54;59;1 correspondance;3;Biache-Saint-Vaast (10 min), Brebières (20 min), Vitry-en-Artois (20 min);1804;74;;0
+Saint-Martin-sur-Cojeul;62128;62;216;Arras;20;39;59;direct;3;Rœux (20 min);1778;5;;0
+Sainte-Marie-Cappel;59670;59;825;Cassel;10;49;59;direct;5;Hazebrouck (20 min), Strazeele (20 min), Arnèke (15 min), Ebblinghem (20 min), Renescure (20 min);2160;35;;0
+Souchez;62153;62;2663;Arras;20;39;59;direct;3;Vimy (20 min);1964;165;2576;7
+Villers-au-Bois;62144;62;607;Arras;20;39;59;direct;3;;1913;18;;0
+Vis-en-Artois;62156;62;632;Arras;20;39;59;direct;3;Vitry-en-Artois (20 min), Rœux (15 min), Biache-Saint-Vaast (20 min);1695;30;;0
+Wancourt;62128;62;626;Arras;20;39;59;direct;3;Vitry-en-Artois (20 min), Rœux (15 min), Biache-Saint-Vaast (20 min);2277;32;;0
+Warlus;62123;62;377;Arras;20;39;59;direct;3;;1735;20;;0
+Wavrechain-sous-Denain;59220;59;1599;Somain;20;39;59;direct;5;Valenciennes (20 min), Le Poirier Université (20 min), Wallers (20 min), Trith-Saint-Léger (20 min);1045;111;;1
+Wemaers-Cappel;59670;59;225;Cassel;10;49;59;direct;5;Arnèke (10 min), Ebblinghem (15 min), Renescure (15 min);1983;16;;0
+Zermezeele;59670;59;252;Cassel;10;49;59;direct;5;Arnèke (10 min), Ebblinghem (20 min), Renescure (20 min);1762;15;;0
+Zuytpeene;59670;59;557;Cassel;10;49;59;direct;5;Hazebrouck (20 min), Arnèke (10 min), Ebblinghem (15 min), Renescure (15 min);2030;29;;0
+Émerchicourt;59580;59;804;Somain;20;39;59;direct;5;Aubigny-au-Bac (20 min);1439;43;;0
+Étrun;62161;62;327;Arras;20;39;59;direct;3;;1374;16;;0
+Andres;62340;62;1523;Calais - Fréthun;20;40;60;direct;3;;1795;79;;0
+Arnèke;59285;59;1594;Arnèke;5;55;60;direct;5;Cassel (15 min), Renescure (20 min);1833;81;;0
+Audinghen;62179;62;617;Calais - Fréthun;20;40;60;direct;3;;3477;66;;1
+Audresselles;62164;62;608;Calais - Fréthun;20;40;60;direct;3;;3609;49;4731;6
+Balinghem;62610;62;1220;Calais - Fréthun;20;40;60;direct;3;;1879;51;;0
+Beuvrequen;62250;62;458;Calais - Fréthun;20;40;60;direct;3;;2556;21;;0
+Bouquehault;62340;62;788;Calais - Fréthun;20;40;60;direct;3;;1668;40;;0
+Brêmes;62610;62;1324;Calais - Fréthun;20;40;60;direct;3;;1907;70;;0
+Campagne-lès-Guines;62340;62;407;Calais - Fréthun;20;40;60;direct;3;;1632;25;;0
+Condé-sur-l'Escaut;59163;59;9253;Valenciennes;20;40;60;direct;8;Beuvrages (20 min);1256;295;1319;63
+Curgies;59990;59;1333;Valenciennes;20;40;60;direct;8;Le Poirier Université (15 min), Le Quesnoy (20 min), Trith-Saint-Léger (20 min);2021;77;;0
+Ebblinghem;59173;59;660;Ebblinghem;5;55;60;1 correspondance;3;Hazebrouck (20 min), Cassel (15 min), Renescure (10 min), Arnèke (20 min);1568;26;;0
+Escautpont;59278;59;4202;Valenciennes;20;40;60;direct;8;Beuvrages (20 min);1178;150;;0
+Estreux;59990;59;937;Valenciennes;20;40;60;direct;8;Le Poirier Université (15 min), Le Quesnoy (20 min), Trith-Saint-Léger (20 min);1981;54;;0
+Ferques;62250;62;1770;Calais - Fréthun;20;40;60;direct;3;;1700;114;;0
+Fresnes-sur-Escaut;59970;59;7354;Valenciennes;20;40;60;direct;8;Beuvrages (20 min);1072;351;;3
+Hardinghen;62132;62;1270;Calais - Fréthun;20;40;60;direct;3;;1697;82;;0
+Hermelinghen;62132;62;407;Calais - Fréthun;20;40;60;direct;3;;1821;22;;0
+Jenlain;59144;59;1115;Valenciennes;20;40;60;direct;8;Le Quesnoy (15 min), Le Poirier Université (20 min), Trith-Saint-Léger (20 min);1844;62;;0
+Les Attaques;62730;62;2064;Calais - Fréthun;20;40;60;direct;3;;2071;117;;0
+Liévin;62800;62;30063;Lens;15;45;60;direct;9;Avion (15 min), Loison-sous-Lens (20 min), Pont de Sallaumines (20 min), Sallaumines (20 min), Vimy (20 min);1491;1053;1405;146
+Lynde;59173;59;783;Ebblinghem;5;55;60;1 correspondance;3;Hazebrouck (20 min), Cassel (15 min), Renescure (10 min);2148;43;;0
+Lécluse;59259;59;1346;Corbehem;20;40;60;1 correspondance;3;Brebières (20 min), Cantin (20 min), Vitry-en-Artois (20 min), Arleux (20 min), Biache-Saint-Vaast (20 min), Brunémont (20 min);1261;92;;0
+Maninghen-Henne;62250;62;336;Calais - Fréthun;20;40;60;direct;3;;2222;11;;0
+Marck;62730;62;10467;Calais - Fréthun;20;40;60;direct;3;;2017;517;1705;11
+Nouvelle-Église;62370;62;709;Calais - Fréthun;20;40;60;direct;3;;1972;29;;0
+Oisy;59195;59;699;Valenciennes;20;40;60;direct;8;Wallers (15 min), Trith-Saint-Léger (20 min), Beuvrages (20 min);1904;34;;3
+Onnaing;59264;59;8479;Valenciennes;20;40;60;direct;8;Le Poirier Université (15 min), Trith-Saint-Léger (20 min), Beuvrages (20 min);1382;446;1727;12
+Pernes-lès-Boulogne;62126;62;422;Calais - Fréthun;20;40;60;direct;3;;2083;30;;0
+Pittefaux;62126;62;114;Calais - Fréthun;20;40;60;direct;3;;;;;
+Prouvy;59121;59;2178;Valenciennes;20;40;60;direct;8;Le Poirier Université (15 min), Trith-Saint-Léger (15 min);1570;108;;0
+Préseau;59990;59;2100;Valenciennes;20;40;60;direct;8;Le Poirier Université (15 min), Le Quesnoy (20 min), Trith-Saint-Léger (20 min);1880;99;;0
+Quérénaing;59269;59;865;Valenciennes;20;40;60;direct;8;Le Poirier Université (15 min), Trith-Saint-Léger (15 min);1750;53;;0
+Rinxent;62720;62;2987;Calais - Fréthun;20;40;60;direct;3;;1760;171;2933;12
+Rodelinghem;62610;62;558;Calais - Fréthun;20;40;60;direct;3;;2036;20;;0
+Rombies-et-Marchipont;59990;59;741;Valenciennes;20;40;60;direct;8;Le Poirier Université (20 min);2051;31;;0
+Sebourg;59990;59;1967;Valenciennes;20;40;60;direct;8;Le Poirier Université (20 min), Le Quesnoy (20 min);2228;127;;1
+Tardinghen;62179;62;150;Calais - Fréthun;20;40;60;direct;3;;3742;9;;0
+Thivencelle;59163;59;817;Valenciennes;20;40;60;direct;8;;1482;21;;0
+Vicq;59970;59;1464;Valenciennes;20;40;60;direct;8;Le Poirier Université (20 min), Beuvrages (20 min);1521;66;;0
+Wargnies-le-Grand;59144;59;1125;Valenciennes;20;40;60;direct;8;Le Quesnoy (15 min), Le Poirier Université (20 min);1781;53;;0
+Wimille;62126;62;3866;Calais - Fréthun;20;40;60;direct;3;;2244;235;3255;43
+Wissant;62179;62;835;Calais - Fréthun;20;40;60;direct;3;;4167;101;5775;58
+Boiry-Notre-Dame;62156;62;450;Vitry-en-Artois;15;46;61;1 correspondance;3;Arras (20 min), Biache-Saint-Vaast (15 min), Brebières (20 min), Rœux (15 min);1314;24;;0
+Clairmarais;62500;62;593;Saint-Omer;10;51;61;direct;6;Ebblinghem (15 min), Cassel (20 min), Renescure (15 min), Arnèke (20 min);1902;37;;3
+Fressain;59234;59;919;Brunémont;10;51;61;1 correspondance;2;Cantin (15 min), Aubigny-au-Bac (10 min), Arleux (15 min);1494;68;;0
+Oisy-le-Verger;62860;62;1213;Brunémont;10;51;61;1 correspondance;2;Aubigny-au-Bac (10 min), Arleux (15 min), Cantin (20 min);1389;65;;0
+Pelves;62118;62;770;Vitry-en-Artois;15;46;61;1 correspondance;3;Rœux (10 min), Arras (20 min), Biache-Saint-Vaast (15 min), Brebières (20 min);1854;32;;0
+Saint-Martin-lez-Tatinghem;62500;62;5843;Saint-Omer;10;51;61;direct;6;Watten - Éperlecques (20 min);1728;294;2262;19
+Étaing;62156;62;476;Vitry-en-Artois;15;46;61;1 correspondance;3;Corbehem (20 min), Biache-Saint-Vaast (15 min), Brebières (20 min), Rœux (20 min);1455;16;;0
+Éterpigny;62156;62;252;Vitry-en-Artois;15;46;61;1 correspondance;3;Biache-Saint-Vaast (20 min), Rœux (20 min);2210;6;;0
+La Gorgue;59253;59;5616;Strazeele;20;42;62;direct;6;;1855;295;1776;27
+Winnezeele;59670;59;1261;Strazeele;20;42;62;direct;6;Cassel (20 min), Arnèke (20 min);1848;72;;0
+Abancourt;59268;59;441;Aubigny-au-Bac;10;53;63;1 correspondance;4;Brunémont (15 min), Cantin (20 min), Arleux (20 min);1608;28;;1
+Artres;59269;59;1082;Le Poirier Université;15;48;63;direct;4;Trith-Saint-Léger (15 min);1848;46;;0
+Barlin;62620;62;7331;Béthune;20;43;63;direct;7;;1376;273;;1
+Beaudignies;59530;59;574;Le Quesnoy;10;53;63;direct;5;;1462;30;;0
+Frasnoy;59530;59;389;Le Quesnoy;10;53;63;direct;5;;1939;22;;0
+Fressies;59268;59;571;Aubigny-au-Bac;10;53;63;1 correspondance;4;Arleux (15 min), Brunémont (15 min), Cantin (20 min);1433;18;;0
+Féchain;59247;59;1635;Aubigny-au-Bac;10;53;63;1 correspondance;4;Arleux (15 min), Brunémont (15 min), Cantin (20 min);1453;101;;0
+Ghissignies;59530;59;505;Le Quesnoy;10;53;63;direct;5;;2090;17;;0
+Gommegnies;59144;59;2264;Le Quesnoy;10;53;63;direct;5;;1695;124;;0
+Gonnehem;62920;62;2525;Béthune;20;43;63;direct;7;Beuvry lès Béthune (20 min), Vis à Marles (20 min);1900;128;;0
+Hersin-Coupigny;62530;62;6082;Béthune;20;43;63;direct;7;Loison-sous-Lens (20 min);1468;244;1349;15
+Hinges;62232;62;2485;Béthune;20;43;63;direct;7;Beuvry lès Béthune (20 min);2088;112;;0
+Houdain;62150;62;6945;Béthune;20;43;63;direct;7;Vis à Marles (20 min);1493;262;;4
+Jolimetz;59530;59;856;Le Quesnoy;10;53;63;direct;5;;1639;50;;0
+Lapugnoy;62122;62;3481;Vis à Marles;5;58;63;direct;3;Béthune (20 min);1452;212;;0
+Louvignies-Quesnoy;59530;59;899;Le Quesnoy;10;53;63;direct;5;;1500;46;;1
+Maisnil-lès-Ruitz;62620;62;1678;Béthune;20;43;63;direct;7;Vis à Marles (20 min);1818;69;;0
+Marles-les-Mines;62540;62;5411;Vis à Marles;5;58;63;direct;3;;1193;180;;1
+Monchaux-sur-Écaillon;59224;59;616;Le Poirier Université;15;48;63;direct;4;Trith-Saint-Léger (15 min);1578;40;;0
+Mont-Bernanchon;62350;62;1317;Béthune;20;43;63;direct;7;Beuvry lès Béthune (20 min);1801;60;;0
+Orsinval;59530;59;564;Le Quesnoy;10;53;63;direct;5;Le Poirier Université (20 min);1504;21;;0
+Potelle;59530;59;439;Le Quesnoy;10;53;63;direct;5;;1951;18;;0
+Preux-au-Sart;59144;59;300;Le Quesnoy;10;53;63;direct;5;;1825;20;;0
+Ruitz;62620;62;1478;Béthune;20;43;63;direct;7;Vis à Marles (20 min);1677;74;1610;5
+Villereau;59530;59;1084;Le Quesnoy;10;53;63;direct;5;;2029;38;;0
+Watten;59143;59;2564;Watten - Éperlecques;5;58;63;direct;5;Saint-Omer (20 min);1398;165;;0
+Épinoy;62860;62;491;Aubigny-au-Bac;10;53;63;1 correspondance;4;Arleux (15 min), Brunémont (15 min), Cantin (20 min);1430;29;;1
+Monchy-le-Preux;62118;62;679;Rœux;10;54;64;1 correspondance;3;Arras (20 min), Biache-Saint-Vaast (15 min), Vitry-en-Artois (20 min);1989;29;;0
+Oudezeele;59670;59;690;Cassel;15;49;64;direct;5;Arnèke (15 min);2072;41;;0
+Renescure;59173;59;2113;Renescure;5;59;64;1 correspondance;4;Hazebrouck (20 min), Ebblinghem (10 min), Cassel (15 min), Arnèke (20 min);1614;116;;0
+Vimy;62580;62;4270;Vimy;5;59;64;1 correspondance;3;Billy-Montigny (20 min), Lens (15 min), Arras (20 min), Avion (15 min), Coron de Méricourt (20 min), Loison-sous-Lens (20 min), Pont de Sallaumines (20 min), Sallaumines (20 min);1993;232;;1
+Wormhout;59470;59;5584;Cassel;15;49;64;direct;5;Arnèke (15 min);1953;266;2737;23
+Aix-Noulette;62160;62;3902;Lens;20;45;65;direct;9;Loison-sous-Lens (15 min);1721;199;2210;16
+Albert;80300;80;9521;Albert;5;60;65;direct;3;;1397;593;1354;91
+Angres;62143;62;4641;Lens;20;45;65;direct;9;Loison-sous-Lens (20 min), Avion (20 min), Vimy (20 min);1750;161;;0
+Bollezeele;59470;59;1445;Arnèke;10;55;65;direct;5;Cassel (20 min), Watten - Éperlecques (20 min);1530;71;;0
+Bouvigny-Boyeffles;62172;62;2398;Lens;20;45;65;direct;9;Loison-sous-Lens (20 min);1838;108;;0
+Bully-les-Mines;62160;62;12146;Lens;20;45;65;direct;9;Loison-sous-Lens (20 min);1590;495;1609;18
+Grenay;62160;62;6644;Lens;20;45;65;direct;9;Loison-sous-Lens (15 min);1467;126;1426;21
+Haynecourt;59268;59;307;Cantin;20;45;65;1 correspondance;4;Aubigny-au-Bac (15 min), Arleux (20 min), Brunémont (20 min);1338;13;;0
+Ledringhem;59470;59;611;Arnèke;10;55;65;direct;5;Cassel (15 min);2160;33;;0
+Marcq-en-Ostrevent;59252;59;741;Cantin;20;45;65;1 correspondance;4;Aubigny-au-Bac (15 min), Arleux (20 min), Brunémont (20 min);1444;33;;0
+Noordpeene;59670;59;825;Arnèke;10;55;65;direct;5;Cassel (15 min), Ebblinghem (15 min), Renescure (15 min);1622;43;;1
+Rubrouck;59285;59;899;Arnèke;10;55;65;direct;5;Cassel (20 min), Ebblinghem (20 min), Watten - Éperlecques (20 min), Renescure (20 min);1808;43;;0
+Récourt;62860;62;318;Cantin;20;45;65;1 correspondance;4;Vitry-en-Artois (20 min), Biache-Saint-Vaast (20 min);2081;14;;0
+Sains-en-Gohelle;62114;62;5948;Lens;20;45;65;direct;9;Loison-sous-Lens (20 min);1605;256;1297;24
+Sancourt;59268;59;190;Cantin;20;45;65;1 correspondance;4;Aubigny-au-Bac (15 min), Arleux (20 min), Brunémont (20 min);1411;20;;0
+Wardrecques;62120;62;1328;Ebblinghem;10;55;65;1 correspondance;3;Renescure (10 min), Cassel (20 min), Saint-Omer (20 min);1866;52;;0
+Écourt-Saint-Quentin;62860;62;1706;Cantin;20;45;65;1 correspondance;4;Arleux (20 min), Brunémont (20 min), Aubigny-au-Bac (20 min);1354;114;;0
+Arques;62510;62;9431;Saint-Omer;15;51;66;direct;6;Cassel (20 min), Renescure (15 min), Ebblinghem (20 min);1641;503;2686;46
+Blendecques;62575;62;4859;Saint-Omer;15;51;66;direct;6;Renescure (15 min), Ebblinghem (20 min);1568;296;;1
+Dury;62156;62;301;Vitry-en-Artois;20;46;66;1 correspondance;3;Biache-Saint-Vaast (20 min), Rœux (20 min);1493;12;;0
+Haucourt;62156;62;206;Vitry-en-Artois;20;46;66;1 correspondance;3;Biache-Saint-Vaast (20 min), Rœux (20 min);1480;17;;0
+Longuenesse;62219;62;10548;Saint-Omer;15;51;66;direct;6;Watten - Éperlecques (20 min), Renescure (20 min);1692;406;2632;42
+Nieurlet;59143;59;908;Saint-Omer;15;51;66;direct;6;Cassel (20 min), Watten - Éperlecques (15 min), Arnèke (20 min);1620;40;;0
+Rémy;62156;62;394;Vitry-en-Artois;20;46;66;1 correspondance;3;Rœux (15 min), Biache-Saint-Vaast (20 min);1910;19;;0
+Saint-Momelin;59143;59;410;Saint-Omer;15;51;66;direct;6;Watten - Éperlecques (15 min), Arnèke (20 min);1741;18;;0
+Salperwick;62500;62;521;Saint-Omer;15;51;66;direct;6;Watten - Éperlecques (15 min);1208;37;;0
+Sauchy-Cauchy;62860;62;390;Brunémont;15;51;66;1 correspondance;2;Cantin (20 min), Aubigny-au-Bac (15 min), Arleux (20 min);1304;21;;0
+Sauchy-Lestrée;62860;62;438;Brunémont;15;51;66;1 correspondance;2;Aubigny-au-Bac (15 min), Arleux (20 min);1365;26;;0
+Saudemont;62860;62;409;Vitry-en-Artois;20;46;66;1 correspondance;3;Arleux (20 min);1575;15;;0
+Wisques;62219;62;222;Saint-Omer;15;51;66;direct;6;Watten - Éperlecques (20 min);2043;11;;0
+Allouagne;62157;62;2823;Vis à Marles;10;58;68;direct;3;;1414;184;;1
+Bantigny;59554;59;494;Aubigny-au-Bac;15;53;68;1 correspondance;4;Arleux (20 min), Brunémont (20 min);1656;21;;0
+Bermerain;59213;59;778;Le Quesnoy;15;53;68;direct;5;Le Poirier Université (20 min);1404;39;;0
+Blécourt;59268;59;313;Aubigny-au-Bac;15;53;68;1 correspondance;4;Arleux (20 min), Brunémont (20 min);1794;14;;0
+Bruay-la-Buissière;62700;62;21424;Vis à Marles;10;58;68;direct;3;;1306;743;1250;85
+Calonne-Ricouart;62470;62;5369;Vis à Marles;10;58;68;direct;3;;1319;207;;0
+Capelle;59213;59;135;Le Quesnoy;15;53;68;direct;5;;1861;6;;0
+Cuvillers;59268;59;177;Aubigny-au-Bac;15;53;68;1 correspondance;4;Arleux (20 min), Brunémont (20 min);1026;15;;0
+Douchy-les-Mines;59282;59;10109;Le Poirier Université;20;48;68;direct;4;Trith-Saint-Léger (20 min);1326;399;;3
+Englefontaine;59530;59;1291;Le Quesnoy;15;53;68;direct;5;;1329;93;;0
+Escarmain;59213;59;479;Le Quesnoy;15;53;68;direct;5;;1111;22;;0
+Haspres;59198;59;2626;Le Poirier Université;20;48;68;direct;4;Trith-Saint-Léger (20 min);1341;157;;0
+Hem-Lenglet;59247;59;565;Aubigny-au-Bac;15;53;68;1 correspondance;4;Arleux (20 min), Brunémont (20 min);1302;27;;0
+Holque;59143;59;837;Watten - Éperlecques;10;58;68;direct;5;;1626;49;;0
+L'Orée de Mormal;59144;59;619;Le Quesnoy;15;53;68;direct;5;;1377;30;;0
+La Flamengrie;59570;59;431;Le Poirier Université;20;48;68;direct;4;Le Quesnoy (20 min);1956;26;;0
+Locquignol;59530;59;301;Le Quesnoy;15;53;68;direct;5;;1307;14;;0
+Lozinghem;62540;62;1256;Vis à Marles;10;58;68;direct;3;;1171;61;;0
+Maresches;59990;59;808;Le Poirier Université;20;48;68;direct;4;Le Quesnoy (20 min), Trith-Saint-Léger (20 min);1582;42;;0
+Moulle;62910;62;1170;Watten - Éperlecques;10;58;68;direct;5;Saint-Omer (20 min);1836;70;;0
+Quarouble;59243;59;3145;Le Poirier Université;20;48;68;direct;4;;1667;183;;0
+Raucourt-au-Bois;59530;59;150;Le Quesnoy;15;53;68;direct;5;;;;;
+Ruesnes;59530;59;448;Le Quesnoy;15;53;68;direct;5;Le Poirier Université (20 min);1674;18;;0
+Sailly-lez-Cambrai;59554;59;409;Aubigny-au-Bac;15;53;68;1 correspondance;4;Arleux (20 min), Brunémont (20 min);1203;24;;0
+Saint-Aybert;59163;59;328;Le Poirier Université;20;48;68;direct;4;;1908;13;;0
+Saint-Martin-sur-Écaillon;59213;59;483;Le Poirier Université;20;48;68;direct;4;Le Quesnoy (20 min);1524;23;;0
+Salesches;59218;59;327;Le Quesnoy;15;53;68;direct;5;;1492;20;;0
+Sepmeries;59269;59;640;Le Quesnoy;15;53;68;direct;5;Le Poirier Université (20 min), Trith-Saint-Léger (20 min);1704;26;;0
+Serques;62910;62;1210;Watten - Éperlecques;10;58;68;direct;5;Saint-Omer (20 min);1894;66;;0
+Sommaing;59213;59;397;Le Poirier Université;20;48;68;direct;4;Trith-Saint-Léger (20 min);1771;13;;0
+Tilloy-lez-Cambrai;59554;59;695;Aubigny-au-Bac;15;53;68;1 correspondance;4;Brunémont (20 min);1904;37;;0
+Vendegies-sur-Écaillon;59213;59;1123;Le Poirier Université;20;48;68;direct;4;Le Quesnoy (20 min), Trith-Saint-Léger (20 min);1690;59;;0
+Verchain-Maugré;59227;59;1103;Le Poirier Université;20;48;68;direct;4;Trith-Saint-Léger (20 min);1667;71;;0
+Villers-Pol;59530;59;1197;Le Quesnoy;15;53;68;direct;5;Le Poirier Université (20 min);1807;96;;1
+Wargnies-le-Petit;59144;59;771;Le Quesnoy;15;53;68;direct;5;Le Poirier Université (20 min);1615;39;;0
+Wasnes-au-Bac;59252;59;604;Aubigny-au-Bac;15;53;68;1 correspondance;4;Brunémont (20 min);1436;28;;0
+Wulverdinghe;59143;59;334;Watten - Éperlecques;10;58;68;direct;5;Saint-Omer (20 min), Arnèke (20 min);1595;12;;0
+Campagne-lès-Wardrecques;62120;62;1301;Renescure;10;59;69;1 correspondance;4;Ebblinghem (15 min), Cassel (20 min), Saint-Omer (20 min);1966;41;;0
+Herzeele;59470;59;1638;Cassel;20;49;69;direct;5;Arnèke (20 min);1977;89;;0
+Marquion;62860;62;1039;Arleux;20;49;69;1 correspondance;4;Brunémont (20 min), Aubigny-au-Bac (20 min);1764;50;;0
+Racquinghem;62120;62;2257;Renescure;10;59;69;1 correspondance;4;Ebblinghem (15 min), Cassel (20 min);1765;129;;0
+Rumaucourt;62860;62;691;Arleux;20;49;69;1 correspondance;4;Brunémont (20 min), Aubigny-au-Bac (20 min);1507;40;;0
+Aveluy;80300;80;540;Albert;10;60;70;direct;3;;1433;37;;0
+Bissezeele;59380;59;239;Arnèke;15;55;70;direct;5;Cassel (20 min);2205;15;;0
+Bouzincourt;80300;80;528;Albert;10;60;70;direct;3;;1261;35;;0
+Broxeele;59470;59;425;Arnèke;15;55;70;direct;5;Cassel (20 min), Saint-Omer (20 min), Watten - Éperlecques (20 min);1806;21;;1
+Buysscheure;59285;59;582;Arnèke;15;55;70;direct;5;Cassel (20 min), Saint-Omer (20 min), Ebblinghem (20 min), Watten - Éperlecques (20 min), Renescure (20 min);1907;25;;0
+Bécordel-Bécourt;80300;80;153;Albert;10;60;70;direct;3;;1234;8;;0
+Dernancourt;80300;80;517;Albert;10;60;70;direct;3;;1724;37;;0
+Drincham;59630;59;281;Arnèke;15;55;70;direct;5;;1724;12;;0
+Eringhem;59470;59;462;Arnèke;15;55;70;direct;5;;1776;30;;0
+Esquelbecq;59470;59;2137;Arnèke;15;55;70;direct;5;Cassel (20 min);2014;110;;0
+Laviéville;80300;80;170;Albert;10;60;70;direct;3;;1388;9;;0
+Lederzeele;59143;59;703;Arnèke;15;55;70;direct;5;Cassel (20 min), Watten - Éperlecques (15 min), Saint-Omer (20 min);1835;23;;0
+Merckeghem;59470;59;615;Arnèke;15;55;70;direct;5;Watten - Éperlecques (15 min);1806;45;;0
+Millencourt;80300;80;202;Albert;10;60;70;direct;3;;1198;18;;0
+Méaulte;80300;80;1285;Albert;10;60;70;direct;3;;1624;68;;0
+Ovillers-la-Boisselle;80300;80;431;Albert;10;60;70;direct;3;;1557;24;;0
+Volckerinckhove;59470;59;573;Arnèke;15;55;70;direct;5;Cassel (20 min), Watten - Éperlecques (15 min);1823;34;;0
+Wittes;62120;62;973;Ebblinghem;15;55;70;1 correspondance;3;Renescure (15 min);1934;51;;0
+Zegerscappel;59470;59;1562;Arnèke;15;55;70;direct;5;Cassel (20 min);1923;77;;2
+Esquerdes;62380;62;1594;Saint-Omer;20;51;71;direct;6;;1484;86;;0
+Hallines;62570;62;1196;Saint-Omer;20;51;71;direct;6;;1579;70;;0
+Helfaut;62570;62;1724;Saint-Omer;20;51;71;direct;6;Renescure (20 min);1694;94;;0
+Heuringhem;62575;62;1389;Saint-Omer;20;51;71;direct;6;Ebblinghem (20 min), Renescure (20 min);2035;69;;0
+Leulinghem;62500;62;269;Saint-Omer;20;51;71;direct;6;Watten - Éperlecques (20 min);2026;9;;0
+Mazingarbe;62670;62;8217;Cuinchy;20;51;71;direct;4;;1475;301;1391;47
+Setques;62380;62;594;Saint-Omer;20;51;71;direct;6;Watten - Éperlecques (20 min);1548;31;;0
+Wizernes;62570;62;3321;Saint-Omer;20;51;71;direct;6;;1647;178;;0
+Auchel;62260;62;10051;Vis à Marles;15;58;73;direct;3;;1118;562;976;49
+Bavay;59570;59;3249;Le Quesnoy;20;53;73;direct;5;;1345;191;;1
+Bayenghem-lès-Éperlecques;62910;62;1018;Watten - Éperlecques;15;58;73;direct;5;;1753;48;;0
+Beaurain;59730;59;234;Le Quesnoy;20;53;73;direct;5;;1338;15;;0
+Bettrechies;59570;59;253;Le Quesnoy;20;53;73;direct;5;;1493;7;;0
+Bousies;59222;59;1769;Le Quesnoy;20;53;73;direct;5;;1172;91;;0
+Bry;59144;59;390;Le Quesnoy;20;53;73;direct;5;;2206;34;;5
+Burbure;62151;62;2834;Vis à Marles;15;58;73;direct;3;;1247;177;;0
+Camblain-Châtelain;62470;62;1762;Vis à Marles;15;58;73;direct;3;;1344;81;;1
+Cappelle-Brouck;59630;59;1169;Watten - Éperlecques;15;58;73;direct;5;;1993;60;;0
+Cauchy-à-la-Tour;62260;62;2593;Vis à Marles;15;58;73;direct;3;;1134;147;;0
+Croix-Caluyau;59222;59;238;Le Quesnoy;20;53;73;direct;5;;1101;15;;0
+Divion;62460;62;6766;Vis à Marles;15;58;73;direct;3;;1362;252;1064;27
+Eswars;59161;59;363;Aubigny-au-Bac;20;53;73;1 correspondance;4;;1729;15;;0
+Eth;59144;59;328;Le Quesnoy;20;53;73;direct;5;;2011;14;;0
+Fontaine-Notre-Dame;59400;59;1754;Aubigny-au-Bac;20;53;73;1 correspondance;4;;1539;80;;0
+Hecq;59530;59;353;Le Quesnoy;20;53;73;direct;5;;1647;19;;0
+Houdain-lez-Bavay;59570;59;902;Le Quesnoy;20;53;73;direct;5;;1717;42;;0
+Houlle;62910;62;1116;Watten - Éperlecques;15;58;73;direct;5;;1743;71;;0
+Millam;59143;59;838;Watten - Éperlecques;15;58;73;direct;5;Arnèke (20 min);1841;40;;0
+Neuville-Saint-Rémy;59554;59;4012;Aubigny-au-Bac;20;53;73;1 correspondance;4;;1348;219;;1
+Neuville-en-Avesnois;59218;59;298;Le Quesnoy;20;53;73;direct;5;;1625;13;;0
+Obies;59570;59;660;Le Quesnoy;20;53;73;direct;5;;1780;30;;0
+Paillencourt;59295;59;1030;Aubigny-au-Bac;20;53;73;1 correspondance;4;;1720;57;;0
+Poix-du-Nord;59218;59;2126;Le Quesnoy;20;53;73;direct;5;;1146;133;;2
+Preux-au-Bois;59288;59;832;Le Quesnoy;20;53;73;direct;5;;987;48;;0
+Raillencourt-Sainte-Olle;59554;59;2127;Aubigny-au-Bac;20;53;73;1 correspondance;4;;1408;135;1483;8
+Ramillies;59161;59;579;Aubigny-au-Bac;20;53;73;1 correspondance;4;;1436;35;;0
+Robersart;59550;59;201;Le Quesnoy;20;53;73;direct;5;;1669;10;;0
+Romeries;59730;59;471;Le Quesnoy;20;53;73;direct;5;;1229;30;;0
+Ruminghem;62370;62;1614;Watten - Éperlecques;15;58;73;direct;5;;1869;83;;0
+Sains-lès-Marquion;62860;62;310;Aubigny-au-Bac;20;53;73;1 correspondance;4;;1184;8;;0
+Saint-Pierre-Brouck;59630;59;989;Watten - Éperlecques;15;58;73;direct;5;;1736;45;;0
+Saint-Waast;59570;59;686;Le Quesnoy;20;53;73;direct;5;;1650;29;;0
+Tilques;62500;62;1072;Watten - Éperlecques;15;58;73;direct;5;Saint-Omer (20 min);1848;40;;0
+Vendegies-au-Bois;59218;59;482;Le Quesnoy;20;53;73;direct;5;;1467;31;;0
+Vertain;59730;59;535;Le Quesnoy;20;53;73;direct;5;;1526;29;;0
+Wavrechain-sous-Faulx;59111;59;440;Aubigny-au-Bac;20;53;73;1 correspondance;4;;1670;21;;0
+Zudausques;62500;62;1084;Watten - Éperlecques;15;58;73;direct;5;Saint-Omer (20 min);1952;38;;0
+Éperlecques;62910;62;3737;Watten - Éperlecques;15;58;73;direct;5;;1783;158;;1
+Fontaine-lès-Croisilles;62128;62;273;Rœux;20;54;74;1 correspondance;3;;1340;11;;0
+Quiestède;62120;62;663;Renescure;15;59;74;1 correspondance;4;Ebblinghem (20 min);1765;29;;0
+Roquetoire;62120;62;1970;Renescure;15;59;74;1 correspondance;4;Ebblinghem (20 min);1779;88;;0
+Authuille;80300;80;154;Albert;15;60;75;direct;3;;1412;16;;0
+Baizieux;80300;80;243;Albert;15;60;75;direct;3;;1886;12;;0
+Beaucourt-sur-l'Ancre;80300;80;89;Albert;15;60;75;direct;3;;1379;7;;0
+Bresle;80300;80;120;Albert;15;60;75;direct;3;;1952;7;;1
+Buire-sur-l'Ancre;80300;80;294;Albert;15;60;75;direct;3;;1339;9;;0
+Carnoy-Mametz;80300;80;255;Albert;15;60;75;direct;3;;1608;14;;0
+Contalmaison;80300;80;122;Albert;15;60;75;direct;3;;1239;9;;0
+Crochte;59380;59;659;Arnèke;20;55;75;direct;5;;1984;36;;0
+Ecques;62129;62;2181;Ebblinghem;20;55;75;1 correspondance;3;Renescure (20 min);1983;97;;0
+Englebelmer;80300;80;282;Albert;15;60;75;direct;3;;1152;17;;0
+Forceville;80560;80;163;Albert;15;60;75;direct;3;;1113;12;;0
+Franvillers;80800;80;558;Albert;15;60;75;direct;3;;1995;20;;0
+Fricourt;80300;80;457;Albert;15;60;75;direct;3;;1109;23;;0
+Heilly;80800;80;438;Albert;15;60;75;direct;3;;1927;18;;0
+Hédauville;80560;80;106;Albert;15;60;75;direct;3;;1231;6;;0
+Hénencourt;80300;80;194;Albert;15;60;75;direct;3;;1569;11;;0
+Looberghe;59630;59;1228;Arnèke;20;55;75;direct;5;Watten - Éperlecques (20 min);1718;54;;0
+Mesnil-Martinsart;80300;80;237;Albert;15;60;75;direct;3;;1048;13;;0
+Morlancourt;80300;80;382;Albert;15;60;75;direct;3;;1442;23;;0
+Pitgam;59284;59;1007;Arnèke;20;55;75;direct;5;;1737;51;;0
+Pozières;80300;80;263;Albert;15;60;75;direct;3;;1328;21;;0
+Ribemont-sur-Ancre;80800;80;609;Albert;15;60;75;direct;3;;1387;30;;0
+Senlis-le-Sec;80300;80;324;Albert;15;60;75;direct;3;;976;18;;0
+Socx;59380;59;869;Arnèke;20;55;75;direct;5;;1940;53;;0
+Steene;59380;59;1405;Arnèke;20;55;75;direct;5;;1913;96;;0
+Thiepval;80300;80;124;Albert;15;60;75;direct;3;;;;;
+Treux;80300;80;220;Albert;15;60;75;direct;3;;1754;10;;0
+Ville-sur-Ancre;80300;80;281;Albert;15;60;75;direct;3;;1734;31;;0
+Wylder;59380;59;298;Arnèke;20;55;75;direct;5;;1936;19;;0
+Boisdinghem;62500;62;260;Watten - Éperlecques;20;58;78;direct;5;;1781;12;;0
+Bourbourg;59630;59;6931;Watten - Éperlecques;20;58;78;direct;5;;1644;418;2333;36
+Ferfay;62260;62;861;Vis à Marles;20;58;78;direct;3;;1180;58;;0
+Floringhem;62550;62;877;Vis à Marles;20;58;78;direct;3;;1195;47;;0
+Lillers;62190;62;10193;Vis à Marles;20;58;78;direct;3;;1127;600;1354;8
+Marest;62550;62;279;Vis à Marles;20;58;78;direct;3;;1605;9;;0
+Mentque-Nortbécourt;62890;62;649;Watten - Éperlecques;20;58;78;direct;5;;1577;34;;0
+Moringhem;62910;62;557;Watten - Éperlecques;20;58;78;direct;5;;1765;29;;0
+Muncq-Nieurlet;62890;62;673;Watten - Éperlecques;20;58;78;direct;5;;1767;46;;0
+Nordausques;62890;62;1271;Watten - Éperlecques;20;58;78;direct;5;;1860;58;;0
+Nort-Leulinghem;62890;62;261;Watten - Éperlecques;20;58;78;direct;5;;1604;19;;0
+Ourton;62460;62;719;Vis à Marles;20;58;78;direct;3;;1128;42;;2
+Pernes;62550;62;1574;Vis à Marles;20;58;78;direct;3;;1242;76;;0
+Polincove;62370;62;867;Watten - Éperlecques;20;58;78;direct;5;;1827;49;;0
+Quelmes;62500;62;529;Watten - Éperlecques;20;58;78;direct;5;;1871;30;;0
+Recques-sur-Hem;62890;62;675;Watten - Éperlecques;20;58;78;direct;5;;1582;52;;0
+Aire-sur-la-Lys;62120;62;9598;Renescure;20;59;79;1 correspondance;4;;1498;494;1104;55
+Carency;62144;62;819;Vimy;20;59;79;1 correspondance;3;;2126;39;;0
+Saint-Augustin;62120;62;880;Renescure;20;59;79;1 correspondance;4;;1711;43;;0
+Acheux-en-Amiénois;80560;80;590;Albert;20;60;80;direct;3;;1271;22;;0
+Auchonvillers;80560;80;125;Albert;20;60;80;direct;3;;1142;7;;0
+Bazentin;80300;80;79;Albert;20;60;80;direct;3;;746;7;;0
+Beaumont-Hamel;80300;80;200;Albert;20;60;80;direct;3;;1012;13;;0
+Bertrancourt;80560;80;220;Albert;20;60;80;direct;3;;1211;13;;0
+Bonnay;80800;80;247;Albert;20;60;80;direct;3;;1815;19;;0
+Bray-sur-Somme;80340;80;1184;Albert;20;60;80;direct;3;;1378;74;;0
+Chipilly;80800;80;172;Albert;20;60;80;direct;3;;955;15;;0
+Contay;80560;80;305;Albert;20;60;80;direct;3;;1421;18;;0
+Courcelette;80300;80;152;Albert;20;60;80;direct;3;;968;9;;0
+Curlu;80360;80;152;Albert;20;60;80;direct;3;;1492;14;;0
+Grandcourt;80300;80;178;Albert;20;60;80;direct;3;;1145;14;;0
+Hardecourt-aux-Bois;80360;80;84;Albert;20;60;80;direct;3;;;;;
+Lahoussoye;80800;80;442;Albert;20;60;80;direct;3;;2045;24;;0
+Léalvillers;80560;80;156;Albert;20;60;80;direct;3;;954;7;;0
+Mailly-Maillet;80560;80;628;Albert;20;60;80;direct;3;;1211;40;;0
+Maricourt;80360;80;184;Albert;20;60;80;direct;3;;1159;13;;0
+Martinpuich;62450;62;173;Albert;20;60;80;direct;3;;718;6;;0
+Miraumont;80300;80;620;Albert;20;60;80;direct;3;;1352;40;;0
+Montauban-de-Picardie;80300;80;217;Albert;20;60;80;direct;3;;1234;13;;0
+Méricourt-l'Abbé;80800;80;587;Albert;20;60;80;direct;3;;1534;35;;0
+Pont-Noyelles;80115;80;826;Albert;20;60;80;direct;3;;2183;25;;0
+Sailly-Laurette;80800;80;333;Albert;20;60;80;direct;3;;1492;23;;0
+Suzanne;80340;80;190;Albert;20;60;80;direct;3;;1714;15;;0
+Varennes;80560;80;222;Albert;20;60;80;direct;3;;1166;11;;0
+Warloy-Baillon;80300;80;743;Albert;20;60;80;direct;3;;1468;36;;0
+Éclusier-Vaux;80340;80;85;Albert;20;60;80;direct;3;;1193;15;;0
+Étinehem-Méricourt;80340;80;589;Albert;20;60;80;direct;3;;1435;32;;0

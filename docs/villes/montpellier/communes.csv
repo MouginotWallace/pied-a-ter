@@ -1,182 +1,182 @@
-﻿Commune;Code postal;Département;Habitants;Gare conseillée;Voiture (min max);Gare vers Montpellier Saint-Roch (min);Voiture + train (min max);Trajet;Départs utiles le matin;Autres gares à 20 min ou moins
-Saint-Aunès;34130;34;4530;Saint-Aunès;5;7;12;direct;4;Baillargues (10 min), Valergues - Lansargues (20 min)
-Villeneuve-lès-Maguelone;34750;34;10872;Villeneuve-lès-Maguelone;5;9;14;direct;4;Vic - Mireval (15 min)
-Frontignan;34110;34;24136;Frontignan;5;12;17;direct;6;Vic - Mireval (15 min), Sète (15 min)
-Le Crès;34920;34;9226;Saint-Aunès;10;7;17;direct;4;Baillargues (20 min)
-Mauguio;34130;34;16522;Saint-Aunès;10;7;17;direct;4;Baillargues (10 min), Valergues - Lansargues (20 min)
-Vendargues;34740;34;7262;Saint-Aunès;10;7;17;direct;4;Baillargues (10 min), Valergues - Lansargues (20 min), Lunel-Viel (20 min)
-Mireval;34110;34;3301;Vic - Mireval;5;14;19;direct;4;Villeneuve-lès-Maguelone (15 min), Frontignan (15 min)
-Vic-la-Gardiole;34110;34;3428;Vic - Mireval;5;14;19;direct;4;Villeneuve-lès-Maguelone (15 min), Frontignan (15 min)
-Baillargues;34670;34;7829;Baillargues;10;10;20;direct;8;Saint-Aunès (15 min), Valergues - Lansargues (15 min), Lunel-Viel (15 min)
-Lansargues;34130;34;3233;Baillargues;10;10;20;direct;8;Valergues - Lansargues (10 min), Saint-Aunès (20 min), Lunel-Viel (15 min), Lunel (20 min)
-Mudaison;34130;34;3009;Baillargues;10;10;20;direct;8;Saint-Aunès (15 min), Valergues - Lansargues (15 min), Lunel-Viel (15 min), Lunel (20 min)
-Saint-Brès;34670;34;3623;Baillargues;10;10;20;direct;8;Saint-Aunès (15 min), Valergues - Lansargues (10 min), Lunel-Viel (15 min), Lunel (20 min)
-Valergues;34130;34;2238;Valergues - Lansargues;5;15;20;direct;4;Baillargues (15 min), Lunel-Viel (10 min), Saint-Aunès (20 min), Lunel (20 min)
-Castelnau-le-Lez;34170;34;26058;Saint-Aunès;15;7;22;direct;4;
-Castries;34160;34;6883;Saint-Aunès;15;7;22;direct;4;Baillargues (15 min), Valergues - Lansargues (20 min), Lunel-Viel (20 min)
-Lunel;34400;34;26623;Lunel;5;17;22;direct;8;Lunel-Viel (10 min), Valergues - Lansargues (20 min), Vergèze - Codognan (20 min), Gallargues-le-Montueux (15 min)
-Teyran;34820;34;4787;Saint-Aunès;15;7;22;direct;4;Baillargues (20 min)
-Fabrègues;34690;34;7447;Villeneuve-lès-Maguelone;15;9;24;direct;4;Vic - Mireval (15 min), Frontignan (20 min)
-Lattes;34970;34;17351;Villeneuve-lès-Maguelone;15;9;24;direct;4;Saint-Aunès (20 min), Baillargues (20 min)
-Lunel-Viel;34400;34;4507;Lunel-Viel;5;19;24;direct;4;Valergues - Lansargues (10 min), Lunel (15 min), Baillargues (20 min), Gallargues-le-Montueux (20 min)
-Palavas-les-Flots;34250;34;6133;Villeneuve-lès-Maguelone;15;9;24;direct;4;
-Saint-Jean-de-Védas;34430;34;13328;Villeneuve-lès-Maguelone;15;9;24;direct;4;
-Saussan;34570;34;2069;Villeneuve-lès-Maguelone;15;9;24;direct;4;Vic - Mireval (20 min)
-Candillargues;34130;34;2091;Baillargues;15;10;25;direct;8;Saint-Aunès (20 min), Valergues - Lansargues (20 min), Lunel-Viel (20 min)
-Saint-Geniès-des-Mourgues;34160;34;2148;Valergues - Lansargues;10;15;25;direct;4;Baillargues (15 min), Lunel-Viel (10 min), Saint-Aunès (20 min), Lunel (20 min)
-Assas;34820;34;1405;Saint-Aunès;20;7;27;direct;4;Baillargues (20 min)
-Guzargues;34820;34;502;Saint-Aunès;20;7;27;direct;4;Baillargues (20 min)
-Jacou;34830;34;6924;Saint-Aunès;20;7;27;direct;4;
-Pérols;34470;34;9615;Saint-Aunès;20;7;27;direct;4;Baillargues (20 min)
-Sussargues;34160;34;2840;Saint-Aunès;20;7;27;direct;4;Baillargues (20 min), Lunel-Viel (15 min), Valergues - Lansargues (20 min)
-Sète;34200;34;45337;Sète;10;18;28;direct;6;Frontignan (20 min)
-Cournonsec;34660;34;3616;Vic - Mireval;15;14;29;direct;4;
-Cournonterral;34660;34;7359;Vic - Mireval;15;14;29;direct;4;
-Entre-Vignes;34400;34;2200;Lunel-Viel;10;19;29;direct;4;Lunel (15 min), Baillargues (20 min), Valergues - Lansargues (20 min), Gallargues-le-Montueux (20 min)
-Gigean;34770;34;6639;Vic - Mireval;15;14;29;direct;4;
-Lavérune;34880;34;3302;Villeneuve-lès-Maguelone;20;9;29;direct;4;Vic - Mireval (20 min)
-Pignan;34570;34;8431;Villeneuve-lès-Maguelone;20;9;29;direct;4;Vic - Mireval (20 min)
-Restinclières;34160;34;2612;Lunel-Viel;10;19;29;direct;4;Valergues - Lansargues (15 min), Baillargues (20 min), Lunel (20 min)
-Saint-Just;34400;34;3293;Lunel-Viel;10;19;29;direct;4;Valergues - Lansargues (15 min), Lunel (15 min), Baillargues (20 min)
-Saint-Sériès;34400;34;972;Lunel-Viel;10;19;29;direct;4;Lunel (15 min), Baillargues (20 min), Valergues - Lansargues (20 min), Gallargues-le-Montueux (15 min)
-Saturargues;34400;34;1022;Lunel-Viel;10;19;29;direct;4;Lunel (15 min), Baillargues (20 min), Valergues - Lansargues (20 min), Vergèze - Codognan (20 min), Gallargues-le-Montueux (15 min)
-Beaulieu;34160;34;2264;Valergues - Lansargues;15;15;30;direct;4;Baillargues (20 min), Lunel-Viel (15 min)
-Codognan;30920;30;2529;Vergèze - Codognan;5;25;30;direct;6;Lunel (20 min), Lunel-Viel (20 min), Gallargues-le-Montueux (10 min), Milhaud (20 min)
-Saint-Nazaire-de-Pézan;34400;34;625;Valergues - Lansargues;15;15;30;direct;4;Lunel (15 min), Baillargues (20 min), Lunel-Viel (15 min)
-Vergèze;30310;30;5788;Vergèze - Codognan;5;25;30;direct;6;Lunel (20 min), Gallargues-le-Montueux (15 min), Milhaud (20 min)
-Balaruc-le-Vieux;34540;34;2737;Frontignan;20;12;32;direct;6;Sète (20 min)
-Balaruc-les-Bains;34540;34;7139;Frontignan;20;12;32;direct;6;Sète (20 min)
-Gallargues-le-Montueux;30660;30;3659;Lunel;15;17;32;direct;8;Vergèze - Codognan (15 min), Lunel-Viel (20 min), Gallargues-le-Montueux (5 min)
-Marsillargues;34590;34;6988;Lunel;15;17;32;direct;8;Lunel-Viel (20 min), Vergèze - Codognan (20 min), Gallargues-le-Montueux (15 min)
-Villetelle;34400;34;1768;Lunel;15;17;32;direct;8;Baillargues (20 min), Lunel-Viel (15 min), Valergues - Lansargues (20 min), Vergèze - Codognan (15 min), Gallargues-le-Montueux (10 min)
-Boisseron;34160;34;2185;Lunel-Viel;15;19;34;direct;4;Valergues - Lansargues (20 min), Lunel (20 min), Gallargues-le-Montueux (20 min)
-Montbazin;34560;34;2877;Vic - Mireval;20;14;34;direct;4;
-Sommières;30250;30;5073;Lunel-Viel;15;19;34;direct;4;Lunel (20 min), Gallargues-le-Montueux (20 min)
-Aigues-Vives;30670;30;3331;Vergèze - Codognan;10;25;35;direct;6;Gallargues-le-Montueux (10 min)
-Mus;30121;30;1646;Vergèze - Codognan;10;25;35;direct;6;Lunel (20 min), Lunel-Viel (20 min), Gallargues-le-Montueux (10 min)
-Saint-Hilaire-de-Beauvoir;34160;34;461;Valergues - Lansargues;20;15;35;direct;4;Lunel-Viel (20 min)
-Saint-Jean-de-Cornies;34160;34;858;Valergues - Lansargues;20;15;35;direct;4;Lunel-Viel (20 min)
-Vestric-et-Candiac;30600;30;1354;Vergèze - Codognan;10;25;35;direct;6;Gallargues-le-Montueux (15 min), Milhaud (15 min)
-Aimargues;30470;30;5705;Lunel;20;17;37;direct;8;Vergèze - Codognan (15 min), Lunel-Viel (20 min), Gallargues-le-Montueux (15 min)
-Le Cailar;30740;30;2578;Lunel;20;17;37;direct;8;Vergèze - Codognan (20 min), Gallargues-le-Montueux (20 min)
-Agde;34300;34;29939;Agde;5;33;38;direct;4;Marseillan Plage (15 min), Vias (15 min)
-Aubais;30250;30;2925;Lunel-Viel;20;19;39;direct;4;Vergèze - Codognan (20 min), Gallargues-le-Montueux (15 min)
-Galargues;34160;34;752;Lunel-Viel;20;19;39;direct;4;
-Saint-Drézéry;34160;34;3006;Lunel-Viel;20;19;39;direct;4;
-Saussines;34160;34;1001;Lunel-Viel;20;19;39;direct;4;
-Villevieille;30250;30;1889;Lunel-Viel;20;19;39;direct;4;Gallargues-le-Montueux (20 min)
-Aubord;30620;30;2253;Vergèze - Codognan;15;25;40;direct;6;Saint-Césaire (15 min), Nîmes (20 min), Milhaud (10 min)
-Beauvoisin;30640;30;6066;Vergèze - Codognan;15;25;40;direct;6;Gallargues-le-Montueux (20 min), Milhaud (20 min)
-Bernis;30620;30;3286;Vergèze - Codognan;15;25;40;direct;6;Saint-Césaire (15 min), Milhaud (10 min), Gallargues-le-Montueux (20 min)
-Calvisson;30420;30;6486;Vergèze - Codognan;15;25;40;direct;6;Gallargues-le-Montueux (20 min)
-Congénies;30111;30;1617;Vergèze - Codognan;15;25;40;direct;6;Gallargues-le-Montueux (20 min)
-Nages-et-Solorgues;30114;30;2212;Vergèze - Codognan;15;25;40;direct;6;Gallargues-le-Montueux (20 min), Milhaud (20 min)
-Uchaud;30620;30;4879;Vergèze - Codognan;15;25;40;direct;6;Saint-Césaire (20 min), Milhaud (15 min), Gallargues-le-Montueux (20 min)
-Bessan;34550;34;5838;Agde;10;33;43;direct;4;Vias (10 min), Marseillan Plage (20 min)
-Vias;34450;34;5952;Agde;10;33;43;direct;4;Vias (5 min)
-Nîmes;30000;30;151839;Nîmes;10;34;44;direct;6;Saint-Césaire (20 min)
-Aujargues;30250;30;815;Vergèze - Codognan;20;25;45;direct;6;Gallargues-le-Montueux (20 min)
-Boissières;30114;30;588;Vergèze - Codognan;20;25;45;direct;6;Milhaud (20 min)
-Clarensac;30870;30;4386;Vergèze - Codognan;20;25;45;direct;6;Saint-Césaire (20 min), Fons - Saint-Mamert (20 min)
-Junas;30250;30;1343;Vergèze - Codognan;20;25;45;direct;6;Gallargues-le-Montueux (15 min)
-Langlade;30980;30;2329;Vergèze - Codognan;20;25;45;direct;6;Saint-Césaire (20 min), Milhaud (15 min)
-Milhaud;30540;30;6297;Vergèze - Codognan;20;25;45;direct;6;Saint-Césaire (10 min), Nîmes (20 min), Milhaud (5 min)
-Saint-Côme-et-Maruéjols;30870;30;798;Vergèze - Codognan;20;25;45;direct;6;Fons - Saint-Mamert (20 min)
-Saint-Dionisy;30980;30;1058;Vergèze - Codognan;20;25;45;direct;6;Saint-Césaire (20 min), Milhaud (20 min)
-Vauvert;30600;30;11671;Vergèze - Codognan;20;25;45;direct;6;Gallargues-le-Montueux (20 min)
-Florensac;34510;34;5254;Agde;15;33;48;direct;4;Marseillan Plage (20 min), Vias (20 min)
-Bouillargues;30230;30;6070;Nîmes;15;34;49;direct;6;Saint-Césaire (20 min)
-Caissargues;30132;30;4079;Nîmes;15;34;49;direct;6;Saint-Césaire (15 min), Milhaud (15 min)
-Rodilhan;30230;30;2799;Nîmes;15;34;49;direct;6;Saint-Césaire (20 min), Nîmes Pont du Gard (20 min)
-Béziers;34500;34;81545;Béziers;5;45;50;direct;4;
-Marseillan;34340;34;8414;Marseillan Plage;10;40;50;direct;3;Agde (15 min), Vias (20 min)
-Nézignan-l'Évêque;34120;34;1718;Agde;20;33;53;direct;4;Vias (20 min)
-Pomérols;34810;34;2299;Agde;20;33;53;direct;4;Marseillan Plage (20 min), Vias (20 min)
-Portiragnes;34420;34;3530;Agde;20;33;53;direct;4;Vias (15 min)
-Saint-Thibéry;34630;34;3132;Agde;20;33;53;direct;4;Vias (20 min)
-Garons;30128;30;5381;Nîmes;20;34;54;direct;6;Saint-Césaire (20 min)
-Caveirac;30820;30;4408;Saint-Césaire;15;41;56;direct;5;Fons - Saint-Mamert (20 min), Milhaud (20 min)
-Pinet;34850;34;2049;Marseillan Plage;20;40;60;direct;3;
-Redessan;30129;30;4211;Nîmes Pont du Gard;10;50;60;direct;4;
-Sauvian;34410;34;5608;Béziers;15;45;60;direct;4;
-Villeneuve-lès-Béziers;34420;34;4500;Béziers;15;45;60;direct;4;Vias (20 min)
-Fons;30730;30;1735;Fons - Saint-Mamert;5;56;61;1 correspondance;5;
-Gajan;30730;30;789;Fons - Saint-Mamert;5;56;61;1 correspondance;5;
-Générac;30510;30;4046;Saint-Césaire;20;41;61;direct;5;Milhaud (20 min)
-Saint-Bauzély;30730;30;678;Fons - Saint-Mamert;5;56;61;1 correspondance;5;
-Tarascon;13150;13;15396;Tarascon;5;59;64;direct;4;
-Boujan-sur-Libron;34760;34;3619;Béziers;20;45;65;direct;4;
-Cers;34420;34;2503;Béziers;20;45;65;direct;4;Vias (20 min)
-Colombiers;34440;34;2814;Béziers;20;45;65;direct;4;
-Corneilhan;34490;34;1622;Béziers;20;45;65;direct;4;
-Jonquières-Saint-Vincent;30300;30;3875;Nîmes Pont du Gard;15;50;65;direct;4;Tarascon (20 min)
-Lespignan;34710;34;3414;Béziers;20;45;65;direct;4;
-Lignan-sur-Orb;34490;34;3227;Béziers;20;45;65;direct;4;
-Manduel;30129;30;7044;Nîmes Pont du Gard;15;50;65;direct;4;
-Maraussan;34370;34;4789;Béziers;20;45;65;direct;4;
-Narbonne;11100;11;57587;Narbonne;5;60;65;direct;4;
-Nissan-lez-Enserune;34440;34;4124;Béziers;20;45;65;direct;4;
-Sérignan;34410;34;8588;Béziers;20;45;65;direct;4;
-Vendres;34350;34;2616;Béziers;20;45;65;direct;4;
-La Calmette;30190;30;2604;Fons - Saint-Mamert;10;56;66;1 correspondance;5;
-La Rouvière;30190;30;693;Fons - Saint-Mamert;10;56;66;1 correspondance;5;
-Montagnac;30350;30;249;Fons - Saint-Mamert;10;56;66;1 correspondance;5;
-Montignargues;30190;30;556;Fons - Saint-Mamert;10;56;66;1 correspondance;5;
-Parignargues;30730;30;629;Fons - Saint-Mamert;10;56;66;1 correspondance;5;
-Saint-Geniès-de-Malgoirès;30190;30;3225;Fons - Saint-Mamert;10;56;66;1 correspondance;5;
-Saint-Mamert-du-Gard;30730;30;1604;Fons - Saint-Mamert;10;56;66;1 correspondance;5;
-Beaucaire;30300;30;15692;Tarascon;10;59;69;direct;4;
-Bezouce;30320;30;2348;Nîmes Pont du Gard;20;50;70;direct;4;
-Cabrières;30210;30;1817;Nîmes Pont du Gard;20;50;70;direct;4;
-Marguerittes;30320;30;8346;Nîmes Pont du Gard;20;50;70;direct;4;
-Montfrin;30490;30;3122;Nîmes Pont du Gard;20;50;70;direct;4;Tarascon (20 min)
-Saint-Gervasy;30320;30;1984;Nîmes Pont du Gard;20;50;70;direct;4;
-Aigremont;30350;30;782;Fons - Saint-Mamert;15;56;71;1 correspondance;5;
-Combas;30250;30;780;Fons - Saint-Mamert;15;56;71;1 correspondance;5;
-Dions;30190;30;527;Fons - Saint-Mamert;15;56;71;1 correspondance;5;
-Mauressargues;30350;30;188;Fons - Saint-Mamert;15;56;71;1 correspondance;5;
-Montpezat;30730;30;1402;Fons - Saint-Mamert;15;56;71;1 correspondance;5;
-Moulézan;30350;30;637;Fons - Saint-Mamert;15;56;71;1 correspondance;5;
-Saint-Chaptes;30190;30;2055;Fons - Saint-Mamert;15;56;71;1 correspondance;5;
-Sauzet;30190;30;853;Fons - Saint-Mamert;15;56;71;1 correspondance;5;
-Souvignargues;30250;30;957;Fons - Saint-Mamert;15;56;71;1 correspondance;5;
-Montblanc;34290;34;2932;Vias;20;52;72;direct;3;
-Saint-Laurent-d'Aigouze;30220;30;3690;Gallargues-le-Montueux;20;53;73;1 correspondance;2;
-Saint-Pierre-de-Mézoargues;13150;13;229;Tarascon;15;59;74;direct;4;
-Vallabrègues;30300;30;1375;Tarascon;15;59;74;direct;4;
-Coursan;11110;11;5737;Narbonne;15;60;75;direct;4;
-Cuxac-d'Aude;11590;11;4079;Narbonne;15;60;75;direct;4;
-Vinassan;11110;11;2662;Narbonne;15;60;75;direct;4;
-Boucoiran-et-Nozières;30190;30;991;Fons - Saint-Mamert;20;56;76;1 correspondance;5;
-Bourdic;30190;30;359;Fons - Saint-Mamert;20;56;76;1 correspondance;5;
-Brignon;30190;30;701;Fons - Saint-Mamert;20;56;76;1 correspondance;5;
-Cannes-et-Clairan;30260;30;617;Fons - Saint-Mamert;20;56;76;1 correspondance;5;
-Collorgues;30190;30;671;Fons - Saint-Mamert;20;56;76;1 correspondance;5;
-Crespian;30260;30;522;Fons - Saint-Mamert;20;56;76;1 correspondance;5;
-Domessargues;30350;30;782;Fons - Saint-Mamert;20;56;76;1 correspondance;5;
-Fontanès;30250;30;700;Fons - Saint-Mamert;20;56;76;1 correspondance;5;
-Lédignan;30350;30;1516;Fons - Saint-Mamert;20;56;76;1 correspondance;5;
-Maruéjols-lès-Gardon;30350;30;259;Fons - Saint-Mamert;20;56;76;1 correspondance;5;
-Montmirat;30260;30;469;Fons - Saint-Mamert;20;56;76;1 correspondance;5;
-Moussac;30190;30;1564;Fons - Saint-Mamert;20;56;76;1 correspondance;5;
-Ners;30360;30;830;Fons - Saint-Mamert;20;56;76;1 correspondance;5;
-Saint-Bénézet;30350;30;290;Fons - Saint-Mamert;20;56;76;1 correspondance;5;
-Saint-Dézéry;30190;30;457;Fons - Saint-Mamert;20;56;76;1 correspondance;5;
-Saint-Théodorit;30260;30;553;Fons - Saint-Mamert;20;56;76;1 correspondance;5;
-Sainte-Anastasie;30190;30;1738;Fons - Saint-Mamert;20;56;76;1 correspondance;5;
-Savignargues;30350;30;238;Fons - Saint-Mamert;20;56;76;1 correspondance;5;
-Vic-le-Fesq;30260;30;592;Fons - Saint-Mamert;20;56;76;1 correspondance;5;
-Boulbon;13150;13;1543;Tarascon;20;59;79;direct;4;
-Comps;30300;30;1688;Tarascon;20;59;79;direct;4;
-Fontvieille;13990;13;3571;Tarascon;20;59;79;direct;4;
-Graveson;13690;13;4698;Tarascon;20;59;79;direct;4;
-Maillane;13910;13;2775;Tarascon;20;59;79;direct;4;
-Mas-Blanc-des-Alpilles;13103;13;564;Tarascon;20;59;79;direct;4;
-Paradou;13520;13;2159;Tarascon;20;59;79;direct;4;
-Saint-Étienne-du-Grès;13103;13;2489;Tarascon;20;59;79;direct;4;
-Théziers;30390;30;1087;Tarascon;20;59;79;direct;4;
-Armissan;11110;11;1461;Narbonne;20;60;80;direct;4;
-Bages;11100;11;720;Narbonne;20;60;80;direct;4;
-Marcorignan;11120;11;1333;Narbonne;20;60;80;direct;4;
-Montredon-des-Corbières;11100;11;1485;Narbonne;20;60;80;direct;4;
-Moussan;11120;11;2093;Narbonne;20;60;80;direct;4;
+﻿Commune;Code postal;Département;Habitants;Gare conseillée;Voiture (min max);Gare vers Montpellier Saint-Roch (min);Voiture + train (min max);Trajet;Départs utiles le matin;Autres gares à 20 min ou moins;Prix médian maison (€/m²);Ventes de maisons;Prix médian appartement (€/m²);Ventes d'appartements
+Saint-Aunès;34130;34;4530;Saint-Aunès;5;7;12;direct;4;Baillargues (10 min), Valergues - Lansargues (20 min);4194;179;4145;78
+Villeneuve-lès-Maguelone;34750;34;10872;Villeneuve-lès-Maguelone;5;9;14;direct;4;Vic - Mireval (15 min);4018;349;3298;125
+Frontignan;34110;34;24136;Frontignan;5;12;17;direct;6;Vic - Mireval (15 min), Sète (15 min);3556;967;3289;1176
+Le Crès;34920;34;9226;Saint-Aunès;10;7;17;direct;4;Baillargues (20 min);3939;346;4145;205
+Mauguio;34130;34;16522;Saint-Aunès;10;7;17;direct;4;Baillargues (10 min), Valergues - Lansargues (20 min);4314;659;4526;1237
+Vendargues;34740;34;7262;Saint-Aunès;10;7;17;direct;4;Baillargues (10 min), Valergues - Lansargues (20 min), Lunel-Viel (20 min);3961;247;3533;88
+Mireval;34110;34;3301;Vic - Mireval;5;14;19;direct;4;Villeneuve-lès-Maguelone (15 min), Frontignan (15 min);3589;144;3036;47
+Vic-la-Gardiole;34110;34;3428;Vic - Mireval;5;14;19;direct;4;Villeneuve-lès-Maguelone (15 min), Frontignan (15 min);5148;342;3219;7
+Baillargues;34670;34;7829;Baillargues;10;10;20;direct;8;Saint-Aunès (15 min), Valergues - Lansargues (15 min), Lunel-Viel (15 min);4043;350;3763;193
+Lansargues;34130;34;3233;Baillargues;10;10;20;direct;8;Valergues - Lansargues (10 min), Saint-Aunès (20 min), Lunel-Viel (15 min), Lunel (20 min);3342;172;2749;22
+Mudaison;34130;34;3009;Baillargues;10;10;20;direct;8;Saint-Aunès (15 min), Valergues - Lansargues (15 min), Lunel-Viel (15 min), Lunel (20 min);3807;138;3272;22
+Saint-Brès;34670;34;3623;Baillargues;10;10;20;direct;8;Saint-Aunès (15 min), Valergues - Lansargues (10 min), Lunel-Viel (15 min), Lunel (20 min);3894;130;3403;142
+Valergues;34130;34;2238;Valergues - Lansargues;5;15;20;direct;4;Baillargues (15 min), Lunel-Viel (10 min), Saint-Aunès (20 min), Lunel (20 min);3689;95;3125;15
+Castelnau-le-Lez;34170;34;26058;Saint-Aunès;15;7;22;direct;4;;4666;657;3829;1475
+Castries;34160;34;6883;Saint-Aunès;15;7;22;direct;4;Baillargues (15 min), Valergues - Lansargues (20 min), Lunel-Viel (20 min);3889;287;4043;83
+Lunel;34400;34;26623;Lunel;5;17;22;direct;8;Lunel-Viel (10 min), Valergues - Lansargues (20 min), Vergèze - Codognan (20 min), Gallargues-le-Montueux (15 min);3028;1031;2257;838
+Teyran;34820;34;4787;Saint-Aunès;15;7;22;direct;4;Baillargues (20 min);4130;176;3594;22
+Fabrègues;34690;34;7447;Villeneuve-lès-Maguelone;15;9;24;direct;4;Vic - Mireval (15 min), Frontignan (20 min);3709;305;3534;130
+Lattes;34970;34;17351;Villeneuve-lès-Maguelone;15;9;24;direct;4;Saint-Aunès (20 min), Baillargues (20 min);4545;523;4629;687
+Lunel-Viel;34400;34;4507;Lunel-Viel;5;19;24;direct;4;Valergues - Lansargues (10 min), Lunel (15 min), Baillargues (20 min), Gallargues-le-Montueux (20 min);3233;189;2469;30
+Palavas-les-Flots;34250;34;6133;Villeneuve-lès-Maguelone;15;9;24;direct;4;;4980;177;5103;1151
+Saint-Jean-de-Védas;34430;34;13328;Villeneuve-lès-Maguelone;15;9;24;direct;4;;4197;409;4000;336
+Saussan;34570;34;2069;Villeneuve-lès-Maguelone;15;9;24;direct;4;Vic - Mireval (20 min);3497;109;3173;7
+Candillargues;34130;34;2091;Baillargues;15;10;25;direct;8;Saint-Aunès (20 min), Valergues - Lansargues (20 min), Lunel-Viel (20 min);3878;89;3652;39
+Saint-Geniès-des-Mourgues;34160;34;2148;Valergues - Lansargues;10;15;25;direct;4;Baillargues (15 min), Lunel-Viel (10 min), Saint-Aunès (20 min), Lunel (20 min);3715;83;3065;8
+Assas;34820;34;1405;Saint-Aunès;20;7;27;direct;4;Baillargues (20 min);4418;64;;0
+Guzargues;34820;34;502;Saint-Aunès;20;7;27;direct;4;Baillargues (20 min);4378;16;;0
+Jacou;34830;34;6924;Saint-Aunès;20;7;27;direct;4;;4038;216;3926;160
+Pérols;34470;34;9615;Saint-Aunès;20;7;27;direct;4;Baillargues (20 min);4685;470;4372;140
+Sussargues;34160;34;2840;Saint-Aunès;20;7;27;direct;4;Baillargues (20 min), Lunel-Viel (15 min), Valergues - Lansargues (20 min);3819;96;3478;20
+Sète;34200;34;45337;Sète;10;18;28;direct;6;Frontignan (20 min);4515;708;3273;4985
+Cournonsec;34660;34;3616;Vic - Mireval;15;14;29;direct;4;;3631;135;3020;22
+Cournonterral;34660;34;7359;Vic - Mireval;15;14;29;direct;4;;3430;298;2716;63
+Entre-Vignes;34400;34;2200;Lunel-Viel;10;19;29;direct;4;Lunel (15 min), Baillargues (20 min), Valergues - Lansargues (20 min), Gallargues-le-Montueux (20 min);3033;81;2222;9
+Gigean;34770;34;6639;Vic - Mireval;15;14;29;direct;4;;3293;309;2663;114
+Lavérune;34880;34;3302;Villeneuve-lès-Maguelone;20;9;29;direct;4;Vic - Mireval (20 min);3649;118;3427;46
+Pignan;34570;34;8431;Villeneuve-lès-Maguelone;20;9;29;direct;4;Vic - Mireval (20 min);3646;314;3389;141
+Restinclières;34160;34;2612;Lunel-Viel;10;19;29;direct;4;Valergues - Lansargues (15 min), Baillargues (20 min), Lunel (20 min);3792;105;3689;20
+Saint-Just;34400;34;3293;Lunel-Viel;10;19;29;direct;4;Valergues - Lansargues (15 min), Lunel (15 min), Baillargues (20 min);3500;128;2400;7
+Saint-Sériès;34400;34;972;Lunel-Viel;10;19;29;direct;4;Lunel (15 min), Baillargues (20 min), Valergues - Lansargues (20 min), Gallargues-le-Montueux (15 min);3205;50;;2
+Saturargues;34400;34;1022;Lunel-Viel;10;19;29;direct;4;Lunel (15 min), Baillargues (20 min), Valergues - Lansargues (20 min), Vergèze - Codognan (20 min), Gallargues-le-Montueux (15 min);3245;44;2571;5
+Beaulieu;34160;34;2264;Valergues - Lansargues;15;15;30;direct;4;Baillargues (20 min), Lunel-Viel (15 min);3797;83;3783;5
+Codognan;30920;30;2529;Vergèze - Codognan;5;25;30;direct;6;Lunel (20 min), Lunel-Viel (20 min), Gallargues-le-Montueux (10 min), Milhaud (20 min);3039;159;2445;15
+Saint-Nazaire-de-Pézan;34400;34;625;Valergues - Lansargues;15;15;30;direct;4;Lunel (15 min), Baillargues (20 min), Lunel-Viel (15 min);3833;21;;0
+Vergèze;30310;30;5788;Vergèze - Codognan;5;25;30;direct;6;Lunel (20 min), Gallargues-le-Montueux (15 min), Milhaud (20 min);3037;274;2629;57
+Balaruc-le-Vieux;34540;34;2737;Frontignan;20;12;32;direct;6;Sète (20 min);3654;106;3734;25
+Balaruc-les-Bains;34540;34;7139;Frontignan;20;12;32;direct;6;Sète (20 min);3819;248;4190;1067
+Gallargues-le-Montueux;30660;30;3659;Lunel;15;17;32;direct;8;Vergèze - Codognan (15 min), Lunel-Viel (20 min), Gallargues-le-Montueux (5 min);3084;186;2806;35
+Marsillargues;34590;34;6988;Lunel;15;17;32;direct;8;Lunel-Viel (20 min), Vergèze - Codognan (20 min), Gallargues-le-Montueux (15 min);2842;371;2937;135
+Villetelle;34400;34;1768;Lunel;15;17;32;direct;8;Baillargues (20 min), Lunel-Viel (15 min), Valergues - Lansargues (20 min), Vergèze - Codognan (15 min), Gallargues-le-Montueux (10 min);3572;64;;3
+Boisseron;34160;34;2185;Lunel-Viel;15;19;34;direct;4;Valergues - Lansargues (20 min), Lunel (20 min), Gallargues-le-Montueux (20 min);3350;108;2814;22
+Montbazin;34560;34;2877;Vic - Mireval;20;14;34;direct;4;;2952;128;2332;42
+Sommières;30250;30;5073;Lunel-Viel;15;19;34;direct;4;Lunel (20 min), Gallargues-le-Montueux (20 min);3167;227;1790;99
+Aigues-Vives;30670;30;3331;Vergèze - Codognan;10;25;35;direct;6;Gallargues-le-Montueux (10 min);3094;178;2446;13
+Mus;30121;30;1646;Vergèze - Codognan;10;25;35;direct;6;Lunel (20 min), Lunel-Viel (20 min), Gallargues-le-Montueux (10 min);3198;72;2458;6
+Saint-Hilaire-de-Beauvoir;34160;34;461;Valergues - Lansargues;20;15;35;direct;4;Lunel-Viel (20 min);3419;15;;2
+Saint-Jean-de-Cornies;34160;34;858;Valergues - Lansargues;20;15;35;direct;4;Lunel-Viel (20 min);3769;31;;1
+Vestric-et-Candiac;30600;30;1354;Vergèze - Codognan;10;25;35;direct;6;Gallargues-le-Montueux (15 min), Milhaud (15 min);2924;66;;4
+Aimargues;30470;30;5705;Lunel;20;17;37;direct;8;Vergèze - Codognan (15 min), Lunel-Viel (20 min), Gallargues-le-Montueux (15 min);3021;359;3008;54
+Le Cailar;30740;30;2578;Lunel;20;17;37;direct;8;Vergèze - Codognan (20 min), Gallargues-le-Montueux (20 min);2988;137;2395;7
+Agde;34300;34;29939;Agde;5;33;38;direct;4;Marseillan Plage (15 min), Vias (15 min);3827;2136;3522;8472
+Aubais;30250;30;2925;Lunel-Viel;20;19;39;direct;4;Vergèze - Codognan (20 min), Gallargues-le-Montueux (15 min);3038;163;2376;24
+Galargues;34160;34;752;Lunel-Viel;20;19;39;direct;4;;2908;32;;1
+Saint-Drézéry;34160;34;3006;Lunel-Viel;20;19;39;direct;4;;3913;132;3068;14
+Saussines;34160;34;1001;Lunel-Viel;20;19;39;direct;4;;3019;53;;3
+Villevieille;30250;30;1889;Lunel-Viel;20;19;39;direct;4;Gallargues-le-Montueux (20 min);3034;115;2531;10
+Aubord;30620;30;2253;Vergèze - Codognan;15;25;40;direct;6;Saint-Césaire (15 min), Nîmes (20 min), Milhaud (10 min);2814;95;2205;9
+Beauvoisin;30640;30;6066;Vergèze - Codognan;15;25;40;direct;6;Gallargues-le-Montueux (20 min), Milhaud (20 min);2854;288;1989;31
+Bernis;30620;30;3286;Vergèze - Codognan;15;25;40;direct;6;Saint-Césaire (15 min), Milhaud (10 min), Gallargues-le-Montueux (20 min);2760;185;2444;36
+Calvisson;30420;30;6486;Vergèze - Codognan;15;25;40;direct;6;Gallargues-le-Montueux (20 min);3246;349;2908;257
+Congénies;30111;30;1617;Vergèze - Codognan;15;25;40;direct;6;Gallargues-le-Montueux (20 min);2996;78;;4
+Nages-et-Solorgues;30114;30;2212;Vergèze - Codognan;15;25;40;direct;6;Gallargues-le-Montueux (20 min), Milhaud (20 min);3500;121;;3
+Uchaud;30620;30;4879;Vergèze - Codognan;15;25;40;direct;6;Saint-Césaire (20 min), Milhaud (15 min), Gallargues-le-Montueux (20 min);2659;234;2164;63
+Bessan;34550;34;5838;Agde;10;33;43;direct;4;Vias (10 min), Marseillan Plage (20 min);2377;348;1744;32
+Vias;34450;34;5952;Agde;10;33;43;direct;4;Vias (5 min);2926;645;3481;183
+Nîmes;30000;30;151839;Nîmes;10;34;44;direct;6;Saint-Césaire (20 min);2852;3116;2120;8873
+Aujargues;30250;30;815;Vergèze - Codognan;20;25;45;direct;6;Gallargues-le-Montueux (20 min);3192;50;;2
+Boissières;30114;30;588;Vergèze - Codognan;20;25;45;direct;6;Milhaud (20 min);2814;37;;0
+Clarensac;30870;30;4386;Vergèze - Codognan;20;25;45;direct;6;Saint-Césaire (20 min), Fons - Saint-Mamert (20 min);2910;229;2510;28
+Junas;30250;30;1343;Vergèze - Codognan;20;25;45;direct;6;Gallargues-le-Montueux (15 min);3148;68;;0
+Langlade;30980;30;2329;Vergèze - Codognan;20;25;45;direct;6;Saint-Césaire (20 min), Milhaud (15 min);3303;106;2779;10
+Milhaud;30540;30;6297;Vergèze - Codognan;20;25;45;direct;6;Saint-Césaire (10 min), Nîmes (20 min), Milhaud (5 min);2586;291;2135;60
+Saint-Côme-et-Maruéjols;30870;30;798;Vergèze - Codognan;20;25;45;direct;6;Fons - Saint-Mamert (20 min);2250;23;;2
+Saint-Dionisy;30980;30;1058;Vergèze - Codognan;20;25;45;direct;6;Saint-Césaire (20 min), Milhaud (20 min);3240;37;;2
+Vauvert;30600;30;11671;Vergèze - Codognan;20;25;45;direct;6;Gallargues-le-Montueux (20 min);2605;517;2268;167
+Florensac;34510;34;5254;Agde;15;33;48;direct;4;Marseillan Plage (20 min), Vias (20 min);2465;394;1908;26
+Bouillargues;30230;30;6070;Nîmes;15;34;49;direct;6;Saint-Césaire (20 min);2735;256;2511;47
+Caissargues;30132;30;4079;Nîmes;15;34;49;direct;6;Saint-Césaire (15 min), Milhaud (15 min);2677;170;2581;15
+Rodilhan;30230;30;2799;Nîmes;15;34;49;direct;6;Saint-Césaire (20 min), Nîmes Pont du Gard (20 min);2687;139;2601;40
+Béziers;34500;34;81545;Béziers;5;45;50;direct;4;;2222;2663;1592;4553
+Marseillan;34340;34;8414;Marseillan Plage;10;40;50;direct;3;Agde (15 min), Vias (20 min);3676;755;3930;889
+Nézignan-l'Évêque;34120;34;1718;Agde;20;33;53;direct;4;Vias (20 min);2728;138;2081;7
+Pomérols;34810;34;2299;Agde;20;33;53;direct;4;Marseillan Plage (20 min), Vias (20 min);2662;309;1594;13
+Portiragnes;34420;34;3530;Agde;20;33;53;direct;4;Vias (15 min);3483;549;2773;92
+Saint-Thibéry;34630;34;3132;Agde;20;33;53;direct;4;Vias (20 min);2320;240;1575;7
+Garons;30128;30;5381;Nîmes;20;34;54;direct;6;Saint-Césaire (20 min);2656;193;2512;46
+Caveirac;30820;30;4408;Saint-Césaire;15;41;56;direct;5;Fons - Saint-Mamert (20 min), Milhaud (20 min);3063;226;3037;14
+Pinet;34850;34;2049;Marseillan Plage;20;40;60;direct;3;;2625;125;1417;5
+Redessan;30129;30;4211;Nîmes Pont du Gard;10;50;60;direct;4;;2389;183;1967;15
+Sauvian;34410;34;5608;Béziers;15;45;60;direct;4;;2820;316;2866;30
+Villeneuve-lès-Béziers;34420;34;4500;Béziers;15;45;60;direct;4;Vias (20 min);2087;304;2117;104
+Fons;30730;30;1735;Fons - Saint-Mamert;5;56;61;1 correspondance;5;;2591;90;;1
+Gajan;30730;30;789;Fons - Saint-Mamert;5;56;61;1 correspondance;5;;2532;33;1958;5
+Générac;30510;30;4046;Saint-Césaire;20;41;61;direct;5;Milhaud (20 min);2478;212;2360;46
+Saint-Bauzély;30730;30;678;Fons - Saint-Mamert;5;56;61;1 correspondance;5;;2220;36;;2
+Tarascon;13150;13;15396;Tarascon;5;59;64;direct;4;;2344;437;1500;383
+Boujan-sur-Libron;34760;34;3619;Béziers;20;45;65;direct;4;;2322;151;2304;49
+Cers;34420;34;2503;Béziers;20;45;65;direct;4;Vias (20 min);2519;118;2491;9
+Colombiers;34440;34;2814;Béziers;20;45;65;direct;4;;2718;161;3029;18
+Corneilhan;34490;34;1622;Béziers;20;45;65;direct;4;;2209;110;;3
+Jonquières-Saint-Vincent;30300;30;3875;Nîmes Pont du Gard;15;50;65;direct;4;Tarascon (20 min);2438;158;2541;43
+Lespignan;34710;34;3414;Béziers;20;45;65;direct;4;;1971;295;1941;19
+Lignan-sur-Orb;34490;34;3227;Béziers;20;45;65;direct;4;;2474;200;2503;5
+Manduel;30129;30;7044;Nîmes Pont du Gard;15;50;65;direct;4;;2738;324;2169;10
+Maraussan;34370;34;4789;Béziers;20;45;65;direct;4;;2340;302;1516;36
+Narbonne;11100;11;57587;Narbonne;5;60;65;direct;4;;2655;2096;2176;3658
+Nissan-lez-Enserune;34440;34;4124;Béziers;20;45;65;direct;4;;2059;325;1347;26
+Sérignan;34410;34;8588;Béziers;20;45;65;direct;4;;2940;568;3319;203
+Vendres;34350;34;2616;Béziers;20;45;65;direct;4;;3167;297;4098;39
+La Calmette;30190;30;2604;Fons - Saint-Mamert;10;56;66;1 correspondance;5;;2495;107;2412;30
+La Rouvière;30190;30;693;Fons - Saint-Mamert;10;56;66;1 correspondance;5;;2542;32;;0
+Montagnac;30350;30;249;Fons - Saint-Mamert;10;56;66;1 correspondance;5;;2404;11;;1
+Montignargues;30190;30;556;Fons - Saint-Mamert;10;56;66;1 correspondance;5;;3026;21;;0
+Parignargues;30730;30;629;Fons - Saint-Mamert;10;56;66;1 correspondance;5;;2390;30;;2
+Saint-Geniès-de-Malgoirès;30190;30;3225;Fons - Saint-Mamert;10;56;66;1 correspondance;5;;2317;136;1722;24
+Saint-Mamert-du-Gard;30730;30;1604;Fons - Saint-Mamert;10;56;66;1 correspondance;5;;2600;95;2146;14
+Beaucaire;30300;30;15692;Tarascon;10;59;69;direct;4;;2340;523;1135;390
+Bezouce;30320;30;2348;Nîmes Pont du Gard;20;50;70;direct;4;;2525;110;1804;17
+Cabrières;30210;30;1817;Nîmes Pont du Gard;20;50;70;direct;4;;2923;93;;0
+Marguerittes;30320;30;8346;Nîmes Pont du Gard;20;50;70;direct;4;;2629;350;2406;86
+Montfrin;30490;30;3122;Nîmes Pont du Gard;20;50;70;direct;4;Tarascon (20 min);2142;194;1889;13
+Saint-Gervasy;30320;30;1984;Nîmes Pont du Gard;20;50;70;direct;4;;2665;108;2250;13
+Aigremont;30350;30;782;Fons - Saint-Mamert;15;56;71;1 correspondance;5;;2429;45;;0
+Combas;30250;30;780;Fons - Saint-Mamert;15;56;71;1 correspondance;5;;2417;39;;0
+Dions;30190;30;527;Fons - Saint-Mamert;15;56;71;1 correspondance;5;;2043;49;;1
+Mauressargues;30350;30;188;Fons - Saint-Mamert;15;56;71;1 correspondance;5;;2415;16;;0
+Montpezat;30730;30;1402;Fons - Saint-Mamert;15;56;71;1 correspondance;5;;2464;71;;2
+Moulézan;30350;30;637;Fons - Saint-Mamert;15;56;71;1 correspondance;5;;2334;54;1812;5
+Saint-Chaptes;30190;30;2055;Fons - Saint-Mamert;15;56;71;1 correspondance;5;;2551;96;1194;5
+Sauzet;30190;30;853;Fons - Saint-Mamert;15;56;71;1 correspondance;5;;2497;38;;2
+Souvignargues;30250;30;957;Fons - Saint-Mamert;15;56;71;1 correspondance;5;;2876;40;;1
+Montblanc;34290;34;2932;Vias;20;52;72;direct;3;;2505;241;2049;15
+Saint-Laurent-d'Aigouze;30220;30;3690;Gallargues-le-Montueux;20;53;73;1 correspondance;2;;3300;246;2782;34
+Saint-Pierre-de-Mézoargues;13150;13;229;Tarascon;15;59;74;direct;4;;2878;9;;1
+Vallabrègues;30300;30;1375;Tarascon;15;59;74;direct;4;;2240;88;;4
+Coursan;11110;11;5737;Narbonne;15;60;75;direct;4;;1883;401;1317;56
+Cuxac-d'Aude;11590;11;4079;Narbonne;15;60;75;direct;4;;1771;333;1978;65
+Vinassan;11110;11;2662;Narbonne;15;60;75;direct;4;;2444;164;2061;32
+Boucoiran-et-Nozières;30190;30;991;Fons - Saint-Mamert;20;56;76;1 correspondance;5;;1890;44;;1
+Bourdic;30190;30;359;Fons - Saint-Mamert;20;56;76;1 correspondance;5;;3110;19;;0
+Brignon;30190;30;701;Fons - Saint-Mamert;20;56;76;1 correspondance;5;;1934;48;;4
+Cannes-et-Clairan;30260;30;617;Fons - Saint-Mamert;20;56;76;1 correspondance;5;;2613;32;;0
+Collorgues;30190;30;671;Fons - Saint-Mamert;20;56;76;1 correspondance;5;;2725;40;;0
+Crespian;30260;30;522;Fons - Saint-Mamert;20;56;76;1 correspondance;5;;2858;29;;0
+Domessargues;30350;30;782;Fons - Saint-Mamert;20;56;76;1 correspondance;5;;2500;39;;1
+Fontanès;30250;30;700;Fons - Saint-Mamert;20;56;76;1 correspondance;5;;2314;38;;3
+Lédignan;30350;30;1516;Fons - Saint-Mamert;20;56;76;1 correspondance;5;;2050;73;;0
+Maruéjols-lès-Gardon;30350;30;259;Fons - Saint-Mamert;20;56;76;1 correspondance;5;;2246;8;;2
+Montmirat;30260;30;469;Fons - Saint-Mamert;20;56;76;1 correspondance;5;;2417;26;;0
+Moussac;30190;30;1564;Fons - Saint-Mamert;20;56;76;1 correspondance;5;;2528;82;;1
+Ners;30360;30;830;Fons - Saint-Mamert;20;56;76;1 correspondance;5;;2130;52;;1
+Saint-Bénézet;30350;30;290;Fons - Saint-Mamert;20;56;76;1 correspondance;5;;2268;15;;0
+Saint-Dézéry;30190;30;457;Fons - Saint-Mamert;20;56;76;1 correspondance;5;;2297;26;;0
+Saint-Théodorit;30260;30;553;Fons - Saint-Mamert;20;56;76;1 correspondance;5;;2573;23;1845;5
+Sainte-Anastasie;30190;30;1738;Fons - Saint-Mamert;20;56;76;1 correspondance;5;;2536;93;;2
+Savignargues;30350;30;238;Fons - Saint-Mamert;20;56;76;1 correspondance;5;;2189;20;;0
+Vic-le-Fesq;30260;30;592;Fons - Saint-Mamert;20;56;76;1 correspondance;5;;2807;32;;1
+Boulbon;13150;13;1543;Tarascon;20;59;79;direct;4;;3415;68;;4
+Comps;30300;30;1688;Tarascon;20;59;79;direct;4;;2675;102;;4
+Fontvieille;13990;13;3571;Tarascon;20;59;79;direct;4;;4167;199;3439;34
+Graveson;13690;13;4698;Tarascon;20;59;79;direct;4;;3314;217;2429;25
+Maillane;13910;13;2775;Tarascon;20;59;79;direct;4;;3688;106;3267;18
+Mas-Blanc-des-Alpilles;13103;13;564;Tarascon;20;59;79;direct;4;;4035;20;;0
+Paradou;13520;13;2159;Tarascon;20;59;79;direct;4;;4709;173;4000;13
+Saint-Étienne-du-Grès;13103;13;2489;Tarascon;20;59;79;direct;4;;3679;107;7567;41
+Théziers;30390;30;1087;Tarascon;20;59;79;direct;4;;2540;50;1800;5
+Armissan;11110;11;1461;Narbonne;20;60;80;direct;4;;2221;74;;1
+Bages;11100;11;720;Narbonne;20;60;80;direct;4;;2586;57;2914;5
+Marcorignan;11120;11;1333;Narbonne;20;60;80;direct;4;;2159;89;;3
+Montredon-des-Corbières;11100;11;1485;Narbonne;20;60;80;direct;4;;2226;74;1817;7
+Moussan;11120;11;2093;Narbonne;20;60;80;direct;4;;2268;144;2491;5

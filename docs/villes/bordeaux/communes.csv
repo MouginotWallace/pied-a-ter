@@ -1,562 +1,562 @@
-﻿Commune;Code postal;Département;Habitants;Gare conseillée;Voiture (min max);Gare vers Bordeaux Saint-Jean (min);Voiture + train (min max);Trajet;Départs utiles le matin;Autres gares à 20 min ou moins
-Cenon;33150;33;26834;Cenon;5;5;10;direct;15;Sainte-Eulalie - Carbon-Blanc (15 min), Bègles (20 min), Bassens (20 min), La Grave d'Ambarès (20 min), Bruges (20 min)
-Pessac;33600;33;67339;Pessac;5;8;13;direct;9;Talence Médoquine (10 min), Mérignac Arlac (10 min), Pessac Alouette (15 min), Le Bouscat - Saint-Germaine (20 min), Bruges (20 min)
-Bassens;33530;33;8435;Bassens;5;9;14;direct;4;Sainte-Eulalie - Carbon-Blanc (10 min), Cenon (20 min), La Gorp (15 min), Bruges (15 min), La Grave d'Ambarès (20 min), Le Bouscat - Saint-Germaine (20 min), Blanquefort (20 min)
-Floirac;33270;33;18300;Cenon;10;5;15;direct;15;Bègles (15 min), Bassens (20 min), Sainte-Eulalie - Carbon-Blanc (20 min), Villenave-d'Ornon (20 min)
-Talence;33400;33;46338;Talence Médoquine;10;6;16;direct;9;Bègles (15 min), Pessac (15 min), Pessac Alouette (20 min), Mérignac Arlac (20 min)
-Bègles;33130;33;31831;Bègles;10;7;17;direct;19;Cenon (20 min), Talence Médoquine (20 min), Pessac Alouette (20 min), Sainte-Eulalie - Carbon-Blanc (20 min), Villenave-d'Ornon (20 min), Saint-Médard-d'Eyrans (20 min)
-Villenave-d'Ornon;33140;33;42545;Bègles;10;7;17;direct;19;Talence Médoquine (15 min), Pessac Alouette (15 min), Villenave-d'Ornon (15 min), Pessac (20 min), Cadaujac (15 min), Mérignac Arlac (20 min), Gazinet Cestas (20 min), Saint-Médard-d'Eyrans (15 min), Beautiran (20 min)
-Carbon-Blanc;33560;33;8331;Sainte-Eulalie - Carbon-Blanc;5;13;18;direct;4;Bassens (10 min), Cenon (15 min), La Gorp (15 min), La Grave d'Ambarès (15 min), Saint-Loubès (20 min), Le Bouscat - Saint-Germaine (20 min), Saint-André-de-Cubzac (20 min), Cubzac-les-Ponts (20 min), Bruges (20 min), Aubie - Saint-Antoine (20 min)
-Ambarès-et-Lagrave;33440;33;17644;La Gorp;5;14;19;direct;4;Sainte-Eulalie - Carbon-Blanc (10 min), Bassens (15 min), La Grave d'Ambarès (10 min), Cenon (20 min), Saint-Loubès (15 min), Saint-André-de-Cubzac (20 min), Cubzac-les-Ponts (20 min), Bruges (20 min), Aubie - Saint-Antoine (20 min)
-Artigues-près-Bordeaux;33370;33;8687;Cenon;15;5;20;direct;15;Sainte-Eulalie - Carbon-Blanc (15 min), Bègles (20 min), Bassens (20 min), La Grave d'Ambarès (20 min), Saint-Loubès (20 min), Bruges (20 min)
-Lormont;33310;33;25769;Cenon;15;5;20;direct;15;Sainte-Eulalie - Carbon-Blanc (10 min), Bassens (15 min), Bègles (20 min), Bruges (10 min), La Grave d'Ambarès (15 min), Le Bouscat - Saint-Germaine (15 min), La Gorp (20 min), Saint-Loubès (20 min), Saint-André-de-Cubzac (20 min), Cubzac-les-Ponts (20 min), Blanquefort (20 min), Aubie - Saint-Antoine (20 min), Gauriaguet (20 min)
-Montussan;33450;33;3628;Cenon;15;5;20;direct;15;Bassens (20 min), Saint-Loubès (15 min), Sainte-Eulalie - Carbon-Blanc (20 min), Saint-Sulpice - Izon (15 min), Vayres (15 min), Bruges (20 min)
-Yvrac;33370;33;2899;Cenon;15;5;20;direct;15;Sainte-Eulalie - Carbon-Blanc (15 min), Bègles (20 min), Bassens (20 min), Saint-Loubès (15 min), La Gorp (20 min), La Grave d'Ambarès (20 min), Saint-Sulpice - Izon (20 min), Bruges (20 min), Vayres (20 min)
-Cadaujac;33140;33;6909;Cadaujac;5;16;21;direct;4;Villenave-d'Ornon (10 min), Bègles (20 min), Saint-Médard-d'Eyrans (15 min), Beautiran (20 min)
-Bouliac;33270;33;3804;Bègles;15;7;22;direct;19;Cenon (20 min), Sainte-Eulalie - Carbon-Blanc (20 min), Villenave-d'Ornon (20 min)
-Saint-Vincent-de-Paul;33440;33;1067;Sainte-Eulalie - Carbon-Blanc;10;13;23;direct;4;La Grave d'Ambarès (10 min), Cenon (20 min), La Gorp (15 min), Saint-André-de-Cubzac (10 min), Cubzac-les-Ponts (10 min), Bassens (20 min), Saint-Loubès (15 min), Aubie - Saint-Antoine (15 min), Bruges (20 min), Gauriaguet (15 min)
-Sainte-Eulalie;33560;33;4915;Sainte-Eulalie - Carbon-Blanc;10;13;23;direct;4;Saint-Loubès (10 min), Cenon (20 min), La Gorp (15 min), Bassens (20 min), La Grave d'Ambarès (15 min), Saint-André-de-Cubzac (20 min), Saint-Sulpice - Izon (20 min), Cubzac-les-Ponts (20 min), Bruges (20 min), Aubie - Saint-Antoine (20 min)
-Saint-Loubès;33450;33;10027;Saint-Loubès;5;19;24;direct;4;Sainte-Eulalie - Carbon-Blanc (15 min), Saint-Sulpice - Izon (10 min), La Grave d'Ambarès (15 min), La Gorp (20 min), Saint-André-de-Cubzac (20 min), Cubzac-les-Ponts (20 min)
-Beychac-et-Caillau;33750;33;2625;Cenon;20;5;25;direct;15;Vayres (10 min), Saint-Loubès (20 min), Saint-Sulpice - Izon (20 min)
-Carignan-de-Bordeaux;33360;33;4388;Cenon;20;5;25;direct;15;Bègles (20 min)
-Fargues-Saint-Hilaire;33370;33;3543;Cenon;20;5;25;direct;15;Bègles (20 min), Sainte-Eulalie - Carbon-Blanc (20 min)
-Latresne;33360;33;3714;Cenon;20;5;25;direct;15;Bègles (20 min), Sainte-Eulalie - Carbon-Blanc (20 min)
-Pompignac;33370;33;3577;Cenon;20;5;25;direct;15;Saint-Sulpice - Izon (20 min), Vayres (20 min)
-Sallebœuf;33370;33;2767;Cenon;20;5;25;direct;15;Vayres (15 min), Saint-Sulpice - Izon (20 min)
-Tresses;33370;33;5290;Cenon;20;5;25;direct;15;Bègles (20 min), Sainte-Eulalie - Carbon-Blanc (20 min), Saint-Loubès (20 min), Vayres (20 min)
-Bruges;33520;33;20020;Le Bouscat - Saint-Germaine;5;21;26;direct;15;Bruges (5 min), Cenon (20 min), Bassens (20 min), Pessac Alouette (20 min), Mérignac Arlac (20 min), Sainte-Eulalie - Carbon-Blanc (20 min), La Grave d'Ambarès (20 min), Blanquefort (15 min)
-Cestas;33610;33;16666;Gazinet Cestas;10;16;26;direct;6;Pessac Alouette (15 min), Talence Médoquine (20 min), Pessac (20 min)
-Gradignan;33170;33;26952;Talence Médoquine;20;6;26;direct;9;Bègles (20 min), Pessac (20 min), Pessac Alouette (20 min), Villenave-d'Ornon (20 min)
-Beautiran;33640;33;2488;Beautiran;5;22;27;direct;8;Cadaujac (20 min), Portets (10 min), Saint-Médard-d'Eyrans (15 min), Arbanats (15 min)
-Camblanes-et-Meynac;33360;33;3181;Bègles;20;7;27;direct;19;
-Canéjan;33610;33;5756;Pessac Alouette;15;12;27;direct;7;Talence Médoquine (20 min), Pessac (20 min), Gazinet Cestas (15 min)
-Castres-Gironde;33640;33;2695;Beautiran;5;22;27;direct;8;Portets (5 min), Cadaujac (20 min), Saint-Médard-d'Eyrans (15 min), Arbanats (15 min), Podensac (20 min)
-Cénac;33360;33;2195;Bègles;20;7;27;direct;19;
-Martillac;33650;33;3659;Bègles;20;7;27;direct;19;Cadaujac (15 min), Saint-Médard-d'Eyrans (10 min), Villenave-d'Ornon (20 min), Beautiran (15 min), Portets (20 min)
-Quinsac;33360;33;2217;Bègles;20;7;27;direct;19;
-Saint-André-de-Cubzac;33240;33;12626;Saint-André-de-Cubzac;5;22;27;direct;6;Sainte-Eulalie - Carbon-Blanc (15 min), Cubzac-les-Ponts (10 min), La Grave d'Ambarès (15 min), La Gorp (20 min), Saint-Loubès (20 min), Aubie - Saint-Antoine (15 min), Gauriaguet (15 min), Cavignac (20 min)
-Saint-Sulpice-et-Cameyrac;33450;33;4881;Saint-Sulpice - Izon;5;22;27;direct;4;Saint-Loubès (10 min), Vayres (20 min)
-Cubzac-les-Ponts;33240;33;2693;Cubzac-les-Ponts;5;23;28;direct;4;La Grave d'Ambarès (10 min), Sainte-Eulalie - Carbon-Blanc (15 min), La Gorp (15 min), Saint-André-de-Cubzac (10 min), Bassens (20 min), Saint-Loubès (15 min), Aubie - Saint-Antoine (20 min), Gauriaguet (20 min)
-Libourne;33500;33;25036;Libourne;5;23;28;direct;11;Vayres (15 min), Saint-Émilion (15 min)
-Mérignac;33700;33;78090;Mérignac Arlac;15;13;28;direct;12;Pessac (20 min), Pessac Alouette (20 min), Le Bouscat - Saint-Germaine (15 min), Bruges (15 min)
-Marcheprime;33380;33;5696;Marcheprime;5;24;29;direct;6;Biganos Facture (20 min)
-Saint-Louis-de-Montferrand;33440;33;2051;La Gorp;15;14;29;direct;4;Bassens (20 min), Sainte-Eulalie - Carbon-Blanc (20 min), La Grave d'Ambarès (20 min), Saint-André-de-Cubzac (20 min), Cubzac-les-Ponts (20 min)
-Ayguemorte-les-Graves;33640;33;1425;Saint-Médard-d'Eyrans;5;26;31;direct;5;Beautiran (10 min), Villenave-d'Ornon (20 min), Cadaujac (20 min), Portets (15 min), Arbanats (20 min), Podensac (20 min)
-Biganos;33380;33;11431;Biganos Facture;5;26;31;direct;9;Marcheprime (20 min), Le Teich (15 min), Gujan-Mestras (20 min)
-Le Bouscat;33110;33;25081;Le Bouscat - Saint-Germaine;10;21;31;direct;15;Talence Médoquine (20 min), Bruges (10 min), Sainte-Eulalie - Carbon-Blanc (20 min), Blanquefort (20 min)
-Léognan;33850;33;10670;Cadaujac;15;16;31;direct;4;Villenave-d'Ornon (20 min), Saint-Médard-d'Eyrans (20 min)
-Saint-Médard-d'Eyrans;33650;33;3409;Saint-Médard-d'Eyrans;5;26;31;direct;5;Bègles (20 min), Cadaujac (15 min), Villenave-d'Ornon (20 min), Beautiran (15 min), Portets (20 min)
-Asques;33240;33;440;Saint-André-de-Cubzac;10;22;32;direct;6;Sainte-Eulalie - Carbon-Blanc (20 min), Cubzac-les-Ponts (15 min), La Grave d'Ambarès (20 min), Aubie - Saint-Antoine (20 min)
-Eysines;33320;33;24825;Pessac Alouette;20;12;32;direct;7;Le Bouscat - Saint-Germaine (15 min), Bruges (15 min), Blanquefort (15 min)
-Isle-Saint-Georges;33640;33;502;Beautiran;10;22;32;direct;8;Saint-Médard-d'Eyrans (10 min), Cadaujac (20 min), Portets (20 min)
-Izon;33450;33;6374;Saint-Sulpice - Izon;10;22;32;direct;4;Saint-Loubès (15 min), Vayres (15 min)
-Le Haillan;33185;33;11392;Pessac Alouette;20;12;32;direct;7;Mérignac Arlac (20 min), Le Bouscat - Saint-Germaine (15 min), Bruges (20 min)
-Portets;33640;33;2618;Beautiran;10;22;32;direct;8;Portets (5 min), Arbanats (10 min), Saint-Médard-d'Eyrans (20 min), Podensac (20 min)
-Saint-Gervais;33240;33;1983;Saint-André-de-Cubzac;10;22;32;direct;6;Sainte-Eulalie - Carbon-Blanc (20 min), Cubzac-les-Ponts (15 min), La Grave d'Ambarès (20 min), Aubie - Saint-Antoine (15 min), Gauriaguet (15 min)
-Saint-Romain-la-Virvée;33240;33;956;Saint-André-de-Cubzac;10;22;32;direct;6;Sainte-Eulalie - Carbon-Blanc (20 min), Cubzac-les-Ponts (15 min), La Grave d'Ambarès (20 min), Aubie - Saint-Antoine (15 min), Gauriaguet (20 min)
-Saint-Selve;33650;33;3746;Beautiran;10;22;32;direct;8;Saint-Médard-d'Eyrans (15 min), Portets (15 min), Arbanats (20 min), Podensac (20 min)
-Vayres;33870;33;4615;Vayres;5;27;32;direct;4;Saint-Sulpice - Izon (20 min), Libourne (20 min), Saint-Émilion (20 min)
-Ambès;33810;33;3313;Sainte-Eulalie - Carbon-Blanc;20;13;33;direct;4;La Gorp (20 min), La Grave d'Ambarès (20 min), Saint-André-de-Cubzac (20 min), Cubzac-les-Ponts (20 min)
-Cadillac-en-Fronsadais;33240;33;1336;Sainte-Eulalie - Carbon-Blanc;20;13;33;direct;4;Saint-André-de-Cubzac (15 min), La Grave d'Ambarès (20 min), Cubzac-les-Ponts (20 min), Aubie - Saint-Antoine (20 min), Gauriaguet (20 min)
-Fronsac;33126;33;1130;Libourne;10;23;33;direct;11;Vayres (20 min)
-La Lande-de-Fronsac;33240;33;2729;Sainte-Eulalie - Carbon-Blanc;20;13;33;direct;4;Saint-André-de-Cubzac (15 min), Cubzac-les-Ponts (15 min), La Grave d'Ambarès (20 min), Aubie - Saint-Antoine (15 min), Gauriaguet (20 min)
-Marsas;33620;33;1247;Sainte-Eulalie - Carbon-Blanc;20;13;33;direct;4;Gauriaguet (10 min), Saint-André-de-Cubzac (20 min), Aubie - Saint-Antoine (15 min), Saint-Mariens - Saint-Yzan (15 min), Cavignac (10 min)
-Peujard;33240;33;2195;Sainte-Eulalie - Carbon-Blanc;20;13;33;direct;4;Saint-André-de-Cubzac (15 min), Aubie - Saint-Antoine (10 min), La Grave d'Ambarès (20 min), Gauriaguet (10 min), Cubzac-les-Ponts (20 min), Saint-Mariens - Saint-Yzan (20 min), Cavignac (15 min)
-Pomerol;33500;33;608;Libourne;10;23;33;direct;11;Saint-Émilion (15 min), Coutras (20 min)
-Saillans;33141;33;369;Libourne;10;23;33;direct;11;
-Saint-Laurent-d'Arce;33240;33;1580;Sainte-Eulalie - Carbon-Blanc;20;13;33;direct;4;Saint-André-de-Cubzac (15 min), Cubzac-les-Ponts (15 min), La Grave d'Ambarès (20 min), Gauriaguet (10 min), Aubie - Saint-Antoine (15 min), Cavignac (20 min)
-Saint-Michel-de-Fronsac;33126;33;509;Libourne;10;23;33;direct;11;
-Val de Virvée;33240;33;3793;Sainte-Eulalie - Carbon-Blanc;20;13;33;direct;4;Saint-André-de-Cubzac (15 min), Aubie - Saint-Antoine (10 min), La Grave d'Ambarès (20 min), Gauriaguet (10 min), Cubzac-les-Ponts (20 min), Saint-Mariens - Saint-Yzan (20 min), Cavignac (15 min)
-Virsac;33240;33;1304;Sainte-Eulalie - Carbon-Blanc;20;13;33;direct;4;Saint-André-de-Cubzac (15 min), Aubie - Saint-Antoine (10 min), La Grave d'Ambarès (20 min), Gauriaguet (10 min), Cubzac-les-Ponts (20 min), Saint-Mariens - Saint-Yzan (20 min), Cavignac (20 min)
-Blanquefort;33290;33;17215;Blanquefort;5;30;35;direct;11;Bruges (10 min), Le Bouscat - Saint-Germaine (15 min), Parempuyre (15 min)
-Cérons;33720;33;2126;Cérons;5;30;35;direct;8;Podensac (10 min), Arbanats (15 min), Barsac (10 min), Langon (20 min)
-Saint-Jean-d'Illac;33127;33;9616;Gazinet Cestas;20;16;36;direct;6;
-Arveyres;33500;33;2056;Vayres;10;27;37;direct;4;Libourne (15 min), Saint-Sulpice - Izon (20 min), Saint-Émilion (20 min)
-Cadarsac;33750;33;342;Vayres;10;27;37;direct;4;Libourne (15 min), Saint-Émilion (20 min)
-La Brède;33650;33;4386;Beautiran;15;22;37;direct;8;Cadaujac (20 min), Saint-Médard-d'Eyrans (15 min), Portets (20 min)
-Langoiran;33550;33;2215;Beautiran;15;22;37;direct;8;Portets (10 min), Arbanats (15 min), Cérons (20 min), Podensac (20 min)
-Le Tourne;33550;33;833;Beautiran;15;22;37;direct;8;Portets (10 min), Arbanats (15 min), Podensac (20 min)
-Mouillac;33240;33;90;Saint-André-de-Cubzac;15;22;37;direct;6;Aubie - Saint-Antoine (15 min), Gauriaguet (15 min), Cavignac (20 min)
-Prignac-et-Marcamps;33710;33;1494;Saint-André-de-Cubzac;15;22;37;direct;6;Cubzac-les-Ponts (15 min), Aubie - Saint-Antoine (15 min), Gauriaguet (15 min)
-Saint-Germain-du-Puch;33750;33;2304;Vayres;10;27;37;direct;4;Saint-Sulpice - Izon (20 min), Libourne (20 min), Saint-Émilion (20 min)
-Saint-Morillon;33650;33;1834;Beautiran;15;22;37;direct;8;Saint-Médard-d'Eyrans (20 min), Portets (20 min), Arbanats (20 min)
-La Rivière;33126;33;409;Libourne;15;23;38;direct;11;
-Lalande-de-Pomerol;33500;33;618;Libourne;15;23;38;direct;11;Saint-Émilion (15 min), Vayres (20 min), Coutras (20 min)
-Les Billaux;33500;33;1174;Libourne;15;23;38;direct;11;Vayres (15 min), Saint-Émilion (20 min)
-Lugon-et-l'Île-du-Carnay;33240;33;1395;Libourne;15;23;38;direct;11;Saint-André-de-Cubzac (20 min)
-Montagne;33570;33;1510;Libourne;15;23;38;direct;11;Saint-Émilion (15 min), Coutras (20 min), Castillon-la-Bataille (20 min)
-Néac;33500;33;331;Libourne;15;23;38;direct;11;Saint-Émilion (15 min), Coutras (20 min)
-Saint-Aignan;33126;33;192;Libourne;15;23;38;direct;11;
-Saint-Germain-de-la-Rivière;33240;33;392;Libourne;15;23;38;direct;11;Saint-André-de-Cubzac (20 min)
-Saint-Hippolyte;33330;33;118;Saint-Émilion;5;33;38;direct;4;Libourne (20 min), Castillon-la-Bataille (15 min), Lamothe-Montravel (20 min)
-Saint-Laurent-des-Combes;33330;33;231;Saint-Émilion;5;33;38;direct;4;Libourne (20 min), Castillon-la-Bataille (15 min)
-Saint-Sulpice-de-Faleyrens;33330;33;1344;Saint-Émilion;5;33;38;direct;4;Libourne (15 min), Vayres (20 min), Castillon-la-Bataille (20 min)
-Saint-Yzan-de-Soudiac;33920;33;2586;Saint-Mariens - Saint-Yzan;5;33;38;direct;6;Aubie - Saint-Antoine (20 min), Cavignac (15 min), Gauriaguet (20 min)
-Saint-Émilion;33330;33;1608;Saint-Émilion;5;33;38;direct;4;Libourne (15 min), Castillon-la-Bataille (20 min)
-Vignonet;33330;33;459;Saint-Émilion;5;33;38;direct;4;Libourne (20 min), Castillon-la-Bataille (15 min)
-Villegouge;33141;33;1325;Libourne;15;23;38;direct;11;Saint-André-de-Cubzac (20 min)
-Barsac;33720;33;2058;Cérons;10;30;40;direct;8;Barsac (5 min), Podensac (15 min), Arbanats (20 min), Langon (20 min), Saint-Macaire (20 min)
-Béguey;33410;33;1308;Cérons;10;30;40;direct;8;Podensac (10 min), Arbanats (15 min), Barsac (10 min), Langon (20 min), Saint-Macaire (20 min)
-Cadillac-sur-Garonne;33410;33;2670;Cérons;10;30;40;direct;8;Podensac (10 min), Barsac (10 min), Arbanats (20 min), Langon (20 min), Saint-Macaire (20 min)
-Gauriaguet;33240;33;1599;Gauriaguet;5;35;40;direct;4;Sainte-Eulalie - Carbon-Blanc (20 min), Saint-André-de-Cubzac (15 min), Aubie - Saint-Antoine (10 min), La Grave d'Ambarès (20 min), Cubzac-les-Ponts (20 min), Saint-Mariens - Saint-Yzan (20 min), Cavignac (15 min)
-Loupiac;33410;33;1093;Cérons;10;30;40;direct;8;Podensac (15 min), Langon (20 min), Barsac (15 min), Saint-Macaire (20 min)
-Parempuyre;33290;33;10672;Parempuyre;5;35;40;direct;4;Blanquefort (10 min), Ludon-Médoc (10 min), Bruges (20 min), Macau (15 min)
-Podensac;33720;33;3269;Cérons;10;30;40;direct;8;Podensac (5 min), Arbanats (10 min), Beautiran (20 min), Portets (20 min), Langon (20 min), Barsac (15 min)
-Rions;33410;33;1470;Cérons;10;30;40;direct;8;Podensac (10 min), Portets (20 min), Arbanats (20 min), Barsac (15 min)
-Coutras;33230;33;8678;Coutras;5;36;41;direct;6;Les Églisottes-et-Chalaures (20 min)
-Le Taillan-Médoc;33320;33;11073;Le Bouscat - Saint-Germaine;20;21;41;direct;15;Blanquefort (15 min), Bruges (20 min), Parempuyre (20 min)
-Mios;33380;33;12043;Biganos Facture;15;26;41;direct;9;Marcheprime (20 min), Le Teich (20 min)
-Arbanats;33640;33;1357;Arbanats;5;37;42;direct;4;Beautiran (15 min), Portets (10 min), Cérons (15 min), Podensac (10 min), Barsac (20 min)
-Baurech;33880;33;907;Beautiran;20;22;42;direct;8;Portets (15 min), Arbanats (20 min)
-Bourg;33710;33;2244;Saint-André-de-Cubzac;20;22;42;direct;6;
-Génissac;33420;33;2041;Vayres;15;27;42;direct;4;Libourne (20 min), Saint-Émilion (15 min)
-Haux;33550;33;840;Beautiran;20;22;42;direct;8;Portets (15 min), Arbanats (20 min)
-Illats;33720;33;1413;Beautiran;20;22;42;direct;8;Cérons (15 min), Podensac (10 min), Saint-Médard-d'Eyrans (20 min), Barsac (10 min), Arbanats (20 min), Langon (20 min)
-Langon;33210;33;7674;Langon;5;37;42;direct;8;Cérons (20 min), Saint-Macaire (10 min), Podensac (20 min), Barsac (20 min), Caudrot (20 min)
-Lansac;33710;33;663;Saint-André-de-Cubzac;20;22;42;direct;6;
-Le Teich;33470;33;9180;Le Teich;5;37;42;direct;6;Biganos Facture (15 min), Gujan-Mestras (15 min), La Hume (20 min)
-Lestiac-sur-Garonne;33550;33;585;Beautiran;20;22;42;direct;8;Cérons (15 min), Portets (15 min), Arbanats (15 min), Podensac (20 min), Barsac (20 min)
-Nérigean;33750;33;839;Vayres;15;27;42;direct;4;Libourne (20 min)
-Paillet;33550;33;1175;Beautiran;20;22;42;direct;8;Cérons (15 min), Portets (15 min), Podensac (15 min), Arbanats (20 min), Barsac (20 min)
-Pugnac;33710;33;2453;Saint-André-de-Cubzac;20;22;42;direct;6;Aubie - Saint-Antoine (20 min), Saint-Mariens - Saint-Yzan (20 min), Gauriaguet (20 min), Cavignac (20 min)
-Périssac;33240;33;1184;Saint-André-de-Cubzac;20;22;42;direct;6;Gauriaguet (15 min), Aubie - Saint-Antoine (20 min), Cavignac (20 min)
-Saint-Michel-de-Rieufret;33720;33;868;Beautiran;20;22;42;direct;8;Cérons (15 min), Portets (15 min), Podensac (10 min), Arbanats (15 min), Langon (20 min), Barsac (15 min)
-Tabanac;33550;33;1083;Beautiran;20;22;42;direct;8;Portets (15 min), Arbanats (20 min)
-Tarnès;33240;33;298;Saint-André-de-Cubzac;20;22;42;direct;6;Cubzac-les-Ponts (20 min), Libourne (20 min), Aubie - Saint-Antoine (20 min)
-Tauriac;33710;33;1342;Saint-André-de-Cubzac;20;22;42;direct;6;Cubzac-les-Ponts (20 min), Aubie - Saint-Antoine (20 min), Gauriaguet (20 min)
-Toulenne;33210;33;2881;Langon;5;37;42;direct;8;Cérons (20 min), Saint-Macaire (10 min), Barsac (15 min), Podensac (20 min), Caudrot (20 min)
-Virelade;33720;33;1124;Arbanats;5;37;42;direct;4;Beautiran (15 min), Cérons (15 min), Portets (15 min), Podensac (10 min), Barsac (20 min)
-Vérac;33240;33;883;Saint-André-de-Cubzac;20;22;42;direct;6;Libourne (20 min), Aubie - Saint-Antoine (20 min), Gauriaguet (20 min)
-Branne;33420;33;1296;Saint-Émilion;10;33;43;direct;4;Castillon-la-Bataille (20 min)
-Galgon;33133;33;3144;Libourne;20;23;43;direct;11;Gauriaguet (20 min)
-Les Artigues-de-Lussac;33570;33;1119;Libourne;20;23;43;direct;11;Coutras (15 min), Saint-Émilion (20 min), Saint-Médard-de-Guizières (20 min), Saint-Seurin-sur-l'Isle (20 min)
-Lussac;33570;33;1151;Libourne;20;23;43;direct;11;Saint-Émilion (15 min), Coutras (20 min), Saint-Médard-de-Guizières (20 min), Saint-Seurin-sur-l'Isle (20 min)
-Saint-Christophe-des-Bardes;33330;33;386;Saint-Émilion;10;33;43;direct;4;Libourne (20 min), Castillon-la-Bataille (15 min)
-Saint-Mariens;33620;33;1639;Saint-Mariens - Saint-Yzan;10;33;43;direct;6;Cavignac (10 min), Gauriaguet (15 min), Aubie - Saint-Antoine (20 min)
-Saint-Pey-d'Armens;33330;33;187;Saint-Émilion;10;33;43;direct;4;Libourne (20 min), Castillon-la-Bataille (10 min), Lamothe-Montravel (20 min)
-Saint-Savin;33920;33;3582;Saint-Mariens - Saint-Yzan;10;33;43;direct;6;Cavignac (15 min), Montendre (20 min)
-Saint-Étienne-de-Lisse;33330;33;180;Saint-Émilion;10;33;43;direct;4;Castillon-la-Bataille (10 min), Lamothe-Montravel (20 min)
-Sainte-Terre;33350;33;1883;Saint-Émilion;10;33;43;direct;4;Castillon-la-Bataille (15 min), Lamothe-Montravel (20 min)
-Savignac-de-l'Isle;33910;33;612;Libourne;20;23;43;direct;11;Coutras (20 min)
-Le Barp;33114;33;5806;Marcheprime;20;24;44;direct;6;
-Ludon-Médoc;33290;33;5578;Ludon-Médoc;5;39;44;direct;4;Parempuyre (15 min), Macau (10 min), Blanquefort (20 min), Margaux (20 min)
-Cardan;33410;33;510;Cérons;15;30;45;direct;8;Podensac (15 min), Arbanats (20 min), Barsac (20 min)
-Cubnezais;33620;33;1915;Gauriaguet;10;35;45;direct;4;Saint-André-de-Cubzac (20 min), Aubie - Saint-Antoine (15 min), Cavignac (10 min), Saint-Mariens - Saint-Yzan (20 min)
-Cézac;33620;33;2727;Gauriaguet;10;35;45;direct;4;Saint-André-de-Cubzac (20 min), Aubie - Saint-Antoine (15 min), Saint-Mariens - Saint-Yzan (15 min), Cavignac (10 min)
-Donzac;33410;33;122;Cérons;15;30;45;direct;8;Langon (20 min), Podensac (20 min), Barsac (20 min), Saint-Macaire (20 min)
-Escoussans;33760;33;273;Cérons;15;30;45;direct;8;Podensac (20 min), Barsac (20 min)
-Gabarnac;33410;33;363;Cérons;15;30;45;direct;8;Langon (15 min), Podensac (20 min), Saint-Macaire (15 min), Barsac (20 min), Caudrot (20 min)
-Laroque;33410;33;285;Cérons;15;30;45;direct;8;Podensac (15 min), Arbanats (20 min), Barsac (15 min)
-Marcenais;33620;33;863;Gauriaguet;10;35;45;direct;4;Aubie - Saint-Antoine (20 min), Saint-Mariens - Saint-Yzan (20 min), Cavignac (15 min)
-Monprimblanc;33410;33;276;Cérons;15;30;45;direct;8;Langon (20 min), Podensac (20 min), Saint-Macaire (15 min), Barsac (20 min), Caudrot (20 min)
-Omet;33410;33;280;Cérons;15;30;45;direct;8;Podensac (15 min), Barsac (20 min), Saint-Macaire (20 min)
-Saint-Genès-de-Fronsac;33240;33;994;Gauriaguet;10;35;45;direct;4;Saint-André-de-Cubzac (20 min), Aubie - Saint-Antoine (20 min), Cavignac (20 min)
-Sainte-Croix-du-Mont;33410;33;838;Cérons;15;30;45;direct;8;Langon (15 min), Podensac (20 min), Saint-Macaire (15 min), Barsac (20 min)
-Villenave-de-Rions;33550;33;374;Cérons;15;30;45;direct;8;Portets (20 min), Podensac (20 min), Barsac (20 min)
-Abzac;33230;33;2048;Coutras;10;36;46;direct;6;Saint-Médard-de-Guizières (20 min), Saint-Seurin-sur-l'Isle (20 min)
-Audenge;33980;33;9596;Biganos Facture;20;26;46;direct;9;
-Cavignac;33620;33;2372;Cavignac;5;41;46;direct;4;Saint-André-de-Cubzac (20 min), Aubie - Saint-Antoine (15 min), Saint-Mariens - Saint-Yzan (15 min), Gauriaguet (15 min)
-Gujan-Mestras;33470;33;22153;Gujan-Mestras;5;41;46;direct;6;Biganos Facture (20 min), Le Teich (15 min), La Hume (15 min), La Teste-de-Buch (20 min)
-Guîtres;33230;33;1631;Coutras;10;36;46;direct;6;
-Sablons;33910;33;1314;Coutras;10;36;46;direct;6;
-Baron;33750;33;1218;Vayres;20;27;47;direct;4;
-Camarsac;33750;33;1048;Vayres;20;27;47;direct;4;
-Camiac-et-Saint-Denis;33420;33;344;Vayres;20;27;47;direct;4;
-Croignon;33750;33;749;Vayres;20;27;47;direct;4;
-Cursan;33670;33;663;Vayres;20;27;47;direct;4;
-Espiet;33420;33;741;Vayres;20;27;47;direct;4;Saint-Émilion (20 min)
-Fargues;33210;33;1655;Langon;10;37;47;direct;8;Barsac (15 min), Podensac (20 min), Saint-Macaire (15 min)
-Preignac;33210;33;2135;Langon;10;37;47;direct;8;Cérons (15 min), Barsac (10 min), Podensac (15 min), Saint-Macaire (15 min)
-Saint-Macaire;33490;33;1981;Langon;10;37;47;direct;8;Saint-Macaire (5 min), Caudrot (15 min)
-Saint-Maixant;33490;33;2057;Langon;10;37;47;direct;8;Cérons (15 min), Saint-Macaire (10 min), Podensac (20 min), Barsac (20 min), Caudrot (20 min)
-Saint-Pierre-de-Mons;33210;33;1240;Langon;10;37;47;direct;8;Caudrot (15 min), Saint-Macaire (15 min)
-Saint-Quentin-de-Baron;33750;33;2713;Vayres;20;27;47;direct;4;Saint-Émilion (20 min)
-Verdelais;33490;33;1045;Langon;10;37;47;direct;8;Cérons (20 min), Saint-Macaire (10 min), Caudrot (15 min), Barsac (20 min)
-Bedenac;17210;17;699;Saint-Mariens - Saint-Yzan;15;33;48;direct;6;Cavignac (15 min), Gauriaguet (20 min)
-Bussac-Forêt;17210;17;1074;Saint-Mariens - Saint-Yzan;15;33;48;direct;6;Cavignac (15 min), Montendre (15 min)
-Cabara;33420;33;526;Saint-Émilion;15;33;48;direct;4;Castillon-la-Bataille (20 min)
-Castillon-la-Bataille;33350;33;3344;Castillon-la-Bataille;5;43;48;direct;4;Saint-Émilion (20 min), Lamothe-Montravel (10 min)
-Civrac-de-Blaye;33920;33;795;Saint-Mariens - Saint-Yzan;15;33;48;direct;6;Cavignac (15 min), Gauriaguet (20 min)
-Grézillac;33420;33;693;Saint-Émilion;15;33;48;direct;4;Vayres (20 min)
-Guillac;33420;33;181;Saint-Émilion;15;33;48;direct;4;
-Laruscade;33620;33;2811;Saint-Mariens - Saint-Yzan;15;33;48;direct;6;Cavignac (10 min), Gauriaguet (15 min), Aubie - Saint-Antoine (20 min)
-Les Églisottes-et-Chalaures;33230;33;2205;Les Églisottes-et-Chalaures;5;43;48;direct;2;Saint-Aigulin - La Roche-Chalais (15 min), Saint-Seurin-sur-l'Isle (20 min)
-Lugaignac;33420;33;433;Saint-Émilion;15;33;48;direct;4;
-Macau;33460;33;4576;Macau;5;43;48;direct;4;Ludon-Médoc (10 min), Parempuyre (20 min), Margaux (15 min)
-Moulon;33420;33;1068;Saint-Émilion;15;33;48;direct;4;Vayres (20 min)
-Puisseguin;33570;33;834;Saint-Émilion;15;33;48;direct;4;Castillon-la-Bataille (15 min), Saint-Médard-de-Guizières (20 min), Saint-Seurin-sur-l'Isle (20 min), Lamothe-Montravel (20 min)
-Saint-Aubin-de-Branne;33420;33;381;Saint-Émilion;15;33;48;direct;4;Castillon-la-Bataille (20 min)
-Saint-Genès-de-Castillon;33350;33;361;Saint-Émilion;15;33;48;direct;4;Castillon-la-Bataille (10 min), Lamothe-Montravel (20 min)
-Saint-Jean-de-Blaignac;33420;33;445;Saint-Émilion;15;33;48;direct;4;Castillon-la-Bataille (15 min), Lamothe-Montravel (20 min)
-Saint-Magne-de-Castillon;33350;33;2165;Saint-Émilion;15;33;48;direct;4;Castillon-la-Bataille (10 min), Lamothe-Montravel (15 min)
-Sainte-Colombe;33350;33;423;Saint-Émilion;15;33;48;direct;4;Castillon-la-Bataille (10 min), Lamothe-Montravel (15 min)
-Tizac-de-Curton;33420;33;383;Saint-Émilion;15;33;48;direct;4;Vayres (20 min)
-Ychoux;40160;40;2338;Ychoux;5;44;49;direct;3;
-Camps-sur-l'Isle;33660;33;621;Saint-Médard-de-Guizières;5;45;50;direct;4;Saint-Seurin-sur-l'Isle (10 min), Les Églisottes-et-Chalaures (20 min)
-Capian;33550;33;809;Cérons;20;30;50;direct;8;Portets (20 min), Arbanats (20 min), Podensac (20 min)
-Ladaux;33760;33;190;Cérons;20;30;50;direct;8;
-Landiras;33720;33;2310;Cérons;20;30;50;direct;8;Langon (20 min), Barsac (15 min), Podensac (20 min)
-Le Pian-Médoc;33290;33;7292;Parempuyre;15;35;50;direct;4;Blanquefort (20 min), Ludon-Médoc (15 min), Macau (15 min), Margaux (20 min)
-Mourens;33410;33;392;Cérons;20;30;50;direct;8;Langon (20 min), Saint-Macaire (15 min), Caudrot (20 min)
-Porte-de-Benauge;33760;33;602;Cérons;20;30;50;direct;8;Podensac (20 min), Barsac (20 min), Saint-Macaire (20 min)
-Saint-Aubin-de-Médoc;33160;33;7769;Blanquefort;20;30;50;direct;11;
-Saint-Médard-de-Guizières;33230;33;2438;Saint-Médard-de-Guizières;5;45;50;direct;4;Saint-Seurin-sur-l'Isle (10 min), Coutras (20 min), Les Églisottes-et-Chalaures (20 min)
-Saint-Pierre-de-Bat;33760;33;281;Cérons;20;30;50;direct;8;Langon (20 min), Podensac (20 min), Saint-Macaire (20 min)
-Soulignac;33760;33;409;Cérons;20;30;50;direct;8;Podensac (20 min)
-Bayas;33230;33;453;Coutras;15;36;51;direct;6;
-Lagorce;33230;33;1575;Coutras;15;36;51;direct;6;Les Églisottes-et-Chalaures (20 min)
-Saint-Denis-de-Pile;33910;33;5955;Coutras;15;36;51;direct;6;
-Saint-Martin-de-Laye;33910;33;540;Coutras;15;36;51;direct;6;Gauriaguet (20 min)
-Tizac-de-Lapouyade;33620;33;477;Aubie - Saint-Antoine;20;31;51;direct;4;Saint-Mariens - Saint-Yzan (20 min), Gauriaguet (20 min), Cavignac (20 min)
-Bommes;33210;33;459;Langon;15;37;52;direct;8;Cérons (20 min), Barsac (15 min), Podensac (20 min), Saint-Macaire (20 min)
-Coimères;33210;33;1103;Langon;15;37;52;direct;8;Caudrot (20 min), Saint-Macaire (20 min)
-Le Pian-sur-Garonne;33490;33;981;Langon;15;37;52;direct;8;Saint-Macaire (10 min), Caudrot (15 min)
-Mazères;33210;33;778;Langon;15;37;52;direct;8;Saint-Macaire (20 min)
-Pujols-sur-Ciron;33210;33;945;Langon;15;37;52;direct;8;Cérons (20 min), Barsac (10 min), Podensac (20 min), Saint-Macaire (20 min)
-Roaillan;33210;33;1810;Langon;15;37;52;direct;8;Saint-Macaire (20 min)
-Saint-Germain-de-Grave;33490;33;144;Langon;15;37;52;direct;8;Cérons (20 min), Caudrot (15 min), Saint-Macaire (15 min)
-Saint-Loubert;33210;33;224;Langon;15;37;52;direct;8;Caudrot (10 min), Saint-Macaire (20 min)
-Saint-Pardon-de-Conques;33210;33;663;Langon;15;37;52;direct;8;Caudrot (15 min), Saint-Macaire (20 min)
-Saint-Pierre-d'Aurillac;33490;33;1246;Langon;15;37;52;direct;8;Caudrot (10 min), Saint-Macaire (10 min)
-Sauternes;33210;33;788;Langon;15;37;52;direct;8;Barsac (15 min), Saint-Macaire (20 min)
-Semens;33490;33;206;Langon;15;37;52;direct;8;Cérons (20 min), Caudrot (15 min), Saint-Macaire (15 min), Barsac (20 min)
-Bellefond;33760;33;213;Saint-Émilion;20;33;53;direct;4;
-Belvès-de-Castillon;33350;33;327;Castillon-la-Bataille;10;43;53;direct;4;Saint-Émilion (20 min), Lamothe-Montravel (15 min)
-Blésignac;33670;33;313;Saint-Émilion;20;33;53;direct;4;
-Bossugan;33350;33;49;Castillon-la-Bataille;10;43;53;direct;4;Lamothe-Montravel (15 min)
-Cambes;33880;33;1897;Portets;20;33;53;direct;5;
-Cercoux;17270;17;1302;Saint-Mariens - Saint-Yzan;20;33;53;direct;6;Coutras (20 min), Saint-Aigulin - La Roche-Chalais (20 min)
-Chamadelle;33230;33;725;Les Églisottes-et-Chalaures;10;43;53;direct;2;Coutras (20 min), Saint-Aigulin - La Roche-Chalais (15 min)
-Chepniers;17210;17;697;Saint-Mariens - Saint-Yzan;20;33;53;direct;6;Montendre (10 min), Cavignac (20 min)
-Chevanceaux;17210;17;1065;Saint-Mariens - Saint-Yzan;20;33;53;direct;6;Montendre (20 min)
-Civrac-sur-Dordogne;33350;33;206;Castillon-la-Bataille;10;43;53;direct;4;Saint-Émilion (20 min), Lamothe-Montravel (15 min)
-Clérac;17270;17;1074;Saint-Mariens - Saint-Yzan;20;33;53;direct;6;Cavignac (20 min)
-Corignac;17130;17;326;Saint-Mariens - Saint-Yzan;20;33;53;direct;6;Montendre (10 min)
-Courpiac;33760;33;121;Saint-Émilion;20;33;53;direct;4;
-Daignac;33420;33;473;Saint-Émilion;20;33;53;direct;4;
-Dardenac;33420;33;98;Saint-Émilion;20;33;53;direct;4;
-Faleyras;33760;33;430;Saint-Émilion;20;33;53;direct;4;
-Gardegan-et-Tourtirac;33350;33;274;Saint-Émilion;20;33;53;direct;4;Castillon-la-Bataille (15 min), Lamothe-Montravel (15 min), Saint-Seurin-sur-l'Isle (20 min)
-Jugazan;33420;33;272;Saint-Émilion;20;33;53;direct;4;
-La Barde;17360;17;504;Les Églisottes-et-Chalaures;10;43;53;direct;2;Saint-Aigulin - La Roche-Chalais (10 min)
-La Réole;33190;33;4487;La Réole;5;48;53;direct;4;Caudrot (20 min)
-Labarde;33460;33;623;Macau;10;43;53;direct;4;Ludon-Médoc (15 min), Parempuyre (20 min), Margaux (10 min), Moulis - Listrac (20 min)
-Lapouyade;33620;33;550;Saint-Mariens - Saint-Yzan;20;33;53;direct;6;Cavignac (15 min), Gauriaguet (20 min), Coutras (20 min)
-Le Fieu;33230;33;505;Les Églisottes-et-Chalaures;10;43;53;direct;2;Coutras (20 min), Saint-Médard-de-Guizières (15 min), Saint-Seurin-sur-l'Isle (15 min)
-Les Peintures;33230;33;1620;Les Églisottes-et-Chalaures;10;43;53;direct;2;Coutras (15 min), Saint-Médard-de-Guizières (20 min), Saint-Aigulin - La Roche-Chalais (20 min)
-Madirac;33670;33;307;Portets;20;33;53;direct;5;
-Montlieu-la-Garde;17210;17;1310;Saint-Mariens - Saint-Yzan;20;33;53;direct;6;Cavignac (20 min), Montendre (20 min)
-Mouliets-et-Villemartin;33350;33;1041;Castillon-la-Bataille;10;43;53;direct;4;Saint-Émilion (20 min), Lamothe-Montravel (15 min)
-Mérignas;33350;33;295;Saint-Émilion;20;33;53;direct;4;Castillon-la-Bataille (15 min)
-Naujan-et-Postiac;33420;33;599;Saint-Émilion;20;33;53;direct;4;
-Orignolles;17210;17;698;Saint-Mariens - Saint-Yzan;20;33;53;direct;6;Cavignac (20 min), Montendre (20 min)
-Pouillac;17210;17;294;Saint-Mariens - Saint-Yzan;20;33;53;direct;6;Cavignac (20 min), Montendre (20 min)
-Pujols;33350;33;524;Castillon-la-Bataille;10;43;53;direct;4;Saint-Émilion (20 min), Lamothe-Montravel (15 min)
-Rauzan;33420;33;1247;Saint-Émilion;20;33;53;direct;4;Castillon-la-Bataille (20 min)
-Romagne;33760;33;483;Saint-Émilion;20;33;53;direct;4;
-Saint-Caprais-de-Bordeaux;33880;33;3450;Portets;20;33;53;direct;5;
-Saint-Christoly-de-Blaye;33920;33;1879;Saint-Mariens - Saint-Yzan;20;33;53;direct;6;Cavignac (20 min)
-Saint-Christophe-de-Double;33230;33;595;Les Églisottes-et-Chalaures;10;43;53;direct;2;Saint-Seurin-sur-l'Isle (15 min), Saint-Médard-de-Guizières (20 min)
-Saint-Cibard;33570;33;188;Saint-Émilion;20;33;53;direct;4;Castillon-la-Bataille (15 min), Saint-Seurin-sur-l'Isle (15 min), Saint-Médard-de-Guizières (20 min), Lamothe-Montravel (20 min)
-Saint-Genès-de-Lombaud;33670;33;394;Portets;20;33;53;direct;5;Arbanats (20 min)
-Saint-Pey-de-Castets;33350;33;588;Castillon-la-Bataille;10;43;53;direct;4;Saint-Émilion (20 min), Lamothe-Montravel (15 min)
-Saint-Philippe-d'Aiguilhe;33350;33;376;Saint-Émilion;20;33;53;direct;4;Castillon-la-Bataille (15 min), Lamothe-Montravel (15 min), Saint-Seurin-sur-l'Isle (20 min)
-Saint-Vincent-de-Pertignas;33420;33;331;Saint-Émilion;20;33;53;direct;4;Castillon-la-Bataille (15 min)
-Saint-Vivien-de-Blaye;33920;33;358;Saint-Mariens - Saint-Yzan;20;33;53;direct;6;Gauriaguet (20 min), Cavignac (20 min)
-Sainte-Florence;33350;33;146;Saint-Émilion;20;33;53;direct;4;Castillon-la-Bataille (15 min), Lamothe-Montravel (20 min)
-Saugon;33920;33;504;Saint-Mariens - Saint-Yzan;20;33;53;direct;6;Montendre (20 min)
-La Teste-de-Buch;33115;33;27566;La Teste-de-Buch;5;49;54;direct;6;La Hume (10 min), Le Teich (20 min), Arcachon (10 min)
-Liposthey;40410;40;603;Ychoux;10;44;54;direct;3;Labouheyre (20 min)
-Montendre;17130;17;3222;Montendre;5;49;54;direct;3;
-Saint-Aigulin;17360;17;1878;Saint-Aigulin - La Roche-Chalais;5;49;54;direct;2;Les Églisottes-et-Chalaures (15 min)
-Saint-Seurin-sur-l'Isle;33660;33;3167;Saint-Seurin-sur-l'Isle;5;49;54;direct;4;Saint-Médard-de-Guizières (10 min), Les Églisottes-et-Chalaures (20 min)
-Arsac;33460;33;4124;Parempuyre;20;35;55;direct;4;Macau (15 min), Margaux (10 min), Ludon-Médoc (20 min), Moulis - Listrac (20 min)
-Maransin;33230;33;1063;Gauriaguet;20;35;55;direct;4;Coutras (20 min), Cavignac (20 min)
-Petit-Palais-et-Cornemps;33570;33;740;Saint-Médard-de-Guizières;10;45;55;direct;4;Saint-Émilion (20 min), Coutras (20 min), Saint-Seurin-sur-l'Isle (15 min)
-Saint-Ciers-d'Abzac;33910;33;1614;Gauriaguet;20;35;55;direct;4;Coutras (20 min)
-Saint-Martin-du-Bois;33910;33;845;Gauriaguet;20;35;55;direct;4;Coutras (20 min)
-Saint-Sauveur-de-Puynormand;33660;33;369;Saint-Médard-de-Guizières;10;45;55;direct;4;Saint-Seurin-sur-l'Isle (10 min), Coutras (20 min), Les Églisottes-et-Chalaures (20 min)
-Bonzac;33910;33;805;Coutras;20;36;56;direct;6;
-Casseuil;33190;33;363;Caudrot;5;51;56;direct;2;Langon (20 min), La Réole (15 min), Saint-Macaire (15 min)
-Caudrot;33490;33;1134;Caudrot;5;51;56;direct;2;Langon (20 min), La Réole (15 min), Saint-Macaire (15 min)
-Lamothe-Montravel;24230;24;1443;Lamothe-Montravel;5;51;56;direct;2;Castillon-la-Bataille (15 min), Vélines (15 min)
-Saint-Martin-de-Sescas;33490;33;558;Caudrot;5;51;56;direct;2;Langon (15 min), Saint-Macaire (10 min), La Réole (20 min)
-Saint-Michel-de-Montaigne;24230;24;336;Lamothe-Montravel;5;51;56;direct;2;Castillon-la-Bataille (15 min), Vélines (15 min)
-Aubiac;33430;33;317;Langon;20;37;57;direct;8;
-Auros;33124;33;1072;Langon;20;37;57;direct;8;Caudrot (20 min)
-Berthez;33124;33;301;Langon;20;37;57;direct;8;
-Bieujac;33210;33;654;Langon;20;37;57;direct;8;Caudrot (15 min), La Réole (20 min), Saint-Macaire (20 min)
-Brannens;33124;33;251;Langon;20;37;57;direct;8;Caudrot (15 min), Saint-Macaire (20 min)
-Brouqueyran;33124;33;196;Langon;20;37;57;direct;8;Caudrot (20 min)
-Budos;33720;33;823;Langon;20;37;57;direct;8;Barsac (15 min), Podensac (20 min)
-Cazats;33430;33;400;Langon;20;37;57;direct;8;
-Le Nizan;33430;33;506;Langon;20;37;57;direct;8;
-Léogeats;33210;33;902;Langon;20;37;57;direct;8;Barsac (20 min), Saint-Macaire (20 min)
-Margaux-Cantenac;33460;33;2845;Margaux;5;52;57;direct;3;Macau (15 min), Ludon-Médoc (20 min), Moulis - Listrac (15 min)
-Noaillan;33730;33;1717;Langon;20;37;57;direct;8;
-Saint-Martial;33490;33;236;Langon;20;37;57;direct;8;Caudrot (15 min), Saint-Macaire (15 min)
-Savignac;33124;33;637;Langon;20;37;57;direct;8;La Réole (20 min), Caudrot (20 min)
-Vélines;24230;24;1104;Vélines;5;52;57;direct;4;Lamothe-Montravel (15 min), Sainte-Foy-la-Grande (20 min)
-Arcachon;33120;33;11092;Arcachon;5;53;58;direct;6;La Teste-de-Buch (15 min), La Hume (20 min)
-Blasimon;33540;33;959;Castillon-la-Bataille;15;43;58;direct;4;
-Bourdelles;33190;33;97;La Réole;10;48;58;direct;4;
-Doulezon;33350;33;286;Castillon-la-Bataille;15;43;58;direct;4;Lamothe-Montravel (20 min), Vélines (20 min)
-Flaujagues;33350;33;594;Castillon-la-Bataille;15;43;58;direct;4;Lamothe-Montravel (20 min), Vélines (20 min)
-Floudès;33190;33;103;La Réole;10;48;58;direct;4;Caudrot (20 min)
-Fontet;33190;33;746;La Réole;10;48;58;direct;4;
-Juillac;33890;33;216;Castillon-la-Bataille;15;43;58;direct;4;Lamothe-Montravel (20 min), Vélines (20 min)
-La Clotte;17360;17;708;Les Églisottes-et-Chalaures;15;43;58;direct;2;Coutras (20 min), Saint-Aigulin - La Roche-Chalais (20 min)
-Les Esseintes;33190;33;244;La Réole;10;48;58;direct;4;Caudrot (15 min)
-Les Salles-de-Castillon;33350;33;330;Castillon-la-Bataille;15;43;58;direct;4;Lamothe-Montravel (15 min), Saint-Seurin-sur-l'Isle (20 min)
-Loupiac-de-la-Réole;33190;33;527;La Réole;10;48;58;direct;4;Langon (20 min)
-Mongauzy;33190;33;667;La Réole;10;48;58;direct;4;
-Montagoudin;33190;33;165;La Réole;10;48;58;direct;4;
-Ruch;33350;33;539;Castillon-la-Bataille;15;43;58;direct;4;Lamothe-Montravel (20 min)
-Saint-Antoine-du-Queyret;33790;33;62;Castillon-la-Bataille;15;43;58;direct;4;
-Saint-Hilaire-de-la-Noaille;33190;33;382;La Réole;10;48;58;direct;4;
-Saint-Martin-de-Coux;17360;17;444;Les Églisottes-et-Chalaures;15;43;58;direct;2;Coutras (20 min), Saint-Aigulin - La Roche-Chalais (15 min)
-Saint-Sève;33190;33;251;La Réole;10;48;58;direct;4;Caudrot (20 min)
-Sainte-Radegonde;33350;33;408;Castillon-la-Bataille;15;43;58;direct;4;Lamothe-Montravel (20 min), Vélines (20 min)
-Boscamnant;17360;17;330;Saint-Aigulin - La Roche-Chalais;10;49;59;direct;2;Chalais (20 min)
-Coux;17130;17;480;Montendre;10;49;59;direct;3;
-Gours;33660;33;526;Saint-Seurin-sur-l'Isle;10;49;59;direct;4;Saint-Médard-de-Guizières (15 min), Montpon-Ménestérol (20 min)
-Jussas;17130;17;155;Montendre;10;49;59;direct;3;
-La Roche-Chalais;24490;24;3060;Saint-Aigulin - La Roche-Chalais;10;49;59;direct;2;Les Églisottes-et-Chalaures (15 min), Chalais (20 min)
-Minzac;24610;24;495;Saint-Seurin-sur-l'Isle;10;49;59;direct;4;Saint-Médard-de-Guizières (20 min), Montpon-Ménestérol (20 min)
-Moulin-Neuf;24700;24;986;Saint-Seurin-sur-l'Isle;10;49;59;direct;4;Les Églisottes-et-Chalaures (20 min), Saint-Médard-de-Guizières (20 min), Montpon-Ménestérol (20 min)
-Porchères;33660;33;887;Saint-Seurin-sur-l'Isle;10;49;59;direct;4;Les Églisottes-et-Chalaures (15 min), Saint-Médard-de-Guizières (15 min)
-Puynormand;33660;33;305;Saint-Seurin-sur-l'Isle;10;49;59;direct;4;Saint-Médard-de-Guizières (15 min)
-Saint-Antoine-sur-l'Isle;33660;33;579;Saint-Seurin-sur-l'Isle;10;49;59;direct;4;Les Églisottes-et-Chalaures (15 min), Saint-Médard-de-Guizières (20 min), Montpon-Ménestérol (20 min)
-Souméras;17130;17;381;Montendre;10;49;59;direct;3;
-Labouheyre;40210;40;2906;Labouheyre;5;55;60;direct;3;
-Castets et Castillon;33210;33;1551;Caudrot;10;51;61;direct;2;Langon (20 min), Saint-Macaire (15 min), La Réole (20 min)
-Gironde-sur-Dropt;33190;33;1333;Caudrot;10;51;61;direct;2;La Réole (15 min), Saint-Macaire (20 min)
-Montcaret;24230;24;1390;Lamothe-Montravel;10;51;61;direct;2;Vélines (10 min), Castillon-la-Bataille (20 min)
-Saint-André-du-Bois;33490;33;440;Caudrot;10;51;61;direct;2;Saint-Macaire (10 min), Langon (20 min)
-Saint-Laurent-du-Bois;33540;33;263;Caudrot;10;51;61;direct;2;La Réole (20 min), Saint-Macaire (20 min)
-Sainte-Foy-la-Longue;33490;33;139;Caudrot;10;51;61;direct;2;Langon (20 min), Saint-Macaire (15 min), La Réole (20 min)
-Bonneville-et-Saint-Avit-de-Fumadières;24230;24;299;Vélines;10;52;62;direct;4;Castillon-la-Bataille (20 min), Lamothe-Montravel (15 min)
-Fougueyrolles;33220;24;462;Vélines;10;52;62;direct;4;Sainte-Foy-la-Grande (15 min), Montpon-Ménestérol (20 min)
-Montazeau;24230;24;292;Vélines;10;52;62;direct;4;Lamothe-Montravel (20 min), Montpon-Ménestérol (20 min), Sainte-Foy-la-Grande (20 min)
-Montpon-Ménestérol;24700;24;5866;Montpon-Ménestérol;5;57;62;direct;4;
-Nastringues;24230;24;138;Vélines;10;52;62;direct;4;Lamothe-Montravel (20 min), Sainte-Foy-la-Grande (15 min)
-Pessac-sur-Dordogne;33890;33;448;Vélines;10;52;62;direct;4;Castillon-la-Bataille (20 min), Lamothe-Montravel (15 min)
-Saint-Antoine-de-Breuilh;24230;24;1784;Vélines;10;52;62;direct;4;Lamothe-Montravel (20 min), Sainte-Foy-la-Grande (15 min)
-Saint-Seurin-de-Prats;24230;24;461;Vélines;10;52;62;direct;4;Castillon-la-Bataille (20 min), Lamothe-Montravel (15 min)
-Saint-Vivien;24230;24;240;Vélines;10;52;62;direct;4;Lamothe-Montravel (15 min), Montpon-Ménestérol (20 min)
-Soussans;33460;33;1719;Margaux;10;52;62;direct;3;Moulis - Listrac (10 min), Macau (20 min)
-Aillas;33124;33;786;La Réole;15;48;63;direct;4;
-Arcins;33460;33;540;Moulis - Listrac;5;58;63;direct;3;Margaux (15 min)
-Bagas;33190;33;283;La Réole;15;48;63;direct;4;Caudrot (20 min)
-Barie;33190;33;274;La Réole;15;48;63;direct;4;Caudrot (15 min), Saint-Macaire (20 min)
-Bassanne;33190;33;131;La Réole;15;48;63;direct;4;Caudrot (15 min), Saint-Macaire (20 min)
-Blaignac;33190;33;335;La Réole;15;48;63;direct;4;Caudrot (20 min)
-Camiran;33190;33;419;La Réole;15;48;63;direct;4;Caudrot (20 min)
-Chalais;16210;16;1812;Chalais;5;58;63;direct;2;
-Cleyrac;33540;33;148;Castillon-la-Bataille;20;43;63;direct;4;
-Coubeyrac;33890;33;74;Castillon-la-Bataille;20;43;63;direct;4;Lamothe-Montravel (20 min), Vélines (20 min)
-Eygurande-et-Gardedeuil;24700;24;402;Les Églisottes-et-Chalaures;20;43;63;direct;2;Montpon-Ménestérol (15 min)
-Fossès-et-Baleyssac;33190;33;222;La Réole;15;48;63;direct;4;
-Gensac;33890;33;687;Castillon-la-Bataille;20;43;63;direct;4;Lamothe-Montravel (15 min), Vélines (15 min)
-Hure;33190;33;569;La Réole;15;48;63;direct;4;
-Jusix;47180;47;96;La Réole;15;48;63;direct;4;
-Lamarque;33460;33;1335;Moulis - Listrac;5;58;63;direct;3;Margaux (20 min)
-Lamothe-Landerron;33190;33;1114;La Réole;15;48;63;direct;4;
-Landerrouet-sur-Ségur;33540;33;102;La Réole;15;48;63;direct;4;
-Listrac-de-Durèze;33790;33;134;Castillon-la-Bataille;20;43;63;direct;4;Vélines (20 min)
-Loubens;33190;33;316;La Réole;15;48;63;direct;4;Caudrot (20 min)
-Marmande;47200;47;17328;Marmande;5;58;63;direct;3;
-Mauriac;33540;33;230;Castillon-la-Bataille;20;43;63;direct;4;
-Montpeyroux;24610;24;496;Castillon-la-Bataille;20;43;63;direct;4;Lamothe-Montravel (15 min), Vélines (15 min), Saint-Seurin-sur-l'Isle (20 min), Montpon-Ménestérol (20 min)
-Morizès;33190;33;527;La Réole;15;48;63;direct;4;Caudrot (15 min)
-Noaillac;33190;33;552;La Réole;15;48;63;direct;4;
-Pondaurat;33190;33;455;La Réole;15;48;63;direct;4;Caudrot (20 min)
-Puybarban;33190;33;407;La Réole;15;48;63;direct;4;Caudrot (20 min)
-Roquebrune;33580;33;279;La Réole;15;48;63;direct;4;
-Saint-Exupéry;33190;33;168;La Réole;15;48;63;direct;4;Caudrot (15 min), Saint-Macaire (20 min)
-Saint-Félix-de-Foncaude;33540;33;293;La Réole;15;48;63;direct;4;Caudrot (15 min), Saint-Macaire (20 min)
-Saint-Hilaire-du-Bois;33540;33;79;La Réole;15;48;63;direct;4;Caudrot (20 min)
-Saint-Martin-Petit;47180;47;620;La Réole;15;48;63;direct;4;
-Saint-Martin-de-Lerm;33540;33;149;La Réole;15;48;63;direct;4;Caudrot (20 min)
-Saint-Michel-de-Lapujade;33190;33;211;La Réole;15;48;63;direct;4;
-Saint-Quentin-de-Chalais;16210;16;241;Chalais;5;58;63;direct;2;
-Saint-Sulpice-de-Guilleragues;33580;33;234;La Réole;15;48;63;direct;4;
-Sainte-Gemme;33580;33;192;La Réole;15;48;63;direct;4;
-Soussac;33790;33;182;Castillon-la-Bataille;20;43;63;direct;4;
-Chamouillac;17130;17;370;Montendre;15;49;64;direct;3;
-Chartuzac;17130;17;164;Montendre;15;49;64;direct;3;
-Chatenet;17210;17;221;Montendre;15;49;64;direct;3;
-Chaunac;17130;17;67;Montendre;15;49;64;direct;3;
-Courpignac;17130;17;421;Montendre;15;49;64;direct;3;
-Donnezac;33860;33;926;Montendre;15;49;64;direct;3;
-Expiremont;17130;17;112;Montendre;15;49;64;direct;3;
-Francs;33570;33;176;Saint-Seurin-sur-l'Isle;15;49;64;direct;4;Castillon-la-Bataille (20 min), Saint-Médard-de-Guizières (20 min), Lamothe-Montravel (20 min), Montpon-Ménestérol (20 min)
-La Genétouze;17360;17;217;Saint-Aigulin - La Roche-Chalais;15;49;64;direct;2;Chalais (15 min)
-Le Fouilloux;17270;17;755;Saint-Aigulin - La Roche-Chalais;15;49;64;direct;2;
-Le Pin;17210;17;71;Montendre;15;49;64;direct;3;
-Le Pizou;24700;24;1428;Saint-Seurin-sur-l'Isle;15;49;64;direct;4;Les Églisottes-et-Chalaures (20 min), Montpon-Ménestérol (20 min)
-Médillac;16210;16;150;Saint-Aigulin - La Roche-Chalais;15;49;64;direct;2;Chalais (15 min)
-Mérignac;17210;17;237;Montendre;15;49;64;direct;3;
-Parcoul-Chenaud;24410;24;800;Saint-Aigulin - La Roche-Chalais;15;49;64;direct;2;Chalais (15 min)
-Parentis-en-Born;40160;40;7586;Ychoux;20;44;64;direct;3;
-Pissos;40410;40;1505;Ychoux;20;44;64;direct;3;
-Polignac;17210;17;161;Montendre;15;49;64;direct;3;
-Pommiers-Moulons;17130;17;212;Montendre;15;49;64;direct;3;
-Rouffignac;17130;17;437;Montendre;15;49;64;direct;3;
-Saint-Pierre-du-Palais;17270;17;337;Saint-Aigulin - La Roche-Chalais;15;49;64;direct;2;Les Églisottes-et-Chalaures (20 min)
-Salignac-de-Mirambeau;17130;17;163;Montendre;15;49;64;direct;3;
-Saugnac-et-Muret;40410;40;1382;Ychoux;20;44;64;direct;3;
-Sousmoulins;17130;17;229;Montendre;15;49;64;direct;3;
-Tayac;33570;33;126;Saint-Seurin-sur-l'Isle;15;49;64;direct;4;Castillon-la-Bataille (20 min), Saint-Médard-de-Guizières (20 min), Lamothe-Montravel (20 min)
-Vibrac;17130;17;162;Montendre;15;49;64;direct;3;
-Villefranche-de-Lonchat;24610;24;998;Saint-Seurin-sur-l'Isle;15;49;64;direct;4;Castillon-la-Bataille (20 min), Montpon-Ménestérol (15 min), Lamothe-Montravel (20 min), Vélines (20 min)
-Lüe;40210;40;621;Labouheyre;10;55;65;direct;3;Ychoux (20 min)
-Pineuilh;33220;33;4490;Sainte-Foy-la-Grande;5;60;65;direct;4;Vélines (15 min)
-Port-Sainte-Foy-et-Ponchapt;33220;24;2520;Sainte-Foy-la-Grande;5;60;65;direct;4;Vélines (20 min)
-Sainte-Foy-la-Grande;33220;33;2507;Sainte-Foy-la-Grande;5;60;65;direct;4;Vélines (20 min)
-Castelviel;33540;33;205;Caudrot;15;51;66;direct;2;La Réole (20 min), Saint-Macaire (20 min)
-Saint-Laurent-du-Plan;33190;33;85;Caudrot;15;51;66;direct;2;La Réole (20 min), Saint-Macaire (20 min)
-Saint-Sulpice-de-Pommiers;33540;33;277;Caudrot;15;51;66;direct;2;La Réole (20 min)
-Saint-André-et-Appelles;33220;33;671;Vélines;15;52;67;direct;4;Sainte-Foy-la-Grande (10 min)
-Saint-Martial-d'Artenset;24700;24;943;Montpon-Ménestérol;10;57;67;direct;4;
-Avensan;33480;33;3140;Moulis - Listrac;10;58;68;direct;3;Margaux (15 min)
-Bazac;16210;16;150;Chalais;10;58;68;direct;2;Saint-Aigulin - La Roche-Chalais (20 min)
-Castelmoron-d'Albret;33540;33;50;La Réole;20;48;68;direct;4;
-Courlac;16210;16;59;Chalais;10;58;68;direct;2;
-Coutures;33580;33;89;La Réole;20;48;68;direct;4;
-Curac;16210;16;113;Chalais;10;58;68;direct;2;
-Cussac-Fort-Médoc;33460;33;2279;Moulis - Listrac;10;58;68;direct;3;Margaux (20 min)
-Gaujac;47200;47;241;Marmande;10;58;68;direct;3;
-Lagupie;47180;47;680;La Réole;20;48;68;direct;4;Marmande (20 min)
-Le Puy;33580;33;393;La Réole;20;48;68;direct;4;
-Listrac-Médoc;33480;33;2807;Moulis - Listrac;10;58;68;direct;3;Margaux (20 min)
-Meilhan-sur-Garonne;47180;47;1326;La Réole;20;48;68;direct;4;Marmande (20 min)
-Mesterrieux;33540;33;221;La Réole;20;48;68;direct;4;
-Monségur;33580;33;1579;La Réole;20;48;68;direct;4;
-Montboyer;16620;16;341;Chalais;10;58;68;direct;2;
-Moulis-en-Médoc;33480;33;1962;Moulis - Listrac;10;58;68;direct;3;Margaux (15 min)
-Neuffons;33580;33;154;La Réole;20;48;68;direct;4;
-Orival;16210;16;149;Chalais;10;58;68;direct;2;
-Rioux-Martin;16210;16;231;Chalais;10;58;68;direct;2;Saint-Aigulin - La Roche-Chalais (20 min)
-Rouffiac;16210;16;117;Chalais;10;58;68;direct;2;
-Saint-Avit;16210;16;215;Chalais;10;58;68;direct;2;Saint-Aigulin - La Roche-Chalais (20 min)
-Saint-Martin-du-Puy;33540;33;163;La Réole;20;48;68;direct;4;
-Saint-Pardoux-du-Breuil;47200;47;633;Marmande;10;58;68;direct;3;
-Saint-Sauveur-de-Meilhan;47180;47;341;La Réole;20;48;68;direct;4;
-Saint-Vivien-de-Monségur;33580;33;391;La Réole;20;48;68;direct;4;
-Sauveterre-de-Guyenne;33540;33;1885;La Réole;20;48;68;direct;4;Caudrot (20 min)
-Sigalens;33690;33;342;La Réole;20;48;68;direct;4;
-Yviers;16210;16;541;Chalais;10;58;68;direct;2;
-Agudelle;17500;17;131;Montendre;20;49;69;direct;3;
-Boisredon;17150;17;711;Montendre;20;49;69;direct;3;
-Boresse-et-Martron;17270;17;200;Saint-Aigulin - La Roche-Chalais;20;49;69;direct;2;Chalais (20 min)
-Bran;17210;17;137;Montendre;20;49;69;direct;3;
-Carsac-de-Gurson;24610;24;231;Saint-Seurin-sur-l'Isle;20;49;69;direct;4;Montpon-Ménestérol (15 min), Vélines (20 min)
-Chantillac;16360;16;370;Montendre;20;49;69;direct;3;
-Fontaines-d'Ozillac;17500;17;510;Montendre;20;49;69;direct;3;
-Léoville;17500;17;300;Montendre;20;49;69;direct;3;
-Messac;17130;17;102;Montendre;20;49;69;direct;3;
-Montguyon;17270;17;1705;Saint-Aigulin - La Roche-Chalais;20;49;69;direct;2;
-Ménesplet;24700;24;1928;Saint-Seurin-sur-l'Isle;20;49;69;direct;4;Montpon-Ménestérol (15 min)
-Reignac;33860;33;1628;Montendre;20;49;69;direct;3;
-Saint-Aubin-de-Blaye;33820;33;838;Montendre;20;49;69;direct;3;
-Saint-Palais-de-Négrignac;17210;17;410;Montendre;20;49;69;direct;3;
-Saint-Simon-de-Bordes;17500;17;762;Montendre;20;49;69;direct;3;
-Sainte-Colombe;17210;17;113;Montendre;20;49;69;direct;3;
-Sauvignac;16480;16;95;Saint-Aigulin - La Roche-Chalais;20;49;69;direct;2;Chalais (15 min)
-Soubran;17150;17;414;Montendre;20;49;69;direct;3;
-Tugéras-Saint-Maurice;17130;17;381;Montendre;20;49;69;direct;3;
-Vanzac;17500;17;198;Montendre;20;49;69;direct;3;
-Villexavier;17500;17;267;Montendre;20;49;69;direct;3;
-Commensacq;40210;40;440;Labouheyre;15;55;70;direct;3;
-Escource;40210;40;824;Labouheyre;15;55;70;direct;3;
-La Roquille;33220;33;316;Sainte-Foy-la-Grande;10;60;70;direct;4;Vélines (20 min)
-Saint-Avit-Saint-Nazaire;33220;33;1503;Sainte-Foy-la-Grande;10;60;70;direct;4;
-Saint-Philippe-du-Seignal;33220;33;496;Sainte-Foy-la-Grande;10;60;70;direct;4;Vélines (20 min)
-Solférino;40210;40;374;Labouheyre;15;55;70;direct;3;
-Coirac;33540;33;219;Caudrot;20;51;71;direct;2;
-Gornac;33540;33;441;Caudrot;20;51;71;direct;2;Saint-Macaire (20 min)
-Saint-Avit-de-Soulège;33220;33;83;Lamothe-Montravel;20;51;71;direct;2;Vélines (20 min), Sainte-Foy-la-Grande (20 min)
-Saint-Brice;33540;33;314;Caudrot;20;51;71;direct;2;
-Castelnau-de-Médoc;33480;33;4907;Margaux;20;52;72;direct;3;Moulis - Listrac (20 min)
-Eynesse;33220;33;581;Vélines;20;52;72;direct;4;Sainte-Foy-la-Grande (15 min)
-Le Fleix;24130;24;1488;Vélines;20;52;72;direct;4;Sainte-Foy-la-Grande (15 min)
-Les Lèves-et-Thoumeyragues;33220;33;561;Vélines;20;52;72;direct;4;Sainte-Foy-la-Grande (15 min)
-Massugas;33790;33;214;Vélines;20;52;72;direct;4;
-Monfaucon;24130;24;285;Vélines;20;52;72;direct;4;Montpon-Ménestérol (20 min), Sainte-Foy-la-Grande (20 min)
-Saint-Barthélemy-de-Bellegarde;24700;24;507;Montpon-Ménestérol;15;57;72;direct;4;
-Saint-Géraud-de-Corps;24700;24;202;Montpon-Ménestérol;15;57;72;direct;4;
-Saint-Martin-de-Gurson;24610;24;653;Montpon-Ménestérol;15;57;72;direct;4;Vélines (20 min)
-Saint-Méard-de-Gurçon;24610;24;809;Montpon-Ménestérol;15;57;72;direct;4;Vélines (20 min), Sainte-Foy-la-Grande (20 min)
-Saint-Rémy;24700;24;503;Montpon-Ménestérol;15;57;72;direct;4;
-Saint-Sauveur-Lalande;24700;24;149;Montpon-Ménestérol;15;57;72;direct;4;
-Aubeterre-sur-Dronne;16390;16;312;Chalais;15;58;73;direct;2;
-Bardenac;16210;16;214;Chalais;15;58;73;direct;2;
-Beaupuy;47200;47;1712;Marmande;15;58;73;direct;3;
-Bellon;16210;16;145;Chalais;15;58;73;direct;2;
-Bonnes;16390;16;364;Chalais;15;58;73;direct;2;
-Brie-sous-Chalais;16210;16;157;Chalais;15;58;73;direct;2;
-Brossac;16480;16;482;Chalais;15;58;73;direct;2;
-Couthures-sur-Garonne;47180;47;365;Marmande;15;58;73;direct;3;
-Fourques-sur-Garonne;47200;47;1293;Marmande;15;58;73;direct;3;
-Les Essards;16210;16;175;Chalais;15;58;73;direct;2;
-Longueville;47200;47;376;Marmande;15;58;73;direct;3;
-Marcellus;47200;47;892;Marmande;15;58;73;direct;3;
-Mauvezin-sur-Gupie;47200;47;613;Marmande;15;58;73;direct;3;
-Montpouillan;47200;47;807;Marmande;15;58;73;direct;3;
-Saint-Félix;16480;16;102;Chalais;15;58;73;direct;2;
-Saint-Laurent-des-Combes;16480;16;97;Chalais;15;58;73;direct;2;
-Saint-Romain;16210;16;514;Chalais;15;58;73;direct;2;
-Samazan;47250;47;835;Marmande;15;58;73;direct;3;
-Virazeil;47200;47;1715;Marmande;15;58;73;direct;3;
-Gardonne;24680;24;1608;Sainte-Foy-la-Grande;15;60;75;direct;4;
-Ligueux;33220;33;138;Sainte-Foy-la-Grande;15;60;75;direct;4;
-Margueron;33220;33;365;Sainte-Foy-la-Grande;15;60;75;direct;4;
-Onesse-Laharie;40110;40;1079;Labouheyre;20;55;75;direct;3;
-Razac-de-Saussignac;24240;24;335;Sainte-Foy-la-Grande;15;60;75;direct;4;
-Riocaud;33220;33;195;Sainte-Foy-la-Grande;15;60;75;direct;4;
-Trensacq;40630;40;284;Labouheyre;20;55;75;direct;3;
-Beaupouyet;24400;24;553;Montpon-Ménestérol;20;57;77;direct;4;
-Bourgnac;24400;24;354;Montpon-Ménestérol;20;57;77;direct;4;
-Les Lèches;24400;24;389;Montpon-Ménestérol;20;57;77;direct;4;
-Saint-Laurent-des-Hommes;24400;24;1012;Montpon-Ménestérol;20;57;77;direct;4;
-Birac-sur-Trec;47200;47;812;Marmande;20;58;78;direct;3;
-Bors (Canton de Tude-et-Lavalette);16190;16;223;Chalais;20;58;78;direct;2;
-Castelnau-sur-Gupie;47180;47;917;Marmande;20;58;78;direct;3;
-Caubon-Saint-Sauveur;47120;47;261;Marmande;20;58;78;direct;3;
-Caumont-sur-Garonne;47430;47;823;Marmande;20;58;78;direct;3;
-Chillac;16480;16;227;Chalais;20;58;78;direct;2;
-Châtignac;16480;16;163;Chalais;20;58;78;direct;2;
-Cocumont;47250;47;1133;Marmande;20;58;78;direct;3;
-Courgeac;16190;16;167;Chalais;20;58;78;direct;2;
-Escassefort;47350;47;682;Marmande;20;58;78;direct;3;
-Fauguerolles;47400;47;822;Marmande;20;58;78;direct;3;
-Guérin;47250;47;246;Marmande;20;58;78;direct;3;
-Juignac;16190;16;388;Chalais;20;58;78;direct;2;
-Laprade;16390;16;248;Chalais;20;58;78;direct;2;
-Montmoreau;16190;16;2403;Chalais;20;58;78;direct;2;
-Nabinaud;16390;16;99;Chalais;20;58;78;direct;2;
-Passirac;16480;16;250;Chalais;20;58;78;direct;2;
-Pillac;16390;16;243;Chalais;20;58;78;direct;2;
-Poullignac;16190;16;107;Chalais;20;58;78;direct;2;
-Puymiclan;47350;47;701;Marmande;20;58;78;direct;3;
-Saint Aulaye-Puymangou;24410;24;1450;Chalais;20;58;78;direct;2;
-Saint-Avit;47350;47;185;Marmande;20;58;78;direct;3;
-Saint-Julien-Beychevelle;33250;33;606;Moulis - Listrac;20;58;78;direct;3;
-Saint-Laurent-Médoc;33112;33;4914;Moulis - Listrac;20;58;78;direct;3;
-Saint-Martial;16190;16;122;Chalais;20;58;78;direct;2;
-Saint-Vallier;16480;16;139;Chalais;20;58;78;direct;2;
-Sainte-Bazeille;47180;47;3171;Marmande;20;58;78;direct;3;
-Sainte-Marthe;47430;47;658;Marmande;20;58;78;direct;3;
-Sainte-Souline;16480;16;112;Chalais;20;58;78;direct;2;
-Sénestis;47430;47;200;Marmande;20;58;78;direct;3;
-Taillebourg;47200;47;67;Marmande;20;58;78;direct;3;
-Caplong;33220;33;245;Sainte-Foy-la-Grande;20;60;80;direct;4;
-Gageac-et-Rouillac;24240;24;422;Sainte-Foy-la-Grande;20;60;80;direct;4;
-Landerrouat;33790;33;217;Sainte-Foy-la-Grande;20;60;80;direct;4;
-Monestier;24240;24;385;Sainte-Foy-la-Grande;20;60;80;direct;4;
-Saint-Astier;47120;47;203;Sainte-Foy-la-Grande;20;60;80;direct;4;
-Saint-Pierre-d'Eyraud;24130;24;1795;Sainte-Foy-la-Grande;20;60;80;direct;4;
-Saint-Quentin-de-Caplong;33220;33;267;Sainte-Foy-la-Grande;20;60;80;direct;4;
-Saussignac;24240;24;407;Sainte-Foy-la-Grande;20;60;80;direct;4;
-Villeneuve-de-Duras;47120;47;315;Sainte-Foy-la-Grande;20;60;80;direct;4;
+﻿Commune;Code postal;Département;Habitants;Gare conseillée;Voiture (min max);Gare vers Bordeaux Saint-Jean (min);Voiture + train (min max);Trajet;Départs utiles le matin;Autres gares à 20 min ou moins;Prix médian maison (€/m²);Ventes de maisons;Prix médian appartement (€/m²);Ventes d'appartements
+Cenon;33150;33;26834;Cenon;5;5;10;direct;15;Sainte-Eulalie - Carbon-Blanc (15 min), Bègles (20 min), Bassens (20 min), La Grave d'Ambarès (20 min), Bruges (20 min);3600;639;3110;1129
+Pessac;33600;33;67339;Pessac;5;8;13;direct;9;Talence Médoquine (10 min), Mérignac Arlac (10 min), Pessac Alouette (15 min), Le Bouscat - Saint-Germaine (20 min), Bruges (20 min);4096;2048;3569;1525
+Bassens;33530;33;8435;Bassens;5;9;14;direct;4;Sainte-Eulalie - Carbon-Blanc (10 min), Cenon (20 min), La Gorp (15 min), Bruges (15 min), La Grave d'Ambarès (20 min), Le Bouscat - Saint-Germaine (20 min), Blanquefort (20 min);3043;217;2923;157
+Floirac;33270;33;18300;Cenon;10;5;15;direct;15;Bègles (15 min), Bassens (20 min), Sainte-Eulalie - Carbon-Blanc (20 min), Villenave-d'Ornon (20 min);3437;470;3212;459
+Talence;33400;33;46338;Talence Médoquine;10;6;16;direct;9;Bègles (15 min), Pessac (15 min), Pessac Alouette (20 min), Mérignac Arlac (20 min);4621;1174;3924;2036
+Bègles;33130;33;31831;Bègles;10;7;17;direct;19;Cenon (20 min), Talence Médoquine (20 min), Pessac Alouette (20 min), Sainte-Eulalie - Carbon-Blanc (20 min), Villenave-d'Ornon (20 min), Saint-Médard-d'Eyrans (20 min);4254;1098;3396;1224
+Villenave-d'Ornon;33140;33;42545;Bègles;10;7;17;direct;19;Talence Médoquine (15 min), Pessac Alouette (15 min), Villenave-d'Ornon (15 min), Pessac (20 min), Cadaujac (15 min), Mérignac Arlac (20 min), Gazinet Cestas (20 min), Saint-Médard-d'Eyrans (15 min), Beautiran (20 min);3690;1460;3381;1066
+Carbon-Blanc;33560;33;8331;Sainte-Eulalie - Carbon-Blanc;5;13;18;direct;4;Bassens (10 min), Cenon (15 min), La Gorp (15 min), La Grave d'Ambarès (15 min), Saint-Loubès (20 min), Le Bouscat - Saint-Germaine (20 min), Saint-André-de-Cubzac (20 min), Cubzac-les-Ponts (20 min), Bruges (20 min), Aubie - Saint-Antoine (20 min);3034;334;2599;139
+Ambarès-et-Lagrave;33440;33;17644;La Gorp;5;14;19;direct;4;Sainte-Eulalie - Carbon-Blanc (10 min), Bassens (15 min), La Grave d'Ambarès (10 min), Cenon (20 min), Saint-Loubès (15 min), Saint-André-de-Cubzac (20 min), Cubzac-les-Ponts (20 min), Bruges (20 min), Aubie - Saint-Antoine (20 min);2811;694;2757;162
+Artigues-près-Bordeaux;33370;33;8687;Cenon;15;5;20;direct;15;Sainte-Eulalie - Carbon-Blanc (15 min), Bègles (20 min), Bassens (20 min), La Grave d'Ambarès (20 min), Saint-Loubès (20 min), Bruges (20 min);3315;323;3094;170
+Lormont;33310;33;25769;Cenon;15;5;20;direct;15;Sainte-Eulalie - Carbon-Blanc (10 min), Bassens (15 min), Bègles (20 min), Bruges (10 min), La Grave d'Ambarès (15 min), Le Bouscat - Saint-Germaine (15 min), La Gorp (20 min), Saint-Loubès (20 min), Saint-André-de-Cubzac (20 min), Cubzac-les-Ponts (20 min), Blanquefort (20 min), Aubie - Saint-Antoine (20 min), Gauriaguet (20 min);3104;382;2512;715
+Montussan;33450;33;3628;Cenon;15;5;20;direct;15;Bassens (20 min), Saint-Loubès (15 min), Sainte-Eulalie - Carbon-Blanc (20 min), Saint-Sulpice - Izon (15 min), Vayres (15 min), Bruges (20 min);2977;175;3034;65
+Yvrac;33370;33;2899;Cenon;15;5;20;direct;15;Sainte-Eulalie - Carbon-Blanc (15 min), Bègles (20 min), Bassens (20 min), Saint-Loubès (15 min), La Gorp (20 min), La Grave d'Ambarès (20 min), Saint-Sulpice - Izon (20 min), Bruges (20 min), Vayres (20 min);3092;131;3023;31
+Cadaujac;33140;33;6909;Cadaujac;5;16;21;direct;4;Villenave-d'Ornon (10 min), Bègles (20 min), Saint-Médard-d'Eyrans (15 min), Beautiran (20 min);3415;304;3226;99
+Bouliac;33270;33;3804;Bègles;15;7;22;direct;19;Cenon (20 min), Sainte-Eulalie - Carbon-Blanc (20 min), Villenave-d'Ornon (20 min);4213;142;3364;20
+Saint-Vincent-de-Paul;33440;33;1067;Sainte-Eulalie - Carbon-Blanc;10;13;23;direct;4;La Grave d'Ambarès (10 min), Cenon (20 min), La Gorp (15 min), Saint-André-de-Cubzac (10 min), Cubzac-les-Ponts (10 min), Bassens (20 min), Saint-Loubès (15 min), Aubie - Saint-Antoine (15 min), Bruges (20 min), Gauriaguet (15 min);2514;50;;1
+Sainte-Eulalie;33560;33;4915;Sainte-Eulalie - Carbon-Blanc;10;13;23;direct;4;Saint-Loubès (10 min), Cenon (20 min), La Gorp (15 min), Bassens (20 min), La Grave d'Ambarès (15 min), Saint-André-de-Cubzac (20 min), Saint-Sulpice - Izon (20 min), Cubzac-les-Ponts (20 min), Bruges (20 min), Aubie - Saint-Antoine (20 min);3008;194;2629;11
+Saint-Loubès;33450;33;10027;Saint-Loubès;5;19;24;direct;4;Sainte-Eulalie - Carbon-Blanc (15 min), Saint-Sulpice - Izon (10 min), La Grave d'Ambarès (15 min), La Gorp (20 min), Saint-André-de-Cubzac (20 min), Cubzac-les-Ponts (20 min);2982;375;2879;37
+Beychac-et-Caillau;33750;33;2625;Cenon;20;5;25;direct;15;Vayres (10 min), Saint-Loubès (20 min), Saint-Sulpice - Izon (20 min);2961;126;;0
+Carignan-de-Bordeaux;33360;33;4388;Cenon;20;5;25;direct;15;Bègles (20 min);3615;185;3368;10
+Fargues-Saint-Hilaire;33370;33;3543;Cenon;20;5;25;direct;15;Bègles (20 min), Sainte-Eulalie - Carbon-Blanc (20 min);3323;141;3282;107
+Latresne;33360;33;3714;Cenon;20;5;25;direct;15;Bègles (20 min), Sainte-Eulalie - Carbon-Blanc (20 min);3750;177;3354;31
+Pompignac;33370;33;3577;Cenon;20;5;25;direct;15;Saint-Sulpice - Izon (20 min), Vayres (20 min);3313;170;3111;23
+Sallebœuf;33370;33;2767;Cenon;20;5;25;direct;15;Vayres (15 min), Saint-Sulpice - Izon (20 min);3161;137;3809;5
+Tresses;33370;33;5290;Cenon;20;5;25;direct;15;Bègles (20 min), Sainte-Eulalie - Carbon-Blanc (20 min), Saint-Loubès (20 min), Vayres (20 min);3362;173;3286;7
+Bruges;33520;33;20020;Le Bouscat - Saint-Germaine;5;21;26;direct;15;Bruges (5 min), Cenon (20 min), Bassens (20 min), Pessac Alouette (20 min), Mérignac Arlac (20 min), Sainte-Eulalie - Carbon-Blanc (20 min), La Grave d'Ambarès (20 min), Blanquefort (15 min);4330;557;3552;1068
+Cestas;33610;33;16666;Gazinet Cestas;10;16;26;direct;6;Pessac Alouette (15 min), Talence Médoquine (20 min), Pessac (20 min);3881;615;3917;43
+Gradignan;33170;33;26952;Talence Médoquine;20;6;26;direct;9;Bègles (20 min), Pessac (20 min), Pessac Alouette (20 min), Villenave-d'Ornon (20 min);3958;654;3523;958
+Beautiran;33640;33;2488;Beautiran;5;22;27;direct;8;Cadaujac (20 min), Portets (10 min), Saint-Médard-d'Eyrans (15 min), Arbanats (15 min);3055;121;;3
+Camblanes-et-Meynac;33360;33;3181;Bègles;20;7;27;direct;19;;3603;158;4913;18
+Canéjan;33610;33;5756;Pessac Alouette;15;12;27;direct;7;Talence Médoquine (20 min), Pessac (20 min), Gazinet Cestas (15 min);3463;188;3954;30
+Castres-Gironde;33640;33;2695;Beautiran;5;22;27;direct;8;Portets (5 min), Cadaujac (20 min), Saint-Médard-d'Eyrans (15 min), Arbanats (15 min), Podensac (20 min);2954;142;;2
+Cénac;33360;33;2195;Bègles;20;7;27;direct;19;;3321;108;;0
+Martillac;33650;33;3659;Bègles;20;7;27;direct;19;Cadaujac (15 min), Saint-Médard-d'Eyrans (10 min), Villenave-d'Ornon (20 min), Beautiran (15 min), Portets (20 min);3674;148;3099;12
+Quinsac;33360;33;2217;Bègles;20;7;27;direct;19;;3398;106;;2
+Saint-André-de-Cubzac;33240;33;12626;Saint-André-de-Cubzac;5;22;27;direct;6;Sainte-Eulalie - Carbon-Blanc (15 min), Cubzac-les-Ponts (10 min), La Grave d'Ambarès (15 min), La Gorp (20 min), Saint-Loubès (20 min), Aubie - Saint-Antoine (15 min), Gauriaguet (15 min), Cavignac (20 min);2624;575;2416;250
+Saint-Sulpice-et-Cameyrac;33450;33;4881;Saint-Sulpice - Izon;5;22;27;direct;4;Saint-Loubès (10 min), Vayres (20 min);2789;183;2702;13
+Cubzac-les-Ponts;33240;33;2693;Cubzac-les-Ponts;5;23;28;direct;4;La Grave d'Ambarès (10 min), Sainte-Eulalie - Carbon-Blanc (15 min), La Gorp (15 min), Saint-André-de-Cubzac (10 min), Bassens (20 min), Saint-Loubès (15 min), Aubie - Saint-Antoine (20 min), Gauriaguet (20 min);2366;157;2234;12
+Libourne;33500;33;25036;Libourne;5;23;28;direct;11;Vayres (15 min), Saint-Émilion (15 min);2632;1165;2304;816
+Mérignac;33700;33;78090;Mérignac Arlac;15;13;28;direct;12;Pessac (20 min), Pessac Alouette (20 min), Le Bouscat - Saint-Germaine (15 min), Bruges (15 min);4248;1918;3524;3679
+Marcheprime;33380;33;5696;Marcheprime;5;24;29;direct;6;Biganos Facture (20 min);3505;216;3217;80
+Saint-Louis-de-Montferrand;33440;33;2051;La Gorp;15;14;29;direct;4;Bassens (20 min), Sainte-Eulalie - Carbon-Blanc (20 min), La Grave d'Ambarès (20 min), Saint-André-de-Cubzac (20 min), Cubzac-les-Ponts (20 min);2500;105;2554;35
+Ayguemorte-les-Graves;33640;33;1425;Saint-Médard-d'Eyrans;5;26;31;direct;5;Beautiran (10 min), Villenave-d'Ornon (20 min), Cadaujac (20 min), Portets (15 min), Arbanats (20 min), Podensac (20 min);3131;66;;0
+Biganos;33380;33;11431;Biganos Facture;5;26;31;direct;9;Marcheprime (20 min), Le Teich (15 min), Gujan-Mestras (20 min);3633;601;3669;165
+Le Bouscat;33110;33;25081;Le Bouscat - Saint-Germaine;10;21;31;direct;15;Talence Médoquine (20 min), Bruges (10 min), Sainte-Eulalie - Carbon-Blanc (20 min), Blanquefort (20 min);5349;1013;3846;1158
+Léognan;33850;33;10670;Cadaujac;15;16;31;direct;4;Villenave-d'Ornon (20 min), Saint-Médard-d'Eyrans (20 min);3645;475;3177;22
+Saint-Médard-d'Eyrans;33650;33;3409;Saint-Médard-d'Eyrans;5;26;31;direct;5;Bègles (20 min), Cadaujac (15 min), Villenave-d'Ornon (20 min), Beautiran (15 min), Portets (20 min);3349;138;;4
+Asques;33240;33;440;Saint-André-de-Cubzac;10;22;32;direct;6;Sainte-Eulalie - Carbon-Blanc (20 min), Cubzac-les-Ponts (15 min), La Grave d'Ambarès (20 min), Aubie - Saint-Antoine (20 min);2405;23;;0
+Eysines;33320;33;24825;Pessac Alouette;20;12;32;direct;7;Le Bouscat - Saint-Germaine (15 min), Bruges (15 min), Blanquefort (15 min);3815;852;3519;902
+Isle-Saint-Georges;33640;33;502;Beautiran;10;22;32;direct;8;Saint-Médard-d'Eyrans (10 min), Cadaujac (20 min), Portets (20 min);2551;41;;1
+Izon;33450;33;6374;Saint-Sulpice - Izon;10;22;32;direct;4;Saint-Loubès (15 min), Vayres (15 min);2803;311;2000;7
+Le Haillan;33185;33;11392;Pessac Alouette;20;12;32;direct;7;Mérignac Arlac (20 min), Le Bouscat - Saint-Germaine (15 min), Bruges (20 min);3842;428;3591;447
+Portets;33640;33;2618;Beautiran;10;22;32;direct;8;Portets (5 min), Arbanats (10 min), Saint-Médard-d'Eyrans (20 min), Podensac (20 min);2545;149;2699;14
+Saint-Gervais;33240;33;1983;Saint-André-de-Cubzac;10;22;32;direct;6;Sainte-Eulalie - Carbon-Blanc (20 min), Cubzac-les-Ponts (15 min), La Grave d'Ambarès (20 min), Aubie - Saint-Antoine (15 min), Gauriaguet (15 min);2501;114;2227;31
+Saint-Romain-la-Virvée;33240;33;956;Saint-André-de-Cubzac;10;22;32;direct;6;Sainte-Eulalie - Carbon-Blanc (20 min), Cubzac-les-Ponts (15 min), La Grave d'Ambarès (20 min), Aubie - Saint-Antoine (15 min), Gauriaguet (20 min);2440;40;;0
+Saint-Selve;33650;33;3746;Beautiran;10;22;32;direct;8;Saint-Médard-d'Eyrans (15 min), Portets (15 min), Arbanats (20 min), Podensac (20 min);3281;190;;0
+Vayres;33870;33;4615;Vayres;5;27;32;direct;4;Saint-Sulpice - Izon (20 min), Libourne (20 min), Saint-Émilion (20 min);2522;245;2403;28
+Ambès;33810;33;3313;Sainte-Eulalie - Carbon-Blanc;20;13;33;direct;4;La Gorp (20 min), La Grave d'Ambarès (20 min), Saint-André-de-Cubzac (20 min), Cubzac-les-Ponts (20 min);2138;120;1884;95
+Cadillac-en-Fronsadais;33240;33;1336;Sainte-Eulalie - Carbon-Blanc;20;13;33;direct;4;Saint-André-de-Cubzac (15 min), La Grave d'Ambarès (20 min), Cubzac-les-Ponts (20 min), Aubie - Saint-Antoine (20 min), Gauriaguet (20 min);2391;70;;0
+Fronsac;33126;33;1130;Libourne;10;23;33;direct;11;Vayres (20 min);1648;56;;1
+La Lande-de-Fronsac;33240;33;2729;Sainte-Eulalie - Carbon-Blanc;20;13;33;direct;4;Saint-André-de-Cubzac (15 min), Cubzac-les-Ponts (15 min), La Grave d'Ambarès (20 min), Aubie - Saint-Antoine (15 min), Gauriaguet (20 min);2454;117;2590;21
+Marsas;33620;33;1247;Sainte-Eulalie - Carbon-Blanc;20;13;33;direct;4;Gauriaguet (10 min), Saint-André-de-Cubzac (20 min), Aubie - Saint-Antoine (15 min), Saint-Mariens - Saint-Yzan (15 min), Cavignac (10 min);2190;49;;0
+Peujard;33240;33;2195;Sainte-Eulalie - Carbon-Blanc;20;13;33;direct;4;Saint-André-de-Cubzac (15 min), Aubie - Saint-Antoine (10 min), La Grave d'Ambarès (20 min), Gauriaguet (10 min), Cubzac-les-Ponts (20 min), Saint-Mariens - Saint-Yzan (20 min), Cavignac (15 min);2452;87;;0
+Pomerol;33500;33;608;Libourne;10;23;33;direct;11;Saint-Émilion (15 min), Coutras (20 min);1932;29;;0
+Saillans;33141;33;369;Libourne;10;23;33;direct;11;;1990;22;;0
+Saint-Laurent-d'Arce;33240;33;1580;Sainte-Eulalie - Carbon-Blanc;20;13;33;direct;4;Saint-André-de-Cubzac (15 min), Cubzac-les-Ponts (15 min), La Grave d'Ambarès (20 min), Gauriaguet (10 min), Aubie - Saint-Antoine (15 min), Cavignac (20 min);2493;86;;4
+Saint-Michel-de-Fronsac;33126;33;509;Libourne;10;23;33;direct;11;;1786;27;;1
+Val de Virvée;33240;33;3793;Sainte-Eulalie - Carbon-Blanc;20;13;33;direct;4;Saint-André-de-Cubzac (15 min), Aubie - Saint-Antoine (10 min), La Grave d'Ambarès (20 min), Gauriaguet (10 min), Cubzac-les-Ponts (20 min), Saint-Mariens - Saint-Yzan (20 min), Cavignac (15 min);2448;176;2277;18
+Virsac;33240;33;1304;Sainte-Eulalie - Carbon-Blanc;20;13;33;direct;4;Saint-André-de-Cubzac (15 min), Aubie - Saint-Antoine (10 min), La Grave d'Ambarès (20 min), Gauriaguet (10 min), Cubzac-les-Ponts (20 min), Saint-Mariens - Saint-Yzan (20 min), Cavignac (20 min);2545;56;;0
+Blanquefort;33290;33;17215;Blanquefort;5;30;35;direct;11;Bruges (10 min), Le Bouscat - Saint-Germaine (15 min), Parempuyre (15 min);3611;540;3229;272
+Cérons;33720;33;2126;Cérons;5;30;35;direct;8;Podensac (10 min), Arbanats (15 min), Barsac (10 min), Langon (20 min);2333;123;;4
+Saint-Jean-d'Illac;33127;33;9616;Gazinet Cestas;20;16;36;direct;6;;3800;331;3784;168
+Arveyres;33500;33;2056;Vayres;10;27;37;direct;4;Libourne (15 min), Saint-Sulpice - Izon (20 min), Saint-Émilion (20 min);2445;94;4226;9
+Cadarsac;33750;33;342;Vayres;10;27;37;direct;4;Libourne (15 min), Saint-Émilion (20 min);2430;10;;0
+La Brède;33650;33;4386;Beautiran;15;22;37;direct;8;Cadaujac (20 min), Saint-Médard-d'Eyrans (15 min), Portets (20 min);3628;167;3068;47
+Langoiran;33550;33;2215;Beautiran;15;22;37;direct;8;Portets (10 min), Arbanats (15 min), Cérons (20 min), Podensac (20 min);2294;133;1985;21
+Le Tourne;33550;33;833;Beautiran;15;22;37;direct;8;Portets (10 min), Arbanats (15 min), Podensac (20 min);2559;50;;3
+Mouillac;33240;33;90;Saint-André-de-Cubzac;15;22;37;direct;6;Aubie - Saint-Antoine (15 min), Gauriaguet (15 min), Cavignac (20 min);;;;
+Prignac-et-Marcamps;33710;33;1494;Saint-André-de-Cubzac;15;22;37;direct;6;Cubzac-les-Ponts (15 min), Aubie - Saint-Antoine (15 min), Gauriaguet (15 min);2329;78;;1
+Saint-Germain-du-Puch;33750;33;2304;Vayres;10;27;37;direct;4;Saint-Sulpice - Izon (20 min), Libourne (20 min), Saint-Émilion (20 min);2618;108;;2
+Saint-Morillon;33650;33;1834;Beautiran;15;22;37;direct;8;Saint-Médard-d'Eyrans (20 min), Portets (20 min), Arbanats (20 min);3331;64;;0
+La Rivière;33126;33;409;Libourne;15;23;38;direct;11;;2600;13;;0
+Lalande-de-Pomerol;33500;33;618;Libourne;15;23;38;direct;11;Saint-Émilion (15 min), Vayres (20 min), Coutras (20 min);2119;27;;0
+Les Billaux;33500;33;1174;Libourne;15;23;38;direct;11;Vayres (15 min), Saint-Émilion (20 min);2188;57;2216;23
+Lugon-et-l'Île-du-Carnay;33240;33;1395;Libourne;15;23;38;direct;11;Saint-André-de-Cubzac (20 min);2222;73;2076;6
+Montagne;33570;33;1510;Libourne;15;23;38;direct;11;Saint-Émilion (15 min), Coutras (20 min), Castillon-la-Bataille (20 min);2267;73;;3
+Néac;33500;33;331;Libourne;15;23;38;direct;11;Saint-Émilion (15 min), Coutras (20 min);2630;19;;0
+Saint-Aignan;33126;33;192;Libourne;15;23;38;direct;11;;2121;11;;0
+Saint-Germain-de-la-Rivière;33240;33;392;Libourne;15;23;38;direct;11;Saint-André-de-Cubzac (20 min);2174;23;;0
+Saint-Hippolyte;33330;33;118;Saint-Émilion;5;33;38;direct;4;Libourne (20 min), Castillon-la-Bataille (15 min), Lamothe-Montravel (20 min);;;;
+Saint-Laurent-des-Combes;33330;33;231;Saint-Émilion;5;33;38;direct;4;Libourne (20 min), Castillon-la-Bataille (15 min);1928;16;;0
+Saint-Sulpice-de-Faleyrens;33330;33;1344;Saint-Émilion;5;33;38;direct;4;Libourne (15 min), Vayres (20 min), Castillon-la-Bataille (20 min);2381;55;;0
+Saint-Yzan-de-Soudiac;33920;33;2586;Saint-Mariens - Saint-Yzan;5;33;38;direct;6;Aubie - Saint-Antoine (20 min), Cavignac (15 min), Gauriaguet (20 min);2009;125;1825;39
+Saint-Émilion;33330;33;1608;Saint-Émilion;5;33;38;direct;4;Libourne (15 min), Castillon-la-Bataille (20 min);2534;82;4833;5
+Vignonet;33330;33;459;Saint-Émilion;5;33;38;direct;4;Libourne (20 min), Castillon-la-Bataille (15 min);1583;23;;0
+Villegouge;33141;33;1325;Libourne;15;23;38;direct;11;Saint-André-de-Cubzac (20 min);2162;56;;2
+Barsac;33720;33;2058;Cérons;10;30;40;direct;8;Barsac (5 min), Podensac (15 min), Arbanats (20 min), Langon (20 min), Saint-Macaire (20 min);1815;129;2039;12
+Béguey;33410;33;1308;Cérons;10;30;40;direct;8;Podensac (10 min), Arbanats (15 min), Barsac (10 min), Langon (20 min), Saint-Macaire (20 min);2040;76;;1
+Cadillac-sur-Garonne;33410;33;2670;Cérons;10;30;40;direct;8;Podensac (10 min), Barsac (10 min), Arbanats (20 min), Langon (20 min), Saint-Macaire (20 min);2156;100;2274;34
+Gauriaguet;33240;33;1599;Gauriaguet;5;35;40;direct;4;Sainte-Eulalie - Carbon-Blanc (20 min), Saint-André-de-Cubzac (15 min), Aubie - Saint-Antoine (10 min), La Grave d'Ambarès (20 min), Cubzac-les-Ponts (20 min), Saint-Mariens - Saint-Yzan (20 min), Cavignac (15 min);2592;76;;0
+Loupiac;33410;33;1093;Cérons;10;30;40;direct;8;Podensac (15 min), Langon (20 min), Barsac (15 min), Saint-Macaire (20 min);2025;46;;1
+Parempuyre;33290;33;10672;Parempuyre;5;35;40;direct;4;Blanquefort (10 min), Ludon-Médoc (10 min), Bruges (20 min), Macau (15 min);3436;426;3396;188
+Podensac;33720;33;3269;Cérons;10;30;40;direct;8;Podensac (5 min), Arbanats (10 min), Beautiran (20 min), Portets (20 min), Langon (20 min), Barsac (15 min);2448;145;2378;10
+Rions;33410;33;1470;Cérons;10;30;40;direct;8;Podensac (10 min), Portets (20 min), Arbanats (20 min), Barsac (15 min);1857;77;;0
+Coutras;33230;33;8678;Coutras;5;36;41;direct;6;Les Églisottes-et-Chalaures (20 min);1813;494;1702;107
+Le Taillan-Médoc;33320;33;11073;Le Bouscat - Saint-Germaine;20;21;41;direct;15;Blanquefort (15 min), Bruges (20 min), Parempuyre (20 min);3663;501;3493;110
+Mios;33380;33;12043;Biganos Facture;15;26;41;direct;9;Marcheprime (20 min), Le Teich (20 min);3805;596;3718;60
+Arbanats;33640;33;1357;Arbanats;5;37;42;direct;4;Beautiran (15 min), Portets (10 min), Cérons (15 min), Podensac (10 min), Barsac (20 min);2915;62;;1
+Baurech;33880;33;907;Beautiran;20;22;42;direct;8;Portets (15 min), Arbanats (20 min);3093;36;;3
+Bourg;33710;33;2244;Saint-André-de-Cubzac;20;22;42;direct;6;;1700;143;1833;10
+Génissac;33420;33;2041;Vayres;15;27;42;direct;4;Libourne (20 min), Saint-Émilion (15 min);2520;96;2352;24
+Haux;33550;33;840;Beautiran;20;22;42;direct;8;Portets (15 min), Arbanats (20 min);2309;38;2424;6
+Illats;33720;33;1413;Beautiran;20;22;42;direct;8;Cérons (15 min), Podensac (10 min), Saint-Médard-d'Eyrans (20 min), Barsac (10 min), Arbanats (20 min), Langon (20 min);2258;66;;0
+Langon;33210;33;7674;Langon;5;37;42;direct;8;Cérons (20 min), Saint-Macaire (10 min), Podensac (20 min), Barsac (20 min), Caudrot (20 min);2152;305;2019;260
+Lansac;33710;33;663;Saint-André-de-Cubzac;20;22;42;direct;6;;1585;33;;0
+Le Teich;33470;33;9180;Le Teich;5;37;42;direct;6;Biganos Facture (15 min), Gujan-Mestras (15 min), La Hume (20 min);4242;412;3938;205
+Lestiac-sur-Garonne;33550;33;585;Beautiran;20;22;42;direct;8;Cérons (15 min), Portets (15 min), Arbanats (15 min), Podensac (20 min), Barsac (20 min);2089;35;;0
+Nérigean;33750;33;839;Vayres;15;27;42;direct;4;Libourne (20 min);1804;37;;0
+Paillet;33550;33;1175;Beautiran;20;22;42;direct;8;Cérons (15 min), Portets (15 min), Podensac (15 min), Arbanats (20 min), Barsac (20 min);2000;63;2064;24
+Pugnac;33710;33;2453;Saint-André-de-Cubzac;20;22;42;direct;6;Aubie - Saint-Antoine (20 min), Saint-Mariens - Saint-Yzan (20 min), Gauriaguet (20 min), Cavignac (20 min);2167;106;;1
+Périssac;33240;33;1184;Saint-André-de-Cubzac;20;22;42;direct;6;Gauriaguet (15 min), Aubie - Saint-Antoine (20 min), Cavignac (20 min);2365;58;;0
+Saint-Michel-de-Rieufret;33720;33;868;Beautiran;20;22;42;direct;8;Cérons (15 min), Portets (15 min), Podensac (10 min), Arbanats (15 min), Langon (20 min), Barsac (15 min);2860;38;;0
+Tabanac;33550;33;1083;Beautiran;20;22;42;direct;8;Portets (15 min), Arbanats (20 min);2746;57;;0
+Tarnès;33240;33;298;Saint-André-de-Cubzac;20;22;42;direct;6;Cubzac-les-Ponts (20 min), Libourne (20 min), Aubie - Saint-Antoine (20 min);2374;11;;0
+Tauriac;33710;33;1342;Saint-André-de-Cubzac;20;22;42;direct;6;Cubzac-les-Ponts (20 min), Aubie - Saint-Antoine (20 min), Gauriaguet (20 min);2107;70;;0
+Toulenne;33210;33;2881;Langon;5;37;42;direct;8;Cérons (20 min), Saint-Macaire (10 min), Barsac (15 min), Podensac (20 min), Caudrot (20 min);2174;151;1879;20
+Virelade;33720;33;1124;Arbanats;5;37;42;direct;4;Beautiran (15 min), Cérons (15 min), Portets (15 min), Podensac (10 min), Barsac (20 min);2307;60;;0
+Vérac;33240;33;883;Saint-André-de-Cubzac;20;22;42;direct;6;Libourne (20 min), Aubie - Saint-Antoine (20 min), Gauriaguet (20 min);1995;40;;0
+Branne;33420;33;1296;Saint-Émilion;10;33;43;direct;4;Castillon-la-Bataille (20 min);2098;60;1812;6
+Galgon;33133;33;3144;Libourne;20;23;43;direct;11;Gauriaguet (20 min);2179;176;1858;38
+Les Artigues-de-Lussac;33570;33;1119;Libourne;20;23;43;direct;11;Coutras (15 min), Saint-Émilion (20 min), Saint-Médard-de-Guizières (20 min), Saint-Seurin-sur-l'Isle (20 min);1925;43;;0
+Lussac;33570;33;1151;Libourne;20;23;43;direct;11;Saint-Émilion (15 min), Coutras (20 min), Saint-Médard-de-Guizières (20 min), Saint-Seurin-sur-l'Isle (20 min);1545;54;;1
+Saint-Christophe-des-Bardes;33330;33;386;Saint-Émilion;10;33;43;direct;4;Libourne (20 min), Castillon-la-Bataille (15 min);2326;16;;0
+Saint-Mariens;33620;33;1639;Saint-Mariens - Saint-Yzan;10;33;43;direct;6;Cavignac (10 min), Gauriaguet (15 min), Aubie - Saint-Antoine (20 min);2043;71;1747;5
+Saint-Pey-d'Armens;33330;33;187;Saint-Émilion;10;33;43;direct;4;Libourne (20 min), Castillon-la-Bataille (10 min), Lamothe-Montravel (20 min);1732;6;;0
+Saint-Savin;33920;33;3582;Saint-Mariens - Saint-Yzan;10;33;43;direct;6;Cavignac (15 min), Montendre (20 min);1997;174;1725;19
+Saint-Étienne-de-Lisse;33330;33;180;Saint-Émilion;10;33;43;direct;4;Castillon-la-Bataille (10 min), Lamothe-Montravel (20 min);1734;8;;3
+Sainte-Terre;33350;33;1883;Saint-Émilion;10;33;43;direct;4;Castillon-la-Bataille (15 min), Lamothe-Montravel (20 min);2084;114;;0
+Savignac-de-l'Isle;33910;33;612;Libourne;20;23;43;direct;11;Coutras (20 min);2216;29;;0
+Le Barp;33114;33;5806;Marcheprime;20;24;44;direct;6;;3453;263;3382;49
+Ludon-Médoc;33290;33;5578;Ludon-Médoc;5;39;44;direct;4;Parempuyre (15 min), Macau (10 min), Blanquefort (20 min), Margaux (20 min);3239;218;2813;44
+Cardan;33410;33;510;Cérons;15;30;45;direct;8;Podensac (15 min), Arbanats (20 min), Barsac (20 min);2299;26;;0
+Cubnezais;33620;33;1915;Gauriaguet;10;35;45;direct;4;Saint-André-de-Cubzac (20 min), Aubie - Saint-Antoine (15 min), Cavignac (10 min), Saint-Mariens - Saint-Yzan (20 min);2402;115;;0
+Cézac;33620;33;2727;Gauriaguet;10;35;45;direct;4;Saint-André-de-Cubzac (20 min), Aubie - Saint-Antoine (15 min), Saint-Mariens - Saint-Yzan (15 min), Cavignac (10 min);2187;128;;0
+Donzac;33410;33;122;Cérons;15;30;45;direct;8;Langon (20 min), Podensac (20 min), Barsac (20 min), Saint-Macaire (20 min);2046;6;;0
+Escoussans;33760;33;273;Cérons;15;30;45;direct;8;Podensac (20 min), Barsac (20 min);1864;6;;0
+Gabarnac;33410;33;363;Cérons;15;30;45;direct;8;Langon (15 min), Podensac (20 min), Saint-Macaire (15 min), Barsac (20 min), Caudrot (20 min);1581;9;;0
+Laroque;33410;33;285;Cérons;15;30;45;direct;8;Podensac (15 min), Arbanats (20 min), Barsac (15 min);;;;
+Marcenais;33620;33;863;Gauriaguet;10;35;45;direct;4;Aubie - Saint-Antoine (20 min), Saint-Mariens - Saint-Yzan (20 min), Cavignac (15 min);2383;31;;1
+Monprimblanc;33410;33;276;Cérons;15;30;45;direct;8;Langon (20 min), Podensac (20 min), Saint-Macaire (15 min), Barsac (20 min), Caudrot (20 min);1742;13;;0
+Omet;33410;33;280;Cérons;15;30;45;direct;8;Podensac (15 min), Barsac (20 min), Saint-Macaire (20 min);1474;10;;0
+Saint-Genès-de-Fronsac;33240;33;994;Gauriaguet;10;35;45;direct;4;Saint-André-de-Cubzac (20 min), Aubie - Saint-Antoine (20 min), Cavignac (20 min);2529;45;;0
+Sainte-Croix-du-Mont;33410;33;838;Cérons;15;30;45;direct;8;Langon (15 min), Podensac (20 min), Saint-Macaire (15 min), Barsac (20 min);1727;39;;2
+Villenave-de-Rions;33550;33;374;Cérons;15;30;45;direct;8;Portets (20 min), Podensac (20 min), Barsac (20 min);1870;15;;4
+Abzac;33230;33;2048;Coutras;10;36;46;direct;6;Saint-Médard-de-Guizières (20 min), Saint-Seurin-sur-l'Isle (20 min);1633;112;;0
+Audenge;33980;33;9596;Biganos Facture;20;26;46;direct;9;;3958;455;3605;287
+Cavignac;33620;33;2372;Cavignac;5;41;46;direct;4;Saint-André-de-Cubzac (20 min), Aubie - Saint-Antoine (15 min), Saint-Mariens - Saint-Yzan (15 min), Gauriaguet (15 min);2020;126;1932;90
+Gujan-Mestras;33470;33;22153;Gujan-Mestras;5;41;46;direct;6;Biganos Facture (20 min), Le Teich (15 min), La Hume (15 min), La Teste-de-Buch (20 min);4883;1484;4167;431
+Guîtres;33230;33;1631;Coutras;10;36;46;direct;6;;1631;111;;3
+Sablons;33910;33;1314;Coutras;10;36;46;direct;6;;1808;63;;0
+Baron;33750;33;1218;Vayres;20;27;47;direct;4;;2523;49;;0
+Camarsac;33750;33;1048;Vayres;20;27;47;direct;4;;2915;52;;0
+Camiac-et-Saint-Denis;33420;33;344;Vayres;20;27;47;direct;4;;2332;20;;0
+Croignon;33750;33;749;Vayres;20;27;47;direct;4;;3165;36;;0
+Cursan;33670;33;663;Vayres;20;27;47;direct;4;;2658;42;;2
+Espiet;33420;33;741;Vayres;20;27;47;direct;4;Saint-Émilion (20 min);2216;37;;0
+Fargues;33210;33;1655;Langon;10;37;47;direct;8;Barsac (15 min), Podensac (20 min), Saint-Macaire (15 min);2303;95;;0
+Preignac;33210;33;2135;Langon;10;37;47;direct;8;Cérons (15 min), Barsac (10 min), Podensac (15 min), Saint-Macaire (15 min);1796;142;;4
+Saint-Macaire;33490;33;1981;Langon;10;37;47;direct;8;Saint-Macaire (5 min), Caudrot (15 min);1993;88;1873;68
+Saint-Maixant;33490;33;2057;Langon;10;37;47;direct;8;Cérons (15 min), Saint-Macaire (10 min), Podensac (20 min), Barsac (20 min), Caudrot (20 min);2221;120;;1
+Saint-Pierre-de-Mons;33210;33;1240;Langon;10;37;47;direct;8;Caudrot (15 min), Saint-Macaire (15 min);2084;46;;0
+Saint-Quentin-de-Baron;33750;33;2713;Vayres;20;27;47;direct;4;Saint-Émilion (20 min);2749;113;2244;185
+Verdelais;33490;33;1045;Langon;10;37;47;direct;8;Cérons (20 min), Saint-Macaire (10 min), Caudrot (15 min), Barsac (20 min);2021;72;;4
+Bedenac;17210;17;699;Saint-Mariens - Saint-Yzan;15;33;48;direct;6;Cavignac (15 min), Gauriaguet (20 min);1703;31;;0
+Bussac-Forêt;17210;17;1074;Saint-Mariens - Saint-Yzan;15;33;48;direct;6;Cavignac (15 min), Montendre (15 min);1702;58;;2
+Cabara;33420;33;526;Saint-Émilion;15;33;48;direct;4;Castillon-la-Bataille (20 min);2250;32;;0
+Castillon-la-Bataille;33350;33;3344;Castillon-la-Bataille;5;43;48;direct;4;Saint-Émilion (20 min), Lamothe-Montravel (10 min);1128;200;1365;58
+Civrac-de-Blaye;33920;33;795;Saint-Mariens - Saint-Yzan;15;33;48;direct;6;Cavignac (15 min), Gauriaguet (20 min);1917;51;;0
+Grézillac;33420;33;693;Saint-Émilion;15;33;48;direct;4;Vayres (20 min);1786;49;;0
+Guillac;33420;33;181;Saint-Émilion;15;33;48;direct;4;;2247;11;;0
+Laruscade;33620;33;2811;Saint-Mariens - Saint-Yzan;15;33;48;direct;6;Cavignac (10 min), Gauriaguet (15 min), Aubie - Saint-Antoine (20 min);2004;130;1283;8
+Les Églisottes-et-Chalaures;33230;33;2205;Les Églisottes-et-Chalaures;5;43;48;direct;2;Saint-Aigulin - La Roche-Chalais (15 min), Saint-Seurin-sur-l'Isle (20 min);1386;137;562;13
+Lugaignac;33420;33;433;Saint-Émilion;15;33;48;direct;4;;2225;20;;0
+Macau;33460;33;4576;Macau;5;43;48;direct;4;Ludon-Médoc (10 min), Parempuyre (20 min), Margaux (15 min);2932;220;2203;9
+Moulon;33420;33;1068;Saint-Émilion;15;33;48;direct;4;Vayres (20 min);2493;61;2586;7
+Puisseguin;33570;33;834;Saint-Émilion;15;33;48;direct;4;Castillon-la-Bataille (15 min), Saint-Médard-de-Guizières (20 min), Saint-Seurin-sur-l'Isle (20 min), Lamothe-Montravel (20 min);1500;51;;0
+Saint-Aubin-de-Branne;33420;33;381;Saint-Émilion;15;33;48;direct;4;Castillon-la-Bataille (20 min);2218;21;;0
+Saint-Genès-de-Castillon;33350;33;361;Saint-Émilion;15;33;48;direct;4;Castillon-la-Bataille (10 min), Lamothe-Montravel (20 min);2412;20;;0
+Saint-Jean-de-Blaignac;33420;33;445;Saint-Émilion;15;33;48;direct;4;Castillon-la-Bataille (15 min), Lamothe-Montravel (20 min);2188;21;1639;6
+Saint-Magne-de-Castillon;33350;33;2165;Saint-Émilion;15;33;48;direct;4;Castillon-la-Bataille (10 min), Lamothe-Montravel (15 min);2000;131;;0
+Sainte-Colombe;33350;33;423;Saint-Émilion;15;33;48;direct;4;Castillon-la-Bataille (10 min), Lamothe-Montravel (15 min);1934;20;;0
+Tizac-de-Curton;33420;33;383;Saint-Émilion;15;33;48;direct;4;Vayres (20 min);2318;9;;0
+Ychoux;40160;40;2338;Ychoux;5;44;49;direct;3;;2754;129;;0
+Camps-sur-l'Isle;33660;33;621;Saint-Médard-de-Guizières;5;45;50;direct;4;Saint-Seurin-sur-l'Isle (10 min), Les Églisottes-et-Chalaures (20 min);1924;36;;0
+Capian;33550;33;809;Cérons;20;30;50;direct;8;Portets (20 min), Arbanats (20 min), Podensac (20 min);2536;37;;0
+Ladaux;33760;33;190;Cérons;20;30;50;direct;8;;1836;8;;0
+Landiras;33720;33;2310;Cérons;20;30;50;direct;8;Langon (20 min), Barsac (15 min), Podensac (20 min);2267;129;2352;6
+Le Pian-Médoc;33290;33;7292;Parempuyre;15;35;50;direct;4;Blanquefort (20 min), Ludon-Médoc (15 min), Macau (15 min), Margaux (20 min);3442;315;3710;8
+Mourens;33410;33;392;Cérons;20;30;50;direct;8;Langon (20 min), Saint-Macaire (15 min), Caudrot (20 min);1765;17;;0
+Porte-de-Benauge;33760;33;602;Cérons;20;30;50;direct;8;Podensac (20 min), Barsac (20 min), Saint-Macaire (20 min);1908;25;;0
+Saint-Aubin-de-Médoc;33160;33;7769;Blanquefort;20;30;50;direct;11;;4086;290;3440;34
+Saint-Médard-de-Guizières;33230;33;2438;Saint-Médard-de-Guizières;5;45;50;direct;4;Saint-Seurin-sur-l'Isle (10 min), Coutras (20 min), Les Églisottes-et-Chalaures (20 min);1645;184;1360;5
+Saint-Pierre-de-Bat;33760;33;281;Cérons;20;30;50;direct;8;Langon (20 min), Podensac (20 min), Saint-Macaire (20 min);2107;12;;0
+Soulignac;33760;33;409;Cérons;20;30;50;direct;8;Podensac (20 min);1602;27;;0
+Bayas;33230;33;453;Coutras;15;36;51;direct;6;;1688;32;;0
+Lagorce;33230;33;1575;Coutras;15;36;51;direct;6;Les Églisottes-et-Chalaures (20 min);1721;83;;0
+Saint-Denis-de-Pile;33910;33;5955;Coutras;15;36;51;direct;6;;2054;258;1704;31
+Saint-Martin-de-Laye;33910;33;540;Coutras;15;36;51;direct;6;Gauriaguet (20 min);2004;33;;0
+Tizac-de-Lapouyade;33620;33;477;Aubie - Saint-Antoine;20;31;51;direct;4;Saint-Mariens - Saint-Yzan (20 min), Gauriaguet (20 min), Cavignac (20 min);2121;32;;0
+Bommes;33210;33;459;Langon;15;37;52;direct;8;Cérons (20 min), Barsac (15 min), Podensac (20 min), Saint-Macaire (20 min);1976;29;;0
+Coimères;33210;33;1103;Langon;15;37;52;direct;8;Caudrot (20 min), Saint-Macaire (20 min);2457;64;;1
+Le Pian-sur-Garonne;33490;33;981;Langon;15;37;52;direct;8;Saint-Macaire (10 min), Caudrot (15 min);2195;48;;0
+Mazères;33210;33;778;Langon;15;37;52;direct;8;Saint-Macaire (20 min);2211;34;;0
+Pujols-sur-Ciron;33210;33;945;Langon;15;37;52;direct;8;Cérons (20 min), Barsac (10 min), Podensac (20 min), Saint-Macaire (20 min);2189;57;;0
+Roaillan;33210;33;1810;Langon;15;37;52;direct;8;Saint-Macaire (20 min);2530;99;;0
+Saint-Germain-de-Grave;33490;33;144;Langon;15;37;52;direct;8;Cérons (20 min), Caudrot (15 min), Saint-Macaire (15 min);2021;5;;0
+Saint-Loubert;33210;33;224;Langon;15;37;52;direct;8;Caudrot (10 min), Saint-Macaire (20 min);2478;7;;0
+Saint-Pardon-de-Conques;33210;33;663;Langon;15;37;52;direct;8;Caudrot (15 min), Saint-Macaire (20 min);2249;34;;0
+Saint-Pierre-d'Aurillac;33490;33;1246;Langon;15;37;52;direct;8;Caudrot (10 min), Saint-Macaire (10 min);1864;89;;0
+Sauternes;33210;33;788;Langon;15;37;52;direct;8;Barsac (15 min), Saint-Macaire (20 min);1979;34;;0
+Semens;33490;33;206;Langon;15;37;52;direct;8;Cérons (20 min), Caudrot (15 min), Saint-Macaire (15 min), Barsac (20 min);2218;14;;0
+Bellefond;33760;33;213;Saint-Émilion;20;33;53;direct;4;;2417;9;;0
+Belvès-de-Castillon;33350;33;327;Castillon-la-Bataille;10;43;53;direct;4;Saint-Émilion (20 min), Lamothe-Montravel (15 min);1500;11;;0
+Blésignac;33670;33;313;Saint-Émilion;20;33;53;direct;4;;2011;13;;0
+Bossugan;33350;33;49;Castillon-la-Bataille;10;43;53;direct;4;Lamothe-Montravel (15 min);;;;
+Cambes;33880;33;1897;Portets;20;33;53;direct;5;;3085;84;2155;11
+Cercoux;17270;17;1302;Saint-Mariens - Saint-Yzan;20;33;53;direct;6;Coutras (20 min), Saint-Aigulin - La Roche-Chalais (20 min);1561;82;;0
+Chamadelle;33230;33;725;Les Églisottes-et-Chalaures;10;43;53;direct;2;Coutras (20 min), Saint-Aigulin - La Roche-Chalais (15 min);1440;38;;0
+Chepniers;17210;17;697;Saint-Mariens - Saint-Yzan;20;33;53;direct;6;Montendre (10 min), Cavignac (20 min);1222;51;;0
+Chevanceaux;17210;17;1065;Saint-Mariens - Saint-Yzan;20;33;53;direct;6;Montendre (20 min);1222;47;;1
+Civrac-sur-Dordogne;33350;33;206;Castillon-la-Bataille;10;43;53;direct;4;Saint-Émilion (20 min), Lamothe-Montravel (15 min);1310;13;;0
+Clérac;17270;17;1074;Saint-Mariens - Saint-Yzan;20;33;53;direct;6;Cavignac (20 min);1344;59;;0
+Corignac;17130;17;326;Saint-Mariens - Saint-Yzan;20;33;53;direct;6;Montendre (10 min);1904;21;;0
+Courpiac;33760;33;121;Saint-Émilion;20;33;53;direct;4;;1757;5;;0
+Daignac;33420;33;473;Saint-Émilion;20;33;53;direct;4;;1919;18;;0
+Dardenac;33420;33;98;Saint-Émilion;20;33;53;direct;4;;1000;7;;0
+Faleyras;33760;33;430;Saint-Émilion;20;33;53;direct;4;;2450;16;;0
+Gardegan-et-Tourtirac;33350;33;274;Saint-Émilion;20;33;53;direct;4;Castillon-la-Bataille (15 min), Lamothe-Montravel (15 min), Saint-Seurin-sur-l'Isle (20 min);2322;15;;0
+Jugazan;33420;33;272;Saint-Émilion;20;33;53;direct;4;;2229;16;;0
+La Barde;17360;17;504;Les Églisottes-et-Chalaures;10;43;53;direct;2;Saint-Aigulin - La Roche-Chalais (10 min);1184;19;;0
+La Réole;33190;33;4487;La Réole;5;48;53;direct;4;Caudrot (20 min);1364;233;1725;25
+Labarde;33460;33;623;Macau;10;43;53;direct;4;Ludon-Médoc (15 min), Parempuyre (20 min), Margaux (10 min), Moulis - Listrac (20 min);2698;28;;2
+Lapouyade;33620;33;550;Saint-Mariens - Saint-Yzan;20;33;53;direct;6;Cavignac (15 min), Gauriaguet (20 min), Coutras (20 min);1800;27;;1
+Le Fieu;33230;33;505;Les Églisottes-et-Chalaures;10;43;53;direct;2;Coutras (20 min), Saint-Médard-de-Guizières (15 min), Saint-Seurin-sur-l'Isle (15 min);1607;32;;0
+Les Peintures;33230;33;1620;Les Églisottes-et-Chalaures;10;43;53;direct;2;Coutras (15 min), Saint-Médard-de-Guizières (20 min), Saint-Aigulin - La Roche-Chalais (20 min);1611;96;;0
+Madirac;33670;33;307;Portets;20;33;53;direct;5;;3020;11;;0
+Montlieu-la-Garde;17210;17;1310;Saint-Mariens - Saint-Yzan;20;33;53;direct;6;Cavignac (20 min), Montendre (20 min);1144;83;;0
+Mouliets-et-Villemartin;33350;33;1041;Castillon-la-Bataille;10;43;53;direct;4;Saint-Émilion (20 min), Lamothe-Montravel (15 min);1727;57;;1
+Mérignas;33350;33;295;Saint-Émilion;20;33;53;direct;4;Castillon-la-Bataille (15 min);1458;14;;0
+Naujan-et-Postiac;33420;33;599;Saint-Émilion;20;33;53;direct;4;;1999;22;;0
+Orignolles;17210;17;698;Saint-Mariens - Saint-Yzan;20;33;53;direct;6;Cavignac (20 min), Montendre (20 min);1510;28;;0
+Pouillac;17210;17;294;Saint-Mariens - Saint-Yzan;20;33;53;direct;6;Cavignac (20 min), Montendre (20 min);1292;9;;0
+Pujols;33350;33;524;Castillon-la-Bataille;10;43;53;direct;4;Saint-Émilion (20 min), Lamothe-Montravel (15 min);1306;29;;0
+Rauzan;33420;33;1247;Saint-Émilion;20;33;53;direct;4;Castillon-la-Bataille (20 min);2032;80;;4
+Romagne;33760;33;483;Saint-Émilion;20;33;53;direct;4;;2111;26;;0
+Saint-Caprais-de-Bordeaux;33880;33;3450;Portets;20;33;53;direct;5;;3078;170;2521;24
+Saint-Christoly-de-Blaye;33920;33;1879;Saint-Mariens - Saint-Yzan;20;33;53;direct;6;Cavignac (20 min);1638;94;;0
+Saint-Christophe-de-Double;33230;33;595;Les Églisottes-et-Chalaures;10;43;53;direct;2;Saint-Seurin-sur-l'Isle (15 min), Saint-Médard-de-Guizières (20 min);1575;35;;0
+Saint-Cibard;33570;33;188;Saint-Émilion;20;33;53;direct;4;Castillon-la-Bataille (15 min), Saint-Seurin-sur-l'Isle (15 min), Saint-Médard-de-Guizières (20 min), Lamothe-Montravel (20 min);1477;9;;0
+Saint-Genès-de-Lombaud;33670;33;394;Portets;20;33;53;direct;5;Arbanats (20 min);2778;17;;0
+Saint-Pey-de-Castets;33350;33;588;Castillon-la-Bataille;10;43;53;direct;4;Saint-Émilion (20 min), Lamothe-Montravel (15 min);1942;37;;0
+Saint-Philippe-d'Aiguilhe;33350;33;376;Saint-Émilion;20;33;53;direct;4;Castillon-la-Bataille (15 min), Lamothe-Montravel (15 min), Saint-Seurin-sur-l'Isle (20 min);1822;21;;0
+Saint-Vincent-de-Pertignas;33420;33;331;Saint-Émilion;20;33;53;direct;4;Castillon-la-Bataille (15 min);1933;19;;1
+Saint-Vivien-de-Blaye;33920;33;358;Saint-Mariens - Saint-Yzan;20;33;53;direct;6;Gauriaguet (20 min), Cavignac (20 min);1684;13;;0
+Sainte-Florence;33350;33;146;Saint-Émilion;20;33;53;direct;4;Castillon-la-Bataille (15 min), Lamothe-Montravel (20 min);1393;6;;0
+Saugon;33920;33;504;Saint-Mariens - Saint-Yzan;20;33;53;direct;6;Montendre (20 min);1430;25;;0
+La Teste-de-Buch;33115;33;27566;La Teste-de-Buch;5;49;54;direct;6;La Hume (10 min), Le Teich (20 min), Arcachon (10 min);5537;1711;4810;771
+Liposthey;40410;40;603;Ychoux;10;44;54;direct;3;Labouheyre (20 min);2500;31;;1
+Montendre;17130;17;3222;Montendre;5;49;54;direct;3;;1583;238;1488;28
+Saint-Aigulin;17360;17;1878;Saint-Aigulin - La Roche-Chalais;5;49;54;direct;2;Les Églisottes-et-Chalaures (15 min);1167;131;;0
+Saint-Seurin-sur-l'Isle;33660;33;3167;Saint-Seurin-sur-l'Isle;5;49;54;direct;4;Saint-Médard-de-Guizières (10 min), Les Églisottes-et-Chalaures (20 min);1682;243;1433;75
+Arsac;33460;33;4124;Parempuyre;20;35;55;direct;4;Macau (15 min), Margaux (10 min), Ludon-Médoc (20 min), Moulis - Listrac (20 min);3208;183;2591;10
+Maransin;33230;33;1063;Gauriaguet;20;35;55;direct;4;Coutras (20 min), Cavignac (20 min);1675;48;;0
+Petit-Palais-et-Cornemps;33570;33;740;Saint-Médard-de-Guizières;10;45;55;direct;4;Saint-Émilion (20 min), Coutras (20 min), Saint-Seurin-sur-l'Isle (15 min);1686;36;;0
+Saint-Ciers-d'Abzac;33910;33;1614;Gauriaguet;20;35;55;direct;4;Coutras (20 min);1832;79;;0
+Saint-Martin-du-Bois;33910;33;845;Gauriaguet;20;35;55;direct;4;Coutras (20 min);1995;36;;0
+Saint-Sauveur-de-Puynormand;33660;33;369;Saint-Médard-de-Guizières;10;45;55;direct;4;Saint-Seurin-sur-l'Isle (10 min), Coutras (20 min), Les Églisottes-et-Chalaures (20 min);1797;15;;0
+Bonzac;33910;33;805;Coutras;20;36;56;direct;6;;2003;31;;0
+Casseuil;33190;33;363;Caudrot;5;51;56;direct;2;Langon (20 min), La Réole (15 min), Saint-Macaire (15 min);1410;21;;1
+Caudrot;33490;33;1134;Caudrot;5;51;56;direct;2;Langon (20 min), La Réole (15 min), Saint-Macaire (15 min);1716;63;;2
+Lamothe-Montravel;24230;24;1443;Lamothe-Montravel;5;51;56;direct;2;Castillon-la-Bataille (15 min), Vélines (15 min);1473;88;;0
+Saint-Martin-de-Sescas;33490;33;558;Caudrot;5;51;56;direct;2;Langon (15 min), Saint-Macaire (10 min), La Réole (20 min);1500;27;;0
+Saint-Michel-de-Montaigne;24230;24;336;Lamothe-Montravel;5;51;56;direct;2;Castillon-la-Bataille (15 min), Vélines (15 min);1954;24;;0
+Aubiac;33430;33;317;Langon;20;37;57;direct;8;;1975;18;;0
+Auros;33124;33;1072;Langon;20;37;57;direct;8;Caudrot (20 min);2055;59;;0
+Berthez;33124;33;301;Langon;20;37;57;direct;8;;2233;11;;0
+Bieujac;33210;33;654;Langon;20;37;57;direct;8;Caudrot (15 min), La Réole (20 min), Saint-Macaire (20 min);1927;36;;0
+Brannens;33124;33;251;Langon;20;37;57;direct;8;Caudrot (15 min), Saint-Macaire (20 min);1612;5;;0
+Brouqueyran;33124;33;196;Langon;20;37;57;direct;8;Caudrot (20 min);1798;6;;0
+Budos;33720;33;823;Langon;20;37;57;direct;8;Barsac (15 min), Podensac (20 min);1961;45;;1
+Cazats;33430;33;400;Langon;20;37;57;direct;8;;2168;20;;0
+Le Nizan;33430;33;506;Langon;20;37;57;direct;8;;2216;28;;0
+Léogeats;33210;33;902;Langon;20;37;57;direct;8;Barsac (20 min), Saint-Macaire (20 min);2197;57;;0
+Margaux-Cantenac;33460;33;2845;Margaux;5;52;57;direct;3;Macau (15 min), Ludon-Médoc (20 min), Moulis - Listrac (15 min);2601;194;2471;6
+Noaillan;33730;33;1717;Langon;20;37;57;direct;8;;2025;120;;0
+Saint-Martial;33490;33;236;Langon;20;37;57;direct;8;Caudrot (15 min), Saint-Macaire (15 min);1225;8;;0
+Savignac;33124;33;637;Langon;20;37;57;direct;8;La Réole (20 min), Caudrot (20 min);2113;28;;0
+Vélines;24230;24;1104;Vélines;5;52;57;direct;4;Lamothe-Montravel (15 min), Sainte-Foy-la-Grande (20 min);1352;60;;1
+Arcachon;33120;33;11092;Arcachon;5;53;58;direct;6;La Teste-de-Buch (15 min), La Hume (20 min);8397;654;7734;1732
+Blasimon;33540;33;959;Castillon-la-Bataille;15;43;58;direct;4;;1434;42;;0
+Bourdelles;33190;33;97;La Réole;10;48;58;direct;4;;;;;
+Doulezon;33350;33;286;Castillon-la-Bataille;15;43;58;direct;4;Lamothe-Montravel (20 min), Vélines (20 min);1910;12;;0
+Flaujagues;33350;33;594;Castillon-la-Bataille;15;43;58;direct;4;Lamothe-Montravel (20 min), Vélines (20 min);1824;35;;0
+Floudès;33190;33;103;La Réole;10;48;58;direct;4;Caudrot (20 min);;;;
+Fontet;33190;33;746;La Réole;10;48;58;direct;4;;1376;55;;0
+Juillac;33890;33;216;Castillon-la-Bataille;15;43;58;direct;4;Lamothe-Montravel (20 min), Vélines (20 min);1657;8;;0
+La Clotte;17360;17;708;Les Églisottes-et-Chalaures;15;43;58;direct;2;Coutras (20 min), Saint-Aigulin - La Roche-Chalais (20 min);1450;44;;0
+Les Esseintes;33190;33;244;La Réole;10;48;58;direct;4;Caudrot (15 min);;;;
+Les Salles-de-Castillon;33350;33;330;Castillon-la-Bataille;15;43;58;direct;4;Lamothe-Montravel (15 min), Saint-Seurin-sur-l'Isle (20 min);1632;14;;0
+Loupiac-de-la-Réole;33190;33;527;La Réole;10;48;58;direct;4;Langon (20 min);1719;23;;0
+Mongauzy;33190;33;667;La Réole;10;48;58;direct;4;;1029;31;;0
+Montagoudin;33190;33;165;La Réole;10;48;58;direct;4;;1301;6;;0
+Ruch;33350;33;539;Castillon-la-Bataille;15;43;58;direct;4;Lamothe-Montravel (20 min);1500;29;;0
+Saint-Antoine-du-Queyret;33790;33;62;Castillon-la-Bataille;15;43;58;direct;4;;1129;7;;0
+Saint-Hilaire-de-la-Noaille;33190;33;382;La Réole;10;48;58;direct;4;;1698;21;;0
+Saint-Martin-de-Coux;17360;17;444;Les Églisottes-et-Chalaures;15;43;58;direct;2;Coutras (20 min), Saint-Aigulin - La Roche-Chalais (15 min);1341;40;;0
+Saint-Sève;33190;33;251;La Réole;10;48;58;direct;4;Caudrot (20 min);1944;11;;0
+Sainte-Radegonde;33350;33;408;Castillon-la-Bataille;15;43;58;direct;4;Lamothe-Montravel (20 min), Vélines (20 min);1429;23;;0
+Boscamnant;17360;17;330;Saint-Aigulin - La Roche-Chalais;10;49;59;direct;2;Chalais (20 min);1207;13;;0
+Coux;17130;17;480;Montendre;10;49;59;direct;3;;1346;18;;0
+Gours;33660;33;526;Saint-Seurin-sur-l'Isle;10;49;59;direct;4;Saint-Médard-de-Guizières (15 min), Montpon-Ménestérol (20 min);1619;39;;0
+Jussas;17130;17;155;Montendre;10;49;59;direct;3;;1246;5;;0
+La Roche-Chalais;24490;24;3060;Saint-Aigulin - La Roche-Chalais;10;49;59;direct;2;Les Églisottes-et-Chalaures (15 min), Chalais (20 min);1273;189;;3
+Minzac;24610;24;495;Saint-Seurin-sur-l'Isle;10;49;59;direct;4;Saint-Médard-de-Guizières (20 min), Montpon-Ménestérol (20 min);1534;24;;0
+Moulin-Neuf;24700;24;986;Saint-Seurin-sur-l'Isle;10;49;59;direct;4;Les Églisottes-et-Chalaures (20 min), Saint-Médard-de-Guizières (20 min), Montpon-Ménestérol (20 min);1598;63;1231;5
+Porchères;33660;33;887;Saint-Seurin-sur-l'Isle;10;49;59;direct;4;Les Églisottes-et-Chalaures (15 min), Saint-Médard-de-Guizières (15 min);1811;51;;0
+Puynormand;33660;33;305;Saint-Seurin-sur-l'Isle;10;49;59;direct;4;Saint-Médard-de-Guizières (15 min);1220;20;;0
+Saint-Antoine-sur-l'Isle;33660;33;579;Saint-Seurin-sur-l'Isle;10;49;59;direct;4;Les Églisottes-et-Chalaures (15 min), Saint-Médard-de-Guizières (20 min), Montpon-Ménestérol (20 min);1517;46;;0
+Souméras;17130;17;381;Montendre;10;49;59;direct;3;;1705;14;;0
+Labouheyre;40210;40;2906;Labouheyre;5;55;60;direct;3;;2140;184;2029;5
+Castets et Castillon;33210;33;1551;Caudrot;10;51;61;direct;2;Langon (20 min), Saint-Macaire (15 min), La Réole (20 min);1700;71;;2
+Gironde-sur-Dropt;33190;33;1333;Caudrot;10;51;61;direct;2;La Réole (15 min), Saint-Macaire (20 min);1529;67;1721;27
+Montcaret;24230;24;1390;Lamothe-Montravel;10;51;61;direct;2;Vélines (10 min), Castillon-la-Bataille (20 min);1606;92;;0
+Saint-André-du-Bois;33490;33;440;Caudrot;10;51;61;direct;2;Saint-Macaire (10 min), Langon (20 min);2192;16;;1
+Saint-Laurent-du-Bois;33540;33;263;Caudrot;10;51;61;direct;2;La Réole (20 min), Saint-Macaire (20 min);2001;13;;0
+Sainte-Foy-la-Longue;33490;33;139;Caudrot;10;51;61;direct;2;Langon (20 min), Saint-Macaire (15 min), La Réole (20 min);2192;6;;0
+Bonneville-et-Saint-Avit-de-Fumadières;24230;24;299;Vélines;10;52;62;direct;4;Castillon-la-Bataille (20 min), Lamothe-Montravel (15 min);1560;27;;0
+Fougueyrolles;33220;24;462;Vélines;10;52;62;direct;4;Sainte-Foy-la-Grande (15 min), Montpon-Ménestérol (20 min);1273;26;;0
+Montazeau;24230;24;292;Vélines;10;52;62;direct;4;Lamothe-Montravel (20 min), Montpon-Ménestérol (20 min), Sainte-Foy-la-Grande (20 min);1866;30;;0
+Montpon-Ménestérol;24700;24;5866;Montpon-Ménestérol;5;57;62;direct;4;;1500;473;1474;7
+Nastringues;24230;24;138;Vélines;10;52;62;direct;4;Lamothe-Montravel (20 min), Sainte-Foy-la-Grande (15 min);1222;7;;0
+Pessac-sur-Dordogne;33890;33;448;Vélines;10;52;62;direct;4;Castillon-la-Bataille (20 min), Lamothe-Montravel (15 min);1500;35;;0
+Saint-Antoine-de-Breuilh;24230;24;1784;Vélines;10;52;62;direct;4;Lamothe-Montravel (20 min), Sainte-Foy-la-Grande (15 min);1215;91;;0
+Saint-Seurin-de-Prats;24230;24;461;Vélines;10;52;62;direct;4;Castillon-la-Bataille (20 min), Lamothe-Montravel (15 min);1702;42;;0
+Saint-Vivien;24230;24;240;Vélines;10;52;62;direct;4;Lamothe-Montravel (15 min), Montpon-Ménestérol (20 min);1130;17;;0
+Soussans;33460;33;1719;Margaux;10;52;62;direct;3;Moulis - Listrac (10 min), Macau (20 min);2516;104;;2
+Aillas;33124;33;786;La Réole;15;48;63;direct;4;;1402;43;;0
+Arcins;33460;33;540;Moulis - Listrac;5;58;63;direct;3;Margaux (15 min);2640;43;;0
+Bagas;33190;33;283;La Réole;15;48;63;direct;4;Caudrot (20 min);1934;12;;0
+Barie;33190;33;274;La Réole;15;48;63;direct;4;Caudrot (15 min), Saint-Macaire (20 min);1084;14;;0
+Bassanne;33190;33;131;La Réole;15;48;63;direct;4;Caudrot (15 min), Saint-Macaire (20 min);;;;
+Blaignac;33190;33;335;La Réole;15;48;63;direct;4;Caudrot (20 min);1928;12;;0
+Camiran;33190;33;419;La Réole;15;48;63;direct;4;Caudrot (20 min);1519;26;;0
+Chalais;16210;16;1812;Chalais;5;58;63;direct;2;;1073;159;;0
+Cleyrac;33540;33;148;Castillon-la-Bataille;20;43;63;direct;4;;2105;7;;0
+Coubeyrac;33890;33;74;Castillon-la-Bataille;20;43;63;direct;4;Lamothe-Montravel (20 min), Vélines (20 min);;;;
+Eygurande-et-Gardedeuil;24700;24;402;Les Églisottes-et-Chalaures;20;43;63;direct;2;Montpon-Ménestérol (15 min);1374;32;;0
+Fossès-et-Baleyssac;33190;33;222;La Réole;15;48;63;direct;4;;1707;9;;0
+Gensac;33890;33;687;Castillon-la-Bataille;20;43;63;direct;4;Lamothe-Montravel (15 min), Vélines (15 min);1290;63;;0
+Hure;33190;33;569;La Réole;15;48;63;direct;4;;1573;41;;0
+Jusix;47180;47;96;La Réole;15;48;63;direct;4;;1120;8;;0
+Lamarque;33460;33;1335;Moulis - Listrac;5;58;63;direct;3;Margaux (20 min);2056;91;;1
+Lamothe-Landerron;33190;33;1114;La Réole;15;48;63;direct;4;;1286;55;;2
+Landerrouet-sur-Ségur;33540;33;102;La Réole;15;48;63;direct;4;;1501;12;;0
+Listrac-de-Durèze;33790;33;134;Castillon-la-Bataille;20;43;63;direct;4;Vélines (20 min);1929;5;;0
+Loubens;33190;33;316;La Réole;15;48;63;direct;4;Caudrot (20 min);1566;12;;0
+Marmande;47200;47;17328;Marmande;5;58;63;direct;3;;1595;1090;1334;382
+Mauriac;33540;33;230;Castillon-la-Bataille;20;43;63;direct;4;;1237;10;;0
+Montpeyroux;24610;24;496;Castillon-la-Bataille;20;43;63;direct;4;Lamothe-Montravel (15 min), Vélines (15 min), Saint-Seurin-sur-l'Isle (20 min), Montpon-Ménestérol (20 min);1658;36;;0
+Morizès;33190;33;527;La Réole;15;48;63;direct;4;Caudrot (15 min);1562;25;;0
+Noaillac;33190;33;552;La Réole;15;48;63;direct;4;;1937;17;;0
+Pondaurat;33190;33;455;La Réole;15;48;63;direct;4;Caudrot (20 min);1635;23;;0
+Puybarban;33190;33;407;La Réole;15;48;63;direct;4;Caudrot (20 min);1386;21;;0
+Roquebrune;33580;33;279;La Réole;15;48;63;direct;4;;1706;11;;0
+Saint-Exupéry;33190;33;168;La Réole;15;48;63;direct;4;Caudrot (15 min), Saint-Macaire (20 min);1686;8;;0
+Saint-Félix-de-Foncaude;33540;33;293;La Réole;15;48;63;direct;4;Caudrot (15 min), Saint-Macaire (20 min);1425;13;;0
+Saint-Hilaire-du-Bois;33540;33;79;La Réole;15;48;63;direct;4;Caudrot (20 min);;;;
+Saint-Martin-Petit;47180;47;620;La Réole;15;48;63;direct;4;;1722;31;;0
+Saint-Martin-de-Lerm;33540;33;149;La Réole;15;48;63;direct;4;Caudrot (20 min);1703;10;;0
+Saint-Michel-de-Lapujade;33190;33;211;La Réole;15;48;63;direct;4;;1664;9;;0
+Saint-Quentin-de-Chalais;16210;16;241;Chalais;5;58;63;direct;2;;1178;15;;0
+Saint-Sulpice-de-Guilleragues;33580;33;234;La Réole;15;48;63;direct;4;;1870;9;;0
+Sainte-Gemme;33580;33;192;La Réole;15;48;63;direct;4;;1364;10;;0
+Soussac;33790;33;182;Castillon-la-Bataille;20;43;63;direct;4;;1436;9;;0
+Chamouillac;17130;17;370;Montendre;15;49;64;direct;3;;1351;17;;0
+Chartuzac;17130;17;164;Montendre;15;49;64;direct;3;;1209;9;;0
+Chatenet;17210;17;221;Montendre;15;49;64;direct;3;;1542;7;;0
+Chaunac;17130;17;67;Montendre;15;49;64;direct;3;;;;;
+Courpignac;17130;17;421;Montendre;15;49;64;direct;3;;1126;18;;0
+Donnezac;33860;33;926;Montendre;15;49;64;direct;3;;1298;44;;1
+Expiremont;17130;17;112;Montendre;15;49;64;direct;3;;901;7;;0
+Francs;33570;33;176;Saint-Seurin-sur-l'Isle;15;49;64;direct;4;Castillon-la-Bataille (20 min), Saint-Médard-de-Guizières (20 min), Lamothe-Montravel (20 min), Montpon-Ménestérol (20 min);1509;10;;0
+La Genétouze;17360;17;217;Saint-Aigulin - La Roche-Chalais;15;49;64;direct;2;Chalais (15 min);996;22;;1
+Le Fouilloux;17270;17;755;Saint-Aigulin - La Roche-Chalais;15;49;64;direct;2;;1004;34;;0
+Le Pin;17210;17;71;Montendre;15;49;64;direct;3;;;;;
+Le Pizou;24700;24;1428;Saint-Seurin-sur-l'Isle;15;49;64;direct;4;Les Églisottes-et-Chalaures (20 min), Montpon-Ménestérol (20 min);1530;85;;0
+Médillac;16210;16;150;Saint-Aigulin - La Roche-Chalais;15;49;64;direct;2;Chalais (15 min);1163;15;;0
+Mérignac;17210;17;237;Montendre;15;49;64;direct;3;;1339;20;;0
+Parcoul-Chenaud;24410;24;800;Saint-Aigulin - La Roche-Chalais;15;49;64;direct;2;Chalais (15 min);1201;73;;0
+Parentis-en-Born;40160;40;7586;Ychoux;20;44;64;direct;3;;3241;504;2839;104
+Pissos;40410;40;1505;Ychoux;20;44;64;direct;3;;2126;72;;2
+Polignac;17210;17;161;Montendre;15;49;64;direct;3;;713;11;;0
+Pommiers-Moulons;17130;17;212;Montendre;15;49;64;direct;3;;1196;18;;0
+Rouffignac;17130;17;437;Montendre;15;49;64;direct;3;;1429;20;;0
+Saint-Pierre-du-Palais;17270;17;337;Saint-Aigulin - La Roche-Chalais;15;49;64;direct;2;Les Églisottes-et-Chalaures (20 min);1546;16;;0
+Salignac-de-Mirambeau;17130;17;163;Montendre;15;49;64;direct;3;;1374;7;;0
+Saugnac-et-Muret;40410;40;1382;Ychoux;20;44;64;direct;3;;2200;89;;0
+Sousmoulins;17130;17;229;Montendre;15;49;64;direct;3;;2056;11;;0
+Tayac;33570;33;126;Saint-Seurin-sur-l'Isle;15;49;64;direct;4;Castillon-la-Bataille (20 min), Saint-Médard-de-Guizières (20 min), Lamothe-Montravel (20 min);1728;8;;0
+Vibrac;17130;17;162;Montendre;15;49;64;direct;3;;1227;15;;0
+Villefranche-de-Lonchat;24610;24;998;Saint-Seurin-sur-l'Isle;15;49;64;direct;4;Castillon-la-Bataille (20 min), Montpon-Ménestérol (15 min), Lamothe-Montravel (20 min), Vélines (20 min);1307;93;;1
+Lüe;40210;40;621;Labouheyre;10;55;65;direct;3;Ychoux (20 min);2592;40;;1
+Pineuilh;33220;33;4490;Sainte-Foy-la-Grande;5;60;65;direct;4;Vélines (15 min);1549;277;1216;166
+Port-Sainte-Foy-et-Ponchapt;33220;24;2520;Sainte-Foy-la-Grande;5;60;65;direct;4;Vélines (20 min);1534;148;1217;42
+Sainte-Foy-la-Grande;33220;33;2507;Sainte-Foy-la-Grande;5;60;65;direct;4;Vélines (20 min);844;147;950;60
+Castelviel;33540;33;205;Caudrot;15;51;66;direct;2;La Réole (20 min), Saint-Macaire (20 min);1987;11;;0
+Saint-Laurent-du-Plan;33190;33;85;Caudrot;15;51;66;direct;2;La Réole (20 min), Saint-Macaire (20 min);1236;8;;0
+Saint-Sulpice-de-Pommiers;33540;33;277;Caudrot;15;51;66;direct;2;La Réole (20 min);1703;13;;0
+Saint-André-et-Appelles;33220;33;671;Vélines;15;52;67;direct;4;Sainte-Foy-la-Grande (10 min);1429;39;;0
+Saint-Martial-d'Artenset;24700;24;943;Montpon-Ménestérol;10;57;67;direct;4;;1486;69;;0
+Avensan;33480;33;3140;Moulis - Listrac;10;58;68;direct;3;Margaux (15 min);2909;167;3116;8
+Bazac;16210;16;150;Chalais;10;58;68;direct;2;Saint-Aigulin - La Roche-Chalais (20 min);947;14;;0
+Castelmoron-d'Albret;33540;33;50;La Réole;20;48;68;direct;4;;1530;5;;0
+Courlac;16210;16;59;Chalais;10;58;68;direct;2;;1309;6;;0
+Coutures;33580;33;89;La Réole;20;48;68;direct;4;;1780;8;;0
+Curac;16210;16;113;Chalais;10;58;68;direct;2;;1734;5;;0
+Cussac-Fort-Médoc;33460;33;2279;Moulis - Listrac;10;58;68;direct;3;Margaux (20 min);2164;118;;3
+Gaujac;47200;47;241;Marmande;10;58;68;direct;3;;1616;11;;0
+Lagupie;47180;47;680;La Réole;20;48;68;direct;4;Marmande (20 min);1916;30;;0
+Le Puy;33580;33;393;La Réole;20;48;68;direct;4;;1775;20;;0
+Listrac-Médoc;33480;33;2807;Moulis - Listrac;10;58;68;direct;3;Margaux (20 min);2429;156;2231;5
+Meilhan-sur-Garonne;47180;47;1326;La Réole;20;48;68;direct;4;Marmande (20 min);1325;69;;1
+Mesterrieux;33540;33;221;La Réole;20;48;68;direct;4;;1558;13;;0
+Monségur;33580;33;1579;La Réole;20;48;68;direct;4;;1385;121;1743;6
+Montboyer;16620;16;341;Chalais;10;58;68;direct;2;;1106;35;;0
+Moulis-en-Médoc;33480;33;1962;Moulis - Listrac;10;58;68;direct;3;Margaux (15 min);2499;132;;0
+Neuffons;33580;33;154;La Réole;20;48;68;direct;4;;1869;5;;0
+Orival;16210;16;149;Chalais;10;58;68;direct;2;;;;;
+Rioux-Martin;16210;16;231;Chalais;10;58;68;direct;2;Saint-Aigulin - La Roche-Chalais (20 min);1189;25;;0
+Rouffiac;16210;16;117;Chalais;10;58;68;direct;2;;;;;
+Saint-Avit;16210;16;215;Chalais;10;58;68;direct;2;Saint-Aigulin - La Roche-Chalais (20 min);1165;9;;0
+Saint-Martin-du-Puy;33540;33;163;La Réole;20;48;68;direct;4;;;;;
+Saint-Pardoux-du-Breuil;47200;47;633;Marmande;10;58;68;direct;3;;1538;23;;0
+Saint-Sauveur-de-Meilhan;47180;47;341;La Réole;20;48;68;direct;4;;1404;19;;0
+Saint-Vivien-de-Monségur;33580;33;391;La Réole;20;48;68;direct;4;;1538;19;;0
+Sauveterre-de-Guyenne;33540;33;1885;La Réole;20;48;68;direct;4;Caudrot (20 min);1429;85;1653;11
+Sigalens;33690;33;342;La Réole;20;48;68;direct;4;;1784;24;;0
+Yviers;16210;16;541;Chalais;10;58;68;direct;2;;1203;41;;0
+Agudelle;17500;17;131;Montendre;20;49;69;direct;3;;1550;9;;0
+Boisredon;17150;17;711;Montendre;20;49;69;direct;3;;1503;46;;0
+Boresse-et-Martron;17270;17;200;Saint-Aigulin - La Roche-Chalais;20;49;69;direct;2;Chalais (20 min);1464;9;;0
+Bran;17210;17;137;Montendre;20;49;69;direct;3;;1138;13;;0
+Carsac-de-Gurson;24610;24;231;Saint-Seurin-sur-l'Isle;20;49;69;direct;4;Montpon-Ménestérol (15 min), Vélines (20 min);1269;22;;0
+Chantillac;16360;16;370;Montendre;20;49;69;direct;3;;1328;18;;0
+Fontaines-d'Ozillac;17500;17;510;Montendre;20;49;69;direct;3;;1264;25;;0
+Léoville;17500;17;300;Montendre;20;49;69;direct;3;;1667;17;;0
+Messac;17130;17;102;Montendre;20;49;69;direct;3;;1222;9;;0
+Montguyon;17270;17;1705;Saint-Aigulin - La Roche-Chalais;20;49;69;direct;2;;1271;118;;0
+Ménesplet;24700;24;1928;Saint-Seurin-sur-l'Isle;20;49;69;direct;4;Montpon-Ménestérol (15 min);1537;112;;0
+Reignac;33860;33;1628;Montendre;20;49;69;direct;3;;1308;89;;0
+Saint-Aubin-de-Blaye;33820;33;838;Montendre;20;49;69;direct;3;;1384;44;;1
+Saint-Palais-de-Négrignac;17210;17;410;Montendre;20;49;69;direct;3;;1087;28;;0
+Saint-Simon-de-Bordes;17500;17;762;Montendre;20;49;69;direct;3;;1500;37;;0
+Sainte-Colombe;17210;17;113;Montendre;20;49;69;direct;3;;;;;
+Sauvignac;16480;16;95;Saint-Aigulin - La Roche-Chalais;20;49;69;direct;2;Chalais (15 min);;;;
+Soubran;17150;17;414;Montendre;20;49;69;direct;3;;1490;20;;0
+Tugéras-Saint-Maurice;17130;17;381;Montendre;20;49;69;direct;3;;1208;29;;0
+Vanzac;17500;17;198;Montendre;20;49;69;direct;3;;1744;11;;0
+Villexavier;17500;17;267;Montendre;20;49;69;direct;3;;1489;15;;0
+Commensacq;40210;40;440;Labouheyre;15;55;70;direct;3;;1875;33;;0
+Escource;40210;40;824;Labouheyre;15;55;70;direct;3;;2495;48;;1
+La Roquille;33220;33;316;Sainte-Foy-la-Grande;10;60;70;direct;4;Vélines (20 min);1130;21;;0
+Saint-Avit-Saint-Nazaire;33220;33;1503;Sainte-Foy-la-Grande;10;60;70;direct;4;;1662;81;;0
+Saint-Philippe-du-Seignal;33220;33;496;Sainte-Foy-la-Grande;10;60;70;direct;4;Vélines (20 min);1652;26;;0
+Solférino;40210;40;374;Labouheyre;15;55;70;direct;3;;2178;28;;0
+Coirac;33540;33;219;Caudrot;20;51;71;direct;2;;2131;13;;0
+Gornac;33540;33;441;Caudrot;20;51;71;direct;2;Saint-Macaire (20 min);1795;24;;1
+Saint-Avit-de-Soulège;33220;33;83;Lamothe-Montravel;20;51;71;direct;2;Vélines (20 min), Sainte-Foy-la-Grande (20 min);1367;6;;0
+Saint-Brice;33540;33;314;Caudrot;20;51;71;direct;2;;1659;10;;0
+Castelnau-de-Médoc;33480;33;4907;Margaux;20;52;72;direct;3;Moulis - Listrac (20 min);2847;309;2706;61
+Eynesse;33220;33;581;Vélines;20;52;72;direct;4;Sainte-Foy-la-Grande (15 min);1357;36;;0
+Le Fleix;24130;24;1488;Vélines;20;52;72;direct;4;Sainte-Foy-la-Grande (15 min);1321;98;;0
+Les Lèves-et-Thoumeyragues;33220;33;561;Vélines;20;52;72;direct;4;Sainte-Foy-la-Grande (15 min);1578;31;;0
+Massugas;33790;33;214;Vélines;20;52;72;direct;4;;1738;13;;0
+Monfaucon;24130;24;285;Vélines;20;52;72;direct;4;Montpon-Ménestérol (20 min), Sainte-Foy-la-Grande (20 min);1431;22;;0
+Saint-Barthélemy-de-Bellegarde;24700;24;507;Montpon-Ménestérol;15;57;72;direct;4;;1375;39;;0
+Saint-Géraud-de-Corps;24700;24;202;Montpon-Ménestérol;15;57;72;direct;4;;1792;15;;0
+Saint-Martin-de-Gurson;24610;24;653;Montpon-Ménestérol;15;57;72;direct;4;Vélines (20 min);1261;43;;0
+Saint-Méard-de-Gurçon;24610;24;809;Montpon-Ménestérol;15;57;72;direct;4;Vélines (20 min), Sainte-Foy-la-Grande (20 min);1515;54;;0
+Saint-Rémy;24700;24;503;Montpon-Ménestérol;15;57;72;direct;4;;1667;33;;0
+Saint-Sauveur-Lalande;24700;24;149;Montpon-Ménestérol;15;57;72;direct;4;;;;;
+Aubeterre-sur-Dronne;16390;16;312;Chalais;15;58;73;direct;2;;1483;26;;2
+Bardenac;16210;16;214;Chalais;15;58;73;direct;2;;1250;13;;0
+Beaupuy;47200;47;1712;Marmande;15;58;73;direct;3;;2077;88;;0
+Bellon;16210;16;145;Chalais;15;58;73;direct;2;;1305;18;;0
+Bonnes;16390;16;364;Chalais;15;58;73;direct;2;;1503;40;;0
+Brie-sous-Chalais;16210;16;157;Chalais;15;58;73;direct;2;;1380;12;;0
+Brossac;16480;16;482;Chalais;15;58;73;direct;2;;1250;72;;0
+Couthures-sur-Garonne;47180;47;365;Marmande;15;58;73;direct;3;;869;25;;0
+Fourques-sur-Garonne;47200;47;1293;Marmande;15;58;73;direct;3;;1526;48;;2
+Les Essards;16210;16;175;Chalais;15;58;73;direct;2;;1286;22;;0
+Longueville;47200;47;376;Marmande;15;58;73;direct;3;;1748;19;;0
+Marcellus;47200;47;892;Marmande;15;58;73;direct;3;;1438;45;;0
+Mauvezin-sur-Gupie;47200;47;613;Marmande;15;58;73;direct;3;;1920;27;;0
+Montpouillan;47200;47;807;Marmande;15;58;73;direct;3;;1800;43;;0
+Saint-Félix;16480;16;102;Chalais;15;58;73;direct;2;;;;;
+Saint-Laurent-des-Combes;16480;16;97;Chalais;15;58;73;direct;2;;1225;9;;0
+Saint-Romain;16210;16;514;Chalais;15;58;73;direct;2;;1552;40;;0
+Samazan;47250;47;835;Marmande;15;58;73;direct;3;;1633;51;;0
+Virazeil;47200;47;1715;Marmande;15;58;73;direct;3;;1832;79;;0
+Gardonne;24680;24;1608;Sainte-Foy-la-Grande;15;60;75;direct;4;;1512;100;;1
+Ligueux;33220;33;138;Sainte-Foy-la-Grande;15;60;75;direct;4;;1144;11;;0
+Margueron;33220;33;365;Sainte-Foy-la-Grande;15;60;75;direct;4;;1684;24;;0
+Onesse-Laharie;40110;40;1079;Labouheyre;20;55;75;direct;3;;2585;64;;3
+Razac-de-Saussignac;24240;24;335;Sainte-Foy-la-Grande;15;60;75;direct;4;;1528;20;;0
+Riocaud;33220;33;195;Sainte-Foy-la-Grande;15;60;75;direct;4;;1537;11;;0
+Trensacq;40630;40;284;Labouheyre;20;55;75;direct;3;;2231;14;;0
+Beaupouyet;24400;24;553;Montpon-Ménestérol;20;57;77;direct;4;;1660;30;;0
+Bourgnac;24400;24;354;Montpon-Ménestérol;20;57;77;direct;4;;1430;28;;0
+Les Lèches;24400;24;389;Montpon-Ménestérol;20;57;77;direct;4;;1456;20;;0
+Saint-Laurent-des-Hommes;24400;24;1012;Montpon-Ménestérol;20;57;77;direct;4;;1607;58;;1
+Birac-sur-Trec;47200;47;812;Marmande;20;58;78;direct;3;;1524;44;;0
+Bors (Canton de Tude-et-Lavalette);16190;16;223;Chalais;20;58;78;direct;2;;977;21;;0
+Castelnau-sur-Gupie;47180;47;917;Marmande;20;58;78;direct;3;;1676;52;;0
+Caubon-Saint-Sauveur;47120;47;261;Marmande;20;58;78;direct;3;;1742;13;;0
+Caumont-sur-Garonne;47430;47;823;Marmande;20;58;78;direct;3;;1657;34;;0
+Chillac;16480;16;227;Chalais;20;58;78;direct;2;;832;14;;0
+Châtignac;16480;16;163;Chalais;20;58;78;direct;2;;1239;20;;0
+Cocumont;47250;47;1133;Marmande;20;58;78;direct;3;;1420;69;;1
+Courgeac;16190;16;167;Chalais;20;58;78;direct;2;;879;13;;0
+Escassefort;47350;47;682;Marmande;20;58;78;direct;3;;1649;36;1183;38
+Fauguerolles;47400;47;822;Marmande;20;58;78;direct;3;;1585;29;;1
+Guérin;47250;47;246;Marmande;20;58;78;direct;3;;1648;13;;0
+Juignac;16190;16;388;Chalais;20;58;78;direct;2;;1042;46;;0
+Laprade;16390;16;248;Chalais;20;58;78;direct;2;;1124;24;;0
+Montmoreau;16190;16;2403;Chalais;20;58;78;direct;2;;1112;177;;0
+Nabinaud;16390;16;99;Chalais;20;58;78;direct;2;;1681;9;;0
+Passirac;16480;16;250;Chalais;20;58;78;direct;2;;903;19;;0
+Pillac;16390;16;243;Chalais;20;58;78;direct;2;;1395;22;;0
+Poullignac;16190;16;107;Chalais;20;58;78;direct;2;;;;;
+Puymiclan;47350;47;701;Marmande;20;58;78;direct;3;;1492;25;;0
+Saint Aulaye-Puymangou;24410;24;1450;Chalais;20;58;78;direct;2;;1175;117;;0
+Saint-Avit;47350;47;185;Marmande;20;58;78;direct;3;;1522;11;;0
+Saint-Julien-Beychevelle;33250;33;606;Moulis - Listrac;20;58;78;direct;3;;1481;31;;1
+Saint-Laurent-Médoc;33112;33;4914;Moulis - Listrac;20;58;78;direct;3;;2346;241;1960;52
+Saint-Martial;16190;16;122;Chalais;20;58;78;direct;2;;1145;10;;0
+Saint-Vallier;16480;16;139;Chalais;20;58;78;direct;2;;1000;19;;0
+Sainte-Bazeille;47180;47;3171;Marmande;20;58;78;direct;3;;1521;174;1446;22
+Sainte-Marthe;47430;47;658;Marmande;20;58;78;direct;3;;1762;27;;0
+Sainte-Souline;16480;16;112;Chalais;20;58;78;direct;2;;1031;7;;0
+Sénestis;47430;47;200;Marmande;20;58;78;direct;3;;1134;6;;0
+Taillebourg;47200;47;67;Marmande;20;58;78;direct;3;;;;;
+Caplong;33220;33;245;Sainte-Foy-la-Grande;20;60;80;direct;4;;1483;16;;0
+Gageac-et-Rouillac;24240;24;422;Sainte-Foy-la-Grande;20;60;80;direct;4;;1822;35;;0
+Landerrouat;33790;33;217;Sainte-Foy-la-Grande;20;60;80;direct;4;;1485;18;;0
+Monestier;24240;24;385;Sainte-Foy-la-Grande;20;60;80;direct;4;;1603;27;;2
+Saint-Astier;47120;47;203;Sainte-Foy-la-Grande;20;60;80;direct;4;;1621;16;;0
+Saint-Pierre-d'Eyraud;24130;24;1795;Sainte-Foy-la-Grande;20;60;80;direct;4;;1697;87;;1
+Saint-Quentin-de-Caplong;33220;33;267;Sainte-Foy-la-Grande;20;60;80;direct;4;;1592;16;;1
+Saussignac;24240;24;407;Sainte-Foy-la-Grande;20;60;80;direct;4;;1691;39;;0
+Villeneuve-de-Duras;47120;47;315;Sainte-Foy-la-Grande;20;60;80;direct;4;;1306;16;;1
