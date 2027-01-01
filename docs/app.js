@@ -30,6 +30,13 @@ const dep=g=>precis()?g.n+' départs entre 6 h et 9 h 30':g.n+` départs pour ar
 // Trains seulement : horaires calculés avec le fichier de la SNCF, sans métro ni tram
 const debut=()=>ARR[A].trains?'7 h 20':'7 h 30';
 const best=c=>{const g=$('gare').value,m=+$('car').value;return c.o.find(([i,d])=>d<=m&&(g===''||i===+g)&&(!$('corr').checked||G[i].corr===0))};
+// Prix médian au m² du bien choisi : p = [prix maison, ventes, prix appartement, ventes], absent si inconnu
+const BIEN={maison:['Maison',0,'maisons'],appartement:['Appartement',2,'appartements']};
+const prixDe=(c,b=$('bien').value)=>c.p?.[BIEN[b][1]]||null;
+const euros=p=>fr(p)+'\u00a0€/m²';
+const sansVentes=c=>/^(57|67|68)$/.test(c.dep);// Alsace et Moselle : ventes non publiées
+const avecPrix=()=>C.filter(c=>c.p).length>C.length/10;
+const inconnu=c=>sansVentes(c)?'Non publié':'Trop peu de ventes';
 const etiquette=t=>el('span',t+' min','etq c'+classe(t));
 const lieux=n=>`${fr(n)} ${n>1?'villes et villages':'ville ou village'}`;
 
@@ -40,7 +47,14 @@ function montrer(e){const y=e.getBoundingClientRect().top;if(y<0||y>innerHeight*
 
 function titre(){
  const T=total(),g=$('gare').value;
- return `${rows.length?lieux(rows.length):'Aucune ville, aucun village'} ${T<999?`à ${T}\u00a0min ou moins ${de(ARR[A].nom)}`:g!==''?'autour de cette gare':`autour ${de(V.nom)}`}`;
+ return `${rows.length?lieux(rows.length):'Aucune ville, aucun village'} ${T<999?`à ${T}\u00a0min ou moins ${de(ARR[A].nom)}`:g!==''?'autour de cette gare':`autour ${de(V.nom)}`}${$('prix').value?`, ${BIEN[$('bien').value][2]} à ${euros(+$('prix').value)} au plus`:''}`;
+}
+// Sous le choix du prix : ce qu'il mesure, et ce qu'il masque
+function notePrix(){
+ const ok=avecPrix(),m=$('prix').value;$('prix').disabled=$('bien').disabled=!ok;
+ if(!ok){$('prix').value='';$('notep').textContent='Les prix des ventes ne sont pas publiés en Alsace ni en Moselle.';return}
+ let n=0;if(m){const v=$('prix').value;$('prix').value='';n=trouver(total()).filter(r=>!prixDe(r.c)).length;$('prix').value=v}
+ $('notep').textContent='Prix médian des ventes de juillet 2021 à juin 2026.'+(C.some(sansVentes)?' Non publié en Alsace et en Moselle.':'')+(n?` Sans prix connu, donc masqués\u00a0: ${lieux(n)}.`:'');
 }
 
 function curseur(){const T=total(),t=T<999?T+' min':'Sans limite';$('totv').textContent=t;$('tot').setAttribute('aria-valuetext',T<999?`${T} minutes au plus`:t)}
@@ -48,6 +62,7 @@ function curseur(){const T=total(),t=T<999?T+' min':'Sans limite';$('totv').text
 function arret(r){
  const li=el('li',null,r.c===dernier?'choisi':''),d=el('div'),b=el('button',r.c.nom,'nom');b.type='button';b.onclick=()=>pick(r.c,b);
  d.append(b,el('small',`Gare ${de(G[r.i].nom)}, ${how(G[r.i])}`),el('small',`${r.d} min en voiture, ${G[r.i].t} min en train`));
+ if(avecPrix()){const p=prixDe(r.c),[nom]=BIEN[$('bien').value];d.append(el('small',p?`${nom}\u00a0: ${euros(p)}`:`${nom}\u00a0: prix inconnu`))}
  li.append(el('i'),d,etiquette(r.t));return li;
 }
 function liste(){
@@ -70,7 +85,7 @@ function secours(){
   $('pourquoi').textContent=`Rien à ${T} min ou moins avec ces réglages. ${T2>=80?'Sans limite de temps':`À ${T2} min`}, il y en a ${n}.`;
   b.textContent=T2>=80?'Enlever la limite':`Passer à ${T2} min`;b.onclick=()=>{$('tot').value=T2;run();$('res').focus()};
  }else{
-  $('pourquoi').textContent=q?`«\u00a0${q}\u00a0» ne correspond à aucune ville ni aucun village avec ces réglages. C'est peut-être à plus de 20 min d'une gare.`:'Rien ne correspond à ces réglages. Augmentez le temps de voiture ou choisissez une autre gare.';
+  $('pourquoi').textContent=q?`«\u00a0${q}\u00a0» ne correspond à aucune ville ni aucun village avec ces réglages. C'est peut-être à plus de 20 min d'une gare.`:`Rien ne correspond à ces réglages. Augmentez ${$('prix').value?'le prix ou ':''}le temps de voiture, ou choisissez une autre gare.`;
   b.textContent='Effacer les réglages';b.onclick=effacer;
  }
 }
@@ -89,8 +104,9 @@ function fiche(){
  const haut=el('div',null,'vuehaut'),im=el('img'),r=bouton('','',()=>fermer(true));r.append(ico('retour'),'Retour à la liste');
  im.src=`paysages/${PAYSAGE[classe(T)-1]}.svg`;im.alt='';haut.append(im,r);
  const tete=el('div',null,'entete'),n=el('div'),h=el('h2',c.nom),m=el('p',String(T),'minutes');h.tabIndex=-1;h.id='tfiche';m.append(el('small',' min'));n.append(h,el('small',`${c.cp}, ${fr(c.pop||0)} habitants`));tete.append(n,m);
- const dl=el('dl');[['Gare conseillée',g.nom],['Trajet en train',how(g)[0].toUpperCase()+how(g).slice(1)],['Le matin',g.n+' départs'],['Gares à 20 min ou moins',c.o.length]].forEach(([a,b])=>{const x=el('div');x.append(el('dt',a),el('dd',b));dl.append(x)});
+ const dl=el('dl');[['Gare conseillée',g.nom],['Trajet en train',how(g)[0].toUpperCase()+how(g).slice(1)],['Le matin',g.n+' départs'],['Gares à 20 min ou moins',c.o.length],...Object.keys(BIEN).map(b=>[BIEN[b][0]+' au m²',prixDe(c,b)?euros(prixDe(c,b)):inconnu(c)])].forEach(([a,b])=>{const x=el('div');x.append(el('dt',a),el('dd',b));dl.append(x)});
  F.replaceChildren(haut,tete,porte(d,g.t),el('p',`${T} min de voiture et de train, jusqu'à ${ARR[A].nom}. Ajoutez le stationnement, l'attente et la marche.`,'doux petit'),dl);
+ if(c.p){const v=Object.keys(BIEN).filter(b=>prixDe(c,b)).map(b=>`${fr(c.p[BIEN[b][1]+1])} ${BIEN[b][2]}`);F.append(el('p',`Prix médians des ventes de juillet 2021 à juin 2026 : ${v.join(' et ')}. Le prix d'un bien dépend de son état et de son terrain.`,'doux petit'))}
  // Les défauts se disent avant le bouton
  if(g.corr)F.append(alerte(g.corr>1?`Il faut changer ${g.corr} fois en route.`:'Il faut changer une fois en route.'));
  if(g.n<=4)F.append(alerte(`Seulement ${dep(g)}.`));
@@ -117,20 +133,20 @@ function fermer(rendre){
 }
 
 function trouver(T){
- const q=plat($('q').value.trim()),L=[];
- C.forEach(c=>{const o=best(c);if(!o)return;const t=o[1]+G[o[0]].t;if(t<=T&&(!q||c.key.includes(q)))L.push({c,i:o[0],d:o[1],t})});return L;
+ const q=plat($('q').value.trim()),m=+$('prix').value,L=[];
+ C.forEach(c=>{const o=best(c),p=m&&prixDe(c);if(!o||m&&!(p&&p<=m))return;const t=o[1]+G[o[0]].t;if(t<=T&&(!q||c.key.includes(q)))L.push({c,i:o[0],d:o[1],t})});return L;
 }
 function run(){
- curseur();if(!C)return;
+ curseur();if(!C)return;notePrix();
  const s=$('tri').value,nom=(x,y)=>x.c.nom.localeCompare(y.c.nom,'fr');
- rows=trouver(total()).sort((x,y)=>(s==='nom'?0:s==='pop'?y.c.pop-x.c.pop:s==='d'?x.d-y.d||x.t-y.t:x.t-y.t)||nom(x,y));
+ rows=trouver(total()).sort((x,y)=>(s==='nom'?0:s==='pop'?y.c.pop-x.c.pop:s==='prix'?(prixDe(x.c)||1e9)-(prixDe(y.c)||1e9):s==='d'?x.d-y.d||x.t-y.t:x.t-y.t)||nom(x,y));
  par=new Map(rows.map(r=>[r.c,r]));shown=PAGE;$('lc4').hidden=total()<999&&total()<=60;
- const n=[$('car').value!=='20',$('gare').value!=='',$('corr').checked].filter(Boolean).length;
+ const n=[$('car').value!=='20',$('gare').value!=='',$('corr').checked,$('prix').value!==''].filter(Boolean).length;
  $('actifs').textContent=n?` (${n} réglage${n>1?'s':''})`:'';$('raz').hidden=!n&&!$('q').value&&$('tot').value===DEFAUT;
  fermer(false);liste();peindre();dire(titre());
 }
 const DEFAUT='60';
-function effacer(){$('q').value='';$('car').value='20';$('gare').value='';$('corr').checked=false;$('tot').value=DEFAUT;run();$('res').focus({preventScroll:true});montrer($('resultats'))}
+function effacer(){$('q').value='';$('car').value='20';$('gare').value='';$('corr').checked=false;$('prix').value='';$('bien').value='maison';$('tot').value=DEFAUT;run();$('res').focus({preventScroll:true});montrer($('resultats'))}
 
 function theme(){
  P={c1:css('--t1'),c2:css('--t2'),c3:css('--t3'),c4:css('--t4'),zone:css('--surface'),encre:css('--encre'),bord:css('--trait-fort'),surface:css('--surface')};if(!C)return;
@@ -209,7 +225,7 @@ async function start(){
  R={zone:L.canvas({pane:'zone'}),com:L.canvas({pane:'com'}),rail:L.svg({pane:'rail'}),gares:L.svg({pane:'gares'})};
  ['wheel','pointerdown','keydown'].forEach(t=>$('map').addEventListener(t,e=>{if(e.key!=='Tab')auto=false},{passive:true}));
  let pause;addEventListener('scroll',()=>{clearTimeout(pause);pause=setTimeout(()=>{if(auto&&large.matches)cadrer()},120)},{passive:true});
- ['car','gare','corr','tri'].forEach(i=>$(i).addEventListener('change',run));['tot','q'].forEach(i=>$(i).addEventListener('input',run));
+ ['car','gare','corr','tri','prix','bien'].forEach(i=>$(i).addEventListener('change',run));['tot','q'].forEach(i=>$(i).addEventListener('input',run));
  addEventListener('hashchange',route);await route();
 }
 

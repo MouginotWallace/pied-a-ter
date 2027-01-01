@@ -1,111 +1,111 @@
-﻿Commune;Code postal;Département;Habitants;Gare conseillée;Voiture (min max);Gare vers Brest (min);Voiture + train (min max);Trajet;Départs utiles le matin;Autres gares à 20 min ou moins
-Le Relecq-Kerhuon;29480;29;11897;Kerhuon;5;8;13;direct;5;La Forest-Landerneau (20 min), Dirinon (20 min)
-La Forest-Landerneau;29800;29;2018;La Forest-Landerneau;5;13;18;direct;6;Kerhuon (15 min), Landerneau (15 min), Dirinon (20 min)
-Landerneau;29800;29;16363;Landerneau;5;14;19;direct;8;La Forest-Landerneau (15 min), La Roche-Maurice (10 min), Dirinon (15 min)
-Guipavas;29490;29;15538;Kerhuon;15;8;23;direct;5;La Forest-Landerneau (20 min)
-Plouédern;29800;29;3103;Landerneau;10;14;24;direct;8;La Roche-Maurice (10 min), La Forest-Landerneau (20 min), Landivisiau (20 min)
-Daoulas;29460;29;1864;Kerhuon;20;8;28;direct;5;Dirinon (10 min), Landerneau (20 min)
-La Roche-Maurice;29800;29;1893;La Roche-Maurice;5;23;28;direct;4;Landerneau (15 min), Landivisiau (15 min), Dirinon (20 min)
-Loperhet;29470;29;3959;Kerhuon;20;8;28;direct;5;Dirinon (10 min), Landerneau (20 min)
-Plougastel-Daoulas;29470;29;13434;Kerhuon;20;8;28;direct;5;Dirinon (15 min)
-Saint-Divy;29800;29;1605;La Forest-Landerneau;15;13;28;direct;6;Landerneau (15 min), Kerhuon (20 min), La Roche-Maurice (20 min), Dirinon (20 min)
-Lanneuffret;29400;29;158;Landerneau;15;14;29;direct;8;La Roche-Maurice (10 min), Landivisiau (15 min)
-Pencran;29800;29;2234;Landerneau;15;14;29;direct;8;La Forest-Landerneau (20 min), La Roche-Maurice (15 min), Dirinon (15 min), Landivisiau (20 min)
-Saint-Urbain;29800;29;1670;Landerneau;15;14;29;direct;8;La Forest-Landerneau (20 min), Dirinon (15 min), La Roche-Maurice (20 min)
-Tréflévénez;29800;29;260;Landerneau;15;14;29;direct;8;La Forest-Landerneau (20 min), La Roche-Maurice (15 min), Dirinon (15 min), Landivisiau (20 min)
-Trémaouézan;29800;29;483;Landerneau;15;14;29;direct;8;La Roche-Maurice (15 min), Landivisiau (20 min)
-Dirinon;29460;29;2188;Dirinon;5;25;30;direct;3;Landerneau (15 min), Kerhuon (20 min), La Forest-Landerneau (20 min), La Roche-Maurice (20 min)
-Kersaint-Plabennec;29860;29;1571;La Forest-Landerneau;20;13;33;direct;6;Landerneau (20 min), La Roche-Maurice (20 min)
-La Martyre;29800;29;751;La Roche-Maurice;10;23;33;direct;4;Landerneau (20 min), Landivisiau (15 min), Dirinon (20 min)
-Ploudiry;29800;29;872;La Roche-Maurice;10;23;33;direct;4;Landerneau (20 min), Landivisiau (15 min), Dirinon (20 min)
-Plounéventer;29400;29;2251;La Roche-Maurice;10;23;33;direct;4;Landerneau (20 min), Landivisiau (15 min)
-Saint-Servais;29400;29;784;La Roche-Maurice;10;23;33;direct;4;Landerneau (20 min), Landivisiau (15 min)
-Saint-Thonan;29800;29;1956;La Forest-Landerneau;20;13;33;direct;6;Landerneau (20 min), La Roche-Maurice (20 min), Landivisiau (20 min)
-Bodilis;29400;29;1723;Landivisiau;10;24;34;direct;5;La Roche-Maurice (15 min)
-Irvillac;29460;29;1411;Landerneau;20;14;34;direct;8;Dirinon (15 min), La Roche-Maurice (20 min)
-Lampaul-Guimiliau;29400;29;2032;Landivisiau;10;24;34;direct;5;Pleyber-Christ (20 min)
-Landivisiau;29400;29;9426;Landivisiau;10;24;34;direct;5;La Roche-Maurice (20 min)
-Le Tréhou;29450;29;633;Landerneau;20;14;34;direct;8;La Roche-Maurice (15 min), Landivisiau (15 min), Dirinon (20 min)
-Loc-Eguiner;29400;29;376;Landivisiau;10;24;34;direct;5;La Roche-Maurice (15 min)
-Locmélar;29400;29;487;Landivisiau;10;24;34;direct;5;La Roche-Maurice (20 min)
-Ploudaniel;29260;29;3732;Landerneau;20;14;34;direct;8;La Roche-Maurice (20 min)
-Saint-Derrien;29440;29;861;La Roche-Maurice;15;23;38;direct;4;Landivisiau (20 min)
-Guimiliau;29400;29;994;Landivisiau;15;24;39;direct;5;Pleyber-Christ (20 min)
-Plougourvest;29400;29;1522;Landivisiau;15;24;39;direct;5;La Roche-Maurice (20 min)
-Saint-Sauveur;29400;29;849;Landivisiau;15;24;39;direct;5;Pleyber-Christ (20 min)
-Sizun;29450;29;2325;Landivisiau;15;24;39;direct;5;La Roche-Maurice (20 min)
-Hanvec;29460;29;2025;Dirinon;15;25;40;direct;3;Pont-de-Buis (20 min)
-Hôpital-Camfrout;29460;29;2215;Dirinon;15;25;40;direct;3;
-Le Faou;29590;29;1911;Dirinon;15;25;40;direct;3;Pont-de-Buis (15 min), Châteaulin (20 min)
-Lanhouarneau;29430;29;1282;La Roche-Maurice;20;23;43;direct;4;
-Plougar;29440;29;789;La Roche-Maurice;20;23;43;direct;4;Landivisiau (20 min)
-Saint-Eloy;29460;29;220;La Roche-Maurice;20;23;43;direct;4;Landivisiau (20 min), Pont-de-Buis (20 min)
-Saint-Méen;29260;29;942;La Roche-Maurice;20;23;43;direct;4;
-Trégarantec;29260;29;634;La Roche-Maurice;20;23;43;direct;4;
-Commana;29450;29;983;Landivisiau;20;24;44;direct;5;Pleyber-Christ (20 min)
-Guiclan;29410;29;2585;Landivisiau;20;24;44;direct;5;Morlaix (20 min), Pleyber-Christ (20 min)
-Morlaix;29600;29;15194;Morlaix;5;39;44;direct;5;Pleyber-Christ (20 min)
-Plouvorn;29420;29;2916;Landivisiau;20;24;44;direct;5;Morlaix (20 min)
-Plouzévédé;29440;29;1897;Landivisiau;20;24;44;direct;5;
-Saint-Martin-des-Champs;29600;29;4773;Morlaix;5;39;44;direct;5;Pleyber-Christ (15 min)
-Saint-Thégonnec Loc-Eguiner;29410;29;3148;Landivisiau;20;24;44;direct;5;Pleyber-Christ (10 min), Morlaix (20 min)
-Saint-Vougay;29440;29;873;Landivisiau;20;24;44;direct;5;
-Sainte-Sève;29600;29;1077;Landivisiau;20;24;44;direct;5;Morlaix (15 min), Pleyber-Christ (15 min)
-Logonna-Daoulas;29460;29;2130;Dirinon;20;25;45;direct;3;
-Rosnoën;29590;29;1012;Dirinon;20;25;45;direct;3;Pont-de-Buis (20 min)
-Pleyber-Christ;29410;29;3166;Pleyber-Christ;5;43;48;direct;2;Morlaix (20 min)
-Henvic;29670;29;1181;Morlaix;15;39;54;direct;5;Pleyber-Christ (20 min)
-Locquénolé;29670;29;790;Morlaix;15;39;54;direct;5;Pleyber-Christ (20 min)
-Plourin-lès-Morlaix;29600;29;4548;Morlaix;15;39;54;direct;5;Pleyber-Christ (20 min)
-Pont-de-Buis-lès-Quimerch;29590;29;3663;Pont-de-Buis;5;49;54;direct;3;Châteaulin (20 min)
-Taulé;29670;29;2914;Morlaix;15;39;54;direct;5;Pleyber-Christ (20 min)
-Le Cloître-Saint-Thégonnec;29410;29;641;Pleyber-Christ;15;43;58;direct;2;Morlaix (20 min)
-Plounéour-Ménez;29410;29;1297;Pleyber-Christ;15;43;58;direct;2;
-Carantec;29660;29;3272;Morlaix;20;39;59;direct;5;
-Garlan;29610;29;1043;Morlaix;20;39;59;direct;5;
-Lopérec;29590;29;828;Pont-de-Buis;10;49;59;direct;3;
-Plouezoc'h;29252;29;1646;Morlaix;20;39;59;direct;5;
-Plougonven;29640;29;3382;Morlaix;20;39;59;direct;5;
-Port-Launay;29150;29;404;Pont-de-Buis;10;49;59;direct;3;Châteaulin (10 min)
-Saint-Ségal;29590;29;1182;Pont-de-Buis;10;49;59;direct;3;Châteaulin (15 min)
-Châteaulin;29150;29;5085;Châteaulin;5;56;61;direct;3;Pont-de-Buis (15 min)
-Le Vieux-Marché;22420;22;1299;Plouaret Trégor;5;57;62;direct;3;
-Plouaret;22420;22;2237;Plouaret Trégor;5;57;62;direct;3;
-La Feuillée;29690;29;677;Pleyber-Christ;20;43;63;direct;2;
-Dinéault;29150;29;1853;Châteaulin;10;56;66;direct;3;
-Brasparts;29190;29;1067;Pont-de-Buis;20;49;69;direct;3;
-Gouézec;29190;29;1111;Pont-de-Buis;20;49;69;direct;3;Châteaulin (20 min)
-Le Cloître-Pleyben;29190;29;502;Pont-de-Buis;20;49;69;direct;3;
-Lennon;29190;29;812;Pont-de-Buis;20;49;69;direct;3;
-Pleyben;29190;29;3692;Pont-de-Buis;20;49;69;direct;3;Châteaulin (20 min)
-Saint-Rivoal;29190;29;223;Pont-de-Buis;20;49;69;direct;3;
-Cast;29150;29;1570;Châteaulin;15;56;71;direct;3;
-Lothey;29190;29;424;Châteaulin;15;56;71;direct;3;Pont-de-Buis (20 min)
-Saint-Coulitz;29150;29;475;Châteaulin;15;56;71;direct;3;Pont-de-Buis (20 min)
-Lanvellec;22420;22;608;Plouaret Trégor;15;57;72;direct;3;
-Loguivy-Plougras;22780;22;840;Plouaret Trégor;15;57;72;direct;3;
-Plounérin;22780;22;798;Plouaret Trégor;15;57;72;direct;3;
-Plounévez-Moëdec;22810;22;1479;Plouaret Trégor;15;57;72;direct;3;
-Plouzélambre;22420;22;198;Plouaret Trégor;15;57;72;direct;3;
-Pluzunet;22140;22;1017;Plouaret Trégor;15;57;72;direct;3;
-Trégrom;22420;22;464;Plouaret Trégor;15;57;72;direct;3;
-Briec;29510;29;5816;Châteaulin;20;56;76;direct;3;
-Landrévarzec;29510;29;1882;Châteaulin;20;56;76;direct;3;
-Plomodiern;29550;29;2282;Châteaulin;20;56;76;direct;3;
-Plonévez-Porzay;29550;29;1781;Châteaulin;20;56;76;direct;3;
-Ploéven;29550;29;550;Châteaulin;20;56;76;direct;3;
-Quéménéven;29180;29;1119;Châteaulin;20;56;76;direct;3;
-Saint-Nic;29550;29;753;Châteaulin;20;56;76;direct;3;
-Trégarvan;29560;29;134;Châteaulin;20;56;76;direct;3;
-Belle-Isle-en-Terre;22810;22;1024;Plouaret Trégor;20;57;77;direct;3;
-Guerlesquin;29650;29;1285;Plouaret Trégor;20;57;77;direct;3;
-Loc-Envel;22810;22;75;Plouaret Trégor;20;57;77;direct;3;
-Louargat;22540;22;2448;Plouaret Trégor;20;57;77;direct;3;
-Ploubezre;22300;22;3780;Plouaret Trégor;20;57;77;direct;3;
-Plougras;22780;22;426;Plouaret Trégor;20;57;77;direct;3;
-Ploumilliau;22300;22;2466;Plouaret Trégor;20;57;77;direct;3;
-Plouégat-Moysan;29650;29;717;Plouaret Trégor;20;57;77;direct;3;
-Plufur;22310;22;529;Plouaret Trégor;20;57;77;direct;3;
-Saint-Michel-en-Grève;22300;22;447;Plouaret Trégor;20;57;77;direct;3;
-Tonquédec;22140;22;1201;Plouaret Trégor;20;57;77;direct;3;
-Tréduder;22310;22;210;Plouaret Trégor;20;57;77;direct;3;
+﻿Commune;Code postal;Département;Habitants;Gare conseillée;Voiture (min max);Gare vers Brest (min);Voiture + train (min max);Trajet;Départs utiles le matin;Autres gares à 20 min ou moins;Prix médian maison (€/m²);Ventes de maisons;Prix médian appartement (€/m²);Ventes d'appartements
+Le Relecq-Kerhuon;29480;29;11897;Kerhuon;5;8;13;direct;5;La Forest-Landerneau (20 min), Dirinon (20 min);2842;495;2554;159
+La Forest-Landerneau;29800;29;2018;La Forest-Landerneau;5;13;18;direct;6;Kerhuon (15 min), Landerneau (15 min), Dirinon (20 min);2377;92;;2
+Landerneau;29800;29;16363;Landerneau;5;14;19;direct;8;La Forest-Landerneau (15 min), La Roche-Maurice (10 min), Dirinon (15 min);2172;705;2154;403
+Guipavas;29490;29;15538;Kerhuon;15;8;23;direct;5;La Forest-Landerneau (20 min);2500;681;2609;154
+Plouédern;29800;29;3103;Landerneau;10;14;24;direct;8;La Roche-Maurice (10 min), La Forest-Landerneau (20 min), Landivisiau (20 min);2109;145;;3
+Daoulas;29460;29;1864;Kerhuon;20;8;28;direct;5;Dirinon (10 min), Landerneau (20 min);2073;95;;1
+La Roche-Maurice;29800;29;1893;La Roche-Maurice;5;23;28;direct;4;Landerneau (15 min), Landivisiau (15 min), Dirinon (20 min);1862;87;;3
+Loperhet;29470;29;3959;Kerhuon;20;8;28;direct;5;Dirinon (10 min), Landerneau (20 min);2405;212;;1
+Plougastel-Daoulas;29470;29;13434;Kerhuon;20;8;28;direct;5;Dirinon (15 min);2476;662;2419;113
+Saint-Divy;29800;29;1605;La Forest-Landerneau;15;13;28;direct;6;Landerneau (15 min), Kerhuon (20 min), La Roche-Maurice (20 min), Dirinon (20 min);2126;76;;2
+Lanneuffret;29400;29;158;Landerneau;15;14;29;direct;8;La Roche-Maurice (10 min), Landivisiau (15 min);2158;7;;0
+Pencran;29800;29;2234;Landerneau;15;14;29;direct;8;La Forest-Landerneau (20 min), La Roche-Maurice (15 min), Dirinon (15 min), Landivisiau (20 min);2213;83;;0
+Saint-Urbain;29800;29;1670;Landerneau;15;14;29;direct;8;La Forest-Landerneau (20 min), Dirinon (15 min), La Roche-Maurice (20 min);2102;80;;0
+Tréflévénez;29800;29;260;Landerneau;15;14;29;direct;8;La Forest-Landerneau (20 min), La Roche-Maurice (15 min), Dirinon (15 min), Landivisiau (20 min);1452;17;;0
+Trémaouézan;29800;29;483;Landerneau;15;14;29;direct;8;La Roche-Maurice (15 min), Landivisiau (20 min);2064;23;;0
+Dirinon;29460;29;2188;Dirinon;5;25;30;direct;3;Landerneau (15 min), Kerhuon (20 min), La Forest-Landerneau (20 min), La Roche-Maurice (20 min);2039;114;2829;5
+Kersaint-Plabennec;29860;29;1571;La Forest-Landerneau;20;13;33;direct;6;Landerneau (20 min), La Roche-Maurice (20 min);2310;49;;0
+La Martyre;29800;29;751;La Roche-Maurice;10;23;33;direct;4;Landerneau (20 min), Landivisiau (15 min), Dirinon (20 min);1696;41;;1
+Ploudiry;29800;29;872;La Roche-Maurice;10;23;33;direct;4;Landerneau (20 min), Landivisiau (15 min), Dirinon (20 min);1818;59;;0
+Plounéventer;29400;29;2251;La Roche-Maurice;10;23;33;direct;4;Landerneau (20 min), Landivisiau (15 min);1633;103;;0
+Saint-Servais;29400;29;784;La Roche-Maurice;10;23;33;direct;4;Landerneau (20 min), Landivisiau (15 min);1710;38;;0
+Saint-Thonan;29800;29;1956;La Forest-Landerneau;20;13;33;direct;6;Landerneau (20 min), La Roche-Maurice (20 min), Landivisiau (20 min);2459;81;;1
+Bodilis;29400;29;1723;Landivisiau;10;24;34;direct;5;La Roche-Maurice (15 min);1657;68;;0
+Irvillac;29460;29;1411;Landerneau;20;14;34;direct;8;Dirinon (15 min), La Roche-Maurice (20 min);1718;72;;0
+Lampaul-Guimiliau;29400;29;2032;Landivisiau;10;24;34;direct;5;Pleyber-Christ (20 min);1438;123;;0
+Landivisiau;29400;29;9426;Landivisiau;10;24;34;direct;5;La Roche-Maurice (20 min);1775;538;1318;156
+Le Tréhou;29450;29;633;Landerneau;20;14;34;direct;8;La Roche-Maurice (15 min), Landivisiau (15 min), Dirinon (20 min);1272;29;;0
+Loc-Eguiner;29400;29;376;Landivisiau;10;24;34;direct;5;La Roche-Maurice (15 min);1479;19;;0
+Locmélar;29400;29;487;Landivisiau;10;24;34;direct;5;La Roche-Maurice (20 min);1266;37;;0
+Ploudaniel;29260;29;3732;Landerneau;20;14;34;direct;8;La Roche-Maurice (20 min);1855;184;;2
+Saint-Derrien;29440;29;861;La Roche-Maurice;15;23;38;direct;4;Landivisiau (20 min);1500;49;;0
+Guimiliau;29400;29;994;Landivisiau;15;24;39;direct;5;Pleyber-Christ (20 min);1471;66;;0
+Plougourvest;29400;29;1522;Landivisiau;15;24;39;direct;5;La Roche-Maurice (20 min);1547;80;;0
+Saint-Sauveur;29400;29;849;Landivisiau;15;24;39;direct;5;Pleyber-Christ (20 min);1176;65;;0
+Sizun;29450;29;2325;Landivisiau;15;24;39;direct;5;La Roche-Maurice (20 min);1379;149;;0
+Hanvec;29460;29;2025;Dirinon;15;25;40;direct;3;Pont-de-Buis (20 min);1899;128;;1
+Hôpital-Camfrout;29460;29;2215;Dirinon;15;25;40;direct;3;;2194;145;;0
+Le Faou;29590;29;1911;Dirinon;15;25;40;direct;3;Pont-de-Buis (15 min), Châteaulin (20 min);1880;129;;1
+Lanhouarneau;29430;29;1282;La Roche-Maurice;20;23;43;direct;4;;1741;58;;1
+Plougar;29440;29;789;La Roche-Maurice;20;23;43;direct;4;Landivisiau (20 min);1373;39;;0
+Saint-Eloy;29460;29;220;La Roche-Maurice;20;23;43;direct;4;Landivisiau (20 min), Pont-de-Buis (20 min);1313;14;;0
+Saint-Méen;29260;29;942;La Roche-Maurice;20;23;43;direct;4;;1934;50;;0
+Trégarantec;29260;29;634;La Roche-Maurice;20;23;43;direct;4;;1836;33;;0
+Commana;29450;29;983;Landivisiau;20;24;44;direct;5;Pleyber-Christ (20 min);1158;94;;1
+Guiclan;29410;29;2585;Landivisiau;20;24;44;direct;5;Morlaix (20 min), Pleyber-Christ (20 min);1521;138;;0
+Morlaix;29600;29;15194;Morlaix;5;39;44;direct;5;Pleyber-Christ (20 min);1765;689;1354;689
+Plouvorn;29420;29;2916;Landivisiau;20;24;44;direct;5;Morlaix (20 min);1463;179;1209;5
+Plouzévédé;29440;29;1897;Landivisiau;20;24;44;direct;5;;1495;110;;1
+Saint-Martin-des-Champs;29600;29;4773;Morlaix;5;39;44;direct;5;Pleyber-Christ (15 min);1654;284;1733;51
+Saint-Thégonnec Loc-Eguiner;29410;29;3148;Landivisiau;20;24;44;direct;5;Pleyber-Christ (10 min), Morlaix (20 min);1663;207;;0
+Saint-Vougay;29440;29;873;Landivisiau;20;24;44;direct;5;;1432;56;;0
+Sainte-Sève;29600;29;1077;Landivisiau;20;24;44;direct;5;Morlaix (15 min), Pleyber-Christ (15 min);1744;49;;2
+Logonna-Daoulas;29460;29;2130;Dirinon;20;25;45;direct;3;;2222;133;;0
+Rosnoën;29590;29;1012;Dirinon;20;25;45;direct;3;Pont-de-Buis (20 min);1860;60;;0
+Pleyber-Christ;29410;29;3166;Pleyber-Christ;5;43;48;direct;2;Morlaix (20 min);1555;202;;0
+Henvic;29670;29;1181;Morlaix;15;39;54;direct;5;Pleyber-Christ (20 min);1818;89;;1
+Locquénolé;29670;29;790;Morlaix;15;39;54;direct;5;Pleyber-Christ (20 min);2170;56;;0
+Plourin-lès-Morlaix;29600;29;4548;Morlaix;15;39;54;direct;5;Pleyber-Christ (20 min);1757;224;1663;6
+Pont-de-Buis-lès-Quimerch;29590;29;3663;Pont-de-Buis;5;49;54;direct;3;Châteaulin (20 min);1358;322;;2
+Taulé;29670;29;2914;Morlaix;15;39;54;direct;5;Pleyber-Christ (20 min);1667;177;;0
+Le Cloître-Saint-Thégonnec;29410;29;641;Pleyber-Christ;15;43;58;direct;2;Morlaix (20 min);1446;52;;0
+Plounéour-Ménez;29410;29;1297;Pleyber-Christ;15;43;58;direct;2;;1222;115;;0
+Carantec;29660;29;3272;Morlaix;20;39;59;direct;5;;3149;271;3095;87
+Garlan;29610;29;1043;Morlaix;20;39;59;direct;5;;1986;51;;0
+Lopérec;29590;29;828;Pont-de-Buis;10;49;59;direct;3;;1404;37;;0
+Plouezoc'h;29252;29;1646;Morlaix;20;39;59;direct;5;;2132;110;;0
+Plougonven;29640;29;3382;Morlaix;20;39;59;direct;5;;1507;246;;0
+Port-Launay;29150;29;404;Pont-de-Buis;10;49;59;direct;3;Châteaulin (10 min);1129;45;793;7
+Saint-Ségal;29590;29;1182;Pont-de-Buis;10;49;59;direct;3;Châteaulin (15 min);1556;65;;1
+Châteaulin;29150;29;5085;Châteaulin;5;56;61;direct;3;Pont-de-Buis (15 min);1545;229;1390;55
+Le Vieux-Marché;22420;22;1299;Plouaret Trégor;5;57;62;direct;3;;1633;120;;0
+Plouaret;22420;22;2237;Plouaret Trégor;5;57;62;direct;3;;1612;204;;0
+La Feuillée;29690;29;677;Pleyber-Christ;20;43;63;direct;2;;1065;75;;0
+Dinéault;29150;29;1853;Châteaulin;10;56;66;direct;3;;1525;92;;0
+Brasparts;29190;29;1067;Pont-de-Buis;20;49;69;direct;3;;1000;91;;0
+Gouézec;29190;29;1111;Pont-de-Buis;20;49;69;direct;3;Châteaulin (20 min);1432;104;;0
+Le Cloître-Pleyben;29190;29;502;Pont-de-Buis;20;49;69;direct;3;;918;54;;0
+Lennon;29190;29;812;Pont-de-Buis;20;49;69;direct;3;;1154;69;;0
+Pleyben;29190;29;3692;Pont-de-Buis;20;49;69;direct;3;Châteaulin (20 min);1423;260;;2
+Saint-Rivoal;29190;29;223;Pont-de-Buis;20;49;69;direct;3;;1167;24;;0
+Cast;29150;29;1570;Châteaulin;15;56;71;direct;3;;1416;98;;1
+Lothey;29190;29;424;Châteaulin;15;56;71;direct;3;Pont-de-Buis (20 min);1352;34;;0
+Saint-Coulitz;29150;29;475;Châteaulin;15;56;71;direct;3;Pont-de-Buis (20 min);1501;18;;0
+Lanvellec;22420;22;608;Plouaret Trégor;15;57;72;direct;3;;1767;76;;0
+Loguivy-Plougras;22780;22;840;Plouaret Trégor;15;57;72;direct;3;;1075;118;;0
+Plounérin;22780;22;798;Plouaret Trégor;15;57;72;direct;3;;1352;76;;0
+Plounévez-Moëdec;22810;22;1479;Plouaret Trégor;15;57;72;direct;3;;1182;123;;0
+Plouzélambre;22420;22;198;Plouaret Trégor;15;57;72;direct;3;;2002;26;;0
+Pluzunet;22140;22;1017;Plouaret Trégor;15;57;72;direct;3;;1428;80;;0
+Trégrom;22420;22;464;Plouaret Trégor;15;57;72;direct;3;;1630;43;;0
+Briec;29510;29;5816;Châteaulin;20;56;76;direct;3;;1796;262;2433;28
+Landrévarzec;29510;29;1882;Châteaulin;20;56;76;direct;3;;1926;83;;0
+Plomodiern;29550;29;2282;Châteaulin;20;56;76;direct;3;;1867;168;3016;6
+Plonévez-Porzay;29550;29;1781;Châteaulin;20;56;76;direct;3;;1778;96;;1
+Ploéven;29550;29;550;Châteaulin;20;56;76;direct;3;;1658;36;;0
+Quéménéven;29180;29;1119;Châteaulin;20;56;76;direct;3;;1388;75;;2
+Saint-Nic;29550;29;753;Châteaulin;20;56;76;direct;3;;2089;56;2895;88
+Trégarvan;29560;29;134;Châteaulin;20;56;76;direct;3;;891;7;;0
+Belle-Isle-en-Terre;22810;22;1024;Plouaret Trégor;20;57;77;direct;3;;1150;103;;4
+Guerlesquin;29650;29;1285;Plouaret Trégor;20;57;77;direct;3;;1312;111;;0
+Loc-Envel;22810;22;75;Plouaret Trégor;20;57;77;direct;3;;913;10;;0
+Louargat;22540;22;2448;Plouaret Trégor;20;57;77;direct;3;;1356;209;;0
+Ploubezre;22300;22;3780;Plouaret Trégor;20;57;77;direct;3;;2023;248;2182;27
+Plougras;22780;22;426;Plouaret Trégor;20;57;77;direct;3;;990;47;;0
+Ploumilliau;22300;22;2466;Plouaret Trégor;20;57;77;direct;3;;1892;171;;0
+Plouégat-Moysan;29650;29;717;Plouaret Trégor;20;57;77;direct;3;;1711;40;;0
+Plufur;22310;22;529;Plouaret Trégor;20;57;77;direct;3;;1682;51;;0
+Saint-Michel-en-Grève;22300;22;447;Plouaret Trégor;20;57;77;direct;3;;2821;46;2697;9
+Tonquédec;22140;22;1201;Plouaret Trégor;20;57;77;direct;3;;1799;72;;0
+Tréduder;22310;22;210;Plouaret Trégor;20;57;77;direct;3;;1727;15;;0

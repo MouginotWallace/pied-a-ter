@@ -4,6 +4,8 @@ from concurrent.futures import ThreadPoolExecutor
 from lib import *
 from communes import charge
 KY=111.2
+PRIX=lire('data/prix.json') if os.path.exists('data/prix.json') else {}  # prix.py : [prix maison, ventes, prix appartement, ventes]
+def prix(c): p=PRIX.get(c['code']);return {'p':p} if p and (p[0] or p[2]) else {}
 def dp(P,t,KX):
     if len(P)<3: return P
     keep={0,len(P)-1};st=[(0,len(P)-1)]
@@ -58,15 +60,15 @@ def ville(v):
     json.dump({'com':com,'iso':iso,'rail':ra},open(d+'geo.json','w'),separators=(',',':'))
     # a : pour chaque gare d'arrivée, [minutes, départs utiles, correspondances] ou null
     gs=[{'nom':g['nom'],'xy':[round(g['position_geographique']['lon'],4),round(g['position_geographique']['lat'],4)],'a':g['a']} for g in G]
-    cs=[{'nom':c['nom'],'cp':c['cp'],'dep':c['dep'],'pop':c['pop'],'xy':c['xy'],'o':c['opts']} for c in C]
+    cs=[{'nom':c['nom'],'cp':c['cp'],'dep':c['dep'],'pop':c['pop'],'xy':c['xy'],'o':c['opts']}|prix(c) for c in C]
     with open(d+'data.json','w',encoding='utf8',newline='\n') as f: f.write('[\n'+',\n'.join(json.dumps(o,ensure_ascii=False,separators=(',',':')) for o in [{'arrivees':[{'id':a,'nom':n}|({'trains':1} if par_fichier(v,a) else {}) for a,n in S['arrivees']],'gares':gs}]+cs)+'\n]')
     nb=[]
     for i,(a,dest) in enumerate(S['arrivees']):
         L=sorted(((choix(c,gs,i),c) for c in cs if choix(c,gs,i)),key=lambda t:(t[0][0][1]+gs[t[0][0][0]]['a'][i][0],t[1]['nom']));nb.append(f'{a} {len(L)}')
         with open(d+f"communes{'-'+a if i else ''}.csv",'w',encoding='utf-8-sig',newline='') as f:
-            w=csv.writer(f,delimiter=';');w.writerow(['Commune','Code postal','Département','Habitants','Gare conseillée','Voiture (min max)',f'Gare vers {dest} (min)','Voiture + train (min max)','Trajet','Départs utiles le matin','Autres gares à 20 min ou moins'])
+            w=csv.writer(f,delimiter=';');w.writerow(['Commune','Code postal','Département','Habitants','Gare conseillée','Voiture (min max)',f'Gare vers {dest} (min)','Voiture + train (min max)','Trajet','Départs utiles le matin','Autres gares à 20 min ou moins','Prix médian maison (€/m²)','Ventes de maisons','Prix médian appartement (€/m²)','Ventes d\'appartements'])
             for o,c in L:
-                k,m=o[0];t,n,r=gs[k]['a'][i];w.writerow([c['nom'],c['cp'],c['dep'],c['pop'],gs[k]['nom'],m,t,m+t,corr(r),n,', '.join(f"{gs[q]['nom']} ({b} min)" for q,b in o[1:])])
+                k,m=o[0];t,n,r=gs[k]['a'][i];w.writerow([c['nom'],c['cp'],c['dep'],c['pop'],gs[k]['nom'],m,t,m+t,corr(r),n,', '.join(f"{gs[q]['nom']} ({b} min)" for q,b in o[1:]),*['' if x is None else x for x in c.get('p',[None]*4)]])
     print(f"{v:12}{len(gs):4} gares {len(cs):5} communes | {', '.join(nb)} | geo {os.path.getsize(d+'geo.json')//1024} Ko",flush=True)
 EXCL={'lyon':'Lyon et Villeurbanne'}
 def index():

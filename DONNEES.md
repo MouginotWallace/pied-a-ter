@@ -4,7 +4,7 @@ Les fichiers du dossier `docs/villes/` sont mis à disposition sous [Open Databa
 
 Vous pouvez les réutiliser, à condition de citer les sources et de partager vos versions modifiées sous la même licence. Les conditions propres à chaque source, dans le tableau ci-dessous, s'appliquent aussi. Exemple de mention :
 
-> Pied-à-TER par MouginotWallace, d'après SNCF Open Data, Transitous, IGN, geo.api.gouv.fr et © les contributeurs OpenStreetMap. Données sous licence ODbL.
+> Pied-à-TER par SooMzt, d'après SNCF Open Data, Transitous, IGN, geo.api.gouv.fr, Statistiques DVF (data.gouv.fr, DGFiP) et © les contributeurs OpenStreetMap. Données sous licence ODbL.
 
 | Donnée | Source | Conditions |
 |---|---|---|
@@ -14,5 +14,6 @@ Vous pouvez les réutiliser, à condition de citer les sources et de partager vo
 | Marche et correspondances | © [contributeurs OpenStreetMap](https://www.openstreetmap.org/copyright), via Transitous | ODbL |
 | Zones et temps de route | [IGN Géoplateforme](https://geoservices.ign.fr/) | [Conditions de la Géoplateforme](https://cartes.gouv.fr/cgu/) |
 | Communes, contours, population | [geo.api.gouv.fr](https://geo.api.gouv.fr/) | Voir le site |
+| Prix au m² et nombre de ventes | [Statistiques DVF](https://www.data.gouv.fr/datasets/statistiques-dvf) (data.gouv.fr), d'après les demandes de valeurs foncières de la DGFiP, mises à jour le 21 octobre 2026 | [Licence Ouverte 2.0](https://www.etalab.gouv.fr/licence-ouverte-open-licence/) |
 
 Données extraites entre le 31 décembre 2026 et le 1er janvier 2027.
