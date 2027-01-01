@@ -74,6 +74,9 @@ form{position:relative;margin-top:-48px;margin-inline:var(--marge);container-typ
 .plus summary .ico{transform:rotate(-90deg);width:20px;height:20px}.plus[open] summary .ico{transform:rotate(90deg)}
 .affiner{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:4px 0 12px;max-width:960px}
 .affiner p{align-self:center}
+.equip{grid-column:span 2;border:0;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(9.25em,1fr));gap:0 8px}.equip legend{font-weight:700;padding:6px 0 0}
+.equip+.champ{align-self:center}
+#fiche h3+dl dd{font-size:1.0625rem}#fiche dd.ailleurs{font-weight:400;color:var(--encre-douce)}
 .champ select:disabled{opacity:1;color:var(--encre-douce);cursor:not-allowed}
 .case{display:flex;align-items:center;gap:12px;min-height:48px;padding-inline:4px;font-weight:700;cursor:pointer}
 .case input{flex:none;width:24px;height:24px;margin:0;accent-color:light-dark(#123B36,#F5C542)}
@@ -160,7 +163,7 @@ footer{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16p
 
 /* En em : les colonnes suivent la largeur et la taille du texte choisie */
 @container(max-width:66em){.choix{grid-template-columns:repeat(2,minmax(0,1fr))}.choix .btn{min-width:0}}
-@container(max-width:44em){.affiner{grid-template-columns:minmax(0,1fr)}}
+@container(max-width:44em){.affiner{grid-template-columns:minmax(0,1fr)}.equip{grid-column:auto}}
 @container(max-width:32em){.choix{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:820px){
 .logo svg{height:3rem}

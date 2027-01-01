@@ -7,15 +7,15 @@
 <meta name="description" content="Les villes et villages à 20 minutes de voiture ou moins d'une gare, autour des 22 métropoles françaises, avec le temps de trajet jusqu'à votre arrivée.">
 <meta name="author" content="SooMzt">
 <meta name="theme-color" content="#123B36">
-<link rel="icon" href="icone.svg?v=12" type="image/svg+xml">
-<link rel="apple-touch-icon" href="icone-180.png?v=12">
+<link rel="icon" href="icone.svg?v=13" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icone-180.png?v=13">
 <link rel="preload" href="polices/outfit.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="polices/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" integrity="sha384-c6Rcwz4e4CITMbu/NBmnNS8yN2sC3cUElMEMfP3vqqKFp7GOYaaBBCqmaWBjmkjb" crossorigin="anonymous">
-<link rel="stylesheet" href="style.css?v=12">
+<link rel="stylesheet" href="style.css?v=13">
 </head>
 <body>
-<svg class="symboles" aria-hidden="true"><symbol id="i-train" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="14" rx="4"/><path d="M5 10h14M9 14h.01M15 14h.01M8 17l-2 4M16 17l2 4"/></symbol><symbol id="i-voiture" viewBox="0 0 24 24"><path d="M4 17v-4.5l2-5.5q.5-1.5 2-1.5h8q1.5 0 2 1.5l2 5.5V17zM4.5 12h15M7.5 14.6h.01M16.5 14.6h.01M6 17v2.5M18 17v2.5"/></symbol><symbol id="i-horloge" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol><symbol id="i-maison" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M6 9.5V20h12V9.5M10 20v-5h4v5"/></symbol><symbol id="i-prix" viewBox="0 0 24 24"><path d="M12 3H20V11L11 20L3 12ZM16 8h.01"/></symbol><symbol id="i-retour" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol><symbol id="i-recherche" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol><symbol id="i-alerte" viewBox="0 0 24 24"><path d="M12 4l9 16H3zM12 10v4M12 17h.01"/></symbol></svg>
+<svg class="symboles" aria-hidden="true"><symbol id="i-train" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="14" rx="4"/><path d="M5 10h14M9 14h.01M15 14h.01M8 17l-2 4M16 17l2 4"/></symbol><symbol id="i-voiture" viewBox="0 0 24 24"><path d="M4 17v-4.5l2-5.5q.5-1.5 2-1.5h8q1.5 0 2 1.5l2 5.5V17zM4.5 12h15M7.5 14.6h.01M16.5 14.6h.01M6 17v2.5M18 17v2.5"/></symbol><symbol id="i-horloge" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol><symbol id="i-maison" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M6 9.5V20h12V9.5M10 20v-5h4v5"/></symbol><symbol id="i-prix" viewBox="0 0 24 24"><path d="M12 3H20V11L11 20L3 12ZM16 8h.01"/></symbol><symbol id="i-sac" viewBox="0 0 24 24"><path d="M5 8H19L18 20H6ZM9 11V7a3 3 0 0 1 6 0V11"/></symbol><symbol id="i-retour" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol><symbol id="i-recherche" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol><symbol id="i-alerte" viewBox="0 0 24 24"><path d="M12 4l9 16H3zM12 10v4M12 17h.01"/></symbol></svg>
 <nav aria-label="Accès rapide"><ul class="evitement">
 <li><a href="#f">Aller à la recherche</a></li>
 <li><a href="#resultats">Aller à la liste des villes et villages</a></li>
@@ -43,7 +43,7 @@
 <div class="champ regle"><div><div class="ligne2"><label for="tot">Voiture et train</label><span id="totv" aria-hidden="true">60 min</span></div><input id="tot" type="range" min="20" max="80" step="5" value="60"></div></div>
 <button class="btn" id="voir">Voir la liste</button>
 </div>
-<details class="plus" id="plus"><summary><svg class="ico" aria-hidden="true"><use href="#i-retour"/></svg><span>Affiner : prix, voiture, gare<span id="actifs"></span></span></summary>
+<details class="plus" id="plus"><summary><svg class="ico" aria-hidden="true"><use href="#i-retour"/></svg><span>Affiner : prix, écoles, commerces, gare<span id="actifs"></span></span></summary>
 <div class="affiner">
 <div class="champ"><svg class="ico" aria-hidden="true"><use href="#i-maison"/></svg><div><label for="bien">Je cherche</label><select id="bien"><option value="maison">Une maison</option><option value="appartement">Un appartement</option></select></div></div>
 <div class="champ"><svg class="ico" aria-hidden="true"><use href="#i-prix"/></svg><div><label for="prix">Prix au m², au plus</label><select id="prix" aria-describedby="notep"><option value="">Sans limite</option><option value="1000">1 000 €</option><option value="1500">1 500 €</option><option value="2000">2 000 €</option><option value="2500">2 500 €</option><option value="3000">3 000 €</option><option value="3500">3 500 €</option><option value="4000">4 000 €</option><option value="5000">5 000 €</option><option value="6000">6 000 €</option><option value="8000">8 000 €</option></select></div></div>
@@ -51,6 +51,8 @@
 <div class="champ"><svg class="ico" aria-hidden="true"><use href="#i-voiture"/></svg><div><label for="car">Voiture, au plus</label><select id="car"><option value="20">20 min</option><option value="15">15 min</option><option value="10">10 min</option><option value="5">5 min</option></select></div></div>
 <div class="champ"><svg class="ico" aria-hidden="true"><use href="#i-train"/></svg><div><label for="gare">Gare de départ</label><select id="gare"><option value="">Toutes les gares</option></select></div></div>
 <label class="case" for="corr"><input id="corr" type="checkbox">Trains directs seulement</label>
+<fieldset class="equip"><legend>Il me faut</legend><label class="case"><input type="checkbox" name="eq" value="0">École</label><label class="case"><input type="checkbox" name="eq" value="1">Collège</label><label class="case"><input type="checkbox" name="eq" value="2">Supermarché</label><label class="case"><input type="checkbox" name="eq" value="3">Épicerie</label><label class="case"><input type="checkbox" name="eq" value="4">Boulangerie</label><label class="case"><input type="checkbox" name="eq" value="5">Médecin</label><label class="case"><input type="checkbox" name="eq" value="6">Pharmacie</label><label class="case"><input type="checkbox" name="eq" value="7">Crèche</label></fieldset>
+<div class="champ"><svg class="ico" aria-hidden="true"><use href="#i-sac"/></svg><div><label for="loin">Ces équipements sont</label><select id="loin"><option value="0">Dans la commune</option><option value="3">À 3 km ou moins</option><option value="5">À 5 km ou moins</option><option value="10">À 10 km ou moins</option></select></div></div>
 </div></details>
 </form>
 <p id="dit" class="sr" role="status"></p>
@@ -92,6 +94,7 @@
 <div><dt>Pourquoi cette gare et pas une autre ?</dt><dd>C'est le meilleur compromis, avec la voiture comptée une fois et demie. Chaque fiche donne aussi les autres gares.</dd></div>
 <div><dt>Quelles gares sont retenues ?</dt><dd>Celles à 60 min de train ou moins de votre arrivée, avec au moins deux départs utiles le matin. <span id="mexcl"></span></dd></div>
 <div><dt>D'où viennent les prix ?</dt><dd>Des ventes enregistrées par l'État de juillet 2021 à juin 2026. Nous affichons le prix médian : la moitié des biens s'est vendue moins cher, l'autre moitié plus cher. Il faut au moins 5 ventes. L'Alsace et la Moselle ne publient pas ces prix.</dd></div>
+<div><dt>D'où viennent les écoles et les commerces ?</dt><dd>De l'Insee, qui compte les équipements de chaque commune. Les nombres datent du 1er janvier 2025 : un commerce a pu ouvrir ou fermer depuis. Quand une commune n'a pas un équipement, nous indiquons la commune la plus proche qui en a un, avec la distance à vol d'oiseau entre les deux mairies. Par la route, c'est plus long.</dd></div>
 <div><dt>Puis-je garder la liste ?</dt><dd>Oui : <a id="csv" href="villes/lyon/communes.csv" download>télécharger la liste</a>. Elle contient toutes les communes, sans vos réglages.</dd></div>
 </dl>
 </section>
@@ -107,12 +110,12 @@
 <footer>
 <img class="frise" src="paysages/nuit.svg" alt="" width="400" height="206">
 <div>
-<p>Sources : <a href="https://data.sncf.com/">SNCF Open Data</a> (ODbL), horaires via <a href="https://transitous.org/sources/">Transitous</a>, routes et zones <a href="https://geoservices.ign.fr/">IGN Géoplateforme</a>, communes <a href="https://geo.api.gouv.fr/">geo.api.gouv.fr</a>, prix <a href="https://www.data.gouv.fr/datasets/statistiques-dvf">Statistiques DVF</a> (data.gouv.fr et DGFiP), © <a href="https://www.openstreetmap.org/copyright">contributeurs OpenStreetMap</a>, carte affichée avec <a href="https://leafletjs.com/">Leaflet</a>. Données relevées entre le 31 décembre 2026 et le 1er janvier 2027.</p>
+<p>Sources : <a href="https://data.sncf.com/">SNCF Open Data</a> (ODbL), horaires via <a href="https://transitous.org/sources/">Transitous</a>, routes et zones <a href="https://geoservices.ign.fr/">IGN Géoplateforme</a>, communes <a href="https://geo.api.gouv.fr/">geo.api.gouv.fr</a>, prix <a href="https://www.data.gouv.fr/datasets/statistiques-dvf">Statistiques DVF</a> (data.gouv.fr et DGFiP), équipements <a href="https://www.insee.fr/fr/metadonnees/source/serie/s1161">Insee</a> (1er janvier 2025), © <a href="https://www.openstreetmap.org/copyright">contributeurs OpenStreetMap</a>, carte affichée avec <a href="https://leafletjs.com/">Leaflet</a>. Données relevées entre le 31 décembre 2026 et le 1er janvier 2027.</p>
 <p>Pied-à-TER est un projet libre de <a href="https://github.com/SooMzt">SooMzt</a>. Vous pouvez le réutiliser : code, textes et dessins sous <a href="https://github.com/SooMzt/pied-a-ter/blob/main/LICENSE">licence MIT</a>, données sous <a href="https://github.com/SooMzt/pied-a-ter/blob/main/DONNEES.md">licence ODbL</a>.</p>
 <p>Projet personnel, sans lien avec la SNCF, les réseaux de transport ou l'IGN. Vérifiez les horaires avant de décider. <a href="https://github.com/SooMzt/pied-a-ter">Code et données sur GitHub</a>.</p>
 </div>
 </footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" integrity="sha384-NElt3Op+9NBMCYaef5HxeJmU4Xeard/Lku8ek6hoPTvYkQPh3zLIrJP7KiRocsxO" crossorigin="anonymous"></script>
-<script src="app.js?v=12"></script>
+<script src="app.js?v=13"></script>
 </body>
 </html>
