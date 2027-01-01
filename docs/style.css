@@ -93,6 +93,14 @@ form{position:relative;margin-top:-48px;margin-inline:var(--marge);container-typ
 .leaflet-bar a:hover,.leaflet-bar a.leaflet-disabled{background:var(--surface-douce);color:var(--encre)}
 .leaflet-bar a:focus-visible{outline:3px solid var(--focus);outline-offset:-5px;border-radius:20px}
 .leaflet-tooltip{font:.875rem/1.45 var(--corps);background:var(--surface);color:var(--encre);border:0;border-radius:var(--r-s);padding:8px 12px;box-shadow:0 8px 28px light-dark(rgba(11,37,34,.18),rgba(0,0,0,.5))}
+.bulle{width:min(288px,100vw - 32px);white-space:normal;padding:14px 16px}
+.bulle small{display:block;font-size:.8125rem;line-height:1.35;color:var(--encre-douce)}
+.tetebulle{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding-bottom:10px;margin-bottom:10px;border-bottom:1px solid var(--trait)}
+.tetebulle strong{display:block;font:700 1.125rem/1.25 var(--titre);overflow-wrap:anywhere}
+.etq.hors{color:var(--encre);background:var(--surface-douce)}
+.info{display:flex;gap:10px;margin-top:8px}.info b{display:block;line-height:1.35}.info .ico{width:20px;height:20px}
+.bulle p{margin:0}.bulle .motif{font-weight:700;padding-bottom:2px}.bulle .geste{margin-top:10px;font-size:.8125rem;color:var(--encre-douce)}
+@media(hover:none){.bulle .geste{display:none}}
 .leaflet-tooltip.v{background:none;box-shadow:none;font-weight:700;text-shadow:0 0 3px var(--fond),0 0 3px var(--fond),0 0 4px var(--fond),0 0 6px var(--fond);padding:0}.leaflet-tooltip::before{display:none}
 #resultats{min-height:100vh;padding:24px 24px 48px}
 #source{margin-top:6px}

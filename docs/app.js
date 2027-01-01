@@ -10,6 +10,7 @@ const fr=n=>n.toLocaleString('fr-FR');
 const ico=n=>{const N='http://www.w3.org/2000/svg',s=document.createElementNS(N,'svg'),u=document.createElementNS(N,'use');s.setAttribute('class','ico');s.setAttribute('aria-hidden','true');u.setAttribute('href','#i-'+n);s.append(u);return s};
 const bouton=(t,c,f)=>{const b=el('button',t,'btn '+c);b.type='button';b.onclick=f;return b};
 const calme=matchMedia('(prefers-reduced-motion:reduce)');
+const doigt=matchMedia('(hover:none)');// Écran tactile : la fiche s'ouvre, la bulle ferait double emploi
 const large=matchMedia('(min-width:821px)');
 const PAGE=30;
 // Leaflet rend chaque gare atteignable au clavier, sans nom : 91 arrêts inutiles à Lyon. La liste et le menu « Gare de départ » les remplacent.
@@ -93,6 +94,48 @@ function secours(){
 function peindre(){
  C.forEach(c=>{const r=par.get(c),s=c===sel;c.l.setStyle({fillColor:r?P['c'+classe(r.t)]:P.zone,fillOpacity:r?1:0,color:P.encre,weight:s?4:.6,opacity:s?1:r?.45:0})});
  if(sel)sel.l.bringToFront();
+}
+
+// Bulle au survol : à côté du pointeur, jamais coupée par le bord de la carte ou de l'écran
+const Bulle=L.Tooltip.extend({options:{className:'bulle',opacity:1},_setPosition(pos){
+ const e=this._container,m=this._map,p=m.layerPointToContainerPoint(pos),t=m.getSize(),y0=m.getContainer().getBoundingClientRect().top,w=e.offsetWidth,h=e.offsetHeight,M=8,D=18;
+ const haut=Math.max(0,-y0)+M,bas=Math.min(t.y,innerHeight-y0)-h-M;
+ let x=p.x+D,y=p.y-h/2;
+ if(x+w+M>t.x)x=p.x-D-w;
+ if(x<M){x=Math.max(M,Math.min(p.x-w/2,t.x-w-M));y=p.y-D-h>=haut?p.y-D-h:p.y+D}
+ L.DomUtil.setPosition(e,m.containerPointToLayerPoint([x,Math.max(haut,Math.min(y,bas))]).round());
+}});
+const bulle=(f,o)=>new Bulle(o).setContent(f);
+function info(n,fort,suite){const p=el('div',null,'info'),d=el('div');d.append(el('b',fort));if(suite)d.append(el('small',suite));p.append(ico(n),d);return p}
+function enTete(nom,sous,t,c){const h=el('div',null,'tetebulle'),d=el('div');d.append(el('strong',nom));if(sous)d.append(el('small',sous));h.append(d);if(t)h.append(el('span',t+' min','etq '+c));return h}
+// Pourquoi une commune n'est pas dans la liste : même ordre que trouver()
+function motif(c,o){
+ const g=$('gare').value,m=+$('car').value,b=$('bien').value,p=prixDe(c,b),T=total(),max=+$('prix').value;
+ if(!o){
+  const L=g===''?c.o:c.o.filter(([i])=>i===+g);
+  if(!L.length)return `La gare ${de(G[+g].nom)} est à plus de 20 min de voiture.`;
+  if($('corr').checked&&!L.some(([i])=>G[i].corr===0))return 'Pas de train direct.';
+  return `Pas de gare à ${m} min de voiture ou moins avec ces réglages.`;
+ }
+ if(max&&!p)return `Prix inconnu pour ${b==='maison'?'une maison':'un appartement'}.`;
+ if(max&&p>max)return `${BIEN[b][0]} à ${euros(p)}, au-dessus de votre maximum.`;
+ if(o[1]+G[o[0]].t>T)return `Plus long que vos ${T} min.`;
+ return 'Ne correspond pas au nom cherché.';
+}
+function bulleCommune(c){
+ const e=el('div'),r=par.get(c),sous=`${c.cp}, ${fr(c.pop||0)} habitants`;
+ if(!c.o.length){e.append(enTete(c.nom,sous),el('p',`Aucune gare à 20 min de voiture ou moins ne mène à ${ARR[A].nom} en une heure de train.`,'motif'));return e}
+ const o=best(c),[i,d]=o||c.o[0],g=G[i],t=d+g.t,n=c.o.length-1;
+ e.append(enTete(c.nom,sous,t,r?'c'+classe(t):'hors'));
+ if(!r)e.append(el('p','Hors de vos réglages. '+motif(c,o),'motif'));
+ e.append(info('voiture',d+' min de voiture','jusqu\'à la gare '+de(g.nom)),info('train',g.t+' min de train',`jusqu'à ${ARR[A].nom}, ${how(g)}`),info('horloge',g.n+(g.n>1?' départs':' départ')+' le matin',precis()?'entre 6 h et 9 h 30':`pour arriver entre ${debut()} et 9 h 30`));
+ const [a,b]=['maison','appartement'].map(k=>prixDe(c,k));
+ e.append(a||b?info('prix',a?`Maison\u00a0: ${euros(a)}`:`Appartement\u00a0: ${euros(b)}`,a&&b?`Appartement\u00a0: ${euros(b)}`:`${a?'Appartement':'Maison'}\u00a0: trop peu de ventes`):info('prix','Prix au m² inconnu',sansVentes(c)?'ventes non publiées ici':'trop peu de ventes'));
+ e.append(el('p',`Cliquez pour voir la fiche${n?n>1?` et les ${n} autres gares`:' et l\'autre gare':''}.`,'geste'));return e;
+}
+function bulleGare(i){
+ const e=el('div'),g=G[i],n=C.filter(c=>c.o.some(([k])=>k===i)).length,choisie=$('gare').value===String(i);
+ e.append(enTete('Gare '+de(g.nom)),info('train',g.t+' min de train',`jusqu'à ${ARR[A].nom}, ${how(g)}`),info('horloge',g.n+(g.n>1?' départs':' départ')+' le matin',precis()?'entre 6 h et 9 h 30':`pour arriver entre ${debut()} et 9 h 30`),info('maison',lieux(n),'à 20 min de voiture ou moins'),el('p',choisie?'Cliquez pour revoir toutes les gares.':'Cliquez pour ne garder que cette gare.','geste'));return e;
 }
 
 // Fiche : remplace la liste, « Retour » remet le focus et la position
@@ -196,12 +239,12 @@ async function ville(id,arr){
  ZF=iso.map(p=>L.polygon(p,{renderer:R.zone,pane:'zone',stroke:false,fillOpacity:1,interactive:false}));
  const B=L.featureGroup(ZO).getBounds();auto=true;cadrer();
  zo=add(L.featureGroup());zf=add(L.featureGroup());
- C.forEach((c,i)=>{c.l=L.polygon(geo.com[i].map(q=>q.map(flip)),{renderer:R.com,pane:'com'}).on('click',()=>{if(c.o.length)pick(c)}).bindTooltip(()=>{const r=par.get(c),e=el('div');e.append(el('strong',c.nom),el('div',r?`${r.t} min : ${r.d} en voiture, ${G[r.i].t} en train depuis ${G[r.i].nom}`:'Hors de vos réglages'));return e},{sticky:true})});
+ C.forEach((c,i)=>{c.l=L.polygon(geo.com[i].map(q=>q.map(flip)),{renderer:R.com,pane:'com'}).on('click',()=>{if(!c.o.length)return;pick(c);if(doigt.matches)setTimeout(()=>c.l.closeTooltip())}).bindTooltip(bulle(()=>bulleCommune(c),{sticky:true}))});
  add(L.featureGroup(C.map(c=>c.l)));
  // Voies ferrées : trait foncé bordé de clair, lisible sur toutes les couleurs de temps, en clair comme en sombre
  const rail=geo.rail.map(flip);[['--chaux',5],['--sur-tuile',2.5]].forEach(([c,weight])=>add(L.polyline(rail,{renderer:R.rail,pane:'rail',color:css(c),weight,opacity:1,interactive:false})));
  const dense=G.length>150;
- gm=G.map((x,i)=>L.circleMarker([x.xy[1],x.xy[0]],{renderer:R.gares,pane:'gares',radius:dense?3:5,weight:dense?1.5:2.5,fillOpacity:1}).bindTooltip(()=>{const e=el('div');e.append(el('strong','Gare '+de(x.nom)),el('div',`${x.t} min jusqu'à ${ARR[A].nom}, ${how(x)}`));return e}).on('click',()=>{$('gare').value=$('gare').value===String(i)?'':i;run()}));
+ gm=G.map((x,i)=>L.circleMarker([x.xy[1],x.xy[0]],{renderer:R.gares,pane:'gares',radius:dense?3:5,weight:dense?1.5:2.5,fillOpacity:1}).bindTooltip(bulle(()=>bulleGare(i))).on('click',()=>{$('gare').value=$('gare').value===String(i)?'':i;run()}));
  // Quelques noms de villes, les plus peuplées, assez loin les unes des autres
  const pts=[{nom:v.nom,xy:v.xy}],w=(B.getEast()-B.getWest())*.17,h=(B.getNorth()-B.getSouth())*.09;
  for(const c of C.slice().sort((a,b)=>b.pop-a.pop)){if(pts.length>10)break;if(pts.every(p=>Math.abs(p.xy[0]-c.xy[0])>w||Math.abs(p.xy[1]-c.xy[1])>h))pts.push(c)}
