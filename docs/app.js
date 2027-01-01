@@ -131,7 +131,8 @@ function tracer(c,cadre){
  trait=L.layerGroup([T([a,b],P.surface,8,'route'),T([a,b],css('--sur-tuile'),4,'route','1 8'),...train,L.circleMarker(b,{renderer:R.trajet,pane:'trajet',interactive:false,radius:7,weight:3,color:css('--sur-tuile'),fillColor:css('--colza'),fillOpacity:1})]).addTo(map);
  train.forEach(l=>l.getElement()?.setAttribute('pathLength',1));
  if(!cadre)return;
- const r=$('map').getBoundingClientRect(),bas=large.matches&&r.top>0?Math.max(0,r.bottom-innerHeight):0;
+ // Si la page est en train de défiler vers la fiche (voir montrer), la carte sera entière à l'écran
+ const r=$('map').getBoundingClientRect(),defile=$('resultats').getBoundingClientRect().top>innerHeight*.55,bas=large.matches&&r.top>0&&!defile?Math.max(0,r.bottom-innerHeight):0;
  map.fitBounds(L.latLngBounds([a,b,d]),{paddingTopLeft:[60,70],paddingBottomRight:[60,50+bas],maxZoom:11.5,animate:!calme.matches});
 }
 
@@ -189,7 +190,7 @@ function bulleGare(i){
 }
 
 // Fiche : remplace la liste, « Retour » remet le focus et la position
-function segment(n,t,c){const s=el('span',null,c);s.style.flex=t;s.append(ico(n),t+' min');return s}
+function segment(n,t,c){const s=el('span',null,c),d=el('div');s.style.flex=t;d.append(el('small',maj(n)),el('b',t+' min'));s.append(ico(n),d);return s}
 function porte(d,t){const p=el('div',null,'porte');p.setAttribute('role','img');p.setAttribute('aria-label',`${d} minutes de voiture au plus, puis ${t} minutes de train`);p.append(segment('voiture',d,''),segment('train',t,'train'));return p}
 function alerte(t){const p=el('p',null,'alerte');p.append(ico('alerte'),el('span',t));return p}
 function fiche(){
