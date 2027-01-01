@@ -18,7 +18,7 @@ L.Layer.include({_addFocusListeners(){}});
 
 // IDX : villes ; V : ville affichée ; ARR, A : gares d'arrivée et celle choisie ; G : gares ; C : communes
 let IDX=[],V,ARR=[],A=0,G,C,map,R,P={},rows=[],par=new Map(),shown=PAGE,sel=null,retour=null,dernier=null,tour=0,auto=true;
-let couches=[],ZO=[],ZF=[],zo,zf,gm=[];
+let couches=[],ZO=[],tourC,hors,voies=[],RAIL=[],VOIES=[],gm=[];
 
 // Le curseur va de 20 à 80 min ; 80 veut dire « sans limite » (20 min de voiture et 60 de train au plus)
 const total=()=>+$('tot').value>=80?999:+$('tot').value;
@@ -104,7 +104,7 @@ function secours(){
 }
 
 let vague=Infinity,image=0,garantie=0;// vague : temps jusqu'où la carte est déjà coloriée
-function teinte(c,fort=c===sel){const r=par.get(c),v=r&&r.t<=vague;c.l.setStyle({fillColor:v?P['c'+classe(r.t)]:P.zone,fillOpacity:v?1:0,color:P.encre,weight:fort?4:.6,opacity:fort?1:v?.45:0});if(fort)c.l.bringToFront()}
+function teinte(c,fort=c===sel){const r=par.get(c),v=r&&r.t<=vague;c.l.setStyle({fillColor:v?P['c'+classe(r.t)]:P.zone,fillOpacity:c.o.length?1:0,color:P.encre,weight:fort?4:.6,opacity:fort?1:v?.28:c.o.length?.11:0});if(fort)c.l.bringToFront()}
 function peindre(){C.forEach(c=>teinte(c));if(sel)sel.l.bringToFront()}
 // Les couleurs partent de la gare d'arrivée et gagnent les communes, de la plus proche à la plus lointaine
 function finir(){cancelAnimationFrame(image);clearTimeout(garantie);if(vague<Infinity){vague=Infinity;peindre()}}
@@ -246,7 +246,7 @@ function effacer(){$('q').value='';$('car').value='20';$('gare').value='';$('cor
 
 function theme(){
  P={c1:css('--t1'),c2:css('--t2'),c3:css('--t3'),c4:css('--t4'),zone:css('--surface'),encre:css('--encre'),bord:css('--trait-fort'),surface:css('--surface')};if(!C)return;
- zo.setStyle({color:P.bord});zf.setStyle({fillColor:P.zone});gm.forEach((m,i)=>m.setStyle({color:P.encre,fillColor:String(i)===$('gare').value?css('--colza'):P.surface}));peindre();
+ tourC.setStyle({color:P.bord});hors.setStyle({fillColor:P.zone,color:P.encre});gm.forEach(grossir);peindre();
 }
 const lire=u=>fetch(u).then(r=>{if(!r.ok)throw Error(u);return r.json()});
 
@@ -258,14 +258,15 @@ function arrivee(id){
  const avant=$('gare').value,o0=el('option','Toutes les gares');o0.value='';
  $('gare').replaceChildren(o0,...G.map((g,i)=>[g,i]).filter(x=>x[0].ok).sort((x,y)=>x[0].nom.localeCompare(y[0].nom,'fr')).map(([g,i])=>{const o=el('option',g.nom);o.value=i;return o}));
  $('gare').value=avant!==''&&G[+avant]?.ok?avant:'';
- [zo,zf].forEach(z=>z.clearLayers());// Tous les contours d'abord, les fonds ensuite : il ne reste que le tour de l'ensemble
- [[ZO,zo],[ZF,zf]].forEach(([Z,g])=>Z.forEach((l,i)=>{if(G[i].ok)g.addLayer(l)}));
+ // Toutes les bordures, sous les communes qui les recouvrent : il ne reste que le tour de l'ensemble
+ RAIL=VOIES[A];voies.forEach(l=>l.setLatLngs(RAIL.map(flip)));
+ tourC.setLatLngs([...hors.getLatLngs(),...C.filter(c=>c.o.length).flatMap(c=>c.l.getLatLngs())]);
  gm.forEach((m,i)=>G[i].ok?m.addTo(map):m.remove());
  document.title=`${V.nom}, arrivée ${d} : à combien de minutes voulez-vous vivre ? | Pied-à-TER`;
  $('csv').href=`villes/${V.id}/communes${A?'-'+ARR[A].id:''}.csv`;$('csv').textContent=`télécharger la liste de ${V.nom}, arrivée ${d} (CSV)`;
  $('mtrain').textContent=ARR[A].trains?`C'est la durée habituelle des trajets les plus rapides pour arriver entre ${debut()} et 9 h 30, le mardi 12 janvier 2027, d'après les horaires de la SNCF. Seuls les trains régionaux comptent : ni métro, ni tram, ni car, ni TGV.`:(precis()?'C\'est la durée habituelle des trajets les plus rapides entre 6 h et 9 h 30, le mardi 12 janvier 2027.':'C\'est la durée habituelle des trajets les plus rapides pour arriver entre 7 h 30 et 9 h 30, le mardi 12 janvier 2027. Ces temps sont estimés\u00a0: comptez quelques minutes d\'écart.')+` Le métro ou le tram est compté quand le train n'arrive pas à ${d}.`;
  $('ligne').classList.add('neuf');setTimeout(()=>$('ligne').classList.remove('neuf'),700);
- theme();run();reperer();deployer();
+ theme();run();reperer();ajuster();nommer();deployer();
  if(garde?.o.length){sel=garde;tracer(garde);fiche();$('liste').hidden=true;$('fiche').hidden=false;$('resultats').setAttribute('aria-labelledby','tfiche');peindre()}
 }
 
@@ -273,15 +274,60 @@ function cadrer(zone,anime){
  if(!ZO.length)return;
  // Le bas de la carte peut dépasser de l'écran : on cadre sur la partie visible, tant que la personne n'a pas bougé la carte
  const r=$('map').getBoundingClientRect(),bas=large.matches?Math.min(r.height*.5,Math.max(0,r.bottom-innerHeight)):0;
- const B=(zone||L.featureGroup(ZO)).getBounds(),o={paddingTopLeft:[8,8],paddingBottomRight:[8,8+bas]};
+ const B=zone||tourC.getBounds(),o={paddingTopLeft:[8,8],paddingBottomRight:[8,8+bas]};
  if(anime&&!calme.matches)map.flyToBounds(B,{...o,duration:.9});else map.fitBounds(B,{...o,animate:false});
 }
 // Gare choisie, sur la carte ou dans le menu : elle passe en jaune et la carte montre ses 20 minutes de voiture. Sans gare, retour à l'ensemble.
 let gareVue='';
-const rayon=i=>(G.length>150?3:5)+(String(i)===$('gare').value?4:0);
+// Gares et voies s'affinent sur la vue d'ensemble et grossissent quand on zoome
+const ampleur=()=>Math.max(G.length>150?2.8:3.8,Math.min(6,3.8+(map.getZoom()-9)*1.1-(G.length>150?1:0)));
+const rayon=i=>ampleur()+(String(i)===$('gare').value?4:0);
+function grossir(m,i){const g=String(i)===$('gare').value;m.setStyle({color:P.encre,fillColor:g?css('--colza'):P.surface,weight:g?4.5:Math.max(1.25,ampleur()*.45)}).setRadius(rayon(i))}
+function ajuster(){if(!C)return;const e=ampleur();gm.forEach(grossir);voies.forEach((l,i)=>l.setStyle({weight:(i?.5:1.05)*Math.max(2.8,Math.min(5,e*.9))}))}
+// Noms : les communes les plus peuplées d'abord, jamais l'un sur l'autre, ni sur une gare ou sur le repère d'arrivée. Zoomer en montre davantage.
+let noms=new Map(),plan=new Map();
+const regle=el('canvas').getContext('2d');
+// Rectangles rangés par carreaux de 128 px, pour ne comparer un nom qu'à ses voisins
+const choc=(b,c,x=0,y=0)=>b[0]-x<c[2]&&b[2]+x>c[0]&&b[1]-y<c[3]&&b[3]+y>c[1];
+const cle=(i,j)=>i*1e6+j;
+function carreaux(){
+ const M=new Map(),tour=(b,x,y,f)=>{for(let i=b[0]-x>>7;i<=b[2]+x>>7;i++)for(let j=b[1]-y>>7;j<=b[3]+y>>7;j++)if(f(cle(i,j)))return true;return false};
+ return {met:b=>tour(b,0,0,k=>{M.has(k)?M.get(k).push(b):M.set(k,[b])}),touche:(b,x=0,y=0)=>tour(b,x,y,k=>M.get(k)?.some(c=>choc(b,c,x,y)))};
+}
+function placer(){
+ const z=map.getZoom(),px=p=>map.project([p[1],p[0]],z),K=8,rail=new Set(),pris=carreaux(),grandes=carreaux(),arrets=carreaux(),e=ampleur()+2,loin=Math.max(0,Math.min(1,(11-z)/2)),mx=20+22*loin,my=13+15*loin,recul=z-map.getBoundsZoom(tourC.getBounds());plan=new Map();
+ RAIL.forEach(l=>{const q=l.map(px);for(let i=1;i<q.length;i++){const a=q[i-1],b=q[i],n=Math.max(1,Math.ceil(a.distanceTo(b)/K));for(let k=0;k<=n;k++)rail.add(cle(Math.floor((a.x+(b.x-a.x)*k/n)/K),Math.floor((a.y+(b.y-a.y)*k/n)/K)))}});
+ G.forEach(g=>{if(!g.ok)return;const d=px(g.xy);arrets.met([d.x-e,d.y-e,d.x+e,d.y+e])});
+ const a=px(ARR[A].xy),pl=pin?.getElement()?.querySelector('.plaque'),w=(pl?.offsetWidth||120)/2+4,hp=(pl?.offsetHeight||32)+24;
+ const fixe=[[a.x-13,a.y-13,a.x+13,a.y+13],[a.x-w,a.y-hp,a.x+w,a.y-8]];
+ regle.font=getComputedStyle(map.getPane('noms')).getPropertyValue('--nom').trim();
+ // « Toulouse » est inutile sous le repère « Toulouse Matabiau »
+ const L=C.filter(c=>c.o.length).sort((x,y)=>y.pop-x.pop).slice(0,Math.max(45,C.length/4)*3.2**Math.max(0,recul));if(!ARR.every(x=>x.nom.includes(V.nom)))L.unshift({nom:V.nom,xy:V.xy});
+ // Vue d'ensemble : une ville n'est nommée que si c'est la plus grande des environs
+ const R=65*loin;
+ for(const c of L){
+  const p=px(c.xy);if(R){const b=[p.x,p.y,p.x+1,p.y+1];if(grandes.touche(b,R,R))continue;grandes.met(b)}
+  const l=regle.measureText(c.nom).width/2+1,h=9,g=e+3;let mieux,prix=Infinity;
+  for(const [x,y] of [[0,-g-h],[0,g+h],[g+l,0],[-g-l,0],[l*.7,-g-h],[-l*.7,-g-h],[l*.7,g+h],[-l*.7,g+h],[0,-g-h-9],[0,g+h+9]]){
+   const b=[p.x+x-l,p.y+y-h,p.x+x+l,p.y+y+h];
+   if(fixe.some(f=>choc(b,f))||pris.touche(b,mx,my)||arrets.touche(b))continue;
+   let n=Math.abs(x)*.02+Math.abs(y)*.04;for(let i=Math.floor(b[0]/K);i<=b[2]/K;i++)for(let j=Math.floor(b[1]/K);j<=b[3]/K;j++)if(rail.has(cle(i,j)))n++;
+   if(n<prix){prix=n;mieux=[x,y,b]}
+  }
+  if(mieux&&prix<7){pris.met(mieux[2]);plan.set(c.nom+c.xy,{c,x:mieux[0],y:mieux[1],l})}
+ }
+}
+function montrerNoms(){
+ // Un nom coupé par le bord de la carte ou par les boutons de zoom n'est pas affiché
+ const t=map.getSize(),entier=n=>{const p=map.latLngToContainerPoint([n.c.xy[1],n.c.xy[0]]);return p.x+n.x-n.l>3&&p.x+n.x+n.l<t.x-3&&p.y+n.y>9&&p.y+n.y<t.y-9&&!(p.x+n.x-n.l<66&&p.y+n.y<120)};
+ noms.forEach((b,k)=>{const n=plan.get(k);if(!n||n.x!==b.options.offset[0]||n.y!==b.options.offset[1]||!entier(n)){b.remove();noms.delete(k)}});
+ plan.forEach((n,k)=>{if(!noms.has(k)&&entier(n))noms.set(k,L.tooltip({pane:'noms',permanent:true,direction:'center',className:'v',offset:[n.x,n.y],interactive:false}).setLatLng([n.c.xy[1],n.c.xy[0]]).setContent(el('span',n.c.nom)).addTo(map))});
+}
+let vuZ;
+function nommer(){if(!C||!ARR[A])return;vuZ=map.getZoom();placer();montrerNoms()}
 function viser(){
  const g=$('gare').value;if(g===gareVue)return;
- [gareVue,g].forEach(i=>{const m=gm[i];if(i===''||!m)return;m.setStyle({fillColor:i===g?css('--colza'):P.surface,weight:i===g?4.5:G.length>150?1.5:2.5}).setRadius(rayon(i));if(i===g&&m._map)m.bringToFront()});
+ [gareVue,g].forEach(i=>{const m=gm[i];if(i===''||!m)return;grossir(m,+i);if(i===g&&m._map)m.bringToFront()});
  gareVue=g;auto=g==='';cadrer(g===''?null:ZO[+g],true);
 }
 
@@ -292,27 +338,20 @@ async function ville(id,arr){
  $('resultats').setAttribute('aria-busy','true');if(C)fermer(false);$('res').textContent=`Chargement de ${v.nom}…`;dire(`Chargement de ${v.nom}`,0);
  const [d,geo]=await Promise.all(['data','geo'].map(f=>lire(`villes/${v.id}/${f}.json`)));
  if(n!==tour)return;
- V=v;couches.forEach(l=>l.remove());gm.forEach(m=>m.remove());couches=[];sel=dernier=null;rows=[];par=new Map();$('q').value='';$('gare').value=gareVue='';
+ V=v;couches.forEach(l=>l.remove());gm.forEach(m=>m.remove());noms.forEach(t=>t.remove());noms=new Map();plan=new Map();couches=[];sel=dernier=null;rows=[];par=new Map();$('q').value='';$('gare').value=gareVue='';
  ARR=d[0].arrivees;G=d[0].gares;NOMS=d[0].noms;C=d.slice(1);C.forEach(c=>{c.key=plat(c.nom+' '+c.cp);c.toutes=c.o});
  $('arr').replaceChildren(...ARR.map(a=>{const o=el('option',a.nom);o.value=a.id;return o}));
  $('mexcl').textContent=`Non listé\u00a0: ${v.exclues}, où les transports urbains suffisent.`;
- const add=l=>(couches.push(l.addTo(map)),l),iso=geo.iso.map(p=>p.map(q=>q.map(flip)));
- ZO=iso.map(p=>L.polygon(p,{renderer:R.zone,pane:'zone',fill:false,weight:3,interactive:false}));
- ZF=iso.map(p=>L.polygon(p,{renderer:R.zone,pane:'zone',stroke:false,fillOpacity:1,interactive:false}));
- const B=L.featureGroup(ZO).getBounds();auto=true;cadrer();
- zo=add(L.featureGroup());zf=add(L.featureGroup());
- C.forEach((c,i)=>{c.l=L.polygon(geo.com[i].map(q=>q.map(flip)),{renderer:R.com,pane:'com'}).on('click',()=>{if(!c.o.length)return;pick(c);if(doigt.matches)setTimeout(()=>c.l.closeTooltip())}).bindTooltip(bulle(()=>bulleCommune(c),{sticky:true}))});
+ const add=l=>(couches.push(l.addTo(map)),l),poly=p=>p.map(q=>q.map(flip));
+ ZO=geo.zone.map(([x0,y0,x1,y1])=>L.latLngBounds([y0,x0],[y1,x1]));VOIES=geo.rail;
+ tourC=add(L.polygon([],{renderer:R.zone,pane:'zone',fill:false,weight:3.5,lineJoin:'round',interactive:false}));
+ hors=add(L.polygon(geo.hors.map(poly),{renderer:R.com,pane:'com',weight:.6,opacity:.11,fillOpacity:1,interactive:false}));
+ C.forEach((c,i)=>{c.l=L.polygon(poly(geo.com[i]),{renderer:R.com,pane:'com'}).on('click',()=>{if(!c.o.length)return;pick(c);if(doigt.matches)setTimeout(()=>c.l.closeTooltip())}).bindTooltip(bulle(()=>bulleCommune(c),{sticky:true}))});
  add(L.featureGroup(C.map(c=>c.l)));
  // Voies ferrées : trait foncé bordé de clair, lisible sur toutes les couleurs de temps, en clair comme en sombre
- const rail=geo.rail.map(flip);[['--chaux',5],['--sur-tuile',2.5]].forEach(([c,weight])=>add(L.polyline(rail,{renderer:R.rail,pane:'rail',color:css(c),weight,opacity:1,interactive:false})));
- const dense=G.length>150;
- gm=G.map((x,i)=>L.circleMarker([x.xy[1],x.xy[0]],{renderer:R.gares,pane:'gares',radius:dense?3:5,weight:dense?1.5:2.5,fillOpacity:1}).bindTooltip(bulle(()=>bulleGare(i))).on('click',()=>{$('gare').value=$('gare').value===String(i)?'':i;run();setTimeout(()=>gm[i]?.closeTooltip())}).on('mouseover',e=>e.target.setRadius(rayon(i)+3)).on('mouseout',e=>e.target.setRadius(rayon(i))));
- // Quelques noms de villes, les plus peuplées, assez loin les unes des autres
- const pts=[{nom:v.nom,xy:v.xy}],w=(B.getEast()-B.getWest())*.17,h=(B.getNorth()-B.getSouth())*.09;
- for(const c of C.slice().sort((a,b)=>b.pop-a.pop)){if(pts.length>10)break;if(pts.every(p=>Math.abs(p.xy[0]-c.xy[0])>w||Math.abs(p.xy[1]-c.xy[1])>h))pts.push(c)}
- // « Toulouse » est inutile sous le repère « Toulouse Matabiau »
- const double=ARR.every(a=>a.nom.includes(v.nom));
- pts.forEach((p,i)=>i||!double?add(L.tooltip({pane:'noms',permanent:true,direction:i?'top':'bottom',className:'v',offset:[0,i?-4:12],interactive:false}).setLatLng([p.xy[1],p.xy[0]]).setContent(el('span',p.nom))):0);
+ voies=['--chaux','--sur-tuile'].map(c=>add(L.polyline([],{renderer:R.rail,pane:'rail',color:css(c),opacity:1,smoothFactor:.5,interactive:false})));
+ gm=G.map((x,i)=>L.circleMarker([x.xy[1],x.xy[0]],{renderer:R.gares,pane:'gares',fillOpacity:1}).bindTooltip(bulle(()=>bulleGare(i))).on('click',()=>{$('gare').value=$('gare').value===String(i)?'':i;run();setTimeout(()=>gm[i]?.closeTooltip())}).on('mouseover',e=>e.target.setRadius(rayon(i)+3)).on('mouseout',e=>e.target.setRadius(rayon(i))));
+ tourC.setLatLngs(C.flatMap(c=>c.l.getLatLngs()));auto=true;cadrer();
  $('resultats').removeAttribute('aria-busy');arrivee(arr);
 }
 const rate=e=>{const t="Les données ne répondent pas. Vérifiez votre connexion, puis rechargez la page.";$('resultats').removeAttribute('aria-busy');$('res').textContent=t;dire(t,0);console.error(e)};
@@ -331,6 +370,7 @@ async function start(){
  ['zone','com','rail','gares','trajet','noms','arrivee'].forEach((n,i)=>{const p=map.createPane(n);p.style.zIndex=300+i*50;if(n!=='com'&&n!=='gares')p.style.pointerEvents='none'});
  R={zone:L.canvas({pane:'zone'}),com:L.canvas({pane:'com'}),rail:L.svg({pane:'rail'}),gares:L.svg({pane:'gares'}),trajet:L.svg({pane:'trajet',padding:1})};
  ['wheel','pointerdown','keydown'].forEach(t=>$('map').addEventListener(t,e=>{if(e.key!=='Tab')auto=false},{passive:true}));
+ map.on('zoomend',()=>{ajuster();nommer()}).on('moveend',()=>{if(C&&map.getZoom()===vuZ)montrerNoms()});document.fonts.ready.then(nommer);
  let pause;addEventListener('scroll',()=>{clearTimeout(pause);pause=setTimeout(()=>{if(auto&&large.matches)cadrer()},120)},{passive:true});
  ['car','gare','corr','tri','prix','bien','loin'].forEach(i=>$(i).addEventListener('change',run));document.querySelectorAll('[name=eq]').forEach(e=>e.addEventListener('change',run));['tot','q'].forEach(i=>$(i).addEventListener('input',run));
  addEventListener('hashchange',route);await route();

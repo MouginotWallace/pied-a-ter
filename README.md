@@ -155,6 +155,7 @@ python scripts/prep.py lille
 - Pour Lyon Part-Dieu, `trains.py` remplace `arrivees.py` : environ 230 requêtes et une dizaine de minutes.
 - `prix.py` récupère en une minute les prix de toutes les communes. Lancez-le avant `prep.py`, sinon la ville n'aura pas de prix.
 - `equipements.py` compte les écoles et les commerces. Téléchargez [le fichier de l'Insee](https://api.insee.fr/melodi/file/DS_BPE/DS_BPE_2025_CSV_FR) (11 Mo) dans `data/insee/bpe.zip`, puis lancez-le après `croise.py` et avant `prep.py`.
+- `prep.py` appelle `traces.py`, qui dessine la carte : contours des communes et voies utiles, sans les lignes à grande vitesse. Il se lance aussi seul.
 - `verif_train.py` et `verif_route.py` contrôlent un échantillon des résultats.
 
 ### Ajouter une ville ou une gare d'arrivée
