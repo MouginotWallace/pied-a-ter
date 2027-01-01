@@ -1,385 +1,385 @@
-﻿Commune;Code postal;Département;Habitants;Gare conseillée;Voiture (min max);Gare vers Rennes (min);Voiture + train (min max);Trajet;Départs utiles le matin;Autres gares à 20 min ou moins;Prix médian maison (€/m²);Ventes de maisons;Prix médian appartement (€/m²);Ventes d'appartements
-Cesson-Sévigné;35510;35;18761;Cesson-Sévigné;5;5;10;direct;6;Noyal - Acigné (15 min), Betton (20 min), Vern-sur-Seiche (20 min), Servon-sur-Vilaine (20 min);3986;528;3688;598
-Bruz;35170;35;19683;Bruz;5;8;13;direct;5;Ker Lann (10 min), Saint-Jacques-de-la-Lande (15 min), Laillé (15 min), Guichen - Bourg-des-Comptes (20 min);3169;569;3125;593
-Acigné;35690;35;6874;Noyal - Acigné;5;10;15;direct;6;Cesson-Sévigné (15 min), Servon-sur-Vilaine (15 min), Betton (20 min), Vern-sur-Seiche (20 min), Châteaubourg (20 min);3063;214;3070;122
-L'Hermitage;35590;35;4730;L'Hermitage - Mordelles;5;10;15;direct;5;Breteil (15 min), Montfort-sur-Meu (20 min);2665;160;2982;80
-Noyal-sur-Vilaine;35530;35;6269;Noyal - Acigné;5;10;15;direct;6;Cesson-Sévigné (15 min), Servon-sur-Vilaine (10 min), Châteaubourg (15 min), Betton (20 min), Vern-sur-Seiche (20 min);2806;244;2985;172
-Chartres-de-Bretagne;35131;35;8880;Saint-Jacques-de-la-Lande;10;6;16;direct;4;Ker Lann (10 min), Bruz (15 min), Saint-Armel (20 min);2963;261;2985;317
-Saint-Jacques-de-la-Lande;35136;35;13800;Saint-Jacques-de-la-Lande;10;6;16;direct;4;Bruz (15 min), Ker Lann (15 min), Cesson-Sévigné (20 min), Vern-sur-Seiche (20 min);3333;285;2975;837
-Betton;35830;35;12964;Betton;5;14;19;direct;5;Chevaigné (10 min), Saint-Germain-sur-Ille (15 min), Saint-Médard-sur-Ille (20 min);3433;419;3366;282
-Vern-sur-Seiche;35770;35;8207;Vern-sur-Seiche;5;14;19;direct;3;Saint-Armel (10 min), Noyal - Acigné (20 min), Corps-Nuds (15 min), Janzé (20 min);2989;305;2803;120
-Chantepie;35135;35;10670;Cesson-Sévigné;15;5;20;direct;6;Noyal - Acigné (15 min), Saint-Jacques-de-la-Lande (20 min), Vern-sur-Seiche (15 min), Ker Lann (20 min), Betton (20 min), Servon-sur-Vilaine (20 min), Saint-Armel (20 min), Châteaubourg (20 min);3306;221;3104;480
-Cintré;35310;35;2645;L'Hermitage - Mordelles;10;10;20;direct;5;Breteil (10 min), Montfort-sur-Meu (15 min);2476;124;2547;11
-La Chapelle-Thouarault;35590;35;2304;L'Hermitage - Mordelles;10;10;20;direct;5;Breteil (10 min), Montfort-sur-Meu (15 min);2475;100;2352;16
-Le Rheu;35650;35;9839;L'Hermitage - Mordelles;10;10;20;direct;5;Saint-Jacques-de-la-Lande (20 min), Bruz (20 min), Ker Lann (20 min), Breteil (20 min);2905;267;2857;359
-Saint-Gilles;35590;35;5576;L'Hermitage - Mordelles;10;10;20;direct;5;Breteil (15 min), Montfort-sur-Meu (20 min), Montauban-de-Bretagne (20 min);2933;186;2848;92
-Thorigné-Fouillard;35235;35;8667;Cesson-Sévigné;15;5;20;direct;6;Noyal - Acigné (15 min), Betton (15 min), Chevaigné (15 min), Servon-sur-Vilaine (20 min), Châteaubourg (20 min), Saint-Germain-sur-Ille (20 min);3232;299;3175;148
-Breteil;35160;35;3675;Breteil;5;16;21;direct;5;Montfort-sur-Meu (10 min), L'Hermitage - Mordelles (15 min), Montauban-de-Bretagne (20 min);2434;165;2333;46
-Bréal-sous-Montfort;35310;35;6391;Saint-Jacques-de-la-Lande;15;6;21;direct;4;Bruz (15 min), Ker Lann (15 min), L'Hermitage - Mordelles (20 min), Breteil (20 min), Montfort-sur-Meu (20 min), Guichen - Bourg-des-Comptes (20 min);2604;267;2761;101
-Brécé;35530;35;2232;Servon-sur-Vilaine;5;16;21;direct;6;Noyal - Acigné (10 min), Cesson-Sévigné (20 min), Châteaubourg (15 min), Vern-sur-Seiche (20 min);2660;85;2222;31
-Chavagne;35310;35;4709;Saint-Jacques-de-la-Lande;15;6;21;direct;4;Bruz (15 min), Ker Lann (15 min), L'Hermitage - Mordelles (20 min), Laillé (20 min), Guichen - Bourg-des-Comptes (20 min);2748;189;2727;121
-Goven;35580;35;4359;Saint-Jacques-de-la-Lande;15;6;21;direct;4;Bruz (20 min), Ker Lann (20 min), Laillé (20 min), Guichen - Bourg-des-Comptes (20 min);2320;182;2500;43
-Guichen;35580;35;9412;Saint-Jacques-de-la-Lande;15;6;21;direct;4;Bruz (15 min), Laillé (10 min), Guichen - Bourg-des-Comptes (10 min), Ker Lann (20 min), Saint-Senoux - Pléchâtel (15 min), Pléchâtel (20 min);2573;426;2595;156
-Lassy;35580;35;1841;Saint-Jacques-de-la-Lande;15;6;21;direct;4;Bruz (15 min), Ker Lann (15 min), Laillé (15 min), Guichen - Bourg-des-Comptes (15 min);2257;90;;0
-Montfort-sur-Meu;35160;35;6810;Montfort-sur-Meu;5;16;21;direct;7;Breteil (15 min), Montauban-de-Bretagne (15 min);2469;240;2429;132
-Noyal-Châtillon-sur-Seiche;35230;35;8359;Saint-Jacques-de-la-Lande;15;6;21;direct;4;Ker Lann (15 min), Vern-sur-Seiche (15 min), Bruz (20 min), Saint-Armel (15 min), Corps-Nuds (20 min);2917;242;2875;288
-Servon-sur-Vilaine;35530;35;4152;Servon-sur-Vilaine;5;16;21;direct;6;Noyal - Acigné (15 min), Cesson-Sévigné (20 min), Châteaubourg (15 min), Les Lacs (20 min);2694;198;2769;26
-Chevaigné;35250;35;2397;Chevaigné;5;18;23;direct;5;Betton (10 min), Saint-Germain-sur-Ille (10 min), Saint-Médard-sur-Ille (15 min), Montreuil-sur-Ille (20 min);2804;99;2831;9
-Laillé;35890;35;5225;Bruz;15;8;23;direct;5;Laillé (10 min), Guichen - Bourg-des-Comptes (10 min), Saint-Jacques-de-la-Lande (20 min), Ker Lann (20 min), Saint-Senoux - Pléchâtel (20 min), Pléchâtel (20 min);2667;265;2657;69
-Pont-Péan;35131;35;4245;Bruz;15;8;23;direct;5;Ker Lann (15 min), Saint-Jacques-de-la-Lande (20 min), Laillé (15 min), Guichen - Bourg-des-Comptes (20 min), Saint-Armel (20 min);2668;143;2927;87
-Nouvoitou;35410;35;3911;Vern-sur-Seiche;10;14;24;direct;3;Saint-Armel (10 min), Noyal - Acigné (20 min), Servon-sur-Vilaine (20 min), Corps-Nuds (15 min), Châteaubourg (20 min), Janzé (20 min);2630;175;2755;13
-Saint-Armel;35230;35;2433;Saint-Armel;5;19;24;direct;3;Vern-sur-Seiche (15 min), Corps-Nuds (10 min), Janzé (15 min), Le Theil-de-Bretagne (20 min), Retiers (20 min);2665;113;2646;45
-Châteaugiron;35410;35;10845;Cesson-Sévigné;20;5;25;direct;6;Vern-sur-Seiche (15 min), Servon-sur-Vilaine (15 min), Noyal - Acigné (20 min), Saint-Armel (15 min), Corps-Nuds (15 min), Châteaubourg (20 min), Janzé (20 min);2802;472;2791;246
-Clayes;35590;35;947;L'Hermitage - Mordelles;15;10;25;direct;5;Breteil (15 min), Montfort-sur-Meu (20 min), Montauban-de-Bretagne (20 min);2614;35;;0
-Domloup;35410;35;3877;Noyal - Acigné;15;10;25;direct;6;Cesson-Sévigné (20 min), Vern-sur-Seiche (15 min), Servon-sur-Vilaine (15 min), Saint-Armel (20 min), Châteaubourg (20 min), Corps-Nuds (20 min);2778;163;2637;48
-Mordelles;35310;35;7911;L'Hermitage - Mordelles;15;10;25;direct;5;Saint-Jacques-de-la-Lande (20 min), Bruz (20 min), Ker Lann (20 min), Breteil (20 min), Montfort-sur-Meu (20 min);2796;249;2905;233
-Pacé;35740;35;11703;L'Hermitage - Mordelles;15;10;25;direct;5;Breteil (20 min), Montfort-sur-Meu (20 min);3333;381;3316;276
-Vezin-le-Coquet;35132;35;6471;L'Hermitage - Mordelles;15;10;25;direct;5;Saint-Jacques-de-la-Lande (20 min), Breteil (20 min);3114;201;3105;188
-Bédée;35137;35;4662;Montfort-sur-Meu;10;16;26;direct;7;Breteil (15 min), L'Hermitage - Mordelles (20 min), Montauban-de-Bretagne (15 min), La Brohinière (15 min), Quédillac (20 min), Caulnes (20 min);2473;210;2544;29
-Châteaubourg;35220;35;7533;Châteaubourg;5;21;26;direct;6;Servon-sur-Vilaine (15 min), Noyal - Acigné (20 min), Les Lacs (20 min);2500;304;2783;149
-Guignen;35580;35;4175;Saint-Jacques-de-la-Lande;20;6;26;direct;4;Bruz (20 min), Ker Lann (20 min), Guichen - Bourg-des-Comptes (15 min), Laillé (20 min), Saint-Senoux - Pléchâtel (15 min), Pléchâtel (15 min), Messac - Guipry (20 min);2275;213;2326;16
-La Nouaye;35137;35;362;Montfort-sur-Meu;10;16;26;direct;7;Breteil (15 min), Montauban-de-Bretagne (15 min), Quédillac (20 min), La Brohinière (20 min), Caulnes (20 min);2276;16;;0
-Montreuil-sur-Ille;35440;35;2420;Montreuil-sur-Ille;5;21;26;direct;6;Dingé (10 min), Saint-Médard-sur-Ille (10 min), Saint-Germain-sur-Ille (15 min);2149;126;2222;9
-Orgères;35230;35;5732;Saint-Jacques-de-la-Lande;20;6;26;direct;4;Bruz (20 min), Ker Lann (20 min), Saint-Armel (15 min), Vern-sur-Seiche (20 min), Laillé (20 min), Guichen - Bourg-des-Comptes (20 min), Corps-Nuds (20 min);2708;207;2790;64
-Pleumeleuc;35137;35;3543;Montfort-sur-Meu;10;16;26;direct;7;Breteil (15 min), L'Hermitage - Mordelles (20 min), Montauban-de-Bretagne (15 min), Quédillac (20 min), La Brohinière (20 min);2551;119;2402;36
-Talensac;35160;35;2571;Breteil;10;16;26;direct;5;Montfort-sur-Meu (10 min), L'Hermitage - Mordelles (20 min);2325;150;2640;8
-Bourg-des-Comptes;35890;35;3411;Laillé;10;17;27;direct;4;Guichen - Bourg-des-Comptes (10 min), Saint-Jacques-de-la-Lande (20 min), Saint-Senoux - Pléchâtel (15 min), Pléchâtel (15 min);2268;155;2283;12
-Guipry-Messac;35480;35;7354;Messac - Guipry;5;22;27;direct;7;Pléchâtel (10 min), Saint-Senoux - Pléchâtel (15 min), Fougeray - Langon (20 min);1821;501;1741;13
-Chasné-sur-Illet;35250;35;1744;Chevaigné;10;18;28;direct;5;Betton (15 min), Saint-Germain-sur-Ille (15 min), Montreuil-sur-Ille (20 min), Saint-Médard-sur-Ille (20 min);2600;81;;1
-Melesse;35520;35;7541;Chevaigné;10;18;28;direct;5;Betton (15 min), Saint-Germain-sur-Ille (10 min), Saint-Médard-sur-Ille (15 min), Montreuil-sur-Ille (20 min);3048;334;2831;122
-Montauban-de-Bretagne;35360;35;6597;Montauban-de-Bretagne;5;23;28;direct;7;Breteil (20 min), Montfort-sur-Meu (20 min), La Brohinière (10 min), Quédillac (15 min), Caulnes (15 min);2270;271;2286;49
-Mouazé;35250;35;1712;Chevaigné;10;18;28;direct;5;Betton (15 min), Saint-Germain-sur-Ille (10 min), Saint-Médard-sur-Ille (15 min), Montreuil-sur-Ille (20 min);2629;74;;0
-Saint-Aubin-d'Aubigné;35250;35;4304;Chevaigné;10;18;28;direct;5;Betton (15 min), Saint-Germain-sur-Ille (10 min), Montreuil-sur-Ille (15 min), Saint-Médard-sur-Ille (15 min), Dingé (20 min);2500;160;2408;46
-Saint-Germain-sur-Ille;35250;35;1017;Saint-Germain-sur-Ille;5;23;28;direct;5;Chevaigné (10 min), Betton (15 min), Saint-Médard-sur-Ille (10 min), Montreuil-sur-Ille (15 min), Dingé (20 min);2402;40;;3
-Saint-Sulpice-la-Forêt;35250;35;1580;Chevaigné;10;18;28;direct;5;Betton (15 min), Saint-Germain-sur-Ille (10 min), Saint-Médard-sur-Ille (20 min);2609;71;;1
-Saint-Uniac;35360;35;513;Montauban-de-Bretagne;5;23;28;direct;7;Montfort-sur-Meu (15 min), Breteil (20 min), La Brohinière (15 min), Quédillac (20 min), Caulnes (20 min);2162;28;;2
-Bourgbarré;35230;35;4804;Saint-Armel;10;19;29;direct;3;Vern-sur-Seiche (15 min), Corps-Nuds (10 min), Janzé (20 min);2655;196;2667;77
-Corps-Nuds;35150;35;3567;Corps-Nuds;5;24;29;direct;3;Saint-Armel (10 min), Vern-sur-Seiche (15 min), Janzé (15 min), Le Theil-de-Bretagne (20 min), Retiers (20 min);2391;134;2628;21
-Saint-Erblon;35230;35;3651;Saint-Armel;10;19;29;direct;3;Saint-Jacques-de-la-Lande (20 min), Vern-sur-Seiche (15 min), Bruz (20 min), Ker Lann (20 min), Corps-Nuds (15 min), Laillé (20 min), Janzé (20 min);2796;163;2903;90
-Saint-Grégoire;35760;35;9957;Betton;15;14;29;direct;5;Noyal - Acigné (20 min), Chevaigné (15 min), Saint-Germain-sur-Ille (15 min);3937;282;3560;290
-Vitré;35500;35;19365;Vitré;5;24;29;direct;8;Les Lacs (20 min);2572;642;2571;421
-Liffré;35340;35;9339;Noyal - Acigné;20;10;30;direct;6;Chevaigné (20 min), Saint-Germain-sur-Ille (20 min);2773;384;2986;153
-Montgermont;35760;35;3827;L'Hermitage - Mordelles;20;10;30;direct;5;Betton (20 min), Chevaigné (20 min), Saint-Germain-sur-Ille (20 min);3189;130;3486;94
-Parthenay-de-Bretagne;35850;35;1793;L'Hermitage - Mordelles;20;10;30;direct;5;Breteil (20 min), Montfort-sur-Meu (20 min), Montauban-de-Bretagne (20 min);2478;79;2461;24
-Pléchâtel;35470;35;2833;Saint-Senoux - Pléchâtel;5;25;30;direct;3;Guichen - Bourg-des-Comptes (15 min), Pléchâtel (10 min), Laillé (20 min), Messac - Guipry (20 min);1928;131;;3
-Romillé;35850;35;4189;L'Hermitage - Mordelles;20;10;30;direct;5;Breteil (20 min), Montfort-sur-Meu (20 min), Montauban-de-Bretagne (20 min), La Brohinière (20 min);2416;198;2569;39
-Saint-Senoux;35580;35;1863;Saint-Senoux - Pléchâtel;5;25;30;direct;3;Guichen - Bourg-des-Comptes (10 min), Pléchâtel (10 min), Laillé (20 min), Messac - Guipry (20 min);2193;112;;0
-Aubigné;35250;35;453;Montreuil-sur-Ille;10;21;31;direct;6;Saint-Germain-sur-Ille (10 min), Chevaigné (15 min), Saint-Médard-sur-Ille (10 min), Betton (20 min), Dingé (15 min);2151;27;;0
-Domagné;35113;35;2491;Châteaubourg;10;21;31;direct;6;Servon-sur-Vilaine (20 min), Les Lacs (20 min);2268;117;2315;35
-Guipel;35440;35;1738;Montreuil-sur-Ille;10;21;31;direct;6;Dingé (15 min), Saint-Médard-sur-Ille (15 min), Saint-Germain-sur-Ille (20 min);2103;86;;3
-La Bouëxière;35340;35;4667;Servon-sur-Vilaine;15;16;31;direct;6;Noyal - Acigné (20 min), Châteaubourg (20 min), Les Lacs (20 min);2341;240;2146;20
-Le Verger;35160;35;1389;Breteil;15;16;31;direct;5;Montfort-sur-Meu (15 min), L'Hermitage - Mordelles (20 min);2263;55;;4
-Monterfil;35160;35;1366;Montfort-sur-Meu;15;16;31;direct;7;Breteil (20 min), Montauban-de-Bretagne (20 min);2135;65;;1
-Saint-Didier;35220;35;2022;Châteaubourg;10;21;31;direct;6;Servon-sur-Vilaine (15 min), Les Lacs (15 min);2294;84;;1
-Saint-Jean-sur-Vilaine;35220;35;1375;Châteaubourg;10;21;31;direct;6;Les Lacs (10 min), Servon-sur-Vilaine (20 min), Vitré (20 min);2275;58;2302;5
-Crevin;35320;35;2819;Laillé;15;17;32;direct;4;Guichen - Bourg-des-Comptes (15 min), Corps-Nuds (20 min), Saint-Senoux - Pléchâtel (20 min), Pléchâtel (20 min), Janzé (20 min);2302;146;2496;28
-Dingé;35440;35;1705;Dingé;5;27;32;direct;2;Montreuil-sur-Ille (10 min), Combourg (15 min), Saint-Médard-sur-Ille (20 min);1928;120;;2
-Feins;35440;35;1074;Dingé;5;27;32;direct;2;Montreuil-sur-Ille (10 min), Saint-Germain-sur-Ille (15 min), Saint-Médard-sur-Ille (15 min), Combourg (20 min);2203;50;;0
-Saint-Malo-de-Phily;35480;35;1081;Pléchâtel;5;27;32;direct;5;Saint-Senoux - Pléchâtel (10 min), Guichen - Bourg-des-Comptes (15 min), Messac - Guipry (15 min);1514;57;;1
-Saint-Médard-sur-Ille;35250;35;1377;Saint-Médard-sur-Ille;5;27;32;direct;5;Montreuil-sur-Ille (10 min), Saint-Germain-sur-Ille (10 min), Chevaigné (15 min), Betton (20 min), Dingé (20 min);2080;80;;2
-Andouillé-Neuville;35250;35;1017;Chevaigné;15;18;33;direct;5;Montreuil-sur-Ille (15 min), Betton (20 min), Saint-Germain-sur-Ille (15 min), Dingé (15 min), Saint-Médard-sur-Ille (15 min);2243;47;;0
-Boisgervilly;35360;35;1804;Montauban-de-Bretagne;10;23;33;direct;7;Montfort-sur-Meu (15 min), Quédillac (15 min), La Brohinière (15 min);1981;107;;0
-Ercé-près-Liffré;35340;35;2034;Chevaigné;15;18;33;direct;5;Betton (20 min), Saint-Germain-sur-Ille (15 min), Saint-Médard-sur-Ille (15 min), Montreuil-sur-Ille (20 min);2421;89;;1
-Iffendic;35750;35;4609;Montauban-de-Bretagne;10;23;33;direct;7;Montfort-sur-Meu (15 min), Breteil (20 min), La Brohinière (20 min);2041;221;2083;9
-La Chapelle du Lou du Lac;35360;35;1050;Montauban-de-Bretagne;10;23;33;direct;7;Montfort-sur-Meu (15 min), Quédillac (15 min), La Brohinière (15 min), Caulnes (20 min);2149;46;;0
-Amanlis;35150;35;1768;Saint-Armel;15;19;34;direct;3;Vern-sur-Seiche (20 min), Corps-Nuds (15 min), Janzé (15 min), Le Theil-de-Bretagne (20 min), Retiers (20 min);2232;75;;0
-Brie;35150;35;988;Corps-Nuds;10;24;34;direct;3;Saint-Armel (15 min), Vern-sur-Seiche (20 min), Janzé (10 min), Le Theil-de-Bretagne (15 min), Retiers (15 min);2135;38;;0
-Chanteloup;35150;35;1912;Corps-Nuds;10;24;34;direct;3;Saint-Armel (15 min), Vern-sur-Seiche (20 min), Janzé (20 min);2309;79;;0
-La Chapelle-Blanche;22350;22;211;Quédillac;5;29;34;direct;3;La Brohinière (10 min), Caulnes (10 min), Montauban-de-Bretagne (20 min), Broons (15 min);733;15;;0
-La Chapelle-des-Fougeretz;35520;35;4738;Betton;20;14;34;direct;5;Chevaigné (20 min), Saint-Germain-sur-Ille (20 min);3066;214;3053;109
-La Mézière;35520;35;5033;Betton;20;14;34;direct;5;Chevaigné (20 min), Saint-Germain-sur-Ille (20 min), Saint-Médard-sur-Ille (20 min);2936;172;2934;90
-Montreuil-sous-Pérouse;35500;35;1043;Vitré;10;24;34;direct;8;Les Lacs (20 min);2155;48;;0
-Pancé;35320;35;1159;Guichen - Bourg-des-Comptes;15;19;34;direct;5;Laillé (20 min), Saint-Senoux - Pléchâtel (20 min), Pléchâtel (20 min);1885;75;;0
-Piré-Chancé;35150;35;3224;Vern-sur-Seiche;20;14;34;direct;3;Servon-sur-Vilaine (20 min), Saint-Armel (20 min), Janzé (15 min), Corps-Nuds (20 min), Le Theil-de-Bretagne (20 min), Retiers (20 min);2242;184;2362;12
-Pocé-les-Bois;35500;35;1312;Vitré;10;24;34;direct;8;Châteaubourg (20 min), Les Lacs (15 min);1962;66;;2
-Poligné;35320;35;1261;Guichen - Bourg-des-Comptes;15;19;34;direct;5;Laillé (20 min), Saint-Senoux - Pléchâtel (15 min), Pléchâtel (15 min), Messac - Guipry (20 min);1997;52;2305;13
-Quédillac;35290;35;1287;Quédillac;5;29;34;direct;3;Montauban-de-Bretagne (15 min), La Brohinière (10 min), Caulnes (10 min), Broons (15 min);1583;60;;3
-Saint-Jouan-de-l'Isle;22350;22;446;Quédillac;5;29;34;direct;3;Caulnes (5 min), Montauban-de-Bretagne (15 min), La Brohinière (10 min), Broons (15 min);1126;31;;0
-Langon;35660;35;1423;Fougeray - Langon;5;30;35;direct;3;Beslé (10 min), Messac - Guipry (20 min), Massérac (15 min);1442;119;;0
-Sainte-Anne-sur-Vilaine;35390;35;1035;Fougeray - Langon;5;30;35;direct;3;Messac - Guipry (20 min), Beslé (15 min), Massérac (20 min);1348;84;;0
-Champeaux;35500;35;505;Servon-sur-Vilaine;20;16;36;direct;6;Vitré (15 min), Châteaubourg (20 min), Les Lacs (15 min);1948;29;;0
-Dourdain;35450;35;1237;Servon-sur-Vilaine;20;16;36;direct;6;Châteaubourg (20 min), Les Lacs (20 min);2033;80;;0
-Irodouër;35850;35;2300;Montfort-sur-Meu;20;16;36;direct;7;Montauban-de-Bretagne (20 min), Quédillac (20 min), La Brohinière (20 min);2097;112;2000;9
-Janzé;35150;35;8649;Janzé;5;31;36;direct;3;Vern-sur-Seiche (20 min), Corps-Nuds (15 min), Saint-Armel (20 min), Le Theil-de-Bretagne (15 min), Retiers (15 min);2303;348;2405;194
-Louvigné-de-Bais;35680;35;1890;Châteaubourg;15;21;36;direct;6;Les Lacs (20 min);1808;111;;1
-Marpiré;35220;35;1023;Châteaubourg;15;21;36;direct;6;Les Lacs (10 min), Servon-sur-Vilaine (20 min), Vitré (20 min);2018;38;;0
-Saint-Malon-sur-Mel;35750;35;618;Montfort-sur-Meu;20;16;36;direct;7;Montauban-de-Bretagne (20 min);1428;46;;0
-Saint-Péran;35380;35;407;Montfort-sur-Meu;20;16;36;direct;7;Montauban-de-Bretagne (20 min);1881;16;;0
-Torcé;35370;35;1281;Servon-sur-Vilaine;20;16;36;direct;6;Châteaubourg (20 min), Vitré (20 min), Les Lacs (20 min);1945;46;;0
-Treffendel;35380;35;1350;Montfort-sur-Meu;20;16;36;direct;7;;2096;64;;0
-La Noë-Blanche;35470;35;1002;Messac - Guipry;15;22;37;direct;7;Pléchâtel (15 min), Fougeray - Langon (15 min), Saint-Senoux - Pléchâtel (20 min);1553;62;;0
-Lanrigan;35270;35;136;Dingé;10;27;37;direct;2;Combourg (10 min), Montreuil-sur-Ille (20 min), Bonnemain (20 min);2344;5;;0
-Le Sel-de-Bretagne;35320;35;1117;Laillé;20;17;37;direct;4;Guichen - Bourg-des-Comptes (20 min), Janzé (15 min), Corps-Nuds (20 min), Saint-Senoux - Pléchâtel (20 min), Pléchâtel (20 min), Le Theil-de-Bretagne (20 min);1957;74;;0
-Lohéac;35550;35;702;Messac - Guipry;15;22;37;direct;7;Saint-Senoux - Pléchâtel (15 min), Guichen - Bourg-des-Comptes (20 min), Pléchâtel (15 min), Fougeray - Langon (20 min), Beslé (20 min);1976;26;;0
-Saint-Ganton;35550;35;413;Messac - Guipry;15;22;37;direct;7;Fougeray - Langon (10 min), Beslé (10 min), Massérac (20 min);1238;33;;0
-Saint-Léger-des-Prés;35270;35;293;Dingé;10;27;37;direct;2;Montreuil-sur-Ille (15 min), Combourg (15 min), Saint-Médard-sur-Ille (20 min), Bonnemain (20 min);1325;13;;0
-Caulnes;22350;22;2501;Caulnes;5;33;38;direct;3;Quédillac (10 min), La Brohinière (10 min), Montauban-de-Bretagne (20 min), Broons (15 min);1545;163;1908;6
-Combourg;35270;35;6411;Combourg;10;28;38;direct;5;Dingé (15 min), Montreuil-sur-Ille (20 min), Bonnemain (15 min);2266;297;2258;62
-Cuguen;35270;35;828;Combourg;10;28;38;direct;5;Dingé (20 min), Bonnemain (15 min), Dol-de-Bretagne (20 min);1619;35;;0
-Gahard;35490;35;1523;Chevaigné;20;18;38;direct;5;Montreuil-sur-Ille (20 min), Saint-Germain-sur-Ille (20 min), Dingé (20 min), Saint-Médard-sur-Ille (20 min);2039;73;;0
-Landujan;35360;35;941;Montauban-de-Bretagne;15;23;38;direct;7;Montfort-sur-Meu (20 min), Quédillac (15 min), La Brohinière (15 min), Caulnes (20 min);1716;53;;0
-Lourmais;35270;35;340;Combourg;10;28;38;direct;5;Bonnemain (10 min), Dingé (20 min), Dol-de-Bretagne (20 min);1610;18;;0
-Montreuil-le-Gast;35520;35;2080;Saint-Germain-sur-Ille;15;23;38;direct;5;Chevaigné (20 min), Saint-Médard-sur-Ille (15 min), Montreuil-sur-Ille (20 min), Dingé (20 min);2599;113;2507;7
-Saint-Gonlay;35750;35;377;Montauban-de-Bretagne;15;23;38;direct;7;Montfort-sur-Meu (20 min);1751;24;;0
-Saint-Maugan;35750;35;505;Montauban-de-Bretagne;15;23;38;direct;7;Montfort-sur-Meu (20 min), Quédillac (20 min), La Brohinière (20 min);1804;29;;2
-Sens-de-Bretagne;35490;35;2592;Chevaigné;20;18;38;direct;5;Dingé (15 min), Montreuil-sur-Ille (20 min), Saint-Germain-sur-Ille (20 min), Saint-Médard-sur-Ille (20 min);1892;120;2134;6
-Trémeheuc;35270;35;355;Combourg;10;28;38;direct;5;Dingé (15 min), Bonnemain (15 min);1842;17;;0
-Balazé;35500;35;2162;Vitré;15;24;39;direct;8;;1863;116;;1
-Baulon;35580;35;2210;Guichen - Bourg-des-Comptes;20;19;39;direct;5;;2222;120;;0
-Erbrée;35500;35;1703;Vitré;15;24;39;direct;8;Saint-Pierre-la-Cour (15 min), Port-Brillet (20 min);1814;87;;2
-La Bosse-de-Bretagne;35320;35;696;Guichen - Bourg-des-Comptes;20;19;39;direct;5;Saint-Senoux - Pléchâtel (20 min), Pléchâtel (20 min), Janzé (20 min), Le Theil-de-Bretagne (20 min);1963;39;;0
-La Chapelle-Bouëxic;35330;35;1537;Guichen - Bourg-des-Comptes;20;19;39;direct;5;Saint-Senoux - Pléchâtel (20 min), Pléchâtel (20 min);1893;89;1892;17
-La Chapelle-Erbrée;35500;35;717;Vitré;15;24;39;direct;8;Saint-Pierre-la-Cour (15 min), Port-Brillet (15 min);1736;46;;0
-Landavran;35450;35;674;Vitré;15;24;39;direct;8;Châteaubourg (20 min), Les Lacs (20 min);1806;33;;0
-Le Crouais;35290;35;592;Quédillac;10;29;39;direct;3;Montauban-de-Bretagne (15 min), La Brohinière (10 min), Caulnes (15 min), Broons (20 min);1793;36;;0
-Le Petit-Fougeray;35320;35;901;Corps-Nuds;15;24;39;direct;3;Guichen - Bourg-des-Comptes (20 min), Saint-Armel (20 min), Janzé (15 min), Le Theil-de-Bretagne (20 min), Retiers (20 min);2206;46;;0
-Mernel;35330;35;1021;Guichen - Bourg-des-Comptes;20;19;39;direct;5;Saint-Senoux - Pléchâtel (20 min), Pléchâtel (20 min);1707;67;;0
-Médréac;35360;35;1853;Quédillac;10;29;39;direct;3;Montauban-de-Bretagne (20 min), La Brohinière (15 min), Caulnes (15 min), Broons (20 min);1759;119;;0
-Saint-M'Hervé;35500;35;1354;Vitré;15;24;39;direct;8;Saint-Pierre-la-Cour (20 min), Port-Brillet (20 min);1786;91;;0
-Saint-Méen-le-Grand;35290;35;4653;Quédillac;10;29;39;direct;3;Montauban-de-Bretagne (20 min), La Brohinière (15 min), Caulnes (15 min);1667;247;1857;113
-Saulnières;35320;35;801;Corps-Nuds;15;24;39;direct;3;Guichen - Bourg-des-Comptes (20 min), Saint-Armel (20 min), Janzé (15 min), Le Theil-de-Bretagne (20 min), Retiers (20 min);1919;39;;0
-Taillis;35500;35;1028;Vitré;15;24;39;direct;8;;1646;50;;4
-Val-d'Izé;35450;35;2620;Vitré;15;24;39;direct;8;Châteaubourg (20 min), Les Lacs (20 min);1867;138;;4
-Bain-de-Bretagne;35470;35;7674;Saint-Senoux - Pléchâtel;15;25;40;direct;3;Guichen - Bourg-des-Comptes (20 min), Pléchâtel (15 min), Messac - Guipry (20 min);2135;384;2389;122
-Cornillé;35500;35;961;Les Lacs;10;30;40;direct;4;Servon-sur-Vilaine (20 min), Châteaubourg (20 min), Vitré (20 min);1880;50;;0
-La Chapelle-de-Brain;35660;35;1114;Fougeray - Langon;10;30;40;direct;3;Beslé (10 min), Massérac (10 min);1304;123;;0
-Saint-Aubin-des-Landes;35500;35;917;Les Lacs;10;30;40;direct;4;Vitré (15 min), Châteaubourg (20 min);1963;41;;1
-Bonnemain;35270;35;1536;Bonnemain;5;36;41;direct;2;Combourg (15 min), Dol-de-Bretagne (15 min);1970;136;;0
-Hédé-Bazouges;35630;35;2267;Montreuil-sur-Ille;20;21;41;direct;6;Dingé (20 min), Saint-Médard-sur-Ille (20 min);2205;118;2062;12
-Moulins;35680;35;724;Châteaubourg;20;21;41;direct;6;Janzé (20 min), Retiers (15 min), Le Theil-de-Bretagne (20 min);1805;48;;0
-Saint-Gondran;35630;35;651;Montreuil-sur-Ille;20;21;41;direct;6;Saint-Médard-sur-Ille (20 min);2185;29;;0
-Saint-Symphorien;35630;35;625;Montreuil-sur-Ille;20;21;41;direct;6;Dingé (20 min), Saint-Médard-sur-Ille (20 min);2133;24;;0
-Vergéal;35680;35;806;Châteaubourg;20;21;41;direct;6;Vitré (20 min), Les Lacs (20 min);1767;44;;0
-Vignoc;35630;35;2329;Montreuil-sur-Ille;20;21;41;direct;6;Saint-Germain-sur-Ille (20 min), Saint-Médard-sur-Ille (20 min);2609;98;2423;7
-Étrelles;35370;35;2703;Châteaubourg;20;21;41;direct;6;Vitré (20 min), Les Lacs (20 min);1932;104;2317;16
-Grand-Fougeray;35390;35;2584;Messac - Guipry;20;22;42;direct;7;Fougeray - Langon (15 min), Beslé (20 min), Massérac (20 min);1559;144;839;5
-La Chapelle-aux-Filtzméens;35190;35;824;Dingé;15;27;42;direct;2;Combourg (15 min), Bonnemain (20 min);1917;41;;0
-La Dominelais;35390;35;1424;Messac - Guipry;20;22;42;direct;7;Pléchâtel (20 min), Fougeray - Langon (20 min);1667;64;;0
-Lieuron;35550;35;811;Messac - Guipry;20;22;42;direct;7;Pléchâtel (20 min), Fougeray - Langon (20 min), Beslé (20 min);1691;40;;0
-Marcillé-Raoul;35560;35;749;Dingé;15;27;42;direct;2;Combourg (15 min), Montreuil-sur-Ille (20 min);1444;64;;0
-Noyal-sous-Bazouges;35560;35;392;Dingé;15;27;42;direct;2;Combourg (15 min), Montreuil-sur-Ille (20 min), Bonnemain (20 min);1632;35;;0
-Pipriac;35550;35;3859;Messac - Guipry;20;22;42;direct;7;Fougeray - Langon (15 min), Beslé (15 min), Pléchâtel (20 min);1717;219;1658;17
-Québriac;35190;35;1588;Dingé;15;27;42;direct;2;Montreuil-sur-Ille (20 min), Combourg (20 min);2114;74;;0
-Saint-Just;35550;35;1107;Messac - Guipry;20;22;42;direct;7;Fougeray - Langon (15 min), Beslé (15 min), Massérac (20 min);1502;89;;0
-Saint-Rémy-du-Plain;35560;35;818;Dingé;15;27;42;direct;2;Montreuil-sur-Ille (20 min), Combourg (20 min);1809;60;;0
-Tinténiac;35190;35;3939;Dingé;15;27;42;direct;2;;2435;182;2286;39
-Bléruais;35750;35;97;Montauban-de-Bretagne;20;23;43;direct;7;;1481;11;;0
-Broualan;35120;35;415;Combourg;15;28;43;direct;5;Bonnemain (15 min), Dol-de-Bretagne (20 min);1542;25;;0
-Gosné;35140;35;2145;Saint-Germain-sur-Ille;20;23;43;direct;5;;2399;82;;4
-Guitté;22350;22;701;Caulnes;10;33;43;direct;3;Quédillac (15 min), La Brohinière (20 min), Broons (20 min);1626;47;;0
-Meillac;35270;35;1974;Combourg;15;28;43;direct;5;Dingé (20 min), Bonnemain (15 min);1974;95;;0
-Muel;35290;35;927;Montauban-de-Bretagne;20;23;43;direct;7;Quédillac (20 min), La Brohinière (20 min);1512;65;;0
-Plumaugat;22250;22;1160;Caulnes;10;33;43;direct;3;Quédillac (15 min), La Brohinière (15 min), Broons (15 min);1094;101;;3
-Saint-Pern;35190;35;966;Montauban-de-Bretagne;20;23;43;direct;7;Quédillac (20 min), La Brohinière (20 min), Caulnes (20 min);1774;48;;0
-Vieux-Vy-sur-Couesnon;35490;35;1286;Saint-Germain-sur-Ille;20;23;43;direct;5;Dingé (20 min);1529;82;;0
-Argentré-du-Plessis;35370;35;4633;Vitré;20;24;44;direct;8;Saint-Pierre-la-Cour (20 min);2035;203;2121;27
-Bourgon;53410;53;616;Vitré;20;24;44;direct;8;Saint-Pierre-la-Cour (15 min), Port-Brillet (15 min);1211;35;;0
-Broons;22250;22;2943;Quédillac;15;29;44;direct;3;Broons (10 min), La Brohinière (15 min), Caulnes (15 min);1628;170;2379;6
-Bréal-sous-Vitré;35370;35;612;Vitré;20;24;44;direct;8;Saint-Pierre-la-Cour (10 min), Port-Brillet (15 min);1615;32;;0
-Châtillon-en-Vendelais;35210;35;1775;Vitré;20;24;44;direct;8;;1451;98;;2
-Gaël;35290;35;1613;Quédillac;15;29;44;direct;3;Montauban-de-Bretagne (20 min), La Brohinière (20 min), Caulnes (20 min);1347;108;1285;24
-Guenroc;22350;22;215;Quédillac;15;29;44;direct;3;Caulnes (15 min), La Brohinière (20 min), Broons (20 min);1718;28;;0
-La Croixille;53380;53;629;Vitré;20;24;44;direct;8;Saint-Pierre-la-Cour (15 min), Port-Brillet (20 min);1172;58;;0
-Launay-Villiers;53410;53;350;Vitré;20;24;44;direct;8;Saint-Pierre-la-Cour (10 min), Port-Brillet (10 min), Le Genest-Saint-Isle (20 min);1584;20;;0
-Le Theil-de-Bretagne;35240;35;1731;Le Theil-de-Bretagne;5;39;44;direct;3;Saint-Armel (20 min), Janzé (15 min), Corps-Nuds (20 min), Retiers (10 min), Martigné-Ferchaud (20 min);1929;82;1922;6
-Loscouët-sur-Meu;22230;22;659;Quédillac;15;29;44;direct;3;Montauban-de-Bretagne (20 min), La Brohinière (20 min), Caulnes (20 min);1465;46;;0
-Marcillé-Robert;35240;35;1017;Corps-Nuds;20;24;44;direct;3;Retiers (10 min), Janzé (20 min), Le Theil-de-Bretagne (15 min);1475;55;;0
-Massérac;44290;44;665;Beslé;10;34;44;direct;4;Fougeray - Langon (15 min), Massérac (5 min);1391;62;;1
-Mondevert;35370;35;804;Vitré;20;24;44;direct;8;Saint-Pierre-la-Cour (15 min), Port-Brillet (20 min);1713;47;;0
-Montautour;35210;35;269;Vitré;20;24;44;direct;8;;1335;12;;0
-Saint-Christophe-des-Bois;35210;35;566;Vitré;20;24;44;direct;8;;1597;55;;0
-Saint-Onen-la-Chapelle;35290;35;1126;Quédillac;15;29;44;direct;3;Montauban-de-Bretagne (20 min), La Brohinière (15 min), Caulnes (20 min);1816;44;;0
-Trémeur;22250;22;809;Broons;5;39;44;direct;3;Caulnes (15 min), Quédillac (20 min), La Brohinière (20 min);1286;51;;0
-Dol-de-Bretagne;35120;35;5829;Dol-de-Bretagne;5;40;45;direct;6;Bonnemain (15 min), La Fresnais (15 min), La Gouesnière - Cancale - Saint-Méloir-des-Ondes (20 min);2373;282;2320;189
-Renac;35660;35;1027;Fougeray - Langon;15;30;45;direct;3;Beslé (15 min), Redon (20 min), Massérac (15 min);1392;70;;0
-Saint-Pierre-la-Cour;53410;53;2320;Saint-Pierre-la-Cour;5;40;45;direct;3;Vitré (20 min), Port-Brillet (10 min), Le Genest-Saint-Isle (20 min);1667;145;;3
-Baguer-Morvan;35120;35;1702;Bonnemain;10;36;46;direct;2;Dol-de-Bretagne (10 min), Combourg (20 min), La Fresnais (20 min);2008;94;1965;11
-Boistrudan;35150;35;728;Janzé;15;31;46;direct;3;Le Theil-de-Bretagne (10 min), Retiers (15 min);1765;45;;0
-Coësmes;35134;35;1426;Janzé;15;31;46;direct;3;Le Theil-de-Bretagne (10 min), Corps-Nuds (20 min), Retiers (10 min), Martigné-Ferchaud (20 min);1619;85;;0
-Epiniac;35120;35;1438;Bonnemain;10;36;46;direct;2;Combourg (20 min), Dol-de-Bretagne (15 min);1875;96;;0
-Essé;35150;35;1028;Janzé;15;31;46;direct;3;Le Theil-de-Bretagne (10 min), Corps-Nuds (20 min), Retiers (10 min);1949;53;;0
-La Couyère;35320;35;448;Janzé;15;31;46;direct;3;Corps-Nuds (20 min), Le Theil-de-Bretagne (15 min), Retiers (20 min);1921;38;;0
-Lalleu;35320;35;593;Janzé;15;31;46;direct;3;Corps-Nuds (20 min), Le Theil-de-Bretagne (15 min), Retiers (20 min);1401;47;;0
-Le Tronchet;35540;35;1202;Bonnemain;10;36;46;direct;2;Combourg (20 min), Dol-de-Bretagne (20 min);2073;91;1959;22
-Sainte-Colombe;35134;35;368;Janzé;15;31;46;direct;3;Le Theil-de-Bretagne (10 min), Corps-Nuds (20 min), Retiers (15 min);1685;22;;0
-Thourie;35134;35;868;Janzé;15;31;46;direct;3;Corps-Nuds (20 min), Le Theil-de-Bretagne (15 min), Retiers (20 min), Martigné-Ferchaud (20 min);1524;58;;0
-Tresbœuf;35320;35;1234;Janzé;15;31;46;direct;3;Corps-Nuds (20 min), Le Theil-de-Bretagne (15 min), Retiers (20 min);1713;88;;0
-Bazouges-la-Pérouse;35560;35;1877;Dingé;20;27;47;direct;2;Combourg (20 min);1459;140;;0
-La Chapelle-Chaussée;35630;35;1298;Saint-Médard-sur-Ille;20;27;47;direct;5;;2270;64;;0
-Langan;35850;35;1106;Saint-Médard-sur-Ille;20;27;47;direct;5;;2457;61;2182;7
-Langouet;35630;35;604;Saint-Médard-sur-Ille;20;27;47;direct;5;;2465;36;;0
-Saint-Brieuc-des-Iffs;35630;35;330;Dingé;20;27;47;direct;2;Saint-Médard-sur-Ille (20 min);2207;9;;0
-Saint-Domineuc;35190;35;2619;Dingé;20;27;47;direct;2;Combourg (20 min);2079;113;2090;23
-Val d'Anast;35330;35;3930;Pléchâtel;20;27;47;direct;5;;1634;286;;1
-La Boussac;35120;35;1271;Combourg;20;28;48;direct;5;Dol-de-Bretagne (15 min), Bonnemain (20 min);1705;88;;1
-Plumaudan;22350;22;1421;Caulnes;15;33;48;direct;3;Quédillac (20 min), Broons (15 min);1714;96;;0
-Retiers;35240;35;4566;Retiers;5;43;48;direct;3;Le Theil-de-Bretagne (10 min), Corps-Nuds (20 min), Janzé (20 min), Martigné-Ferchaud (20 min);1939;238;2039;20
-Saint-Maden;22350;22;218;Caulnes;15;33;48;direct;3;Quédillac (20 min), Broons (20 min);1119;10;;0
-Trans-la-Forêt;35610;35;634;Combourg;20;28;48;direct;5;;1213;47;;0
-Bécherel;35190;35;677;Quédillac;20;29;49;direct;3;;1869;30;1915;5
-Guémené-Penfao;44290;44;5243;Beslé;15;34;49;direct;4;Fougeray - Langon (20 min), Massérac (15 min);1506;415;1541;8
-Lanrelas;22250;22;874;Quédillac;20;29;49;direct;3;La Brohinière (20 min), Caulnes (20 min), Broons (20 min);1104;79;;0
-Miniac-sous-Bécherel;35190;35;776;Quédillac;20;29;49;direct;3;;1677;38;;0
-Mégrit;22270;22;812;Broons;10;39;49;direct;3;Caulnes (20 min);1690;69;;1
-Pierric;44290;44;1010;Beslé;15;34;49;direct;4;Fougeray - Langon (20 min), Massérac (20 min);1382;82;;0
-Plouasne;22830;22;1798;Quédillac;20;29;49;direct;3;Caulnes (20 min);1375;133;;2
-Port-Brillet;53410;53;1827;Port-Brillet;5;44;49;direct;3;Saint-Pierre-la-Cour (10 min), Le Genest-Saint-Isle (15 min);1457;166;;3
-Saint-Léry;56430;56;210;Quédillac;20;29;49;direct;3;;1475;14;;0
-Sévignac;22250;22;1117;Quédillac;20;29;49;direct;3;Broons (15 min), La Brohinière (20 min), Caulnes (20 min);1273;80;;0
-Trédias;22250;22;513;Broons;10;39;49;direct;3;Quédillac (20 min), La Brohinière (20 min), Caulnes (20 min);1353;42;;0
-Trémorel;22230;22;1156;Quédillac;20;29;49;direct;3;;1364;73;;0
-Yvignac-la-Tour;22350;22;1135;Broons;10;39;49;direct;3;Caulnes (15 min), Quédillac (20 min), La Brohinière (20 min);1364;129;;0
-La Gravelle;53410;53;557;Saint-Pierre-la-Cour;10;40;50;direct;3;Port-Brillet (10 min), Le Genest-Saint-Isle (15 min);1612;35;;0
-Laval;53000;53;49400;Laval;5;45;50;direct;5;Le Genest-Saint-Isle (20 min);2211;1821;2000;1972
-Mont-Dol;35120;35;1101;Dol-de-Bretagne;10;40;50;direct;6;Bonnemain (20 min), La Fresnais (15 min), La Gouesnière - Cancale - Saint-Méloir-des-Ondes (20 min);2177;72;;1
-Redon;35600;35;9542;Redon;5;45;50;direct;5;;2081;398;1963;311
-Sainte-Marie;35600;35;2247;Fougeray - Langon;20;30;50;direct;3;Beslé (20 min), Redon (20 min), Massérac (15 min);1638;148;;0
-Baguer-Pican;35120;35;1756;Bonnemain;15;36;51;direct;2;Dol-de-Bretagne (15 min), La Fresnais (20 min);2133;91;;0
-Plerguer;35540;35;2895;Bonnemain;15;36;51;direct;2;Dol-de-Bretagne (15 min), La Fresnais (20 min), La Gouesnière - Cancale - Saint-Méloir-des-Ondes (20 min);2214;174;;2
-Roz-Landrieux;35120;35;1378;Bonnemain;15;36;51;direct;2;Dol-de-Bretagne (15 min), La Fresnais (15 min), La Gouesnière - Cancale - Saint-Méloir-des-Ondes (20 min);2035;73;;0
-Soulvache;44660;44;338;Janzé;20;31;51;direct;3;Le Theil-de-Bretagne (20 min), Retiers (20 min), Martigné-Ferchaud (20 min);968;46;;0
-Le Hinglé;22100;22;927;Caulnes;20;33;53;direct;3;;2194;46;;1
-Saint-Juvat;22630;22;663;Caulnes;20;33;53;direct;3;;1392;51;;0
-Tramain;22640;22;704;Caulnes;20;33;53;direct;3;Broons (20 min), Lamballe (15 min);1647;52;;0
-Trébédan;22980;22;441;Caulnes;20;33;53;direct;3;Broons (20 min);2048;37;;0
-Tréfumel;22630;22;282;Caulnes;20;33;53;direct;3;;1265;17;;0
-Trévron;22100;22;682;Caulnes;20;33;53;direct;3;;1885;46;;2
-Éréac;22250;22;675;Caulnes;20;33;53;direct;3;Broons (20 min);1200;77;;0
-Avessac;44460;44;2452;Beslé;20;34;54;direct;4;Massérac (10 min), Redon (20 min);1645;157;;0
-Bains-sur-Oust;35600;35;3535;Beslé;20;34;54;direct;4;Redon (15 min);1783;226;;1
-Brusvily;22100;22;1153;Broons;15;39;54;direct;3;Caulnes (20 min);1911;88;;0
-Conquereuil;44290;44;1061;Beslé;20;34;54;direct;4;Massérac (20 min);1383;74;;0
-La Brûlatte;53410;53;673;Port-Brillet;10;44;54;direct;3;Saint-Pierre-la-Cour (15 min), Le Genest-Saint-Isle (10 min);1576;40;;0
-Languédias;22980;22;563;Broons;15;39;54;direct;3;Caulnes (20 min);1643;53;;0
-Le Bourgneuf-la-Forêt;53410;53;1769;Port-Brillet;10;44;54;direct;3;Saint-Pierre-la-Cour (15 min), Le Genest-Saint-Isle (20 min);1575;82;1708;7
-Martigné-Ferchaud;35640;35;2688;Le Theil-de-Bretagne;15;39;54;direct;3;Martigné-Ferchaud (5 min), Retiers (15 min);1518;200;865;5
-Olivet;53410;53;404;Port-Brillet;10;44;54;direct;3;Le Genest-Saint-Isle (10 min), Saint-Pierre-la-Cour (20 min);1384;21;;0
-Cherrueix;35120;35;1108;Dol-de-Bretagne;15;40;55;direct;6;Bonnemain (20 min), La Fresnais (20 min);2500;85;;1
-La Fresnais;35111;35;2509;La Fresnais;5;50;55;direct;3;Dol-de-Bretagne (20 min), La Gouesnière - Cancale - Saint-Méloir-des-Ondes (15 min);2281;154;2541;7
-Le Genest-Saint-Isle;53940;53;2166;Le Genest-Saint-Isle;5;50;55;direct;3;Port-Brillet (15 min), Saint-Pierre-la-Cour (20 min);1734;136;;1
-Le Pertre;35370;35;1363;Saint-Pierre-la-Cour;15;40;55;direct;3;Port-Brillet (20 min), Le Genest-Saint-Isle (20 min);1480;78;;0
-Le Vivier-sur-Mer;35960;35;1065;Dol-de-Bretagne;15;40;55;direct;6;Bonnemain (20 min), La Fresnais (15 min);2205;85;;0
-Lillemer;35111;35;398;Dol-de-Bretagne;15;40;55;direct;6;La Fresnais (10 min), Bonnemain (20 min), La Gouesnière - Cancale - Saint-Méloir-des-Ondes (15 min);2349;22;;0
-Loiron-Ruillé;53320;53;2758;Saint-Pierre-la-Cour;15;40;55;direct;3;Le Genest-Saint-Isle (10 min), Port-Brillet (15 min);1756;137;;1
-Saint-Cyr-le-Gravelais;53320;53;567;Saint-Pierre-la-Cour;15;40;55;direct;3;Port-Brillet (20 min), Le Genest-Saint-Isle (20 min);1488;34;;0
-Saint-Guinoux;35430;35;1285;Dol-de-Bretagne;15;40;55;direct;6;La Fresnais (10 min), La Gouesnière - Cancale - Saint-Méloir-des-Ondes (10 min);2315;63;;2
-Saint-Nicolas-de-Redon;44460;44;3311;Redon;10;45;55;direct;5;Massérac (20 min);1800;204;2335;31
-Saint-Perreux;56350;56;1086;Redon;10;45;55;direct;5;;1705;70;;0
-Mesnil-Roc'h;35720;35;4492;Bonnemain;20;36;56;direct;2;La Gouesnière - Cancale - Saint-Méloir-des-Ondes (20 min);2032;295;;4
-Miniac-Morvan;35540;35;4408;Bonnemain;20;36;56;direct;2;Dol-de-Bretagne (20 min), La Fresnais (20 min), La Gouesnière - Cancale - Saint-Méloir-des-Ondes (20 min);2366;303;2454;40
-Plesder;35720;35;790;Bonnemain;20;36;56;direct;2;;1875;47;2237;12
-Pleugueneuc;35720;35;2087;Bonnemain;20;36;56;direct;2;;1913;129;1810;14
-Sains;35610;35;468;Bonnemain;20;36;56;direct;2;Dol-de-Bretagne (20 min);1856;47;;0
-Saint-Broladre;35120;35;1153;Bonnemain;20;36;56;direct;2;Dol-de-Bretagne (20 min);1748;80;;3
-Lamballe-Armor;22400;22;17241;Lamballe;5;52;57;direct;5;;2287;837;2292;274
-Arbrissel;35130;35;266;Retiers;15;43;58;direct;3;Le Theil-de-Bretagne (20 min), Martigné-Ferchaud (20 min);1454;18;;0
-Drouges;35130;35;502;Retiers;15;43;58;direct;3;Le Theil-de-Bretagne (20 min), Martigné-Ferchaud (20 min);1580;23;;0
-Moussé;35130;35;293;Retiers;15;43;58;direct;3;Le Theil-de-Bretagne (20 min), Martigné-Ferchaud (20 min);1677;13;;0
-Visseiche;35130;35;881;Retiers;15;43;58;direct;3;Le Theil-de-Bretagne (20 min);1659;43;;3
-Bobital;22100;22;1170;Broons;20;39;59;direct;3;;2073;70;;0
-Eancé;35640;35;429;Le Theil-de-Bretagne;20;39;59;direct;3;Martigné-Ferchaud (10 min), Retiers (20 min);1266;54;;0
-Fercé;44660;44;517;Le Theil-de-Bretagne;20;39;59;direct;3;Retiers (20 min), Martigné-Ferchaud (20 min);1390;34;;0
-Forges-la-Forêt;35640;35;268;Le Theil-de-Bretagne;20;39;59;direct;3;Retiers (20 min), Martigné-Ferchaud (15 min);1418;23;;0
-Jugon-les-Lacs;22270;22;2541;Broons;20;39;59;direct;3;Lamballe (20 min);1641;162;1743;8
-Noyal-sur-Brutz;44110;44;575;Le Theil-de-Bretagne;20;39;59;direct;3;Retiers (20 min), Martigné-Ferchaud (15 min);1346;35;;0
-Plestan;22640;22;1635;Broons;20;39;59;direct;3;Lamballe (15 min);1579;97;1580;26
-Plélan-le-Petit;22980;22;1992;Broons;20;39;59;direct;3;;1929;126;;1
-Plénée-Jugon;22640;22;2579;Broons;20;39;59;direct;3;Lamballe (20 min);1540;177;;2
-Rouillac;22250;22;409;Broons;20;39;59;direct;3;;1042;50;;0
-Villepot;44110;44;680;Le Theil-de-Bretagne;20;39;59;direct;3;Retiers (20 min), Martigné-Ferchaud (15 min);1290;63;;0
-Allaire;56350;56;3955;Redon;15;45;60;direct;5;Malansac (15 min);1779;189;;2
-Beaulieu-sur-Oudon;53320;53;483;Saint-Pierre-la-Cour;20;40;60;direct;3;Port-Brillet (20 min), Le Genest-Saint-Isle (20 min);1452;36;;0
-Bonchamp-lès-Laval;53960;53;6302;Laval;15;45;60;direct;5;;2192;376;;3
-Brielles;35370;35;692;Saint-Pierre-la-Cour;20;40;60;direct;3;;1501;46;;0
-Changé;53810;53;6502;Laval;15;45;60;direct;5;Le Genest-Saint-Isle (15 min);2271;301;2615;23
-Hirel;35120;35;1382;La Fresnais;10;50;60;direct;3;Dol-de-Bretagne (20 min), La Gouesnière - Cancale - Saint-Méloir-des-Ondes (20 min);2282;88;;0
-Juvigné;53380;53;1327;Saint-Pierre-la-Cour;20;40;60;direct;3;Port-Brillet (20 min);1197;138;;2
-La Baconnière;53240;53;1965;Saint-Pierre-la-Cour;20;40;60;direct;3;Le Genest-Saint-Isle (15 min), Port-Brillet (20 min);1571;109;;0
-La Gouesnière;35350;35;2021;La Gouesnière - Cancale - Saint-Méloir-des-Ondes;5;55;60;direct;4;La Fresnais (10 min), Dol-de-Bretagne (20 min);2918;116;3103;11
-La Ville-ès-Nonais;35430;35;1233;Dol-de-Bretagne;20;40;60;direct;6;La Gouesnière - Cancale - Saint-Méloir-des-Ondes (15 min), La Fresnais (20 min);2720;60;;0
-Louverné;53950;53;4344;Laval;15;45;60;direct;5;Le Genest-Saint-Isle (20 min);2030;209;2164;27
-Malansac;56220;56;2339;Malansac;5;55;60;direct;3;;1870;149;;1
-Montjean;53320;53;1020;Saint-Pierre-la-Cour;20;40;60;direct;3;Port-Brillet (20 min), Le Genest-Saint-Isle (20 min);1500;62;;0
-Plouër-sur-Rance;22490;22;3416;Dol-de-Bretagne;20;40;60;direct;6;La Gouesnière - Cancale - Saint-Méloir-des-Ondes (20 min);2748;221;3000;17
-Princé;35210;35;400;Saint-Pierre-la-Cour;20;40;60;direct;3;Port-Brillet (20 min);1065;41;;0
-Roz-sur-Couesnon;35610;35;1059;Dol-de-Bretagne;20;40;60;direct;6;;1724;109;1267;24
-Saint-Benoît-des-Ondes;35114;35;975;La Fresnais;10;50;60;direct;3;La Gouesnière - Cancale - Saint-Méloir-des-Ondes (10 min);2669;65;3036;6
-Saint-Berthevin;53940;53;7479;Le Genest-Saint-Isle;10;50;60;direct;3;Port-Brillet (20 min), Laval (20 min);2098;400;2123;46
-Saint-Georges-de-Gréhaigne;35610;35;384;Dol-de-Bretagne;20;40;60;direct;6;;1783;13;;0
-Saint-Hilaire-du-Maine;53380;53;797;Saint-Pierre-la-Cour;20;40;60;direct;3;Port-Brillet (20 min), Le Genest-Saint-Isle (20 min);1332;68;;0
-Saint-Jean-la-Poterie;56350;56;1429;Redon;15;45;60;direct;5;Malansac (20 min);1753;101;;0
-Saint-Jean-sur-Mayenne;53240;53;1732;Laval;15;45;60;direct;5;Le Genest-Saint-Isle (20 min);1930;107;;2
-Saint-Marcan;35120;35;431;Dol-de-Bretagne;20;40;60;direct;6;;1519;49;;0
-Saint-Ouën-des-Toits;53410;53;1785;Le Genest-Saint-Isle;10;50;60;direct;3;Port-Brillet (15 min), Saint-Pierre-la-Cour (20 min);1765;97;;2
-Saint-Vincent-sur-Oust;56350;56;1679;Redon;15;45;60;direct;5;Malansac (20 min);1707;112;;0
-Noyal;22400;22;985;Lamballe;10;52;62;direct;5;;2008;38;;0
-Bais;35680;35;2539;Retiers;20;43;63;direct;3;;1839;122;;3
-Chelun;35640;35;363;Retiers;20;43;63;direct;3;Martigné-Ferchaud (15 min);1090;32;;0
-Rannée;35130;35;1100;Retiers;20;43;63;direct;3;Martigné-Ferchaud (20 min);1452;62;;0
-Ahuillé;53940;53;1852;Port-Brillet;20;44;64;direct;3;Le Genest-Saint-Isle (20 min);1724;91;;0
-Argentré;53210;53;2906;Laval;20;45;65;direct;5;;1847;134;;0
-Caden;56220;56;1641;Malansac;10;55;65;direct;3;;1669;139;;0
-Châteauneuf-d'Ille-et-Vilaine;35430;35;1664;La Gouesnière - Cancale - Saint-Méloir-des-Ondes;10;55;65;direct;4;Dol-de-Bretagne (20 min), La Fresnais (15 min);2500;101;2707;38
-Cournon;56200;56;812;Redon;20;45;65;direct;5;;1667;65;;0
-Forcé;53260;53;1099;Laval;20;45;65;direct;5;;1748;59;;0
-Fégréac;44460;44;2243;Redon;20;45;65;direct;5;Massérac (20 min);1605;172;;0
-L'Huisserie;53970;53;4672;Laval;20;45;65;direct;5;;2224;218;2205;7
-La Chapelle-Anthenaise;53950;53;970;Laval;20;45;65;direct;5;;1823;59;;0
-Limerzel;56220;56;1370;Malansac;10;55;65;direct;3;;1773;134;;2
-Louvigné;53210;53;1193;Laval;20;45;65;direct;5;;1774;69;;0
-Montflours;53240;53;247;Laval;20;45;65;direct;5;;1583;15;;0
-Peillac;56220;56;1873;Redon;20;45;65;direct;5;Malansac (15 min);1665;145;;0
-Rieux;56350;56;2856;Redon;20;45;65;direct;5;Malansac (20 min);1683;149;;0
-Rochefort-en-Terre;56220;56;647;Malansac;10;55;65;direct;3;;2250;44;1824;24
-Saint-Germain-le-Fouilloux;53240;53;1172;Laval;20;45;65;direct;5;Le Genest-Saint-Isle (20 min);1711;55;;0
-Saint-Gorgon;56350;56;443;Malansac;10;55;65;direct;3;;1458;34;;0
-Saint-Jacut-les-Pins;56220;56;1745;Malansac;10;55;65;direct;3;Redon (20 min);1457;103;;2
-Saint-Jouan-des-Guérets;35430;35;2847;La Gouesnière - Cancale - Saint-Méloir-des-Ondes;10;55;65;direct;4;La Fresnais (20 min);3548;123;3750;27
-Saint-Méloir-des-Ondes;35350;35;4720;La Gouesnière - Cancale - Saint-Méloir-des-Ondes;10;55;65;direct;4;La Fresnais (20 min);3070;244;3138;48
-Saint-Père-Marc-en-Poulet;35430;35;2440;La Gouesnière - Cancale - Saint-Méloir-des-Ondes;10;55;65;direct;4;Dol-de-Bretagne (20 min), La Fresnais (15 min);2947;110;;1
-Andel;22400;22;1180;Lamballe;15;52;67;direct;5;;2155;64;;0
-Bréhand;22510;22;1684;Lamballe;15;52;67;direct;5;;1660;99;;0
-La Malhoure;22640;22;626;Lamballe;15;52;67;direct;5;;2102;32;;0
-Landéhen;22400;22;1444;Lamballe;15;52;67;direct;5;;1831;64;;0
-Quintenic;22400;22;363;Lamballe;15;52;67;direct;5;;1942;11;;0
-Saint-Rieul;22270;22;551;Lamballe;15;52;67;direct;5;;1887;31;;0
-Andouillé;53240;53;2321;Le Genest-Saint-Isle;20;50;70;direct;3;;1539;130;;0
-Cancale;35260;35;5672;La Fresnais;20;50;70;direct;3;La Gouesnière - Cancale - Saint-Méloir-des-Ondes (20 min);3732;345;4059;186
-Courbeveille;53230;53;631;Le Genest-Saint-Isle;20;50;70;direct;3;;1667;25;;0
-Pluherlin;56220;56;1542;Malansac;15;55;70;direct;3;;1903;131;;0
-Saint-Congard;56140;56;792;Malansac;15;55;70;direct;3;;1529;69;;0
-Saint-Coulomb;35350;35;2969;La Gouesnière - Cancale - Saint-Méloir-des-Ondes;15;55;70;direct;4;La Fresnais (20 min);3638;172;3768;11
-Saint-Germain-le-Guillaume;53240;53;507;Le Genest-Saint-Isle;20;50;70;direct;3;;1235;31;;0
-Saint-Gravé;56220;56;763;Malansac;15;55;70;direct;3;;1666;64;;0
-Saint-Suliac;35430;35;1018;La Gouesnière - Cancale - Saint-Méloir-des-Ondes;15;55;70;direct;4;La Fresnais (20 min);3864;70;;0
-La Rouaudière;53390;53;320;Martigné-Ferchaud;15;56;71;direct;3;;924;21;;0
-Senonnes;53390;53;392;Martigné-Ferchaud;15;56;71;direct;3;;1125;27;;0
-Coëtmieux;22400;22;1869;Lamballe;20;52;72;direct;5;;2111;66;;0
-Hénanbihen;22550;22;1479;Lamballe;20;52;72;direct;5;;1949;88;;0
-Hénansal;22400;22;1294;Lamballe;20;52;72;direct;5;;1910;69;;0
-Moncontour;22510;22;738;Lamballe;20;52;72;direct;5;;1340;64;;0
-Penguily;22510;22;617;Lamballe;20;52;72;direct;5;;2061;30;;0
-Plédéliac;22270;22;1662;Lamballe;20;52;72;direct;5;;1683;113;;0
-Pommeret;22120;22;2116;Lamballe;20;52;72;direct;5;;1905;97;;2
-Quessoy;22120;22;3969;Lamballe;20;52;72;direct;5;;1841;217;;2
-Saint-Alban;22400;22;2397;Lamballe;20;52;72;direct;5;;2577;125;;1
-Saint-Denoual;22400;22;495;Lamballe;20;52;72;direct;5;;1624;38;;0
-Saint-Glen;22510;22;664;Lamballe;20;52;72;direct;5;;1543;40;;0
-Saint-Trimoël;22510;22;526;Lamballe;20;52;72;direct;5;;1800;25;;0
-Trédaniel;22510;22;906;Lamballe;20;52;72;direct;5;;1766;45;;0
-Yffiniac;22120;22;5074;Lamballe;20;52;72;direct;5;;2065;239;1980;54
-Béganne;56350;56;1493;Malansac;20;55;75;direct;3;;1696;132;;1
-La Richardais;35780;35;2664;La Gouesnière - Cancale - Saint-Méloir-des-Ondes;20;55;75;direct;4;;3247;132;4000;44
-Larré;56230;56;1104;Malansac;20;55;75;direct;3;;2184;61;;0
-Le Guerno;56190;56;989;Malansac;20;55;75;direct;3;;2317;61;;0
-Les Fougerêts;56200;56;970;Malansac;20;55;75;direct;3;;1444;53;;0
-Marzan;56130;56;2684;Malansac;20;55;75;direct;3;;2333;181;;0
-Molac;56230;56;1633;Malansac;20;55;75;direct;3;;1783;79;;0
-Pleucadeuc;56140;56;1866;Malansac;20;55;75;direct;3;;1736;110;;1
-Péaule;56130;56;2929;Malansac;20;55;75;direct;3;;2091;188;1574;5
-Questembert;56230;56;8133;Malansac;20;55;75;direct;3;;2367;455;2200;53
-Saint-Martin-sur-Oust;56200;56;1312;Malansac;20;55;75;direct;3;;1339;105;;0
-Carbay;49420;49;277;Martigné-Ferchaud;20;56;76;direct;3;;1000;17;;0
-Ombrée d'Anjou;49420;49;8813;Martigné-Ferchaud;20;56;76;direct;3;;1218;616;1153;13
-Saint-Erblon;53390;53;153;Martigné-Ferchaud;20;56;76;direct;3;;1327;14;;0
-Soudan;44110;44;1959;Martigné-Ferchaud;20;56;76;direct;3;;1453;128;;0
+﻿Commune;Code postal;Département;Habitants;Gare conseillée;Voiture (min max);Gare vers Rennes (min);Voiture + train (min max);Trajet;Départs utiles le matin;Autres gares à 20 min ou moins;Prix médian maison (€/m²);Ventes de maisons;Prix médian appartement (€/m²);Ventes d'appartements;Écoles;Collèges;Supermarchés;Épiceries et supérettes;Boulangeries;Médecins généralistes;Pharmacies;Crèches
+Cesson-Sévigné;35510;35;18761;Cesson-Sévigné;5;5;10;direct;6;Noyal - Acigné (15 min), Betton (20 min), Vern-sur-Seiche (20 min), Servon-sur-Vilaine (20 min);3986;528;3688;598;5;3;5;2;11;27;5;12
+Bruz;35170;35;19683;Bruz;5;8;13;direct;5;Ker Lann (10 min), Saint-Jacques-de-la-Lande (15 min), Laillé (15 min), Guichen - Bourg-des-Comptes (20 min);3169;569;3125;593;5;2;5;5;8;20;6;7
+Acigné;35690;35;6874;Noyal - Acigné;5;10;15;direct;6;Cesson-Sévigné (15 min), Servon-sur-Vilaine (15 min), Betton (20 min), Vern-sur-Seiche (20 min), Châteaubourg (20 min);3063;214;3070;122;3;0;1;1;4;5;2;2
+L'Hermitage;35590;35;4730;L'Hermitage - Mordelles;5;10;15;direct;5;Breteil (15 min), Montfort-sur-Meu (20 min);2665;160;2982;80;3;0;1;2;6;6;1;1
+Noyal-sur-Vilaine;35530;35;6269;Noyal - Acigné;5;10;15;direct;6;Cesson-Sévigné (15 min), Servon-sur-Vilaine (10 min), Châteaubourg (15 min), Betton (20 min), Vern-sur-Seiche (20 min);2806;244;2985;172;3;1;2;0;4;6;2;4
+Chartres-de-Bretagne;35131;35;8880;Saint-Jacques-de-la-Lande;10;6;16;direct;4;Ker Lann (10 min), Bruz (15 min), Saint-Armel (20 min);2963;261;2985;317;3;1;2;0;3;5;2;3
+Saint-Jacques-de-la-Lande;35136;35;13800;Saint-Jacques-de-la-Lande;10;6;16;direct;4;Bruz (15 min), Ker Lann (15 min), Cesson-Sévigné (20 min), Vern-sur-Seiche (20 min);3333;285;2975;837;5;1;2;4;8;11;4;6
+Betton;35830;35;12964;Betton;5;14;19;direct;5;Chevaigné (10 min), Saint-Germain-sur-Ille (15 min), Saint-Médard-sur-Ille (20 min);3433;419;3366;282;7;2;1;1;11;11;3;5
+Vern-sur-Seiche;35770;35;8207;Vern-sur-Seiche;5;14;19;direct;3;Saint-Armel (10 min), Noyal - Acigné (20 min), Corps-Nuds (15 min), Janzé (20 min);2989;305;2803;120;5;1;1;1;5;9;3;4
+Chantepie;35135;35;10670;Cesson-Sévigné;15;5;20;direct;6;Noyal - Acigné (15 min), Saint-Jacques-de-la-Lande (20 min), Vern-sur-Seiche (15 min), Ker Lann (20 min), Betton (20 min), Servon-sur-Vilaine (20 min), Saint-Armel (20 min), Châteaubourg (20 min);3306;221;3104;480;4;0;1;1;7;16;2;4
+Cintré;35310;35;2645;L'Hermitage - Mordelles;10;10;20;direct;5;Breteil (10 min), Montfort-sur-Meu (15 min);2476;124;2547;11;2;0;0;0;1;2;0;0
+La Chapelle-Thouarault;35590;35;2304;L'Hermitage - Mordelles;10;10;20;direct;5;Breteil (10 min), Montfort-sur-Meu (15 min);2475;100;2352;16;1;0;0;0;1;0;1;0
+Le Rheu;35650;35;9839;L'Hermitage - Mordelles;10;10;20;direct;5;Saint-Jacques-de-la-Lande (20 min), Bruz (20 min), Ker Lann (20 min), Breteil (20 min);2905;267;2857;359;6;1;2;1;5;12;2;3
+Saint-Gilles;35590;35;5576;L'Hermitage - Mordelles;10;10;20;direct;5;Breteil (15 min), Montfort-sur-Meu (20 min), Montauban-de-Bretagne (20 min);2933;186;2848;92;3;0;1;0;5;8;1;2
+Thorigné-Fouillard;35235;35;8667;Cesson-Sévigné;15;5;20;direct;6;Noyal - Acigné (15 min), Betton (15 min), Chevaigné (15 min), Servon-sur-Vilaine (20 min), Châteaubourg (20 min), Saint-Germain-sur-Ille (20 min);3232;299;3175;148;3;0;2;3;5;8;2;1
+Breteil;35160;35;3675;Breteil;5;16;21;direct;5;Montfort-sur-Meu (10 min), L'Hermitage - Mordelles (15 min), Montauban-de-Bretagne (20 min);2434;165;2333;46;3;0;1;1;2;3;1;1
+Bréal-sous-Montfort;35310;35;6391;Saint-Jacques-de-la-Lande;15;6;21;direct;4;Bruz (15 min), Ker Lann (15 min), L'Hermitage - Mordelles (20 min), Breteil (20 min), Montfort-sur-Meu (20 min), Guichen - Bourg-des-Comptes (20 min);2604;267;2761;101;4;1;2;1;4;7;2;1
+Brécé;35530;35;2232;Servon-sur-Vilaine;5;16;21;direct;6;Noyal - Acigné (10 min), Cesson-Sévigné (20 min), Châteaubourg (15 min), Vern-sur-Seiche (20 min);2660;85;2222;31;1;0;0;0;2;0;0;0
+Chavagne;35310;35;4709;Saint-Jacques-de-la-Lande;15;6;21;direct;4;Bruz (15 min), Ker Lann (15 min), L'Hermitage - Mordelles (20 min), Laillé (20 min), Guichen - Bourg-des-Comptes (20 min);2748;189;2727;121;3;0;1;0;4;4;1;1
+Goven;35580;35;4359;Saint-Jacques-de-la-Lande;15;6;21;direct;4;Bruz (20 min), Ker Lann (20 min), Laillé (20 min), Guichen - Bourg-des-Comptes (20 min);2320;182;2500;43;3;0;1;1;3;2;1;1
+Guichen;35580;35;9412;Saint-Jacques-de-la-Lande;15;6;21;direct;4;Bruz (15 min), Laillé (10 min), Guichen - Bourg-des-Comptes (10 min), Ker Lann (20 min), Saint-Senoux - Pléchâtel (15 min), Pléchâtel (20 min);2573;426;2595;156;5;1;2;3;6;9;3;2
+Lassy;35580;35;1841;Saint-Jacques-de-la-Lande;15;6;21;direct;4;Bruz (15 min), Ker Lann (15 min), Laillé (15 min), Guichen - Bourg-des-Comptes (15 min);2257;90;;0;1;0;0;0;1;2;0;0
+Montfort-sur-Meu;35160;35;6810;Montfort-sur-Meu;5;16;21;direct;7;Breteil (15 min), Montauban-de-Bretagne (15 min);2469;240;2429;132;5;2;1;6;6;6;1;1
+Noyal-Châtillon-sur-Seiche;35230;35;8359;Saint-Jacques-de-la-Lande;15;6;21;direct;4;Ker Lann (15 min), Vern-sur-Seiche (15 min), Bruz (20 min), Saint-Armel (15 min), Corps-Nuds (20 min);2917;242;2875;288;3;0;3;0;6;7;2;3
+Servon-sur-Vilaine;35530;35;4152;Servon-sur-Vilaine;5;16;21;direct;6;Noyal - Acigné (15 min), Cesson-Sévigné (20 min), Châteaubourg (15 min), Les Lacs (20 min);2694;198;2769;26;2;0;0;1;2;2;1;1
+Chevaigné;35250;35;2397;Chevaigné;5;18;23;direct;5;Betton (10 min), Saint-Germain-sur-Ille (10 min), Saint-Médard-sur-Ille (15 min), Montreuil-sur-Ille (20 min);2804;99;2831;9;2;0;1;0;2;2;0;1
+Laillé;35890;35;5225;Bruz;15;8;23;direct;5;Laillé (10 min), Guichen - Bourg-des-Comptes (10 min), Saint-Jacques-de-la-Lande (20 min), Ker Lann (20 min), Saint-Senoux - Pléchâtel (20 min), Pléchâtel (20 min);2667;265;2657;69;3;1;1;1;5;3;1;4
+Pont-Péan;35131;35;4245;Bruz;15;8;23;direct;5;Ker Lann (15 min), Saint-Jacques-de-la-Lande (20 min), Laillé (15 min), Guichen - Bourg-des-Comptes (20 min), Saint-Armel (20 min);2668;143;2927;87;1;0;1;0;4;2;1;1
+Nouvoitou;35410;35;3911;Vern-sur-Seiche;10;14;24;direct;3;Saint-Armel (10 min), Noyal - Acigné (20 min), Servon-sur-Vilaine (20 min), Corps-Nuds (15 min), Châteaubourg (20 min), Janzé (20 min);2630;175;2755;13;2;0;0;1;3;3;1;1
+Saint-Armel;35230;35;2433;Saint-Armel;5;19;24;direct;3;Vern-sur-Seiche (15 min), Corps-Nuds (10 min), Janzé (15 min), Le Theil-de-Bretagne (20 min), Retiers (20 min);2665;113;2646;45;1;0;0;1;1;1;0;1
+Châteaugiron;35410;35;10845;Cesson-Sévigné;20;5;25;direct;6;Vern-sur-Seiche (15 min), Servon-sur-Vilaine (15 min), Noyal - Acigné (20 min), Saint-Armel (15 min), Corps-Nuds (15 min), Châteaubourg (20 min), Janzé (20 min);2802;472;2791;246;6;2;2;3;10;8;2;3
+Clayes;35590;35;947;L'Hermitage - Mordelles;15;10;25;direct;5;Breteil (15 min), Montfort-sur-Meu (20 min), Montauban-de-Bretagne (20 min);2614;35;;0;1;0;0;0;0;0;0;0
+Domloup;35410;35;3877;Noyal - Acigné;15;10;25;direct;6;Cesson-Sévigné (20 min), Vern-sur-Seiche (15 min), Servon-sur-Vilaine (15 min), Saint-Armel (20 min), Châteaubourg (20 min), Corps-Nuds (20 min);2778;163;2637;48;2;0;2;0;5;4;1;1
+Mordelles;35310;35;7911;L'Hermitage - Mordelles;15;10;25;direct;5;Saint-Jacques-de-la-Lande (20 min), Bruz (20 min), Ker Lann (20 min), Breteil (20 min), Montfort-sur-Meu (20 min);2796;249;2905;233;5;2;3;4;5;9;3;3
+Pacé;35740;35;11703;L'Hermitage - Mordelles;15;10;25;direct;5;Breteil (20 min), Montfort-sur-Meu (20 min);3333;381;3316;276;4;2;2;3;5;15;3;3
+Vezin-le-Coquet;35132;35;6471;L'Hermitage - Mordelles;15;10;25;direct;5;Saint-Jacques-de-la-Lande (20 min), Breteil (20 min);3114;201;3105;188;3;0;1;2;3;7;2;3
+Bédée;35137;35;4662;Montfort-sur-Meu;10;16;26;direct;7;Breteil (15 min), L'Hermitage - Mordelles (20 min), Montauban-de-Bretagne (15 min), La Brohinière (15 min), Quédillac (20 min), Caulnes (20 min);2473;210;2544;29;3;0;1;0;2;3;1;1
+Châteaubourg;35220;35;7533;Châteaubourg;5;21;26;direct;6;Servon-sur-Vilaine (15 min), Noyal - Acigné (20 min), Les Lacs (20 min);2500;304;2783;149;4;2;3;1;7;10;2;2
+Guignen;35580;35;4175;Saint-Jacques-de-la-Lande;20;6;26;direct;4;Bruz (20 min), Ker Lann (20 min), Guichen - Bourg-des-Comptes (15 min), Laillé (20 min), Saint-Senoux - Pléchâtel (15 min), Pléchâtel (15 min), Messac - Guipry (20 min);2275;213;2326;16;3;2;0;1;3;1;1;1
+La Nouaye;35137;35;362;Montfort-sur-Meu;10;16;26;direct;7;Breteil (15 min), Montauban-de-Bretagne (15 min), Quédillac (20 min), La Brohinière (20 min), Caulnes (20 min);2276;16;;0;0;0;0;0;0;0;0;0
+Montreuil-sur-Ille;35440;35;2420;Montreuil-sur-Ille;5;21;26;direct;6;Dingé (10 min), Saint-Médard-sur-Ille (10 min), Saint-Germain-sur-Ille (15 min);2149;126;2222;9;2;0;1;0;2;1;1;1
+Orgères;35230;35;5732;Saint-Jacques-de-la-Lande;20;6;26;direct;4;Bruz (20 min), Ker Lann (20 min), Saint-Armel (15 min), Vern-sur-Seiche (20 min), Laillé (20 min), Guichen - Bourg-des-Comptes (20 min), Corps-Nuds (20 min);2708;207;2790;64;3;1;1;1;3;2;1;3
+Pleumeleuc;35137;35;3543;Montfort-sur-Meu;10;16;26;direct;7;Breteil (15 min), L'Hermitage - Mordelles (20 min), Montauban-de-Bretagne (15 min), Quédillac (20 min), La Brohinière (20 min);2551;119;2402;36;3;0;2;1;1;5;1;1
+Talensac;35160;35;2571;Breteil;10;16;26;direct;5;Montfort-sur-Meu (10 min), L'Hermitage - Mordelles (20 min);2325;150;2640;8;1;0;0;1;1;3;1;1
+Bourg-des-Comptes;35890;35;3411;Laillé;10;17;27;direct;4;Guichen - Bourg-des-Comptes (10 min), Saint-Jacques-de-la-Lande (20 min), Saint-Senoux - Pléchâtel (15 min), Pléchâtel (15 min);2268;155;2283;12;2;0;1;0;1;5;1;1
+Guipry-Messac;35480;35;7354;Messac - Guipry;5;22;27;direct;7;Pléchâtel (10 min), Saint-Senoux - Pléchâtel (15 min), Fougeray - Langon (20 min);1821;501;1741;13;4;1;2;2;5;4;2;2
+Chasné-sur-Illet;35250;35;1744;Chevaigné;10;18;28;direct;5;Betton (15 min), Saint-Germain-sur-Ille (15 min), Montreuil-sur-Ille (20 min), Saint-Médard-sur-Ille (20 min);2600;81;;1;1;0;0;1;1;0;0;1
+Melesse;35520;35;7541;Chevaigné;10;18;28;direct;5;Betton (15 min), Saint-Germain-sur-Ille (10 min), Saint-Médard-sur-Ille (15 min), Montreuil-sur-Ille (20 min);3048;334;2831;122;3;1;2;2;2;5;2;3
+Montauban-de-Bretagne;35360;35;6597;Montauban-de-Bretagne;5;23;28;direct;7;Breteil (20 min), Montfort-sur-Meu (20 min), La Brohinière (10 min), Quédillac (15 min), Caulnes (15 min);2270;271;2286;49;5;3;1;1;6;9;2;1
+Mouazé;35250;35;1712;Chevaigné;10;18;28;direct;5;Betton (15 min), Saint-Germain-sur-Ille (10 min), Saint-Médard-sur-Ille (15 min), Montreuil-sur-Ille (20 min);2629;74;;0;1;0;0;0;0;0;0;0
+Saint-Aubin-d'Aubigné;35250;35;4304;Chevaigné;10;18;28;direct;5;Betton (15 min), Saint-Germain-sur-Ille (10 min), Montreuil-sur-Ille (15 min), Saint-Médard-sur-Ille (15 min), Dingé (20 min);2500;160;2408;46;3;2;1;0;3;7;2;1
+Saint-Germain-sur-Ille;35250;35;1017;Saint-Germain-sur-Ille;5;23;28;direct;5;Chevaigné (10 min), Betton (15 min), Saint-Médard-sur-Ille (10 min), Montreuil-sur-Ille (15 min), Dingé (20 min);2402;40;;3;1;0;0;1;1;0;0;0
+Saint-Sulpice-la-Forêt;35250;35;1580;Chevaigné;10;18;28;direct;5;Betton (15 min), Saint-Germain-sur-Ille (10 min), Saint-Médard-sur-Ille (20 min);2609;71;;1;1;0;0;0;0;2;0;0
+Saint-Uniac;35360;35;513;Montauban-de-Bretagne;5;23;28;direct;7;Montfort-sur-Meu (15 min), Breteil (20 min), La Brohinière (15 min), Quédillac (20 min), Caulnes (20 min);2162;28;;2;1;0;0;0;0;0;0;0
+Bourgbarré;35230;35;4804;Saint-Armel;10;19;29;direct;3;Vern-sur-Seiche (15 min), Corps-Nuds (10 min), Janzé (20 min);2655;196;2667;77;2;0;1;0;1;4;1;2
+Corps-Nuds;35150;35;3567;Corps-Nuds;5;24;29;direct;3;Saint-Armel (10 min), Vern-sur-Seiche (15 min), Janzé (15 min), Le Theil-de-Bretagne (20 min), Retiers (20 min);2391;134;2628;21;2;0;0;1;1;3;1;2
+Saint-Erblon;35230;35;3651;Saint-Armel;10;19;29;direct;3;Saint-Jacques-de-la-Lande (20 min), Vern-sur-Seiche (15 min), Bruz (20 min), Ker Lann (20 min), Corps-Nuds (15 min), Laillé (20 min), Janzé (20 min);2796;163;2903;90;2;1;0;1;2;2;1;2
+Saint-Grégoire;35760;35;9957;Betton;15;14;29;direct;5;Noyal - Acigné (20 min), Chevaigné (15 min), Saint-Germain-sur-Ille (15 min);3937;282;3560;290;5;3;3;2;9;37;3;9
+Vitré;35500;35;19365;Vitré;5;24;29;direct;8;Les Lacs (20 min);2572;642;2571;421;10;4;6;6;17;24;7;8
+Liffré;35340;35;9339;Noyal - Acigné;20;10;30;direct;6;Chevaigné (20 min), Saint-Germain-sur-Ille (20 min);2773;384;2986;153;3;2;3;2;4;15;2;4
+Montgermont;35760;35;3827;L'Hermitage - Mordelles;20;10;30;direct;5;Betton (20 min), Chevaigné (20 min), Saint-Germain-sur-Ille (20 min);3189;130;3486;94;3;0;1;0;2;3;1;2
+Parthenay-de-Bretagne;35850;35;1793;L'Hermitage - Mordelles;20;10;30;direct;5;Breteil (20 min), Montfort-sur-Meu (20 min), Montauban-de-Bretagne (20 min);2478;79;2461;24;1;0;1;0;1;0;0;0
+Pléchâtel;35470;35;2833;Saint-Senoux - Pléchâtel;5;25;30;direct;3;Guichen - Bourg-des-Comptes (15 min), Pléchâtel (10 min), Laillé (20 min), Messac - Guipry (20 min);1928;131;;3;3;0;0;0;2;4;1;0
+Romillé;35850;35;4189;L'Hermitage - Mordelles;20;10;30;direct;5;Breteil (20 min), Montfort-sur-Meu (20 min), Montauban-de-Bretagne (20 min), La Brohinière (20 min);2416;198;2569;39;3;1;1;2;2;1;1;1
+Saint-Senoux;35580;35;1863;Saint-Senoux - Pléchâtel;5;25;30;direct;3;Guichen - Bourg-des-Comptes (10 min), Pléchâtel (10 min), Laillé (20 min), Messac - Guipry (20 min);2193;112;;0;2;0;0;0;1;0;0;0
+Aubigné;35250;35;453;Montreuil-sur-Ille;10;21;31;direct;6;Saint-Germain-sur-Ille (10 min), Chevaigné (15 min), Saint-Médard-sur-Ille (10 min), Betton (20 min), Dingé (15 min);2151;27;;0;0;0;0;0;0;0;0;0
+Domagné;35113;35;2491;Châteaubourg;10;21;31;direct;6;Servon-sur-Vilaine (20 min), Les Lacs (20 min);2268;117;2315;35;2;0;0;1;2;3;1;1
+Guipel;35440;35;1738;Montreuil-sur-Ille;10;21;31;direct;6;Dingé (15 min), Saint-Médard-sur-Ille (15 min), Saint-Germain-sur-Ille (20 min);2103;86;;3;2;0;0;1;0;2;0;1
+La Bouëxière;35340;35;4667;Servon-sur-Vilaine;15;16;31;direct;6;Noyal - Acigné (20 min), Châteaubourg (20 min), Les Lacs (20 min);2341;240;2146;20;3;0;1;0;5;4;1;2
+Le Verger;35160;35;1389;Breteil;15;16;31;direct;5;Montfort-sur-Meu (15 min), L'Hermitage - Mordelles (20 min);2263;55;;4;2;0;0;0;1;1;0;0
+Monterfil;35160;35;1366;Montfort-sur-Meu;15;16;31;direct;7;Breteil (20 min), Montauban-de-Bretagne (20 min);2135;65;;1;2;0;0;0;1;0;0;0
+Saint-Didier;35220;35;2022;Châteaubourg;10;21;31;direct;6;Servon-sur-Vilaine (15 min), Les Lacs (15 min);2294;84;;1;2;0;0;1;1;0;0;0
+Saint-Jean-sur-Vilaine;35220;35;1375;Châteaubourg;10;21;31;direct;6;Les Lacs (10 min), Servon-sur-Vilaine (20 min), Vitré (20 min);2275;58;2302;5;1;0;0;0;1;0;0;0
+Crevin;35320;35;2819;Laillé;15;17;32;direct;4;Guichen - Bourg-des-Comptes (15 min), Corps-Nuds (20 min), Saint-Senoux - Pléchâtel (20 min), Pléchâtel (20 min), Janzé (20 min);2302;146;2496;28;1;1;0;0;2;0;1;1
+Dingé;35440;35;1705;Dingé;5;27;32;direct;2;Montreuil-sur-Ille (10 min), Combourg (15 min), Saint-Médard-sur-Ille (20 min);1928;120;;2;2;0;0;1;1;0;1;0
+Feins;35440;35;1074;Dingé;5;27;32;direct;2;Montreuil-sur-Ille (10 min), Saint-Germain-sur-Ille (15 min), Saint-Médard-sur-Ille (15 min), Combourg (20 min);2203;50;;0;1;0;0;0;0;0;0;0
+Saint-Malo-de-Phily;35480;35;1081;Pléchâtel;5;27;32;direct;5;Saint-Senoux - Pléchâtel (10 min), Guichen - Bourg-des-Comptes (15 min), Messac - Guipry (15 min);1514;57;;1;1;0;0;0;0;0;0;0
+Saint-Médard-sur-Ille;35250;35;1377;Saint-Médard-sur-Ille;5;27;32;direct;5;Montreuil-sur-Ille (10 min), Saint-Germain-sur-Ille (10 min), Chevaigné (15 min), Betton (20 min), Dingé (20 min);2080;80;;2;1;0;0;1;0;0;0;0
+Andouillé-Neuville;35250;35;1017;Chevaigné;15;18;33;direct;5;Montreuil-sur-Ille (15 min), Betton (20 min), Saint-Germain-sur-Ille (15 min), Dingé (15 min), Saint-Médard-sur-Ille (15 min);2243;47;;0;1;0;0;0;0;0;0;0
+Boisgervilly;35360;35;1804;Montauban-de-Bretagne;10;23;33;direct;7;Montfort-sur-Meu (15 min), Quédillac (15 min), La Brohinière (15 min);1981;107;;0;1;0;0;0;1;0;0;0
+Ercé-près-Liffré;35340;35;2034;Chevaigné;15;18;33;direct;5;Betton (20 min), Saint-Germain-sur-Ille (15 min), Saint-Médard-sur-Ille (15 min), Montreuil-sur-Ille (20 min);2421;89;;1;2;0;0;0;1;0;0;0
+Iffendic;35750;35;4609;Montauban-de-Bretagne;10;23;33;direct;7;Montfort-sur-Meu (15 min), Breteil (20 min), La Brohinière (20 min);2041;221;2083;9;2;0;0;1;2;3;1;0
+La Chapelle du Lou du Lac;35360;35;1050;Montauban-de-Bretagne;10;23;33;direct;7;Montfort-sur-Meu (15 min), Quédillac (15 min), La Brohinière (15 min), Caulnes (20 min);2149;46;;0;1;0;0;1;0;0;0;0
+Amanlis;35150;35;1768;Saint-Armel;15;19;34;direct;3;Vern-sur-Seiche (20 min), Corps-Nuds (15 min), Janzé (15 min), Le Theil-de-Bretagne (20 min), Retiers (20 min);2232;75;;0;1;0;0;0;3;0;0;0
+Brie;35150;35;988;Corps-Nuds;10;24;34;direct;3;Saint-Armel (15 min), Vern-sur-Seiche (20 min), Janzé (10 min), Le Theil-de-Bretagne (15 min), Retiers (15 min);2135;38;;0;1;0;0;0;0;0;0;0
+Chanteloup;35150;35;1912;Corps-Nuds;10;24;34;direct;3;Saint-Armel (15 min), Vern-sur-Seiche (20 min), Janzé (20 min);2309;79;;0;1;0;0;0;0;0;0;0
+La Chapelle-Blanche;22350;22;211;Quédillac;5;29;34;direct;3;La Brohinière (10 min), Caulnes (10 min), Montauban-de-Bretagne (20 min), Broons (15 min);733;15;;0;0;0;0;0;0;0;0;0
+La Chapelle-des-Fougeretz;35520;35;4738;Betton;20;14;34;direct;5;Chevaigné (20 min), Saint-Germain-sur-Ille (20 min);3066;214;3053;109;3;0;1;0;2;5;1;1
+La Mézière;35520;35;5033;Betton;20;14;34;direct;5;Chevaigné (20 min), Saint-Germain-sur-Ille (20 min), Saint-Médard-sur-Ille (20 min);2936;172;2934;90;3;1;1;2;5;5;1;2
+Montreuil-sous-Pérouse;35500;35;1043;Vitré;10;24;34;direct;8;Les Lacs (20 min);2155;48;;0;1;0;0;0;1;0;0;0
+Pancé;35320;35;1159;Guichen - Bourg-des-Comptes;15;19;34;direct;5;Laillé (20 min), Saint-Senoux - Pléchâtel (20 min), Pléchâtel (20 min);1885;75;;0;1;0;0;0;1;0;0;0
+Piré-Chancé;35150;35;3224;Vern-sur-Seiche;20;14;34;direct;3;Servon-sur-Vilaine (20 min), Saint-Armel (20 min), Janzé (15 min), Corps-Nuds (20 min), Le Theil-de-Bretagne (20 min), Retiers (20 min);2242;184;2362;12;2;0;0;1;1;2;1;0
+Pocé-les-Bois;35500;35;1312;Vitré;10;24;34;direct;8;Châteaubourg (20 min), Les Lacs (15 min);1962;66;;2;1;0;0;0;3;1;0;0
+Poligné;35320;35;1261;Guichen - Bourg-des-Comptes;15;19;34;direct;5;Laillé (20 min), Saint-Senoux - Pléchâtel (15 min), Pléchâtel (15 min), Messac - Guipry (20 min);1997;52;2305;13;1;0;0;0;1;0;0;0
+Quédillac;35290;35;1287;Quédillac;5;29;34;direct;3;Montauban-de-Bretagne (15 min), La Brohinière (10 min), Caulnes (10 min), Broons (15 min);1583;60;;3;1;0;0;1;1;0;0;0
+Saint-Jouan-de-l'Isle;22350;22;446;Quédillac;5;29;34;direct;3;Caulnes (5 min), Montauban-de-Bretagne (15 min), La Brohinière (10 min), Broons (15 min);1126;31;;0;0;0;0;0;0;0;0;0
+Langon;35660;35;1423;Fougeray - Langon;5;30;35;direct;3;Beslé (10 min), Messac - Guipry (20 min), Massérac (15 min);1442;119;;0;1;0;0;1;1;0;0;0
+Sainte-Anne-sur-Vilaine;35390;35;1035;Fougeray - Langon;5;30;35;direct;3;Messac - Guipry (20 min), Beslé (15 min), Massérac (20 min);1348;84;;0;1;0;0;1;2;0;0;0
+Champeaux;35500;35;505;Servon-sur-Vilaine;20;16;36;direct;6;Vitré (15 min), Châteaubourg (20 min), Les Lacs (15 min);1948;29;;0;1;0;0;0;0;0;0;0
+Dourdain;35450;35;1237;Servon-sur-Vilaine;20;16;36;direct;6;Châteaubourg (20 min), Les Lacs (20 min);2033;80;;0;1;0;0;1;1;0;0;1
+Irodouër;35850;35;2300;Montfort-sur-Meu;20;16;36;direct;7;Montauban-de-Bretagne (20 min), Quédillac (20 min), La Brohinière (20 min);2097;112;2000;9;2;0;0;2;0;4;1;1
+Janzé;35150;35;8649;Janzé;5;31;36;direct;3;Vern-sur-Seiche (20 min), Corps-Nuds (15 min), Saint-Armel (20 min), Le Theil-de-Bretagne (15 min), Retiers (15 min);2303;348;2405;194;3;2;5;4;7;13;3;3
+Louvigné-de-Bais;35680;35;1890;Châteaubourg;15;21;36;direct;6;Les Lacs (20 min);1808;111;;1;2;0;0;0;1;6;1;0
+Marpiré;35220;35;1023;Châteaubourg;15;21;36;direct;6;Les Lacs (10 min), Servon-sur-Vilaine (20 min), Vitré (20 min);2018;38;;0;1;0;0;1;0;0;0;0
+Saint-Malon-sur-Mel;35750;35;618;Montfort-sur-Meu;20;16;36;direct;7;Montauban-de-Bretagne (20 min);1428;46;;0;1;0;0;1;1;0;0;0
+Saint-Péran;35380;35;407;Montfort-sur-Meu;20;16;36;direct;7;Montauban-de-Bretagne (20 min);1881;16;;0;0;0;0;0;0;0;0;0
+Torcé;35370;35;1281;Servon-sur-Vilaine;20;16;36;direct;6;Châteaubourg (20 min), Vitré (20 min), Les Lacs (20 min);1945;46;;0;1;0;0;0;1;0;0;0
+Treffendel;35380;35;1350;Montfort-sur-Meu;20;16;36;direct;7;;2096;64;;0;2;0;0;0;1;0;0;0
+La Noë-Blanche;35470;35;1002;Messac - Guipry;15;22;37;direct;7;Pléchâtel (15 min), Fougeray - Langon (15 min), Saint-Senoux - Pléchâtel (20 min);1553;62;;0;1;0;0;0;2;0;0;0
+Lanrigan;35270;35;136;Dingé;10;27;37;direct;2;Combourg (10 min), Montreuil-sur-Ille (20 min), Bonnemain (20 min);2344;5;;0;0;0;0;0;0;0;0;0
+Le Sel-de-Bretagne;35320;35;1117;Laillé;20;17;37;direct;4;Guichen - Bourg-des-Comptes (20 min), Janzé (15 min), Corps-Nuds (20 min), Saint-Senoux - Pléchâtel (20 min), Pléchâtel (20 min), Le Theil-de-Bretagne (20 min);1957;74;;0;2;0;0;0;2;3;0;0
+Lohéac;35550;35;702;Messac - Guipry;15;22;37;direct;7;Saint-Senoux - Pléchâtel (15 min), Guichen - Bourg-des-Comptes (20 min), Pléchâtel (15 min), Fougeray - Langon (20 min), Beslé (20 min);1976;26;;0;2;0;0;0;0;0;0;0
+Saint-Ganton;35550;35;413;Messac - Guipry;15;22;37;direct;7;Fougeray - Langon (10 min), Beslé (10 min), Massérac (20 min);1238;33;;0;1;0;0;0;0;0;0;0
+Saint-Léger-des-Prés;35270;35;293;Dingé;10;27;37;direct;2;Montreuil-sur-Ille (15 min), Combourg (15 min), Saint-Médard-sur-Ille (20 min), Bonnemain (20 min);1325;13;;0;0;0;0;0;1;0;0;0
+Caulnes;22350;22;2501;Caulnes;5;33;38;direct;3;Quédillac (10 min), La Brohinière (10 min), Montauban-de-Bretagne (20 min), Broons (15 min);1545;163;1908;6;1;0;1;1;1;6;1;1
+Combourg;35270;35;6411;Combourg;10;28;38;direct;5;Dingé (15 min), Montreuil-sur-Ille (20 min), Bonnemain (15 min);2266;297;2258;62;3;2;4;0;4;12;3;2
+Cuguen;35270;35;828;Combourg;10;28;38;direct;5;Dingé (20 min), Bonnemain (15 min), Dol-de-Bretagne (20 min);1619;35;;0;1;0;0;0;2;0;0;0
+Gahard;35490;35;1523;Chevaigné;20;18;38;direct;5;Montreuil-sur-Ille (20 min), Saint-Germain-sur-Ille (20 min), Dingé (20 min), Saint-Médard-sur-Ille (20 min);2039;73;;0;1;0;0;0;1;0;0;0
+Landujan;35360;35;941;Montauban-de-Bretagne;15;23;38;direct;7;Montfort-sur-Meu (20 min), Quédillac (15 min), La Brohinière (15 min), Caulnes (20 min);1716;53;;0;1;0;0;0;0;0;0;0
+Lourmais;35270;35;340;Combourg;10;28;38;direct;5;Bonnemain (10 min), Dingé (20 min), Dol-de-Bretagne (20 min);1610;18;;0;0;0;0;0;0;0;0;0
+Montreuil-le-Gast;35520;35;2080;Saint-Germain-sur-Ille;15;23;38;direct;5;Chevaigné (20 min), Saint-Médard-sur-Ille (15 min), Montreuil-sur-Ille (20 min), Dingé (20 min);2599;113;2507;7;2;0;0;1;3;4;1;0
+Saint-Gonlay;35750;35;377;Montauban-de-Bretagne;15;23;38;direct;7;Montfort-sur-Meu (20 min);1751;24;;0;0;0;0;0;0;0;0;0
+Saint-Maugan;35750;35;505;Montauban-de-Bretagne;15;23;38;direct;7;Montfort-sur-Meu (20 min), Quédillac (20 min), La Brohinière (20 min);1804;29;;2;1;0;0;0;0;0;0;0
+Sens-de-Bretagne;35490;35;2592;Chevaigné;20;18;38;direct;5;Dingé (15 min), Montreuil-sur-Ille (20 min), Saint-Germain-sur-Ille (20 min), Saint-Médard-sur-Ille (20 min);1892;120;2134;6;2;0;0;1;1;3;1;1
+Trémeheuc;35270;35;355;Combourg;10;28;38;direct;5;Dingé (15 min), Bonnemain (15 min);1842;17;;0;0;0;0;0;0;0;0;0
+Balazé;35500;35;2162;Vitré;15;24;39;direct;8;;1863;116;;1;1;0;0;1;1;0;0;1
+Baulon;35580;35;2210;Guichen - Bourg-des-Comptes;20;19;39;direct;5;;2222;120;;0;2;0;0;1;3;2;1;0
+Erbrée;35500;35;1703;Vitré;15;24;39;direct;8;Saint-Pierre-la-Cour (15 min), Port-Brillet (20 min);1814;87;;2;1;0;0;0;1;0;0;0
+La Bosse-de-Bretagne;35320;35;696;Guichen - Bourg-des-Comptes;20;19;39;direct;5;Saint-Senoux - Pléchâtel (20 min), Pléchâtel (20 min), Janzé (20 min), Le Theil-de-Bretagne (20 min);1963;39;;0;1;0;0;0;1;0;0;0
+La Chapelle-Bouëxic;35330;35;1537;Guichen - Bourg-des-Comptes;20;19;39;direct;5;Saint-Senoux - Pléchâtel (20 min), Pléchâtel (20 min);1893;89;1892;17;1;0;0;0;1;1;0;0
+La Chapelle-Erbrée;35500;35;717;Vitré;15;24;39;direct;8;Saint-Pierre-la-Cour (15 min), Port-Brillet (15 min);1736;46;;0;1;0;0;0;0;0;0;0
+Landavran;35450;35;674;Vitré;15;24;39;direct;8;Châteaubourg (20 min), Les Lacs (20 min);1806;33;;0;1;0;0;0;0;0;0;0
+Le Crouais;35290;35;592;Quédillac;10;29;39;direct;3;Montauban-de-Bretagne (15 min), La Brohinière (10 min), Caulnes (15 min), Broons (20 min);1793;36;;0;1;0;0;0;0;0;0;0
+Le Petit-Fougeray;35320;35;901;Corps-Nuds;15;24;39;direct;3;Guichen - Bourg-des-Comptes (20 min), Saint-Armel (20 min), Janzé (15 min), Le Theil-de-Bretagne (20 min), Retiers (20 min);2206;46;;0;1;0;0;0;0;0;0;0
+Mernel;35330;35;1021;Guichen - Bourg-des-Comptes;20;19;39;direct;5;Saint-Senoux - Pléchâtel (20 min), Pléchâtel (20 min);1707;67;;0;1;0;1;0;0;0;0;0
+Médréac;35360;35;1853;Quédillac;10;29;39;direct;3;Montauban-de-Bretagne (20 min), La Brohinière (15 min), Caulnes (15 min), Broons (20 min);1759;119;;0;2;0;0;1;2;3;1;0
+Saint-M'Hervé;35500;35;1354;Vitré;15;24;39;direct;8;Saint-Pierre-la-Cour (20 min), Port-Brillet (20 min);1786;91;;0;1;0;0;0;1;1;0;0
+Saint-Méen-le-Grand;35290;35;4653;Quédillac;10;29;39;direct;3;Montauban-de-Bretagne (20 min), La Brohinière (15 min), Caulnes (15 min);1667;247;1857;113;2;2;3;2;4;7;2;1
+Saulnières;35320;35;801;Corps-Nuds;15;24;39;direct;3;Guichen - Bourg-des-Comptes (20 min), Saint-Armel (20 min), Janzé (15 min), Le Theil-de-Bretagne (20 min), Retiers (20 min);1919;39;;0;1;0;0;0;1;0;0;0
+Taillis;35500;35;1028;Vitré;15;24;39;direct;8;;1646;50;;4;1;0;0;2;0;0;0;0
+Val-d'Izé;35450;35;2620;Vitré;15;24;39;direct;8;Châteaubourg (20 min), Les Lacs (20 min);1867;138;;4;2;0;0;1;1;4;1;0
+Bain-de-Bretagne;35470;35;7674;Saint-Senoux - Pléchâtel;15;25;40;direct;3;Guichen - Bourg-des-Comptes (20 min), Pléchâtel (15 min), Messac - Guipry (20 min);2135;384;2389;122;3;2;5;3;7;9;3;1
+Cornillé;35500;35;961;Les Lacs;10;30;40;direct;4;Servon-sur-Vilaine (20 min), Châteaubourg (20 min), Vitré (20 min);1880;50;;0;1;0;0;0;2;0;0;0
+La Chapelle-de-Brain;35660;35;1114;Fougeray - Langon;10;30;40;direct;3;Beslé (10 min), Massérac (10 min);1304;123;;0;1;0;0;1;0;0;0;0
+Saint-Aubin-des-Landes;35500;35;917;Les Lacs;10;30;40;direct;4;Vitré (15 min), Châteaubourg (20 min);1963;41;;1;1;0;0;0;0;0;0;0
+Bonnemain;35270;35;1536;Bonnemain;5;36;41;direct;2;Combourg (15 min), Dol-de-Bretagne (15 min);1970;136;;0;2;0;0;1;1;3;1;1
+Hédé-Bazouges;35630;35;2267;Montreuil-sur-Ille;20;21;41;direct;6;Dingé (20 min), Saint-Médard-sur-Ille (20 min);2205;118;2062;12;2;0;0;1;2;3;1;1
+Moulins;35680;35;724;Châteaubourg;20;21;41;direct;6;Janzé (20 min), Retiers (15 min), Le Theil-de-Bretagne (20 min);1805;48;;0;1;0;0;0;0;0;0;0
+Saint-Gondran;35630;35;651;Montreuil-sur-Ille;20;21;41;direct;6;Saint-Médard-sur-Ille (20 min);2185;29;;0;0;0;0;0;0;0;0;0
+Saint-Symphorien;35630;35;625;Montreuil-sur-Ille;20;21;41;direct;6;Dingé (20 min), Saint-Médard-sur-Ille (20 min);2133;24;;0;0;0;0;0;0;0;0;0
+Vergéal;35680;35;806;Châteaubourg;20;21;41;direct;6;Vitré (20 min), Les Lacs (20 min);1767;44;;0;1;0;0;0;0;0;0;0
+Vignoc;35630;35;2329;Montreuil-sur-Ille;20;21;41;direct;6;Saint-Germain-sur-Ille (20 min), Saint-Médard-sur-Ille (20 min);2609;98;2423;7;2;0;0;1;2;0;0;2
+Étrelles;35370;35;2703;Châteaubourg;20;21;41;direct;6;Vitré (20 min), Les Lacs (20 min);1932;104;2317;16;2;0;0;2;3;2;1;1
+Grand-Fougeray;35390;35;2584;Messac - Guipry;20;22;42;direct;7;Fougeray - Langon (15 min), Beslé (20 min), Massérac (20 min);1559;144;839;5;2;0;1;0;3;2;1;1
+La Chapelle-aux-Filtzméens;35190;35;824;Dingé;15;27;42;direct;2;Combourg (15 min), Bonnemain (20 min);1917;41;;0;1;0;0;0;1;0;0;0
+La Dominelais;35390;35;1424;Messac - Guipry;20;22;42;direct;7;Pléchâtel (20 min), Fougeray - Langon (20 min);1667;64;;0;1;0;0;0;1;0;0;0
+Lieuron;35550;35;811;Messac - Guipry;20;22;42;direct;7;Pléchâtel (20 min), Fougeray - Langon (20 min), Beslé (20 min);1691;40;;0;1;0;0;0;1;0;0;0
+Marcillé-Raoul;35560;35;749;Dingé;15;27;42;direct;2;Combourg (15 min), Montreuil-sur-Ille (20 min);1444;64;;0;1;0;0;0;1;0;0;0
+Noyal-sous-Bazouges;35560;35;392;Dingé;15;27;42;direct;2;Combourg (15 min), Montreuil-sur-Ille (20 min), Bonnemain (20 min);1632;35;;0;0;0;0;0;0;0;0;0
+Pipriac;35550;35;3859;Messac - Guipry;20;22;42;direct;7;Fougeray - Langon (15 min), Beslé (15 min), Pléchâtel (20 min);1717;219;1658;17;2;1;1;1;4;2;1;1
+Québriac;35190;35;1588;Dingé;15;27;42;direct;2;Montreuil-sur-Ille (20 min), Combourg (20 min);2114;74;;0;1;0;0;1;1;0;0;1
+Saint-Just;35550;35;1107;Messac - Guipry;20;22;42;direct;7;Fougeray - Langon (15 min), Beslé (15 min), Massérac (20 min);1502;89;;0;1;0;0;1;0;0;0;0
+Saint-Rémy-du-Plain;35560;35;818;Dingé;15;27;42;direct;2;Montreuil-sur-Ille (20 min), Combourg (20 min);1809;60;;0;1;0;0;0;0;0;0;0
+Tinténiac;35190;35;3939;Dingé;15;27;42;direct;2;;2435;182;2286;39;2;2;1;1;2;7;1;4
+Bléruais;35750;35;97;Montauban-de-Bretagne;20;23;43;direct;7;;1481;11;;0;0;0;0;0;0;0;0;0
+Broualan;35120;35;415;Combourg;15;28;43;direct;5;Bonnemain (15 min), Dol-de-Bretagne (20 min);1542;25;;0;1;0;0;0;0;0;0;0
+Gosné;35140;35;2145;Saint-Germain-sur-Ille;20;23;43;direct;5;;2399;82;;4;2;0;0;1;1;2;0;0
+Guitté;22350;22;701;Caulnes;10;33;43;direct;3;Quédillac (15 min), La Brohinière (20 min), Broons (20 min);1626;47;;0;1;0;0;1;0;0;0;0
+Meillac;35270;35;1974;Combourg;15;28;43;direct;5;Dingé (20 min), Bonnemain (15 min);1974;95;;0;1;0;0;0;1;1;0;0
+Muel;35290;35;927;Montauban-de-Bretagne;20;23;43;direct;7;Quédillac (20 min), La Brohinière (20 min);1512;65;;0;1;0;0;0;0;0;0;1
+Plumaugat;22250;22;1160;Caulnes;10;33;43;direct;3;Quédillac (15 min), La Brohinière (15 min), Broons (15 min);1094;101;;3;1;0;0;1;0;0;0;0
+Saint-Pern;35190;35;966;Montauban-de-Bretagne;20;23;43;direct;7;Quédillac (20 min), La Brohinière (20 min), Caulnes (20 min);1774;48;;0;1;0;0;0;0;0;0;0
+Vieux-Vy-sur-Couesnon;35490;35;1286;Saint-Germain-sur-Ille;20;23;43;direct;5;Dingé (20 min);1529;82;;0;1;0;1;0;1;0;0;0
+Argentré-du-Plessis;35370;35;4633;Vitré;20;24;44;direct;8;Saint-Pierre-la-Cour (20 min);2035;203;2121;27;2;1;3;1;1;3;1;2
+Bourgon;53410;53;616;Vitré;20;24;44;direct;8;Saint-Pierre-la-Cour (15 min), Port-Brillet (15 min);1211;35;;0;1;0;0;0;1;0;0;0
+Broons;22250;22;2943;Quédillac;15;29;44;direct;3;Broons (10 min), La Brohinière (15 min), Caulnes (15 min);1628;170;2379;6;2;2;2;0;5;5;2;2
+Bréal-sous-Vitré;35370;35;612;Vitré;20;24;44;direct;8;Saint-Pierre-la-Cour (10 min), Port-Brillet (15 min);1615;32;;0;1;0;0;0;0;0;0;0
+Châtillon-en-Vendelais;35210;35;1775;Vitré;20;24;44;direct;8;;1451;98;;2;2;0;0;1;1;1;1;0
+Gaël;35290;35;1613;Quédillac;15;29;44;direct;3;Montauban-de-Bretagne (20 min), La Brohinière (20 min), Caulnes (20 min);1347;108;1285;24;2;0;0;1;2;0;1;0
+Guenroc;22350;22;215;Quédillac;15;29;44;direct;3;Caulnes (15 min), La Brohinière (20 min), Broons (20 min);1718;28;;0;1;0;0;0;0;0;0;0
+La Croixille;53380;53;629;Vitré;20;24;44;direct;8;Saint-Pierre-la-Cour (15 min), Port-Brillet (20 min);1172;58;;0;1;0;0;0;0;0;0;0
+Launay-Villiers;53410;53;350;Vitré;20;24;44;direct;8;Saint-Pierre-la-Cour (10 min), Port-Brillet (10 min), Le Genest-Saint-Isle (20 min);1584;20;;0;0;0;0;0;0;0;0;0
+Le Theil-de-Bretagne;35240;35;1731;Le Theil-de-Bretagne;5;39;44;direct;3;Saint-Armel (20 min), Janzé (15 min), Corps-Nuds (20 min), Retiers (10 min), Martigné-Ferchaud (20 min);1929;82;1922;6;2;0;0;0;1;0;0;0
+Loscouët-sur-Meu;22230;22;659;Quédillac;15;29;44;direct;3;Montauban-de-Bretagne (20 min), La Brohinière (20 min), Caulnes (20 min);1465;46;;0;1;0;0;0;0;0;0;0
+Marcillé-Robert;35240;35;1017;Corps-Nuds;20;24;44;direct;3;Retiers (10 min), Janzé (20 min), Le Theil-de-Bretagne (15 min);1475;55;;0;2;0;0;0;1;1;1;1
+Massérac;44290;44;665;Beslé;10;34;44;direct;4;Fougeray - Langon (15 min), Massérac (5 min);1391;62;;1;1;0;0;0;1;0;0;0
+Mondevert;35370;35;804;Vitré;20;24;44;direct;8;Saint-Pierre-la-Cour (15 min), Port-Brillet (20 min);1713;47;;0;1;0;0;1;0;0;0;0
+Montautour;35210;35;269;Vitré;20;24;44;direct;8;;1335;12;;0;0;0;0;0;0;0;0;0
+Saint-Christophe-des-Bois;35210;35;566;Vitré;20;24;44;direct;8;;1597;55;;0;1;0;0;0;0;0;0;0
+Saint-Onen-la-Chapelle;35290;35;1126;Quédillac;15;29;44;direct;3;Montauban-de-Bretagne (20 min), La Brohinière (15 min), Caulnes (20 min);1816;44;;0;0;0;0;0;1;0;0;0
+Trémeur;22250;22;809;Broons;5;39;44;direct;3;Caulnes (15 min), Quédillac (20 min), La Brohinière (20 min);1286;51;;0;1;0;0;0;0;0;0;0
+Dol-de-Bretagne;35120;35;5829;Dol-de-Bretagne;5;40;45;direct;6;Bonnemain (15 min), La Fresnais (15 min), La Gouesnière - Cancale - Saint-Méloir-des-Ondes (20 min);2373;282;2320;189;2;2;5;2;7;11;2;2
+Renac;35660;35;1027;Fougeray - Langon;15;30;45;direct;3;Beslé (15 min), Redon (20 min), Massérac (15 min);1392;70;;0;1;0;0;0;1;0;0;0
+Saint-Pierre-la-Cour;53410;53;2320;Saint-Pierre-la-Cour;5;40;45;direct;3;Vitré (20 min), Port-Brillet (10 min), Le Genest-Saint-Isle (20 min);1667;145;;3;2;1;1;0;1;3;1;0
+Baguer-Morvan;35120;35;1702;Bonnemain;10;36;46;direct;2;Dol-de-Bretagne (10 min), Combourg (20 min), La Fresnais (20 min);2008;94;1965;11;2;0;0;0;1;0;0;0
+Boistrudan;35150;35;728;Janzé;15;31;46;direct;3;Le Theil-de-Bretagne (10 min), Retiers (15 min);1765;45;;0;1;0;0;0;0;0;0;0
+Coësmes;35134;35;1426;Janzé;15;31;46;direct;3;Le Theil-de-Bretagne (10 min), Corps-Nuds (20 min), Retiers (10 min), Martigné-Ferchaud (20 min);1619;85;;0;2;0;0;2;1;0;0;0
+Epiniac;35120;35;1438;Bonnemain;10;36;46;direct;2;Combourg (20 min), Dol-de-Bretagne (15 min);1875;96;;0;1;0;0;0;0;0;0;1
+Essé;35150;35;1028;Janzé;15;31;46;direct;3;Le Theil-de-Bretagne (10 min), Corps-Nuds (20 min), Retiers (10 min);1949;53;;0;1;0;0;2;1;0;0;0
+La Couyère;35320;35;448;Janzé;15;31;46;direct;3;Corps-Nuds (20 min), Le Theil-de-Bretagne (15 min), Retiers (20 min);1921;38;;0;1;0;0;0;0;0;0;0
+Lalleu;35320;35;593;Janzé;15;31;46;direct;3;Corps-Nuds (20 min), Le Theil-de-Bretagne (15 min), Retiers (20 min);1401;47;;0;1;0;0;0;2;0;0;0
+Le Tronchet;35540;35;1202;Bonnemain;10;36;46;direct;2;Combourg (20 min), Dol-de-Bretagne (20 min);2073;91;1959;22;1;0;0;1;0;0;0;0
+Sainte-Colombe;35134;35;368;Janzé;15;31;46;direct;3;Le Theil-de-Bretagne (10 min), Corps-Nuds (20 min), Retiers (15 min);1685;22;;0;0;0;0;0;0;0;0;0
+Thourie;35134;35;868;Janzé;15;31;46;direct;3;Corps-Nuds (20 min), Le Theil-de-Bretagne (15 min), Retiers (20 min), Martigné-Ferchaud (20 min);1524;58;;0;1;0;0;0;0;0;0;0
+Tresbœuf;35320;35;1234;Janzé;15;31;46;direct;3;Corps-Nuds (20 min), Le Theil-de-Bretagne (15 min), Retiers (20 min);1713;88;;0;1;0;0;1;0;0;0;0
+Bazouges-la-Pérouse;35560;35;1877;Dingé;20;27;47;direct;2;Combourg (20 min);1459;140;;0;2;0;0;2;1;3;1;0
+La Chapelle-Chaussée;35630;35;1298;Saint-Médard-sur-Ille;20;27;47;direct;5;;2270;64;;0;2;0;0;1;1;0;0;0
+Langan;35850;35;1106;Saint-Médard-sur-Ille;20;27;47;direct;5;;2457;61;2182;7;1;0;0;0;1;0;0;0
+Langouet;35630;35;604;Saint-Médard-sur-Ille;20;27;47;direct;5;;2465;36;;0;1;0;0;0;0;0;0;0
+Saint-Brieuc-des-Iffs;35630;35;330;Dingé;20;27;47;direct;2;Saint-Médard-sur-Ille (20 min);2207;9;;0;0;0;0;0;0;0;0;0
+Saint-Domineuc;35190;35;2619;Dingé;20;27;47;direct;2;Combourg (20 min);2079;113;2090;23;2;0;0;1;1;4;1;2
+Val d'Anast;35330;35;3930;Pléchâtel;20;27;47;direct;5;;1634;286;;1;2;2;0;0;5;5;1;1
+La Boussac;35120;35;1271;Combourg;20;28;48;direct;5;Dol-de-Bretagne (15 min), Bonnemain (20 min);1705;88;;1;1;0;0;0;1;1;0;0
+Plumaudan;22350;22;1421;Caulnes;15;33;48;direct;3;Quédillac (20 min), Broons (15 min);1714;96;;0;1;0;0;1;0;3;1;1
+Retiers;35240;35;4566;Retiers;5;43;48;direct;3;Le Theil-de-Bretagne (10 min), Corps-Nuds (20 min), Janzé (20 min), Martigné-Ferchaud (20 min);1939;238;2039;20;2;1;1;2;3;6;2;1
+Saint-Maden;22350;22;218;Caulnes;15;33;48;direct;3;Quédillac (20 min), Broons (20 min);1119;10;;0;1;0;0;0;1;0;0;0
+Trans-la-Forêt;35610;35;634;Combourg;20;28;48;direct;5;;1213;47;;0;1;0;0;0;2;0;0;0
+Bécherel;35190;35;677;Quédillac;20;29;49;direct;3;;1869;30;1915;5;2;0;1;0;1;3;1;0
+Guémené-Penfao;44290;44;5243;Beslé;15;34;49;direct;4;Fougeray - Langon (20 min), Massérac (15 min);1506;415;1541;8;3;2;1;1;4;2;2;1
+Lanrelas;22250;22;874;Quédillac;20;29;49;direct;3;La Brohinière (20 min), Caulnes (20 min), Broons (20 min);1104;79;;0;1;0;0;1;0;0;0;0
+Miniac-sous-Bécherel;35190;35;776;Quédillac;20;29;49;direct;3;;1677;38;;0;1;0;0;0;0;0;0;0
+Mégrit;22270;22;812;Broons;10;39;49;direct;3;Caulnes (20 min);1690;69;;1;1;0;0;1;0;0;0;0
+Pierric;44290;44;1010;Beslé;15;34;49;direct;4;Fougeray - Langon (20 min), Massérac (20 min);1382;82;;0;1;0;0;0;2;0;0;0
+Plouasne;22830;22;1798;Quédillac;20;29;49;direct;3;Caulnes (20 min);1375;133;;2;2;1;0;1;1;2;1;0
+Port-Brillet;53410;53;1827;Port-Brillet;5;44;49;direct;3;Saint-Pierre-la-Cour (10 min), Le Genest-Saint-Isle (15 min);1457;166;;3;2;1;0;3;1;1;1;0
+Saint-Léry;56430;56;210;Quédillac;20;29;49;direct;3;;1475;14;;0;0;0;0;0;0;0;0;0
+Sévignac;22250;22;1117;Quédillac;20;29;49;direct;3;Broons (15 min), La Brohinière (20 min), Caulnes (20 min);1273;80;;0;1;0;0;0;1;0;0;0
+Trédias;22250;22;513;Broons;10;39;49;direct;3;Quédillac (20 min), La Brohinière (20 min), Caulnes (20 min);1353;42;;0;1;0;0;0;1;0;0;0
+Trémorel;22230;22;1156;Quédillac;20;29;49;direct;3;;1364;73;;0;2;0;0;1;1;0;0;0
+Yvignac-la-Tour;22350;22;1135;Broons;10;39;49;direct;3;Caulnes (15 min), Quédillac (20 min), La Brohinière (20 min);1364;129;;0;1;0;0;0;0;0;0;0
+La Gravelle;53410;53;557;Saint-Pierre-la-Cour;10;40;50;direct;3;Port-Brillet (10 min), Le Genest-Saint-Isle (15 min);1612;35;;0;1;0;0;0;1;0;0;0
+Laval;53000;53;49400;Laval;5;45;50;direct;5;Le Genest-Saint-Isle (20 min);2211;1821;2000;1972;36;9;12;21;42;36;16;15
+Mont-Dol;35120;35;1101;Dol-de-Bretagne;10;40;50;direct;6;Bonnemain (20 min), La Fresnais (15 min), La Gouesnière - Cancale - Saint-Méloir-des-Ondes (20 min);2177;72;;1;1;0;0;0;0;0;0;0
+Redon;35600;35;9542;Redon;5;45;50;direct;5;;2081;398;1963;311;5;3;4;8;8;16;5;3
+Sainte-Marie;35600;35;2247;Fougeray - Langon;20;30;50;direct;3;Beslé (20 min), Redon (20 min), Massérac (15 min);1638;148;;0;2;0;0;0;1;0;1;0
+Baguer-Pican;35120;35;1756;Bonnemain;15;36;51;direct;2;Dol-de-Bretagne (15 min), La Fresnais (20 min);2133;91;;0;1;0;0;0;0;0;0;0
+Plerguer;35540;35;2895;Bonnemain;15;36;51;direct;2;Dol-de-Bretagne (15 min), La Fresnais (20 min), La Gouesnière - Cancale - Saint-Méloir-des-Ondes (20 min);2214;174;;2;2;0;1;0;2;5;1;2
+Roz-Landrieux;35120;35;1378;Bonnemain;15;36;51;direct;2;Dol-de-Bretagne (15 min), La Fresnais (15 min), La Gouesnière - Cancale - Saint-Méloir-des-Ondes (20 min);2035;73;;0;2;0;0;0;0;0;0;0
+Soulvache;44660;44;338;Janzé;20;31;51;direct;3;Le Theil-de-Bretagne (20 min), Retiers (20 min), Martigné-Ferchaud (20 min);968;46;;0;1;0;0;0;1;0;0;0
+Le Hinglé;22100;22;927;Caulnes;20;33;53;direct;3;;2194;46;;1;1;0;0;0;1;0;0;0
+Saint-Juvat;22630;22;663;Caulnes;20;33;53;direct;3;;1392;51;;0;1;0;0;1;0;0;0;0
+Tramain;22640;22;704;Caulnes;20;33;53;direct;3;Broons (20 min), Lamballe (15 min);1647;52;;0;1;0;0;0;0;0;0;0
+Trébédan;22980;22;441;Caulnes;20;33;53;direct;3;Broons (20 min);2048;37;;0;1;0;0;0;0;0;0;0
+Tréfumel;22630;22;282;Caulnes;20;33;53;direct;3;;1265;17;;0;0;0;0;1;1;0;0;0
+Trévron;22100;22;682;Caulnes;20;33;53;direct;3;;1885;46;;2;1;0;0;0;0;0;0;0
+Éréac;22250;22;675;Caulnes;20;33;53;direct;3;Broons (20 min);1200;77;;0;1;0;0;0;0;2;1;0
+Avessac;44460;44;2452;Beslé;20;34;54;direct;4;Massérac (10 min), Redon (20 min);1645;157;;0;2;0;0;1;1;0;1;0
+Bains-sur-Oust;35600;35;3535;Beslé;20;34;54;direct;4;Redon (15 min);1783;226;;1;2;0;0;0;4;1;1;1
+Brusvily;22100;22;1153;Broons;15;39;54;direct;3;Caulnes (20 min);1911;88;;0;1;0;0;0;1;0;0;0
+Conquereuil;44290;44;1061;Beslé;20;34;54;direct;4;Massérac (20 min);1383;74;;0;1;0;0;1;2;0;0;0
+La Brûlatte;53410;53;673;Port-Brillet;10;44;54;direct;3;Saint-Pierre-la-Cour (15 min), Le Genest-Saint-Isle (10 min);1576;40;;0;1;0;0;0;0;0;0;0
+Languédias;22980;22;563;Broons;15;39;54;direct;3;Caulnes (20 min);1643;53;;0;1;0;0;0;1;0;0;0
+Le Bourgneuf-la-Forêt;53410;53;1769;Port-Brillet;10;44;54;direct;3;Saint-Pierre-la-Cour (15 min), Le Genest-Saint-Isle (20 min);1575;82;1708;7;2;0;1;0;1;0;1;1
+Martigné-Ferchaud;35640;35;2688;Le Theil-de-Bretagne;15;39;54;direct;3;Martigné-Ferchaud (5 min), Retiers (15 min);1518;200;865;5;2;1;1;0;3;3;1;0
+Olivet;53410;53;404;Port-Brillet;10;44;54;direct;3;Le Genest-Saint-Isle (10 min), Saint-Pierre-la-Cour (20 min);1384;21;;0;0;0;0;0;0;0;0;0
+Cherrueix;35120;35;1108;Dol-de-Bretagne;15;40;55;direct;6;Bonnemain (20 min), La Fresnais (20 min);2500;85;;1;1;0;0;1;2;1;0;0
+La Fresnais;35111;35;2509;La Fresnais;5;50;55;direct;3;Dol-de-Bretagne (20 min), La Gouesnière - Cancale - Saint-Méloir-des-Ondes (15 min);2281;154;2541;7;2;0;0;1;1;2;1;1
+Le Genest-Saint-Isle;53940;53;2166;Le Genest-Saint-Isle;5;50;55;direct;3;Port-Brillet (15 min), Saint-Pierre-la-Cour (20 min);1734;136;;1;3;0;0;1;1;3;1;0
+Le Pertre;35370;35;1363;Saint-Pierre-la-Cour;15;40;55;direct;3;Port-Brillet (20 min), Le Genest-Saint-Isle (20 min);1480;78;;0;2;0;0;1;1;3;1;0
+Le Vivier-sur-Mer;35960;35;1065;Dol-de-Bretagne;15;40;55;direct;6;Bonnemain (20 min), La Fresnais (15 min);2205;85;;0;1;0;0;1;1;0;0;0
+Lillemer;35111;35;398;Dol-de-Bretagne;15;40;55;direct;6;La Fresnais (10 min), Bonnemain (20 min), La Gouesnière - Cancale - Saint-Méloir-des-Ondes (15 min);2349;22;;0;0;0;0;0;0;0;0;0
+Loiron-Ruillé;53320;53;2758;Saint-Pierre-la-Cour;15;40;55;direct;3;Le Genest-Saint-Isle (10 min), Port-Brillet (15 min);1756;137;;1;3;0;1;0;1;2;1;1
+Saint-Cyr-le-Gravelais;53320;53;567;Saint-Pierre-la-Cour;15;40;55;direct;3;Port-Brillet (20 min), Le Genest-Saint-Isle (20 min);1488;34;;0;0;0;0;0;0;0;0;0
+Saint-Guinoux;35430;35;1285;Dol-de-Bretagne;15;40;55;direct;6;La Fresnais (10 min), La Gouesnière - Cancale - Saint-Méloir-des-Ondes (10 min);2315;63;;2;1;0;0;0;0;0;0;1
+Saint-Nicolas-de-Redon;44460;44;3311;Redon;10;45;55;direct;5;Massérac (20 min);1800;204;2335;31;2;0;2;0;0;1;1;1
+Saint-Perreux;56350;56;1086;Redon;10;45;55;direct;5;;1705;70;;0;2;0;0;0;0;0;0;0
+Mesnil-Roc'h;35720;35;4492;Bonnemain;20;36;56;direct;2;La Gouesnière - Cancale - Saint-Méloir-des-Ondes (20 min);2032;295;;4;4;0;1;2;1;3;1;2
+Miniac-Morvan;35540;35;4408;Bonnemain;20;36;56;direct;2;Dol-de-Bretagne (20 min), La Fresnais (20 min), La Gouesnière - Cancale - Saint-Méloir-des-Ondes (20 min);2366;303;2454;40;2;0;1;2;3;3;1;1
+Plesder;35720;35;790;Bonnemain;20;36;56;direct;2;;1875;47;2237;12;1;0;0;0;1;0;0;0
+Pleugueneuc;35720;35;2087;Bonnemain;20;36;56;direct;2;;1913;129;1810;14;1;0;0;1;1;1;0;0
+Sains;35610;35;468;Bonnemain;20;36;56;direct;2;Dol-de-Bretagne (20 min);1856;47;;0;1;0;0;0;0;0;0;0
+Saint-Broladre;35120;35;1153;Bonnemain;20;36;56;direct;2;Dol-de-Bretagne (20 min);1748;80;;3;1;0;0;2;2;2;1;0
+Lamballe-Armor;22400;22;17241;Lamballe;5;52;57;direct;5;;2287;837;2292;274;12;2;6;7;11;13;6;3
+Arbrissel;35130;35;266;Retiers;15;43;58;direct;3;Le Theil-de-Bretagne (20 min), Martigné-Ferchaud (20 min);1454;18;;0;0;0;0;0;0;0;0;0
+Drouges;35130;35;502;Retiers;15;43;58;direct;3;Le Theil-de-Bretagne (20 min), Martigné-Ferchaud (20 min);1580;23;;0;0;0;0;0;0;0;0;0
+Moussé;35130;35;293;Retiers;15;43;58;direct;3;Le Theil-de-Bretagne (20 min), Martigné-Ferchaud (20 min);1677;13;;0;0;0;0;0;0;0;0;0
+Visseiche;35130;35;881;Retiers;15;43;58;direct;3;Le Theil-de-Bretagne (20 min);1659;43;;3;1;0;0;0;0;0;0;0
+Bobital;22100;22;1170;Broons;20;39;59;direct;3;;2073;70;;0;1;0;0;0;1;1;0;1
+Eancé;35640;35;429;Le Theil-de-Bretagne;20;39;59;direct;3;Martigné-Ferchaud (10 min), Retiers (20 min);1266;54;;0;1;0;0;0;0;0;0;0
+Fercé;44660;44;517;Le Theil-de-Bretagne;20;39;59;direct;3;Retiers (20 min), Martigné-Ferchaud (20 min);1390;34;;0;1;0;0;0;0;0;0;0
+Forges-la-Forêt;35640;35;268;Le Theil-de-Bretagne;20;39;59;direct;3;Retiers (20 min), Martigné-Ferchaud (15 min);1418;23;;0;0;0;0;0;1;0;0;0
+Jugon-les-Lacs;22270;22;2541;Broons;20;39;59;direct;3;Lamballe (20 min);1641;162;1743;8;2;0;0;1;1;6;1;1
+Noyal-sur-Brutz;44110;44;575;Le Theil-de-Bretagne;20;39;59;direct;3;Retiers (20 min), Martigné-Ferchaud (15 min);1346;35;;0;1;0;0;1;0;0;0;0
+Plestan;22640;22;1635;Broons;20;39;59;direct;3;Lamballe (15 min);1579;97;1580;26;2;0;0;0;1;0;0;1
+Plélan-le-Petit;22980;22;1992;Broons;20;39;59;direct;3;;1929;126;;1;2;0;1;0;1;1;1;0
+Plénée-Jugon;22640;22;2579;Broons;20;39;59;direct;3;Lamballe (20 min);1540;177;;2;3;2;1;0;2;2;1;1
+Rouillac;22250;22;409;Broons;20;39;59;direct;3;;1042;50;;0;0;0;0;1;0;0;0;0
+Villepot;44110;44;680;Le Theil-de-Bretagne;20;39;59;direct;3;Retiers (20 min), Martigné-Ferchaud (15 min);1290;63;;0;1;0;0;0;0;0;0;0
+Allaire;56350;56;3955;Redon;15;45;60;direct;5;Malansac (15 min);1779;189;;2;2;1;1;1;2;4;1;1
+Beaulieu-sur-Oudon;53320;53;483;Saint-Pierre-la-Cour;20;40;60;direct;3;Port-Brillet (20 min), Le Genest-Saint-Isle (20 min);1452;36;;0;1;0;0;1;0;0;0;0
+Bonchamp-lès-Laval;53960;53;6302;Laval;15;45;60;direct;5;;2192;376;;3;3;0;1;1;4;4;1;1
+Brielles;35370;35;692;Saint-Pierre-la-Cour;20;40;60;direct;3;;1501;46;;0;1;0;0;0;0;0;0;0
+Changé;53810;53;6502;Laval;15;45;60;direct;5;Le Genest-Saint-Isle (15 min);2271;301;2615;23;2;0;1;1;2;5;2;4
+Hirel;35120;35;1382;La Fresnais;10;50;60;direct;3;Dol-de-Bretagne (20 min), La Gouesnière - Cancale - Saint-Méloir-des-Ondes (20 min);2282;88;;0;1;0;0;1;1;1;1;0
+Juvigné;53380;53;1327;Saint-Pierre-la-Cour;20;40;60;direct;3;Port-Brillet (20 min);1197;138;;2;1;0;0;1;0;0;0;0
+La Baconnière;53240;53;1965;Saint-Pierre-la-Cour;20;40;60;direct;3;Le Genest-Saint-Isle (15 min), Port-Brillet (20 min);1571;109;;0;2;0;0;1;1;1;1;0
+La Gouesnière;35350;35;2021;La Gouesnière - Cancale - Saint-Méloir-des-Ondes;5;55;60;direct;4;La Fresnais (10 min), Dol-de-Bretagne (20 min);2918;116;3103;11;2;0;0;1;3;0;0;0
+La Ville-ès-Nonais;35430;35;1233;Dol-de-Bretagne;20;40;60;direct;6;La Gouesnière - Cancale - Saint-Méloir-des-Ondes (15 min), La Fresnais (20 min);2720;60;;0;1;0;0;0;2;0;0;0
+Louverné;53950;53;4344;Laval;15;45;60;direct;5;Le Genest-Saint-Isle (20 min);2030;209;2164;27;3;0;1;0;3;3;1;1
+Malansac;56220;56;2339;Malansac;5;55;60;direct;3;;1870;149;;1;2;1;1;1;1;5;1;0
+Montjean;53320;53;1020;Saint-Pierre-la-Cour;20;40;60;direct;3;Port-Brillet (20 min), Le Genest-Saint-Isle (20 min);1500;62;;0;1;0;0;1;0;0;0;0
+Plouër-sur-Rance;22490;22;3416;Dol-de-Bretagne;20;40;60;direct;6;La Gouesnière - Cancale - Saint-Méloir-des-Ondes (20 min);2748;221;3000;17;2;2;1;0;1;2;1;1
+Princé;35210;35;400;Saint-Pierre-la-Cour;20;40;60;direct;3;Port-Brillet (20 min);1065;41;;0;0;0;0;0;0;0;0;0
+Roz-sur-Couesnon;35610;35;1059;Dol-de-Bretagne;20;40;60;direct;6;;1724;109;1267;24;1;0;0;0;0;0;0;0
+Saint-Benoît-des-Ondes;35114;35;975;La Fresnais;10;50;60;direct;3;La Gouesnière - Cancale - Saint-Méloir-des-Ondes (10 min);2669;65;3036;6;1;0;0;1;1;0;0;0
+Saint-Berthevin;53940;53;7479;Le Genest-Saint-Isle;10;50;60;direct;3;Port-Brillet (20 min), Laval (20 min);2098;400;2123;46;5;0;3;7;7;7;3;3
+Saint-Georges-de-Gréhaigne;35610;35;384;Dol-de-Bretagne;20;40;60;direct;6;;1783;13;;0;1;0;0;1;1;0;0;0
+Saint-Hilaire-du-Maine;53380;53;797;Saint-Pierre-la-Cour;20;40;60;direct;3;Port-Brillet (20 min), Le Genest-Saint-Isle (20 min);1332;68;;0;1;0;0;1;0;0;0;0
+Saint-Jean-la-Poterie;56350;56;1429;Redon;15;45;60;direct;5;Malansac (20 min);1753;101;;0;2;0;0;0;2;0;0;0
+Saint-Jean-sur-Mayenne;53240;53;1732;Laval;15;45;60;direct;5;Le Genest-Saint-Isle (20 min);1930;107;;2;2;0;0;0;0;0;0;0
+Saint-Marcan;35120;35;431;Dol-de-Bretagne;20;40;60;direct;6;;1519;49;;0;1;0;0;0;0;0;0;0
+Saint-Ouën-des-Toits;53410;53;1785;Le Genest-Saint-Isle;10;50;60;direct;3;Port-Brillet (15 min), Saint-Pierre-la-Cour (20 min);1765;97;;2;2;0;0;1;1;0;0;0
+Saint-Vincent-sur-Oust;56350;56;1679;Redon;15;45;60;direct;5;Malansac (20 min);1707;112;;0;1;0;0;1;0;0;0;0
+Noyal;22400;22;985;Lamballe;10;52;62;direct;5;;2008;38;;0;1;0;0;1;1;0;0;0
+Bais;35680;35;2539;Retiers;20;43;63;direct;3;;1839;122;;3;2;0;0;1;1;1;1;1
+Chelun;35640;35;363;Retiers;20;43;63;direct;3;Martigné-Ferchaud (15 min);1090;32;;0;1;0;0;0;0;0;0;0
+Rannée;35130;35;1100;Retiers;20;43;63;direct;3;Martigné-Ferchaud (20 min);1452;62;;0;0;0;0;0;0;0;0;0
+Ahuillé;53940;53;1852;Port-Brillet;20;44;64;direct;3;Le Genest-Saint-Isle (20 min);1724;91;;0;2;0;0;1;1;0;1;0
+Argentré;53210;53;2906;Laval;20;45;65;direct;5;;1847;134;;0;2;0;1;0;1;3;1;0
+Caden;56220;56;1641;Malansac;10;55;65;direct;3;;1669;139;;0;1;0;0;0;1;2;1;0
+Châteauneuf-d'Ille-et-Vilaine;35430;35;1664;La Gouesnière - Cancale - Saint-Méloir-des-Ondes;10;55;65;direct;4;Dol-de-Bretagne (20 min), La Fresnais (15 min);2500;101;2707;38;2;0;0;1;1;5;1;0
+Cournon;56200;56;812;Redon;20;45;65;direct;5;;1667;65;;0;1;0;0;0;0;0;0;0
+Forcé;53260;53;1099;Laval;20;45;65;direct;5;;1748;59;;0;1;0;0;0;0;0;0;1
+Fégréac;44460;44;2243;Redon;20;45;65;direct;5;Massérac (20 min);1605;172;;0;2;0;0;1;1;0;1;0
+L'Huisserie;53970;53;4672;Laval;20;45;65;direct;5;;2224;218;2205;7;2;0;1;0;2;0;1;1
+La Chapelle-Anthenaise;53950;53;970;Laval;20;45;65;direct;5;;1823;59;;0;1;0;0;0;0;0;0;0
+Limerzel;56220;56;1370;Malansac;10;55;65;direct;3;;1773;134;;2;2;0;0;1;1;1;0;0
+Louvigné;53210;53;1193;Laval;20;45;65;direct;5;;1774;69;;0;1;0;0;0;0;0;0;0
+Montflours;53240;53;247;Laval;20;45;65;direct;5;;1583;15;;0;0;0;0;0;0;0;0;0
+Peillac;56220;56;1873;Redon;20;45;65;direct;5;Malansac (15 min);1665;145;;0;2;0;0;2;1;1;1;0
+Rieux;56350;56;2856;Redon;20;45;65;direct;5;Malansac (20 min);1683;149;;0;2;0;1;0;3;1;1;0
+Rochefort-en-Terre;56220;56;647;Malansac;10;55;65;direct;3;;2250;44;1824;24;1;0;0;4;3;1;1;0
+Saint-Germain-le-Fouilloux;53240;53;1172;Laval;20;45;65;direct;5;Le Genest-Saint-Isle (20 min);1711;55;;0;1;0;0;1;1;0;0;0
+Saint-Gorgon;56350;56;443;Malansac;10;55;65;direct;3;;1458;34;;0;0;0;0;0;0;0;0;0
+Saint-Jacut-les-Pins;56220;56;1745;Malansac;10;55;65;direct;3;Redon (20 min);1457;103;;2;1;0;0;0;0;0;0;0
+Saint-Jouan-des-Guérets;35430;35;2847;La Gouesnière - Cancale - Saint-Méloir-des-Ondes;10;55;65;direct;4;La Fresnais (20 min);3548;123;3750;27;3;1;2;2;4;3;1;4
+Saint-Méloir-des-Ondes;35350;35;4720;La Gouesnière - Cancale - Saint-Méloir-des-Ondes;10;55;65;direct;4;La Fresnais (20 min);3070;244;3138;48;2;0;1;2;5;4;1;0
+Saint-Père-Marc-en-Poulet;35430;35;2440;La Gouesnière - Cancale - Saint-Méloir-des-Ondes;10;55;65;direct;4;Dol-de-Bretagne (20 min), La Fresnais (15 min);2947;110;;1;3;0;0;0;2;0;0;2
+Andel;22400;22;1180;Lamballe;15;52;67;direct;5;;2155;64;;0;1;0;0;0;1;0;0;0
+Bréhand;22510;22;1684;Lamballe;15;52;67;direct;5;;1660;99;;0;2;0;0;1;1;3;1;0
+La Malhoure;22640;22;626;Lamballe;15;52;67;direct;5;;2102;32;;0;1;0;0;0;0;0;0;0
+Landéhen;22400;22;1444;Lamballe;15;52;67;direct;5;;1831;64;;0;1;0;0;0;1;0;0;0
+Quintenic;22400;22;363;Lamballe;15;52;67;direct;5;;1942;11;;0;1;0;0;0;0;0;0;0
+Saint-Rieul;22270;22;551;Lamballe;15;52;67;direct;5;;1887;31;;0;1;0;0;0;0;0;0;0
+Andouillé;53240;53;2321;Le Genest-Saint-Isle;20;50;70;direct;3;;1539;130;;0;3;1;1;0;2;2;1;0
+Cancale;35260;35;5672;La Fresnais;20;50;70;direct;3;La Gouesnière - Cancale - Saint-Méloir-des-Ondes (20 min);3732;345;4059;186;3;2;2;1;9;6;2;1
+Courbeveille;53230;53;631;Le Genest-Saint-Isle;20;50;70;direct;3;;1667;25;;0;1;0;0;0;0;0;0;0
+Pluherlin;56220;56;1542;Malansac;15;55;70;direct;3;;1903;131;;0;1;0;0;1;1;2;0;0
+Saint-Congard;56140;56;792;Malansac;15;55;70;direct;3;;1529;69;;0;1;0;0;0;1;0;0;0
+Saint-Coulomb;35350;35;2969;La Gouesnière - Cancale - Saint-Méloir-des-Ondes;15;55;70;direct;4;La Fresnais (20 min);3638;172;3768;11;2;0;0;2;3;2;1;0
+Saint-Germain-le-Guillaume;53240;53;507;Le Genest-Saint-Isle;20;50;70;direct;3;;1235;31;;0;1;0;0;0;0;0;0;0
+Saint-Gravé;56220;56;763;Malansac;15;55;70;direct;3;;1666;64;;0;1;0;0;1;1;0;0;0
+Saint-Suliac;35430;35;1018;La Gouesnière - Cancale - Saint-Méloir-des-Ondes;15;55;70;direct;4;La Fresnais (20 min);3864;70;;0;1;0;0;1;1;0;0;0
+La Rouaudière;53390;53;320;Martigné-Ferchaud;15;56;71;direct;3;;924;21;;0;0;0;0;0;0;0;0;0
+Senonnes;53390;53;392;Martigné-Ferchaud;15;56;71;direct;3;;1125;27;;0;1;0;0;0;0;0;0;0
+Coëtmieux;22400;22;1869;Lamballe;20;52;72;direct;5;;2111;66;;0;2;0;0;0;2;0;0;1
+Hénanbihen;22550;22;1479;Lamballe;20;52;72;direct;5;;1949;88;;0;2;0;0;1;1;0;1;1
+Hénansal;22400;22;1294;Lamballe;20;52;72;direct;5;;1910;69;;0;1;0;0;0;1;0;0;0
+Moncontour;22510;22;738;Lamballe;20;52;72;direct;5;;1340;64;;0;1;0;1;0;2;0;1;0
+Penguily;22510;22;617;Lamballe;20;52;72;direct;5;;2061;30;;0;1;0;0;0;0;0;0;0
+Plédéliac;22270;22;1662;Lamballe;20;52;72;direct;5;;1683;113;;0;2;0;0;1;2;0;0;0
+Pommeret;22120;22;2116;Lamballe;20;52;72;direct;5;;1905;97;;2;2;0;0;1;2;0;0;0
+Quessoy;22120;22;3969;Lamballe;20;52;72;direct;5;;1841;217;;2;3;0;1;1;3;2;1;0
+Saint-Alban;22400;22;2397;Lamballe;20;52;72;direct;5;;2577;125;;1;2;0;1;1;2;3;0;1
+Saint-Denoual;22400;22;495;Lamballe;20;52;72;direct;5;;1624;38;;0;1;0;0;0;0;0;0;0
+Saint-Glen;22510;22;664;Lamballe;20;52;72;direct;5;;1543;40;;0;1;0;0;0;0;0;0;0
+Saint-Trimoël;22510;22;526;Lamballe;20;52;72;direct;5;;1800;25;;0;1;0;0;0;0;0;0;0
+Trédaniel;22510;22;906;Lamballe;20;52;72;direct;5;;1766;45;;0;1;0;0;0;1;1;0;0
+Yffiniac;22120;22;5074;Lamballe;20;52;72;direct;5;;2065;239;1980;54;2;0;2;2;4;8;1;1
+Béganne;56350;56;1493;Malansac;20;55;75;direct;3;;1696;132;;1;1;0;0;1;1;0;0;0
+La Richardais;35780;35;2664;La Gouesnière - Cancale - Saint-Méloir-des-Ondes;20;55;75;direct;4;;3247;132;4000;44;3;1;1;6;2;4;1;1
+Larré;56230;56;1104;Malansac;20;55;75;direct;3;;2184;61;;0;1;0;0;0;0;0;0;0
+Le Guerno;56190;56;989;Malansac;20;55;75;direct;3;;2317;61;;0;1;0;0;1;1;0;0;0
+Les Fougerêts;56200;56;970;Malansac;20;55;75;direct;3;;1444;53;;0;1;0;0;0;1;0;0;0
+Marzan;56130;56;2684;Malansac;20;55;75;direct;3;;2333;181;;0;2;0;0;1;0;0;0;0
+Molac;56230;56;1633;Malansac;20;55;75;direct;3;;1783;79;;0;2;0;0;0;1;0;0;0
+Pleucadeuc;56140;56;1866;Malansac;20;55;75;direct;3;;1736;110;;1;1;0;0;1;2;3;1;1
+Péaule;56130;56;2929;Malansac;20;55;75;direct;3;;2091;188;1574;5;2;0;0;2;2;5;1;0
+Questembert;56230;56;8133;Malansac;20;55;75;direct;3;;2367;455;2200;53;4;2;3;3;8;8;3;3
+Saint-Martin-sur-Oust;56200;56;1312;Malansac;20;55;75;direct;3;;1339;105;;0;1;0;0;1;1;2;0;0
+Carbay;49420;49;277;Martigné-Ferchaud;20;56;76;direct;3;;1000;17;;0;1;0;0;0;0;0;0;0
+Ombrée d'Anjou;49420;49;8813;Martigné-Ferchaud;20;56;76;direct;3;;1218;616;1153;13;13;2;2;2;5;6;3;1
+Saint-Erblon;53390;53;153;Martigné-Ferchaud;20;56;76;direct;3;;1327;14;;0;0;0;0;0;0;0;0;0
+Soudan;44110;44;1959;Martigné-Ferchaud;20;56;76;direct;3;;1453;128;;0;2;0;0;1;1;0;1;0

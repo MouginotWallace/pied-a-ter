@@ -38,6 +38,12 @@ const euros=p=>fr(p)+'\u00a0€/m²';
 const sansVentes=c=>/^(57|67|68)$/.test(c.dep);// Alsace et Moselle : ventes non publiées
 const avecPrix=()=>C.filter(c=>c.p).length>C.length/10;
 const inconnu=c=>sansVentes(c)?'Non publié':'Trop peu de ventes';
+// Équipements, dans l'ordre de c.e : un nombre, ou [rang dans NOMS de la commune la plus proche, km]
+const EQ=[['école','Écoles'],['collège','Collèges'],['supermarché','Supermarchés'],['épicerie','Épiceries et supérettes'],['boulangerie','Boulangeries'],['médecin','Médecins généralistes'],['pharmacie','Pharmacies'],['crèche','Crèches']];
+let NOMS=[];
+const voulus=()=>[...document.querySelectorAll('[name=eq]:checked')].map(e=>+e.value);
+const km=e=>typeof e==='number'?0:e[1];
+const maj=s=>s[0].toUpperCase()+s.slice(1);
 const etiquette=t=>el('span',t+' min','etq c'+classe(t));
 const lieux=n=>`${fr(n)} ${n>1?'villes et villages':'ville ou village'}`;
 
@@ -48,7 +54,11 @@ function montrer(e){const y=e.getBoundingClientRect().top;if(y<0||y>innerHeight*
 
 function titre(){
  const T=total(),g=$('gare').value;
- return `${rows.length?lieux(rows.length):'Aucune ville, aucun village'} ${T<999?`à ${T}\u00a0min ou moins ${de(ARR[A].nom)}`:g!==''?'autour de cette gare':`autour ${de(V.nom)}`}${$('prix').value?`, ${BIEN[$('bien').value][2]} à ${euros(+$('prix').value)} au plus`:''}`;
+ return `${rows.length?lieux(rows.length):'Aucune ville, aucun village'} ${T<999?`à ${T}\u00a0min ou moins ${de(ARR[A].nom)}`:g!==''?'autour de cette gare':`autour ${de(V.nom)}`}${$('prix').value?`, ${BIEN[$('bien').value][2]} à ${euros(+$('prix').value)} au plus`:''}${souhaits()}`;
+}
+function souhaits(){
+ const L=voulus(),m=+$('loin').value;if(!L.length)return '';
+ return `, avec ${L.length>3?`vos ${L.length} équipements`:L.map(i=>EQ[i][0]).join(', ').replace(/, ([^,]*)$/,' et $1')}${m?` à ${m}\u00a0km ou moins`:''}`;
 }
 // Sous le choix du prix : ce qu'il mesure, et ce qu'il masque
 function notePrix(){
@@ -86,7 +96,7 @@ function secours(){
   $('pourquoi').textContent=`Rien à ${T} min ou moins avec ces réglages. ${T2>=80?'Sans limite de temps':`À ${T2} min`}, il y en a ${n}.`;
   b.textContent=T2>=80?'Enlever la limite':`Passer à ${T2} min`;b.onclick=()=>{$('tot').value=T2;run();$('res').focus()};
  }else{
-  $('pourquoi').textContent=q?`«\u00a0${q}\u00a0» ne correspond à aucune ville ni aucun village avec ces réglages. C'est peut-être à plus de 20 min d'une gare.`:`Rien ne correspond à ces réglages. Augmentez ${$('prix').value?'le prix ou ':''}le temps de voiture, ou choisissez une autre gare.`;
+  $('pourquoi').textContent=q?`«\u00a0${q}\u00a0» ne correspond à aucune ville ni aucun village avec ces réglages. C'est peut-être à plus de 20 min d'une gare.`:`Rien ne correspond à ces réglages. ${voulus().length?'Retirez un équipement ou augmentez sa distance.':`Augmentez ${$('prix').value?'le prix ou ':''}le temps de voiture, ou choisissez une autre gare.`}`;
   b.textContent='Effacer les réglages';b.onclick=effacer;
  }
 }
@@ -119,8 +129,18 @@ function motif(c,o){
  }
  if(max&&!p)return `Prix inconnu pour ${b==='maison'?'une maison':'un appartement'}.`;
  if(max&&p>max)return `${BIEN[b][0]} à ${euros(p)}, au-dessus de votre maximum.`;
+ const E=voulus().find(i=>km(c.e[i])>+$('loin').value);
+ if(E!==undefined)return `${maj(EQ[E][0])} à ${km(c.e[E])} km.`;
  if(o[1]+G[o[0]].t>T)return `Plus long que vos ${T} min.`;
  return 'Ne correspond pas au nom cherché.';
+}
+// Une ligne courte : ce qu'il y a sur place, puis ce qui manque le plus
+function surPlace(c){
+ const ici=EQ.map(x=>x[0]).filter((_,i)=>!km(c.e[i])),sans=EQ.map(x=>x[0]).filter((_,i)=>km(c.e[i])),k=km(c.e[2]),sup=k?`supermarché à ${k} km`:'';
+ if(!sans.length)return info('sac','Tout sur place','école, collège, commerces et santé');
+ if(!ici.length)return info('sac','Ni école ni commerce courant',sup);
+ if(ici.length<5)return info('sac',maj(ici.join(', ')),sup);
+ return info('sac',`${ici.length} équipements sur ${EQ.length}`,'sauf '+sans.join(', '));
 }
 function bulleCommune(c){
  const e=el('div'),r=par.get(c),sous=`${c.cp}, ${fr(c.pop||0)} habitants`;
@@ -131,6 +151,7 @@ function bulleCommune(c){
  e.append(info('voiture',d+' min de voiture','jusqu\'à la gare '+de(g.nom)),info('train',g.t+' min de train',`jusqu'à ${ARR[A].nom}, ${how(g)}`),info('horloge',g.n+(g.n>1?' départs':' départ')+' le matin',precis()?'entre 6 h et 9 h 30':`pour arriver entre ${debut()} et 9 h 30`));
  const [a,b]=['maison','appartement'].map(k=>prixDe(c,k));
  e.append(a||b?info('prix',a?`Maison\u00a0: ${euros(a)}`:`Appartement\u00a0: ${euros(b)}`,a&&b?`Appartement\u00a0: ${euros(b)}`:`${a?'Appartement':'Maison'}\u00a0: trop peu de ventes`):info('prix','Prix au m² inconnu',sansVentes(c)?'ventes non publiées ici':'trop peu de ventes'));
+ if(c.e)e.append(surPlace(c));
  e.append(el('p',`Cliquez pour voir la fiche${n?n>1?` et les ${n} autres gares`:' et l\'autre gare':''}.`,'geste'));return e;
 }
 function bulleGare(i){
@@ -154,6 +175,10 @@ function fiche(){
  if(g.corr)F.append(alerte(g.corr>1?`Il faut changer ${g.corr} fois en route.`:'Il faut changer une fois en route.'));
  if(g.n<=4)F.append(alerte(`Seulement ${dep(g)}.`));
  F.append(bouton(`Voir ce qu'il y a autour de cette gare`,'second',()=>{fermer(false);$('gare').value=i;run();$('res').focus();montrer($('resultats'))}));
+ if(c.e){
+  const l=el('dl');EQ.forEach(([,nom],i)=>{const x=el('div'),e=c.e[i];x.append(el('dt',nom),el('dd',km(e)?`${NOMS[e[0]]}, ${e[1]} km`:fr(e),km(e)?'ailleurs':''));l.append(x)});
+  F.append(el('h3','Écoles, commerces et santé'),l,el('p','Nombre dans la commune au 1er janvier 2025 (source : Insee). Sinon, commune la plus proche, à vol d\'oiseau.','doux petit'));
+ }
  if(c.o.length<2)return;
  const N=4,R=c.o.slice(1),ul=el('ul',null,'autres');ul.setAttribute('role','list');
  const ligne=([k,v])=>{const x=G[k],li=el('li'),a=el('div'),b=el('b',x.nom);a.append(b,el('small',`${v} min en voiture, ${x.t} min en train, ${how(x)}`),el('small',dep(x)));li.append(a,etiquette(v+x.t));return li};
@@ -176,20 +201,20 @@ function fermer(rendre){
 }
 
 function trouver(T){
- const q=plat($('q').value.trim()),m=+$('prix').value,L=[];
- C.forEach(c=>{const o=best(c),p=m&&prixDe(c);if(!o||m&&!(p&&p<=m))return;const t=o[1]+G[o[0]].t;if(t<=T&&(!q||c.key.includes(q)))L.push({c,i:o[0],d:o[1],t})});return L;
+ const q=plat($('q').value.trim()),m=+$('prix').value,E=voulus(),loin=+$('loin').value,L=[];
+ C.forEach(c=>{const o=best(c),p=m&&prixDe(c);if(!o||m&&!(p&&p<=m)||E.some(i=>km(c.e[i])>loin))return;const t=o[1]+G[o[0]].t;if(t<=T&&(!q||c.key.includes(q)))L.push({c,i:o[0],d:o[1],t})});return L;
 }
 function run(){
  curseur();if(!C)return;notePrix();
  const s=$('tri').value,nom=(x,y)=>x.c.nom.localeCompare(y.c.nom,'fr');
  rows=trouver(total()).sort((x,y)=>(s==='nom'?0:s==='pop'?y.c.pop-x.c.pop:s==='prix'?(prixDe(x.c)||1e9)-(prixDe(y.c)||1e9):s==='d'?x.d-y.d||x.t-y.t:x.t-y.t)||nom(x,y));
  par=new Map(rows.map(r=>[r.c,r]));shown=PAGE;$('lc4').hidden=total()<999&&total()<=60;
- const n=[$('car').value!=='20',$('gare').value!=='',$('corr').checked,$('prix').value!==''].filter(Boolean).length;
+ const n=[$('car').value!=='20',$('gare').value!=='',$('corr').checked,$('prix').value!=='',voulus().length].filter(Boolean).length;
  $('actifs').textContent=n?` (${n} réglage${n>1?'s':''})`:'';$('raz').hidden=!n&&!$('q').value&&$('tot').value===DEFAUT;
  fermer(false);liste();peindre();dire(titre());
 }
 const DEFAUT='60';
-function effacer(){$('q').value='';$('car').value='20';$('gare').value='';$('corr').checked=false;$('prix').value='';$('bien').value='maison';$('tot').value=DEFAUT;run();$('res').focus({preventScroll:true});montrer($('resultats'))}
+function effacer(){$('q').value='';$('car').value='20';$('gare').value='';$('corr').checked=false;$('prix').value='';$('bien').value='maison';document.querySelectorAll('[name=eq]').forEach(e=>e.checked=false);$('loin').value='0';$('tot').value=DEFAUT;run();$('res').focus({preventScroll:true});montrer($('resultats'))}
 
 function theme(){
  P={c1:css('--t1'),c2:css('--t2'),c3:css('--t3'),c4:css('--t4'),zone:css('--surface'),encre:css('--encre'),bord:css('--trait-fort'),surface:css('--surface')};if(!C)return;
@@ -231,7 +256,7 @@ async function ville(id,arr){
  const [d,geo]=await Promise.all(['data','geo'].map(f=>lire(`villes/${v.id}/${f}.json`)));
  if(n!==tour)return;
  V=v;couches.forEach(l=>l.remove());gm.forEach(m=>m.remove());couches=[];sel=dernier=null;rows=[];par=new Map();$('q').value='';$('gare').value='';
- ARR=d[0].arrivees;G=d[0].gares;C=d.slice(1);C.forEach(c=>{c.key=plat(c.nom+' '+c.cp);c.toutes=c.o});
+ ARR=d[0].arrivees;G=d[0].gares;NOMS=d[0].noms;C=d.slice(1);C.forEach(c=>{c.key=plat(c.nom+' '+c.cp);c.toutes=c.o});
  $('arr').replaceChildren(...ARR.map(a=>{const o=el('option',a.nom);o.value=a.id;return o}));
  $('mexcl').textContent=`Non listé\u00a0: ${v.exclues}, où les transports urbains suffisent.`;
  const add=l=>(couches.push(l.addTo(map)),l),iso=geo.iso.map(p=>p.map(q=>q.map(flip)));
@@ -268,7 +293,7 @@ async function start(){
  R={zone:L.canvas({pane:'zone'}),com:L.canvas({pane:'com'}),rail:L.svg({pane:'rail'}),gares:L.svg({pane:'gares'})};
  ['wheel','pointerdown','keydown'].forEach(t=>$('map').addEventListener(t,e=>{if(e.key!=='Tab')auto=false},{passive:true}));
  let pause;addEventListener('scroll',()=>{clearTimeout(pause);pause=setTimeout(()=>{if(auto&&large.matches)cadrer()},120)},{passive:true});
- ['car','gare','corr','tri','prix','bien'].forEach(i=>$(i).addEventListener('change',run));['tot','q'].forEach(i=>$(i).addEventListener('input',run));
+ ['car','gare','corr','tri','prix','bien','loin'].forEach(i=>$(i).addEventListener('change',run));document.querySelectorAll('[name=eq]').forEach(e=>e.addEventListener('change',run));['tot','q'].forEach(i=>$(i).addEventListener('input',run));
  addEventListener('hashchange',route);await route();
 }
 

@@ -62,8 +62,8 @@ Les tableaux utilisent le point-virgule comme séparateur. Une commune entre deu
 
 1. Choisissez en haut votre métropole et votre gare d'arrivée.
 2. Fixez votre temps total maximum, par exemple 50 minutes.
-3. Ouvrez « Affiner » pour fixer un prix au m², limiter le temps de voiture ou garder seulement les trains directs.
-4. Touchez une commune pour voir ses gares, le temps de train, le nombre de départs le matin et les prix au m².
+3. Ouvrez « Affiner » pour fixer un prix au m², demander une école ou un supermarché, limiter le temps de voiture ou garder seulement les trains directs.
+4. Touchez une commune pour voir ses gares, le temps de train, le nombre de départs le matin, les prix au m², les écoles et les commerces.
 5. Copiez la liste des communes et utilisez-la sur votre site d'annonces.
 
 ## Accessibilité
@@ -107,6 +107,16 @@ Le prix affiché est la médiane des ventes de maisons, ou d'appartements, enreg
 - **Appartements** : beaucoup de villages n'en ont pas assez de vendus pour donner un prix.
 - **Avec un prix maximum**, les communes sans prix connu sont masquées, et la page dit combien.
 
+## Les écoles, les commerces et la santé
+
+Huit équipements peuvent servir de critère : école, collège, supermarché, épicerie, boulangerie, médecin généraliste, pharmacie et crèche. Les nombres viennent de la Base permanente des équipements de l'Insee.
+
+- **Situation au 1er janvier 2025** : un commerce a pu ouvrir ou fermer depuis.
+- **Dans la commune, ou à 3, 5 ou 10 km** : quand un équipement manque, la fiche donne la commune la plus proche qui en a un. La distance est mesurée à vol d'oiseau entre les deux mairies ; par la route, c'est plus long.
+- **Présence seulement** : rien n'est dit des places à l'école, des horaires ou des médecins qui prennent de nouveaux patients.
+- **Regroupements** : hypermarchés et supermarchés comptent ensemble, comme les épiceries et les supérettes, les écoles maternelles, élémentaires et primaires, et les crèches et micro-crèches.
+- **Frontières** : les équipements des pays voisins ne sont pas comptés.
+
 ## Une erreur, une idée, une autre ville ?
 
 Ouvrez une [issue](https://github.com/SooMzt/pied-a-ter/issues) en indiquant la ville et la commune ou la gare concernée.
@@ -144,6 +154,7 @@ python scripts/prep.py lille
 - Quand le métro et le tram ne comptent pas, préférez `horaires_sncf.py`, qui calcule tout sur place. Téléchargez [le fichier d'horaires de la SNCF](https://eu.ftp.opendatasoft.com/sncf/plandata/Export_OpenData_SNCF_GTFS_NewTripId.zip) dans `data/gtfs/sncf.zip`, ajoutez la gare d'arrivée à `SNCF` dans `scripts/lib.py`, puis lancez-le à la place de `arrivees.py`.
 - Pour Lyon Part-Dieu, `trains.py` remplace `arrivees.py` : environ 230 requêtes et une dizaine de minutes.
 - `prix.py` récupère en une minute les prix de toutes les communes. Lancez-le avant `prep.py`, sinon la ville n'aura pas de prix.
+- `equipements.py` compte les écoles et les commerces. Téléchargez [le fichier de l'Insee](https://api.insee.fr/melodi/file/DS_BPE/DS_BPE_2025_CSV_FR) (11 Mo) dans `data/insee/bpe.zip`, puis lancez-le après `croise.py` et avant `prep.py`.
 - `verif_train.py` et `verif_route.py` contrôlent un échantillon des résultats.
 
 ### Ajouter une ville ou une gare d'arrivée
@@ -168,7 +179,7 @@ Tout est ouvert : vous pouvez utiliser, copier, modifier et republier ce projet 
 
 Pour citer les données, vous pouvez recopier cette ligne :
 
-> Pied-à-TER par SooMzt, d'après SNCF Open Data, Transitous, IGN, geo.api.gouv.fr, Statistiques DVF (data.gouv.fr, DGFiP) et © les contributeurs OpenStreetMap. Données sous licence ODbL.
+> Pied-à-TER par SooMzt, d'après SNCF Open Data, Transitous, IGN, geo.api.gouv.fr, Statistiques DVF (data.gouv.fr, DGFiP), Insee et © les contributeurs OpenStreetMap. Données sous licence ODbL.
 
 Si vous relancez les scripts, les services interrogés ont leurs propres règles. Transitous, par exemple, interdit l'usage commercial de son API.
 
@@ -181,6 +192,7 @@ Le projet est fourni tel quel, sans garantie. Vérifiez les horaires et les temp
 - [IGN Géoplateforme](https://geoservices.ign.fr/) pour les zones et les temps de route ;
 - [geo.api.gouv.fr](https://geo.api.gouv.fr/) pour les communes ;
 - [Statistiques DVF](https://www.data.gouv.fr/datasets/statistiques-dvf), de data.gouv.fr et de la DGFiP, pour les prix ;
+- [Insee](https://www.insee.fr/fr/metadonnees/source/serie/s1161) pour les écoles, les commerces et la santé ;
 - les [contributeurs OpenStreetMap](https://www.openstreetmap.org/copyright) ;
 - [Leaflet](https://leafletjs.com/) pour l'affichage de la carte.
 
