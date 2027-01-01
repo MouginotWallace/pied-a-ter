@@ -185,7 +185,7 @@ function bulleCommune(c){
 }
 function bulleGare(i){
  const e=el('div'),g=G[i],n=C.filter(c=>c.o.some(([k])=>k===i)).length,choisie=$('gare').value===String(i);
- e.append(enTete('Gare '+de(g.nom)),info('train',g.t+' min de train',`jusqu'à ${ARR[A].nom}, ${how(g)}`),info('horloge',g.n+(g.n>1?' départs':' départ')+' le matin',precis()?'entre 6 h et 9 h 30':`pour arriver entre ${debut()} et 9 h 30`),info('maison',lieux(n),'à 20 min de voiture ou moins'),el('p',choisie?'Cliquez pour revoir toutes les gares.':'Cliquez pour ne garder que cette gare.','geste'));return e;
+ e.append(enTete('Gare '+de(g.nom)),info('train',g.t+' min de train',`jusqu'à ${ARR[A].nom}, ${how(g)}`),info('horloge',g.n+(g.n>1?' départs':' départ')+' le matin',precis()?'entre 6 h et 9 h 30':`pour arriver entre ${debut()} et 9 h 30`),info('maison',lieux(n),'à 20 min de voiture ou moins'),el('p',choisie?'Cliquez pour revoir toutes les gares.':'Cliquez pour zoomer et ne garder que cette gare.','geste'));return e;
 }
 
 // Fiche : remplace la liste, « Retour » remet le focus et la position
@@ -239,14 +239,14 @@ function run(){
  par=new Map(rows.map(r=>[r.c,r]));shown=PAGE;$('lc4').hidden=total()<999&&total()<=60;
  const n=[$('car').value!=='20',$('gare').value!=='',$('corr').checked,$('prix').value!=='',voulus().length].filter(Boolean).length;
  $('actifs').textContent=n?` (${n} réglage${n>1?'s':''})`:'';$('raz').hidden=!n&&!$('q').value&&$('tot').value===DEFAUT;
- fermer(false);liste();peindre();dire(titre());
+ fermer(false);liste();peindre();viser();dire(titre());
 }
 const DEFAUT='60';
 function effacer(){$('q').value='';$('car').value='20';$('gare').value='';$('corr').checked=false;$('prix').value='';$('bien').value='maison';document.querySelectorAll('[name=eq]').forEach(e=>e.checked=false);$('loin').value='0';$('tot').value=DEFAUT;run();$('res').focus({preventScroll:true});montrer($('resultats'))}
 
 function theme(){
  P={c1:css('--t1'),c2:css('--t2'),c3:css('--t3'),c4:css('--t4'),zone:css('--surface'),encre:css('--encre'),bord:css('--trait-fort'),surface:css('--surface')};if(!C)return;
- zo.setStyle({color:P.bord});zf.setStyle({fillColor:P.zone});gm.forEach(m=>m.setStyle({color:P.encre,fillColor:P.surface}));peindre();
+ zo.setStyle({color:P.bord});zf.setStyle({fillColor:P.zone});gm.forEach((m,i)=>m.setStyle({color:P.encre,fillColor:String(i)===$('gare').value?css('--colza'):P.surface}));peindre();
 }
 const lire=u=>fetch(u).then(r=>{if(!r.ok)throw Error(u);return r.json()});
 
@@ -269,11 +269,20 @@ function arrivee(id){
  if(garde?.o.length){sel=garde;tracer(garde);fiche();$('liste').hidden=true;$('fiche').hidden=false;$('resultats').setAttribute('aria-labelledby','tfiche');peindre()}
 }
 
-function cadrer(){
+function cadrer(zone,anime){
  if(!ZO.length)return;
  // Le bas de la carte peut dépasser de l'écran : on cadre sur la partie visible, tant que la personne n'a pas bougé la carte
  const r=$('map').getBoundingClientRect(),bas=large.matches?Math.min(r.height*.5,Math.max(0,r.bottom-innerHeight)):0;
- map.fitBounds(L.featureGroup(ZO).getBounds(),{paddingTopLeft:[8,8],paddingBottomRight:[8,8+bas],animate:false});
+ const B=(zone||L.featureGroup(ZO)).getBounds(),o={paddingTopLeft:[8,8],paddingBottomRight:[8,8+bas]};
+ if(anime&&!calme.matches)map.flyToBounds(B,{...o,duration:.9});else map.fitBounds(B,{...o,animate:false});
+}
+// Gare choisie, sur la carte ou dans le menu : elle passe en jaune et la carte montre ses 20 minutes de voiture. Sans gare, retour à l'ensemble.
+let gareVue='';
+const rayon=i=>(G.length>150?3:5)+(String(i)===$('gare').value?4:0);
+function viser(){
+ const g=$('gare').value;if(g===gareVue)return;
+ [gareVue,g].forEach(i=>{const m=gm[i];if(i===''||!m)return;m.setStyle({fillColor:i===g?css('--colza'):P.surface,weight:i===g?4.5:G.length>150?1.5:2.5}).setRadius(rayon(i));if(i===g&&m._map)m.bringToFront()});
+ gareVue=g;auto=g==='';cadrer(g===''?null:ZO[+g],true);
 }
 
 async function ville(id,arr){
@@ -283,7 +292,7 @@ async function ville(id,arr){
  $('resultats').setAttribute('aria-busy','true');if(C)fermer(false);$('res').textContent=`Chargement de ${v.nom}…`;dire(`Chargement de ${v.nom}`,0);
  const [d,geo]=await Promise.all(['data','geo'].map(f=>lire(`villes/${v.id}/${f}.json`)));
  if(n!==tour)return;
- V=v;couches.forEach(l=>l.remove());gm.forEach(m=>m.remove());couches=[];sel=dernier=null;rows=[];par=new Map();$('q').value='';$('gare').value='';
+ V=v;couches.forEach(l=>l.remove());gm.forEach(m=>m.remove());couches=[];sel=dernier=null;rows=[];par=new Map();$('q').value='';$('gare').value=gareVue='';
  ARR=d[0].arrivees;G=d[0].gares;NOMS=d[0].noms;C=d.slice(1);C.forEach(c=>{c.key=plat(c.nom+' '+c.cp);c.toutes=c.o});
  $('arr').replaceChildren(...ARR.map(a=>{const o=el('option',a.nom);o.value=a.id;return o}));
  $('mexcl').textContent=`Non listé\u00a0: ${v.exclues}, où les transports urbains suffisent.`;
@@ -297,7 +306,7 @@ async function ville(id,arr){
  // Voies ferrées : trait foncé bordé de clair, lisible sur toutes les couleurs de temps, en clair comme en sombre
  const rail=geo.rail.map(flip);[['--chaux',5],['--sur-tuile',2.5]].forEach(([c,weight])=>add(L.polyline(rail,{renderer:R.rail,pane:'rail',color:css(c),weight,opacity:1,interactive:false})));
  const dense=G.length>150;
- gm=G.map((x,i)=>L.circleMarker([x.xy[1],x.xy[0]],{renderer:R.gares,pane:'gares',radius:dense?3:5,weight:dense?1.5:2.5,fillOpacity:1}).bindTooltip(bulle(()=>bulleGare(i))).on('click',()=>{$('gare').value=$('gare').value===String(i)?'':i;run()}).on('mouseover',e=>e.target.setRadius(dense?6:8)).on('mouseout',e=>e.target.setRadius(dense?3:5)));
+ gm=G.map((x,i)=>L.circleMarker([x.xy[1],x.xy[0]],{renderer:R.gares,pane:'gares',radius:dense?3:5,weight:dense?1.5:2.5,fillOpacity:1}).bindTooltip(bulle(()=>bulleGare(i))).on('click',()=>{$('gare').value=$('gare').value===String(i)?'':i;run();setTimeout(()=>gm[i]?.closeTooltip())}).on('mouseover',e=>e.target.setRadius(rayon(i)+3)).on('mouseout',e=>e.target.setRadius(rayon(i))));
  // Quelques noms de villes, les plus peuplées, assez loin les unes des autres
  const pts=[{nom:v.nom,xy:v.xy}],w=(B.getEast()-B.getWest())*.17,h=(B.getNorth()-B.getSouth())*.09;
  for(const c of C.slice().sort((a,b)=>b.pop-a.pop)){if(pts.length>10)break;if(pts.every(p=>Math.abs(p.xy[0]-c.xy[0])>w||Math.abs(p.xy[1]-c.xy[1])>h))pts.push(c)}
