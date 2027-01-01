@@ -4,7 +4,7 @@ Les fichiers du dossier `docs/villes/` sont mis à disposition sous [Open Databa
 
 Vous pouvez les réutiliser, à condition de citer les sources et de partager vos versions modifiées sous la même licence. Les conditions propres à chaque source, dans le tableau ci-dessous, s'appliquent aussi. Exemple de mention :
 
-> Pied-à-TER par MouginotWallace, d'après SNCF Open Data, Transitous, IGN, geo.api.gouv.fr, Statistiques DVF (data.gouv.fr, DGFiP) et © les contributeurs OpenStreetMap. Données sous licence ODbL.
+> Pied-à-TER par SooMzt, d'après SNCF Open Data, Transitous, IGN, geo.api.gouv.fr, Statistiques DVF (data.gouv.fr, DGFiP) et © les contributeurs OpenStreetMap. Données sous licence ODbL.
 
 | Donnée | Source | Conditions |
 |---|---|---|

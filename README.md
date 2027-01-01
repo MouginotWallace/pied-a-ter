@@ -2,9 +2,9 @@
 
 **Trouver où habiter près d'une gare quand on travaille dans une grande ville.**
 
-### [Ouvrir la carte](https://mouginotwallace.github.io/pied-a-ter/)
+### [Ouvrir la carte](https://soomzt.github.io/pied-a-ter/)
 
-[![Carte des communes autour d'une métropole, colorées selon le temps de trajet](docs/apercu.jpg)](https://mouginotwallace.github.io/pied-a-ter/)
+[![Carte des communes autour d'une métropole, colorées selon le temps de trajet](docs/apercu.jpg)](https://soomzt.github.io/pied-a-ter/)
 
 ## Pourquoi ce projet
 
@@ -24,35 +24,35 @@ La question se pose partout de la même façon : la carte couvre maintenant les 
 
 | Ville | Gare d'arrivée | Gares | Communes | Tableau |
 |---|---|---:|---:|---|
-| [Lyon](https://mouginotwallace.github.io/pied-a-ter/#lyon) | Part-Dieu | 91 | 652 | [CSV](docs/villes/lyon/communes.csv) |
-| [Lyon](https://mouginotwallace.github.io/pied-a-ter/#lyon-perrache) | Perrache | 93 | 615 | [CSV](docs/villes/lyon/communes-perrache.csv) |
-| [Lyon](https://mouginotwallace.github.io/pied-a-ter/#lyon-jean-mace) | Jean Macé | 86 | 598 | [CSV](docs/villes/lyon/communes-jean-mace.csv) |
-| [Paris](https://mouginotwallace.github.io/pied-a-ter/#paris) | Châtelet - Les Halles | 366 | 1400 | [CSV](docs/villes/paris/communes.csv) |
-| [Marseille](https://mouginotwallace.github.io/pied-a-ter/#marseille) | Marseille Saint-Charles | 31 | 88 | [CSV](docs/villes/marseille/communes.csv) |
-| [Toulouse](https://mouginotwallace.github.io/pied-a-ter/#toulouse) | Toulouse Matabiau | 53 | 660 | [CSV](docs/villes/toulouse/communes.csv) |
-| [Lille](https://mouginotwallace.github.io/pied-a-ter/#lille) | Lille Flandres | 86 | 753 | [CSV](docs/villes/lille/communes.csv) |
-| [Bordeaux](https://mouginotwallace.github.io/pied-a-ter/#bordeaux) | Bordeaux Saint-Jean | 65 | 561 | [CSV](docs/villes/bordeaux/communes.csv) |
-| [Bordeaux](https://mouginotwallace.github.io/pied-a-ter/#bordeaux-pessac) | Pessac | 44 | 275 | [CSV](docs/villes/bordeaux/communes-pessac.csv) |
-| [Nantes](https://mouginotwallace.github.io/pied-a-ter/#nantes) | Nantes | 53 | 234 | [CSV](docs/villes/nantes/communes.csv) |
-| [Strasbourg](https://mouginotwallace.github.io/pied-a-ter/#strasbourg) | Strasbourg | 95 | 645 | [CSV](docs/villes/strasbourg/communes.csv) |
-| [Nice](https://mouginotwallace.github.io/pied-a-ter/#nice) | Nice-Ville | 31 | 41 | [CSV](docs/villes/nice/communes.csv) |
-| [Nice](https://mouginotwallace.github.io/pied-a-ter/#nice-riquier) | Nice Riquier | 27 | 37 | [CSV](docs/villes/nice/communes-riquier.csv) |
-| [Nice](https://mouginotwallace.github.io/pied-a-ter/#nice-saint-augustin) | Nice Saint-Augustin | 33 | 44 | [CSV](docs/villes/nice/communes-saint-augustin.csv) |
-| [Rennes](https://mouginotwallace.github.io/pied-a-ter/#rennes) | Rennes | 50 | 384 | [CSV](docs/villes/rennes/communes.csv) |
-| [Montpellier](https://mouginotwallace.github.io/pied-a-ter/#montpellier) | Montpellier Saint-Roch | 22 | 181 | [CSV](docs/villes/montpellier/communes.csv) |
-| [Grenoble](https://mouginotwallace.github.io/pied-a-ter/#grenoble) | Grenoble | 34 | 371 | [CSV](docs/villes/grenoble/communes.csv) |
-| [Grenoble](https://mouginotwallace.github.io/pied-a-ter/#grenoble-gieres) | Grenoble Universités - Gières | 28 | 308 | [CSV](docs/villes/grenoble/communes-gieres.csv) |
-| [Grenoble](https://mouginotwallace.github.io/pied-a-ter/#grenoble-echirolles) | Échirolles | 27 | 313 | [CSV](docs/villes/grenoble/communes-echirolles.csv) |
-| [Brest](https://mouginotwallace.github.io/pied-a-ter/#brest) | Brest | 11 | 110 | [CSV](docs/villes/brest/communes.csv) |
-| [Clermont-Ferrand](https://mouginotwallace.github.io/pied-a-ter/#clermont) | Clermont-Ferrand | 30 | 353 | [CSV](docs/villes/clermont/communes.csv) |
-| [Dijon](https://mouginotwallace.github.io/pied-a-ter/#dijon) | Dijon | 41 | 621 | [CSV](docs/villes/dijon/communes.csv) |
-| [Metz](https://mouginotwallace.github.io/pied-a-ter/#metz) | Metz | 52 | 698 | [CSV](docs/villes/metz/communes.csv) |
-| [Nancy](https://mouginotwallace.github.io/pied-a-ter/#nancy) | Nancy | 56 | 780 | [CSV](docs/villes/nancy/communes.csv) |
-| [Orléans](https://mouginotwallace.github.io/pied-a-ter/#orleans) | Orléans | 27 | 253 | [CSV](docs/villes/orleans/communes.csv) |
-| [Rouen](https://mouginotwallace.github.io/pied-a-ter/#rouen) | Rouen Rive Droite | 36 | 713 | [CSV](docs/villes/rouen/communes.csv) |
-| [Saint-Étienne](https://mouginotwallace.github.io/pied-a-ter/#saintetienne) | Saint-Étienne Châteaucreux | 33 | 284 | [CSV](docs/villes/saintetienne/communes.csv) |
-| [Toulon](https://mouginotwallace.github.io/pied-a-ter/#toulon) | Toulon | 20 | 53 | [CSV](docs/villes/toulon/communes.csv) |
-| [Tours](https://mouginotwallace.github.io/pied-a-ter/#tours) | Tours | 36 | 397 | [CSV](docs/villes/tours/communes.csv) |
+| [Lyon](https://soomzt.github.io/pied-a-ter/#lyon) | Part-Dieu | 91 | 652 | [CSV](docs/villes/lyon/communes.csv) |
+| [Lyon](https://soomzt.github.io/pied-a-ter/#lyon-perrache) | Perrache | 93 | 615 | [CSV](docs/villes/lyon/communes-perrache.csv) |
+| [Lyon](https://soomzt.github.io/pied-a-ter/#lyon-jean-mace) | Jean Macé | 86 | 598 | [CSV](docs/villes/lyon/communes-jean-mace.csv) |
+| [Paris](https://soomzt.github.io/pied-a-ter/#paris) | Châtelet - Les Halles | 366 | 1400 | [CSV](docs/villes/paris/communes.csv) |
+| [Marseille](https://soomzt.github.io/pied-a-ter/#marseille) | Marseille Saint-Charles | 31 | 88 | [CSV](docs/villes/marseille/communes.csv) |
+| [Toulouse](https://soomzt.github.io/pied-a-ter/#toulouse) | Toulouse Matabiau | 53 | 660 | [CSV](docs/villes/toulouse/communes.csv) |
+| [Lille](https://soomzt.github.io/pied-a-ter/#lille) | Lille Flandres | 86 | 753 | [CSV](docs/villes/lille/communes.csv) |
+| [Bordeaux](https://soomzt.github.io/pied-a-ter/#bordeaux) | Bordeaux Saint-Jean | 65 | 561 | [CSV](docs/villes/bordeaux/communes.csv) |
+| [Bordeaux](https://soomzt.github.io/pied-a-ter/#bordeaux-pessac) | Pessac | 44 | 275 | [CSV](docs/villes/bordeaux/communes-pessac.csv) |
+| [Nantes](https://soomzt.github.io/pied-a-ter/#nantes) | Nantes | 53 | 234 | [CSV](docs/villes/nantes/communes.csv) |
+| [Strasbourg](https://soomzt.github.io/pied-a-ter/#strasbourg) | Strasbourg | 95 | 645 | [CSV](docs/villes/strasbourg/communes.csv) |
+| [Nice](https://soomzt.github.io/pied-a-ter/#nice) | Nice-Ville | 31 | 41 | [CSV](docs/villes/nice/communes.csv) |
+| [Nice](https://soomzt.github.io/pied-a-ter/#nice-riquier) | Nice Riquier | 27 | 37 | [CSV](docs/villes/nice/communes-riquier.csv) |
+| [Nice](https://soomzt.github.io/pied-a-ter/#nice-saint-augustin) | Nice Saint-Augustin | 33 | 44 | [CSV](docs/villes/nice/communes-saint-augustin.csv) |
+| [Rennes](https://soomzt.github.io/pied-a-ter/#rennes) | Rennes | 50 | 384 | [CSV](docs/villes/rennes/communes.csv) |
+| [Montpellier](https://soomzt.github.io/pied-a-ter/#montpellier) | Montpellier Saint-Roch | 22 | 181 | [CSV](docs/villes/montpellier/communes.csv) |
+| [Grenoble](https://soomzt.github.io/pied-a-ter/#grenoble) | Grenoble | 34 | 371 | [CSV](docs/villes/grenoble/communes.csv) |
+| [Grenoble](https://soomzt.github.io/pied-a-ter/#grenoble-gieres) | Grenoble Universités - Gières | 28 | 308 | [CSV](docs/villes/grenoble/communes-gieres.csv) |
+| [Grenoble](https://soomzt.github.io/pied-a-ter/#grenoble-echirolles) | Échirolles | 27 | 313 | [CSV](docs/villes/grenoble/communes-echirolles.csv) |
+| [Brest](https://soomzt.github.io/pied-a-ter/#brest) | Brest | 11 | 110 | [CSV](docs/villes/brest/communes.csv) |
+| [Clermont-Ferrand](https://soomzt.github.io/pied-a-ter/#clermont) | Clermont-Ferrand | 30 | 353 | [CSV](docs/villes/clermont/communes.csv) |
+| [Dijon](https://soomzt.github.io/pied-a-ter/#dijon) | Dijon | 41 | 621 | [CSV](docs/villes/dijon/communes.csv) |
+| [Metz](https://soomzt.github.io/pied-a-ter/#metz) | Metz | 52 | 698 | [CSV](docs/villes/metz/communes.csv) |
+| [Nancy](https://soomzt.github.io/pied-a-ter/#nancy) | Nancy | 56 | 780 | [CSV](docs/villes/nancy/communes.csv) |
+| [Orléans](https://soomzt.github.io/pied-a-ter/#orleans) | Orléans | 27 | 253 | [CSV](docs/villes/orleans/communes.csv) |
+| [Rouen](https://soomzt.github.io/pied-a-ter/#rouen) | Rouen Rive Droite | 36 | 713 | [CSV](docs/villes/rouen/communes.csv) |
+| [Saint-Étienne](https://soomzt.github.io/pied-a-ter/#saintetienne) | Saint-Étienne Châteaucreux | 33 | 284 | [CSV](docs/villes/saintetienne/communes.csv) |
+| [Toulon](https://soomzt.github.io/pied-a-ter/#toulon) | Toulon | 20 | 53 | [CSV](docs/villes/toulon/communes.csv) |
+| [Tours](https://soomzt.github.io/pied-a-ter/#tours) | Tours | 36 | 397 | [CSV](docs/villes/tours/communes.csv) |
 
 Neuf autres gares d'arrivée sont prévues dans `scripts/lib.py` : La Défense, Gare de Lyon, Gare du Nord, Montparnasse, Saint-Lazare, Lyon Vaise, Marseille Blancarde, Saint-Cyprien Arènes à Toulouse et Pontchaillou à Rennes. Le métro ou le RER y compte beaucoup : elles apparaîtront quand leurs horaires complets seront calculés.
 
@@ -109,7 +109,7 @@ Le prix affiché est la médiane des ventes de maisons, ou d'appartements, enreg
 
 ## Une erreur, une idée, une autre ville ?
 
-Ouvrez une [issue](https://github.com/MouginotWallace/pied-a-ter/issues) en indiquant la ville et la commune ou la gare concernée.
+Ouvrez une [issue](https://github.com/SooMzt/pied-a-ter/issues) en indiquant la ville et la commune ou la gare concernée.
 
 <details>
 <summary><b>Pour les développeurs : lancer la carte et recalculer les données</b></summary>
@@ -154,7 +154,7 @@ Ajoutez une ligne dans `VILLES` (`scripts/lib.py`) et ses départements dans `DE
 
 ## Auteur
 
-Pied-à-TER est un projet imaginé et publié par [MouginotWallace](https://github.com/MouginotWallace).
+Pied-à-TER est un projet imaginé et publié par [SooMzt](https://github.com/SooMzt).
 
 ## Droits d'utilisation
 
@@ -168,7 +168,7 @@ Tout est ouvert : vous pouvez utiliser, copier, modifier et republier ce projet 
 
 Pour citer les données, vous pouvez recopier cette ligne :
 
-> Pied-à-TER par MouginotWallace, d'après SNCF Open Data, Transitous, IGN, geo.api.gouv.fr, Statistiques DVF (data.gouv.fr, DGFiP) et © les contributeurs OpenStreetMap. Données sous licence ODbL.
+> Pied-à-TER par SooMzt, d'après SNCF Open Data, Transitous, IGN, geo.api.gouv.fr, Statistiques DVF (data.gouv.fr, DGFiP) et © les contributeurs OpenStreetMap. Données sous licence ODbL.
 
 Si vous relancez les scripts, les services interrogés ont leurs propres règles. Transitous, par exemple, interdit l'usage commercial de son API.
 
