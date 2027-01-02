@@ -33,7 +33,7 @@ def ville(v):
         if k in NATURE: n=NATURE[k];s['n']=[n[0],rl.get(n[1]),n[2],n[3],rl.get(n[4]),n[5],n[6]]
         if k in AC: x=AC[k];s['x']=[x[0],ra.get(x[1]),x[2],ra.get(x[3]),x[4],rs.get(x[5])]
     XY={a:[lo,la] for a,_,la,lo in VILLES[v][2]}
-    with open(d+'data.json','w',encoding='utf8',newline='\n') as f: f.write('[\n'+',\n'.join(json.dumps(o,ensure_ascii=False,separators=(',',':')) for o in [{'arrivees':[{'id':a,'nom':n,'xy':XY[a]}|({'trains':1} if par_fichier(v,a) else {}) for a,n in S['arrivees']],'gares':gs,'noms':noms,'lieux':lieux,'aeroports':[ACCES['aeroports'][i] for i in aer],'stations':[ACCES['stations'][i] for i in ski]}]+cs)+'\n]')
+    with open(d+'data.json','w',encoding='utf8',newline='\n') as f: f.write('[\n'+',\n'.join(json.dumps(o,ensure_ascii=False,separators=(',',':')) for o in [{'arrivees':[{'id':a,'nom':n,'xy':XY[a]}|({'trains':1} if trains_seuls(v) else {}) for a,n in S['arrivees']],'gares':gs,'noms':noms,'lieux':lieux,'aeroports':[ACCES['aeroports'][i] for i in aer],'stations':[ACCES['stations'][i] for i in ski]}]+cs)+'\n]')
     nb=[]
     for i,(a,dest) in enumerate(S['arrivees']):
         L=sorted(((choix(c,gs,i),c) for c in cs if choix(c,gs,i)),key=lambda t:(t[0][0][1]+gs[t[0][0][0]]['a'][i][0],t[1]['nom']));nb.append(f'{a} {len(L)}')

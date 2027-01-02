@@ -1,8 +1,8 @@
 // Communes gardées par la personne, sur cet appareil seulement : comparateur, dossier à imprimer, tableau et lien
-import {$,el,bouton,fr,maj,de,euros,parM2,distance,duree,copier,telecharger,dire} from './outils.js?v=19';
-import {E,F,EQ,BIEN,best,how,prixM2,vente,nomBien,ecart,foret,bois,lac,sentiers,mer,aeroport,ski} from './etat.js?v=19';
-import {actifs,ecrireAdresse} from './criteres.js?v=19';
-import {mensualite} from './pret.js?v=19';
+import {$,el,bouton,fr,maj,de,euros,parM2,distance,duree,copier,telecharger,dire} from './outils.js?v=20';
+import {E,F,EQ,BIEN,best,how,prixM2,vente,nomBien,ecart,foret,bois,lac,sentiers,mer,aeroport,ski} from './etat.js?v=20';
+import {actifs,ecrireAdresse} from './criteres.js?v=20';
+import {mensualite} from './pret.js?v=20';
 const CLE='pied-a-ter-selection';
 let tout={},titre='',revenir=()=>{},ouvrir=()=>{};
 try{const t=JSON.parse(localStorage.getItem(CLE));if(t&&typeof t==='object')tout=t}catch(e){/* stockage refusé : la sélection dure le temps de la visite */}

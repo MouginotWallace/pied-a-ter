@@ -1,12 +1,12 @@
 // Point d'entrée : ville, liste, vues (liste, carte, sélection), adresse de la page
-import {$,el,plat,de,fr,lieux,bouton,lire,calme,moyen,dire,montrer,copier} from './outils.js?v=19';
-import {E,F,DEFAUTS,total,how,departs,debut,estPrecis,vente,prixM2,foret,lac,sentiers,mer,aeroport,ski} from './etat.js?v=19';
-import {trouver,actifs,retirer,toutRetirer,neuf,ecrireAdresse,lireAdresse} from './criteres.js?v=19';
-import * as panneau from './panneau.js?v=19';
-import * as carte from './carte.js?v=19';
-import * as choix from './selection.js?v=19';
-import * as pret from './pret.js?v=19';
-import {etiquette,faits,fiche,apercu} from './fiche.js?v=19';
+import {$,el,plat,de,fr,lieux,bouton,lire,calme,moyen,dire,montrer,copier} from './outils.js?v=20';
+import {E,F,DEFAUTS,total,how,departs,plageMatin,vente,prixM2,foret,lac,sentiers,mer,aeroport,ski} from './etat.js?v=20';
+import {trouver,actifs,retirer,toutRetirer,neuf,ecrireAdresse,lireAdresse} from './criteres.js?v=20';
+import * as panneau from './panneau.js?v=20';
+import * as carte from './carte.js?v=20';
+import * as choix from './selection.js?v=20';
+import * as pret from './pret.js?v=20';
+import {etiquette,faits,fiche,apercu} from './fiche.js?v=20';
 const PAGE=30;
 let shown=PAGE,retour=null,tour=0;
 
@@ -115,7 +115,8 @@ function arrivee(id){
  panneau.gares();panneau.nettoyer();carte.arriver();
  document.title=`${V.nom}, arrivée ${d} : à combien de minutes voulez-vous vivre ? | Pied-à-TER`;
  $('csv').href=`villes/${V.id}/communes${A?'-'+ARR[A].id:''}.csv`;$('csv').textContent=`télécharger la liste de ${V.nom}, arrivée ${d} (CSV)`;
- $('mtrain').textContent=ARR[A].trains?`C'est la durée habituelle des trajets les plus rapides pour arriver entre ${debut()} et 9 h 30, le mardi 12 janvier 2027, d'après les horaires de la SNCF. Seuls les trains régionaux comptent : ni métro, ni tram, ni car, ni TGV.`:(estPrecis()?'C\'est la durée habituelle des trajets les plus rapides entre 6 h et 9 h 30, le mardi 12 janvier 2027.':'C\'est la durée habituelle des trajets les plus rapides pour arriver entre 7 h 30 et 9 h 30, le mardi 12 janvier 2027. Ces temps sont estimés\u00a0: comptez quelques minutes d\'écart.')+` Le métro ou le tram est compté quand le train n'arrive pas à ${d}.`;
+ // trains : ville calculée avec les trains seuls, parce que le métro et le tram n'y font pas gagner de temps
+ $('mtrain').textContent=`C'est la durée habituelle des trajets les plus rapides ${plageMatin()}, le mardi 12 janvier 2027, d'après les horaires officiels. ${ARR[A].trains?'Seuls les trains régionaux comptent\u00a0: ni métro, ni tram, ni car, ni TGV.':'Le métro et le tram comptent aussi, avec la marche pour changer\u00a0; ni bus, ni car, ni TGV.'}`;
  $('ligne').classList.add('neuf');setTimeout(()=>$('ligne').classList.remove('neuf'),700);
  lancer();carte.apresArrivee();
 }
@@ -124,7 +125,7 @@ async function ville(id,arr,gare=''){
  const poser=()=>{const i=E.G.findIndex(g=>g.nom===gare&&g.a[Math.max(0,E.ARR.findIndex(a=>a.id===arr))]);F.gare=gare&&i>=0?String(i):''};
  if(E.V===v&&E.C){poser();arrivee(arr);return}
  $('resultats').setAttribute('aria-busy','true');if(E.C)fermer(false);$('res').textContent=`Chargement de ${v.nom}…`;dire(`Chargement de ${v.nom}`,0);
- const [d,geo]=await Promise.all(['data','geo'].map(f=>lire(`villes/${v.id}/${f}.json?v=19`)));
+ const [d,geo]=await Promise.all(['data','geo'].map(f=>lire(`villes/${v.id}/${f}.json?v=20`)));
  if(n!==tour)return;
  if(E.V){$('q').value='';fermerApercu()}
  E.V=v;E.sel=E.dernier=null;E.rows=[];E.par=new Map();
@@ -157,7 +158,7 @@ async function start(){
  // La page est vide tant que les données n'arrivent pas : sans cela, recharger mène en bas de page
  history.scrollRestoration='manual';
  document.body.dataset.vue='liste';
- E.IDX=await lire('villes/index.json?v=19');
+ E.IDX=await lire('villes/index.json?v=20');
  $('ville').append(...[...E.IDX].sort((a,b)=>a.nom.localeCompare(b.nom,'fr')).map(v=>{const o=el('option',v.nom);o.value=v.id;return o}));
  $('ville').addEventListener('change',()=>aller($('ville').value,''));
  $('arr').addEventListener('change',()=>aller(E.V.id,$('arr').selectedIndex?$('arr').value:''));

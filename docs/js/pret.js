@@ -1,6 +1,6 @@
 // Budget possible avec un prêt. Rien n'est enregistré ni envoyé : les montants restent dans la page ouverte.
-import {$,el,euros,fr} from './outils.js?v=19';
-import {E,F} from './etat.js?v=19';
+import {$,el,euros,fr} from './outils.js?v=20';
+import {E,F} from './etat.js?v=20';
 const EFFORT=.35,NOTAIRE=.08;
 const lu=i=>{const v=parseFloat($(i).value.replace(/[\s\u00a0€%]/g,'').replace(',','.'));return Number.isFinite(v)&&v>=0?v:0};
 // Part du capital remboursée chaque mois, intérêts compris

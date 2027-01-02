@@ -1,5 +1,5 @@
 // État de la page et lecture des données. F : réglages de la personne ; E : ville affichée, gares, communes, résultats.
-import {fr} from './outils.js?v=19';
+import {fr} from './outils.js?v=20';
 export const DEFAUTS={t:60,car:20,gare:'',dir:false,dep:0,bien:'m',pi:0,bud:[null,null],m2:[null,null],surf:[null,null],ter:[null,null],pop:[],dpt:'',eq:[],loin:0,foret:'',bois:0,lac:'',sen:0,mer:'',aero:'',grand:false,ski:''};
 export const F=structuredClone(DEFAUTS);
 export const E={IDX:[],V:null,ARR:[],A:0,G:[],C:null,rows:[],par:new Map(),sel:null,dernier:null,q:'',tri:'t',mode:'t',pret:null,noms:[],lieux:[],aeroports:[],stations:[]};
@@ -9,11 +9,7 @@ export const total=()=>F.t>=80?999:F.t;
 // Les trois couronnes de la charte, puis « plus loin »
 export const classe=t=>t<=30?1:t<=45?2:t<=60?3:4;
 export const how=g=>g.corr===0?'direct':g.corr+' correspondance'+(g.corr>1?'s':'');
-const precis=()=>E.V.id==='lyon'&&E.A===0;
-// Trains seulement : horaires calculés avec le fichier de la SNCF, sans métro ni tram
-export const debut=()=>E.ARR[E.A].trains?'7 h 20':'7 h 30';
-export const plageMatin=()=>precis()?'entre 6 h et 9 h 30':`pour arriver entre ${debut()} et 9 h 30`;
-export const estPrecis=precis;
+export const plageMatin=()=>'pour arriver entre 7 h 20 et 9 h 30';
 export const departs=g=>`${g.n} ${g.n>1?'départs':'départ'} ${plageMatin()}`;
 export const best=c=>c.o.find(([i,d])=>d<=F.car&&(F.gare===''||i===+F.gare)&&(!F.dir||E.G[i].corr===0));
 

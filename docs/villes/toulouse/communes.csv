@@ -1,661 +1,672 @@
 ﻿Commune;Code postal;Département;Habitants;Gare conseillée;Voiture (min max);Gare vers Toulouse Matabiau (min);Voiture + train (min max);Trajet;Départs utiles le matin;Autres gares à 20 min ou moins;Prix médian maison (€/m²);Ventes de maisons;Prix médian appartement (€/m²);Ventes d'appartements;Écoles;Collèges;Supermarchés;Épiceries et supérettes;Boulangeries;Médecins généralistes;Pharmacies;Crèches;Prix médian d'une maison (k€);Surface médiane d'une maison (m²);Terrain médian (m²);Prix médian d'un appartement (k€);Forêt publique (km);Part boisée (%);Lac ou étang (km);Sentiers balisés à 5 km ou moins (km);Mer (km);Aéroport (min max);Station de ski (min max)
-Montrabé;31850;31;4473;Montrabé;5;7;12;direct;6;Gragnague (15 min), Montastruc-la-Conseillère (20 min);3564;135;2918;149;2;1;1;0;2;4;1;2;383;109;724;152;13;5;9;49;;25;110
-Beaupuy;31850;31;1283;Montrabé;10;7;17;direct;6;Gragnague (15 min), Montastruc-la-Conseillère (20 min);3162;30;;0;2;0;0;0;0;1;0;0;403;124;1009;;13;17;9;43;;30;120
-Mondouzil;31850;31;210;Montrabé;10;7;17;direct;6;Montastruc-la-Conseillère (20 min), Gragnague (20 min);4407;9;;0;0;0;0;0;0;4;0;0;397;96;2274;;14;17;10;44;;30;120
-Pin-Balma;31130;31;1081;Montrabé;10;7;17;direct;6;Gragnague (15 min);3935;34;4304;21;0;0;0;0;0;0;0;0;587;160;2000;165;15;16;9;59;;30;110
-Rouffiac-Tolosan;31180;31;2363;Montrabé;10;7;17;direct;6;Gragnague (15 min), Montastruc-la-Conseillère (20 min);3563;106;2395;81;2;0;0;0;2;1;1;1;475;129;1200;91;11;7;8;30;;30;120
-Saint-Jean;31240;31;11261;Montrabé;10;7;17;direct;6;Gragnague (15 min), Montastruc-la-Conseillère (20 min);3167;474;3098;274;4;1;2;1;3;27;3;2;310;99;463;144;12;5;7;35;;25;120
-Saint-Orens-de-Gameville;31650;31;14646;Labège Innopole;10;8;18;direct;5;Labège Village (10 min), Escalquens (15 min);3350;482;3089;448;6;2;5;3;10;22;4;5;330;95;600;161;19;2;10;66;;35;110
-Labège;31670;31;4392;Labège Village;5;14;19;direct;3;Labège Innopole (10 min), Escalquens (10 min), Montlaur (20 min);3515;101;3105;30;4;0;1;3;8;8;2;5;376;109;786;220;17;5;10;76;;35;110
-Muret;31600;31;26079;Muret;5;15;20;direct;8;Portet Saint-Simon (20 min), Le Fauga (15 min), Longages - Noé (20 min);2667;793;2131;914;15;3;6;8;15;35;9;4;252;96;626;109;8;10;3;21;;35;90
-Portet-sur-Garonne;31120;31;9782;Portet Saint-Simon;10;11;21;direct;10;Pins-Justaret (15 min);2965;341;2478;115;7;1;2;7;9;11;3;1;278;93;506;120;15;6;5;60;;30;100
-Castelmaurou;31180;31;4524;Montrabé;15;7;22;direct;6;Gragnague (10 min), Montastruc-la-Conseillère (15 min);3300;189;;4;2;0;0;0;2;4;1;0;351;106;826;;10;20;9;24;;30;120
-Flourens;31130;31;2084;Montrabé;15;7;22;direct;6;Labège Innopole (20 min), Labège Village (20 min);3377;78;3282;19;2;0;1;0;1;5;1;1;378;108;709;169;18;13;9;48;;35;110
-L'Union;31240;31;12638;Montrabé;15;7;22;direct;6;Gragnague (15 min);3308;574;3264;168;5;1;4;2;8;15;5;6;335;100;514;166;13;2;5;40;;25;110
-Lavalette;31590;31;793;Montrabé;15;7;22;direct;6;Gragnague (15 min), Montastruc-la-Conseillère (20 min);3256;34;;2;2;0;0;0;0;0;0;1;335;113;1577;;14;13;8;40;;35;120
-Mons;31280;31;1861;Montrabé;15;7;22;direct;6;;3738;47;3472;5;1;0;0;0;0;1;0;0;477;130;1047;;17;13;10;44;;35;110
-Montastruc-la-Conseillère;31380;31;3708;Montastruc-la-Conseillère;5;17;22;direct;7;Gragnague (10 min), Montrabé (20 min), Les Cauquillous (20 min);2929;161;2589;21;3;1;0;2;6;12;1;1;329;120;808;148;5;9;5;19;;35;120
-Saint-Jean-Lherm;31380;31;443;Montastruc-la-Conseillère;5;17;22;direct;7;Gragnague (10 min), Montrabé (20 min), Les Cauquillous (20 min);3019;10;;0;0;0;0;0;0;0;0;0;582;189;2991;;7;11;3;22;;35;120
-Saint-Marcel-Paulel;31590;31;483;Montrabé;15;7;22;direct;6;Gragnague (10 min), Montastruc-la-Conseillère (15 min);2600;15;;0;0;0;0;0;0;0;0;0;341;136;1613;;11;13;5;36;;35;120
-Garidech;31380;31;1893;Gragnague;5;18;23;direct;3;Montastruc-la-Conseillère (10 min), Montrabé (20 min), Saint-Sulpice (Tarn) (20 min), Rabastens - Coufouleux (20 min), Les Cauquillous (20 min);2810;71;2440;5;2;0;2;0;3;1;1;1;276;105;479;187;6;4;7;20;;30;120
-Gragnague;31380;31;2553;Gragnague;5;18;23;direct;3;Montrabé (15 min), Montastruc-la-Conseillère (10 min);3182;101;2848;27;1;0;1;0;1;4;0;0;353;106;842;174;9;10;5;20;;30;110
-Saint-Jory;31790;31;8662;Saint-Jory;5;18;23;direct;6;Castelnau-d'Estrétefonds (15 min);2884;280;2712;127;5;2;2;2;5;10;2;3;260;96;752;139;9;7;5;6;;30;120
-Auzielle;31650;31;1635;Labège Village;10;14;24;direct;3;Escalquens (15 min), Labège Innopole (20 min), Montlaur (20 min);3178;74;3407;11;1;0;0;1;0;0;1;0;366;112;747;164;17;7;7;50;;40;110
-Escalquens;31750;31;6924;Labège Village;10;14;24;direct;3;Escalquens (10 min), Labège Innopole (20 min), Montlaur (15 min), Baziège (20 min);3372;234;3047;149;2;1;2;0;4;5;2;4;351;102;699;166;15;2;8;66;;40;100
-Belberaud;31450;31;1597;Escalquens;10;15;25;direct;5;Montlaur (10 min), Labège Village (15 min), Labège Innopole (20 min), Baziège (20 min);3103;54;3263;14;1;0;1;1;0;1;0;0;354;122;950;190;14;5;8;76;;40;100
-Cugnaux;31270;31;20662;Portet Saint-Simon;15;11;26;direct;10;;2876;650;2579;663;9;1;6;6;12;27;5;9;275;96;485;138;12;3;3;33;;35;100
-Montgiscard;31450;31;2587;Montlaur;5;21;26;direct;3;Baziège (10 min), Labège Village (20 min), Escalquens (20 min), Villenouvelle (15 min), Villefranche-de-Lauragais (20 min);2775;135;2396;10;2;0;1;1;2;7;1;1;285;101;509;160;9;5;11;65;;35;100
-Montlaur;31450;31;1791;Montlaur;5;21;26;direct;3;Escalquens (10 min), Labège Village (15 min), Labège Innopole (20 min), Baziège (15 min), Villefranche-de-Lauragais (20 min), Villenouvelle (20 min);3288;78;2782;5;2;0;0;0;1;0;0;1;308;97;675;173;12;4;9;77;;35;100
-Roques;31120;31;5436;Portet Saint-Simon;15;11;26;direct;10;Muret (15 min), Pins-Justaret (15 min), Venerque - Vernet (20 min);2865;193;2725;136;3;0;1;1;3;7;1;3;262;95;519;132;12;2;3;46;;30;100
-Roquettes;31120;31;4280;Portet Saint-Simon;15;11;26;direct;10;Pins-Justaret (15 min), Muret (20 min), Venerque - Vernet (20 min);2881;160;2444;87;2;0;0;1;1;5;1;1;300;104;787;120;11;1;2;38;;30;100
-Villeneuve-Tolosane;31270;31;11044;Portet Saint-Simon;15;11;26;direct;10;Muret (20 min), Pins-Justaret (20 min);2856;430;2500;193;5;1;1;1;4;7;3;4;264;90;521;139;11;1;2;27;;35;100
-Balma;31130;31;17772;Montrabé;20;7;27;direct;6;Labège Innopole (20 min), Gragnague (20 min);4135;464;3383;726;7;1;4;5;11;23;5;8;450;111;621;198;18;4;8;69;;25;100
-Bonrepos-Riquet;31590;31;324;Montastruc-la-Conseillère;10;17;27;direct;7;Gragnague (10 min), Montrabé (20 min);3105;14;;0;0;0;0;0;1;0;0;0;357;112;937;;10;7;3;28;;35;120
-Clermont-le-Fort;31810;31;531;Pins-Justaret;10;17;27;direct;5;Venerque - Vernet (10 min), Portet Saint-Simon (20 min);2665;24;;0;1;0;0;0;0;0;0;0;428;130;1423;;16;21;6;52;;35;100
-Drémil-Lafage;31280;31;2608;Montrabé;20;7;27;direct;6;;3162;96;3284;19;2;0;0;2;1;2;1;1;370;116;1057;215;18;12;7;25;;40;120
-Gauré;31590;31;464;Montrabé;20;7;27;direct;6;Montastruc-la-Conseillère (20 min), Gragnague (20 min);2856;19;;0;1;0;0;0;0;0;0;0;311;100;2010;;18;9;5;17;;40;120
-Gémil;31380;31;483;Montastruc-la-Conseillère;10;17;27;direct;7;Montrabé (20 min), Gragnague (15 min), Saint-Sulpice (Tarn) (20 min), Les Cauquillous (20 min);2852;18;;1;0;0;0;0;0;0;0;0;280;114;894;;3;3;6;15;;30;120
-Lacroix-Falgarde;31120;31;2030;Pins-Justaret;10;17;27;direct;5;Portet Saint-Simon (20 min), Venerque - Vernet (20 min);3386;81;3095;27;2;0;1;0;1;2;1;1;455;130;1145;161;15;8;6;63;;35;110
-Lapeyrouse-Fossat;31180;31;3043;Montrabé;20;7;27;direct;6;Gragnague (15 min), Montastruc-la-Conseillère (20 min);3178;126;;4;1;0;1;0;2;5;1;1;376;122;1615;;9;11;9;19;;35;120
-Launaguet;31140;31;9173;Montrabé;20;7;27;direct;6;Gragnague (20 min);2886;312;2567;272;5;1;3;2;5;5;2;3;263;90;374;129;13;4;4;53;;25;110
-Montpitol;31380;31;335;Montastruc-la-Conseillère;10;17;27;direct;7;Gragnague (15 min), Saint-Sulpice (Tarn) (20 min), Les Cauquillous (20 min);2934;18;;1;1;0;0;0;0;0;0;0;329;120;2745;;8;9;0;19;;35;120
-Pins-Justaret;31860;31;4378;Pins-Justaret;10;17;27;direct;5;Portet Saint-Simon (20 min), Venerque - Vernet (20 min);2857;187;2440;75;1;1;2;1;1;8;2;1;266;90;623;108;12;0;4;44;;35;100
-Pinsaguel;31120;31;2786;Pins-Justaret;10;17;27;direct;5;Portet Saint-Simon (15 min), Venerque - Vernet (20 min);2716;141;2852;61;2;0;1;0;4;5;1;2;274;94;556;155;13;7;4;54;;30;100
-Quint-Fonsegrives;31130;31;6133;Montrabé;20;7;27;direct;6;Labège Innopole (20 min), Labège Village (20 min);3499;266;3633;144;2;1;0;2;4;18;2;4;348;99;487;209;20;8;11;62;;30;110
-Roquesérière;31380;31;942;Montastruc-la-Conseillère;10;17;27;direct;7;Gragnague (15 min), Saint-Sulpice (Tarn) (15 min), Les Cauquillous (15 min), Rabastens - Coufouleux (20 min);2723;43;;0;1;0;0;0;0;0;0;0;316;109;1187;;5;18;4;16;;35;120
-Saint-Pierre;31590;31;268;Montrabé;20;7;27;direct;6;Montastruc-la-Conseillère (20 min), Gragnague (20 min);2815;8;;0;0;0;0;0;0;0;0;0;253;110;2144;;16;11;4;20;;35;120
-Vallesvilles;31570;31;462;Montrabé;20;7;27;direct;6;;3338;13;;0;1;0;0;0;0;0;0;2;372;118;1803;;20;19;5;5;;40;120
-Venerque;31810;31;2974;Venerque - Vernet;5;22;27;direct;5;Pins-Justaret (15 min);2850;140;1648;9;2;0;1;1;3;7;2;1;272;98;900;158;14;13;4;42;;45;100
-Verfeil;31590;31;3954;Montrabé;20;7;27;direct;6;Montastruc-la-Conseillère (15 min), Gragnague (15 min), Les Cauquillous (20 min), Lavaur (20 min);2628;206;2231;18;3;3;1;2;3;7;1;1;275;98;887;110;13;9;3;17;;35;120
-Vernet;31810;31;3381;Venerque - Vernet;5;22;27;direct;5;Pins-Justaret (15 min), Auterive (20 min);2764;152;;4;2;1;3;1;4;5;1;1;255;96;756;;14;4;3;35;;40;100
-Villate;31860;31;1233;Pins-Justaret;10;17;27;direct;5;Venerque - Vernet (15 min), Muret (20 min);2702;34;;3;1;0;0;0;0;0;0;0;295;105;660;;12;0;5;39;;40;100
-Auzeville-Tolosane;31320;31;4665;Labège Innopole;20;8;28;direct;5;Labège Village (20 min), Escalquens (20 min);3455;86;3133;151;3;0;2;0;0;4;1;4;422;117;934;154;19;6;11;80;;35;110
-Baziège;31450;31;3583;Baziège;5;23;28;direct;5;Montlaur (10 min), Labège Village (20 min), Villenouvelle (10 min), Escalquens (20 min), Villefranche-de-Lauragais (20 min);2639;248;2000;19;2;0;0;1;3;5;1;2;237;86;353;150;7;3;10;58;;35;90
-Bazus;31380;31;603;Gragnague;10;18;28;direct;3;Montastruc-la-Conseillère (15 min), Les Cauquillous (20 min);2732;24;;0;1;0;0;0;0;0;0;0;264;106;1680;;5;11;11;18;;35;120
-Lespinasse;31150;31;3251;Saint-Jory;10;18;28;direct;6;;2827;156;2541;39;1;0;0;0;4;2;1;1;253;86;480;148;10;0;0;37;;25;110
-Montberon;31140;31;3158;Gragnague;10;18;28;direct;3;Montastruc-la-Conseillère (15 min);2929;149;2809;18;2;0;0;1;1;1;1;1;300;100;725;115;8;14;7;12;;35;120
-Ramonville-Saint-Agne;31520;31;15158;Labège Innopole;20;8;28;direct;5;Labège Village (20 min), Montlaur (20 min);3413;245;2927;715;10;1;4;6;8;16;4;9;382;111;542;164;20;4;10;83;;30;100
-Saint-Sauveur;31790;31;2243;Saint-Jory;10;18;28;direct;6;Castelnau-d'Estrétefonds (20 min);2673;77;3636;6;2;0;2;0;1;2;0;0;268;94;1001;236;6;7;5;0;;30;120
-Castanet-Tolosan;31320;31;15317;Labège Village;15;14;29;direct;3;Escalquens (15 min), Labège Innopole (20 min), Montlaur (20 min);3386;333;3119;723;9;1;3;4;11;24;4;5;370;106;576;173;18;14;13;81;;35;110
-Colomiers;31770;31;40882;Colomiers;5;24;29;direct;9;Colomiers Lycée International (10 min), Pibrac (15 min), Brax - Léguevin (20 min);3134;993;2591;1629;18;7;9;7;21;50;11;9;300;97;436;140;7;5;4;49;;20;110
-Lauzerville;31650;31;1582;Labège Village;15;14;29;direct;3;Labège Innopole (20 min), Escalquens (20 min);3614;50;;1;1;0;0;0;0;0;0;0;509;148;1071;;19;2;8;48;;35;110
-Odars;31450;31;916;Labège Village;15;14;29;direct;3;Escalquens (15 min), Labège Innopole (20 min), Montlaur (15 min), Baziège (20 min);2741;30;;0;1;0;0;0;0;0;0;1;290;106;1200;;15;7;6;52;;45;100
-Péchabou;31320;31;2449;Labège Village;15;14;29;direct;3;Escalquens (15 min), Labège Innopole (20 min), Montlaur (20 min);3486;78;2762;55;2;0;0;0;1;2;1;1;345;100;697;158;16;11;13;81;;40;110
-Deyme;31450;31;1468;Escalquens;15;15;30;direct;5;Montlaur (15 min), Labège Village (20 min), Venerque - Vernet (20 min), Baziège (20 min);3283;35;;3;1;0;0;0;1;2;0;0;402;114;1203;;13;11;12;76;;45;100
-Le Fauga;31410;31;2603;Muret;15;15;30;direct;8;Le Fauga (10 min), Portet Saint-Simon (20 min), Longages - Noé (15 min), Carbonne (20 min);2514;112;2014;16;1;0;0;0;1;1;0;0;265;102;1003;142;9;18;4;27;;35;80
-Mauzac;31410;31;1351;Muret;15;15;30;direct;8;Le Fauga (10 min), Portet Saint-Simon (20 min), Longages - Noé (10 min), Carbonne (20 min);2538;45;;0;1;0;1;2;1;1;0;0;269;106;1057;;11;14;7;26;;35;80
-Pompertuzat;31450;31;2155;Escalquens;15;15;30;direct;5;Montlaur (15 min), Labège Village (20 min), Pins-Justaret (20 min), Baziège (20 min);3268;67;3050;54;2;0;1;1;0;0;0;2;359;118;1068;174;14;10;12;76;;40;110
-Saint-Hilaire;31410;31;1807;Muret;15;15;30;direct;8;Le Fauga (10 min), Portet Saint-Simon (20 min), Longages - Noé (20 min);2730;104;2047;14;1;0;0;0;2;0;0;1;235;90;437;98;6;1;2;16;;35;90
-Saubens;31600;31;2364;Muret;15;15;30;direct;8;Pins-Justaret (15 min);2905;86;1791;12;2;0;0;1;1;3;0;1;337;110;1336;104;10;2;3;23;;40;100
-Seysses;31600;31;10539;Muret;15;15;30;direct;8;Portet Saint-Simon (20 min), Le Fauga (20 min);2619;379;2433;197;5;1;1;1;7;7;2;2;250;97;645;119;7;4;2;16;;35;90
-Ayguesvives;31450;31;2812;Montlaur;10;21;31;direct;3;Baziège (10 min), Villenouvelle (10 min), Escalquens (20 min), Villefranche-de-Lauragais (20 min);2763;144;2566;5;1;1;2;0;2;2;1;1;276;96;626;;6;6;10;44;;35;90
-Belbèze-de-Lauragais;31450;31;125;Montlaur;10;21;31;direct;3;Baziège (15 min), Venerque - Vernet (20 min), Villenouvelle (20 min);;;;;0;0;0;0;0;0;0;0;;;;;8;13;11;55;;40;90
-Donneville;31450;31;1139;Montlaur;10;21;31;direct;3;Escalquens (15 min), Labège Village (20 min), Baziège (15 min), Villenouvelle (20 min);2804;45;;0;1;0;0;0;0;0;0;1;330;106;892;;11;1;12;64;;40;100
-Fourquevaux;31450;31;851;Montlaur;10;21;31;direct;3;Escalquens (15 min), Labège Village (20 min), Baziège (15 min), Villenouvelle (20 min);2719;42;;1;1;0;0;1;1;0;0;0;295;117;872;;12;7;5;54;;40;100
-Frouzins;31270;31;9805;Portet Saint-Simon;20;11;31;direct;10;Muret (20 min), Pins-Justaret (20 min);2899;306;2667;191;4;1;1;1;7;8;2;1;270;96;592;134;9;7;1;18;;40;90
-Saint-Sulpice-la-Pointe;81370;81;9719;Saint-Sulpice (Tarn);5;26;31;direct;8;Montastruc-la-Conseillère (20 min), Gragnague (20 min), Rabastens - Coufouleux (15 min), Les Cauquillous (15 min);2602;499;2153;66;4;2;5;7;9;7;2;3;249;96;621;105;7;10;9;14;;40;
-Aureville;31320;31;1048;Pins-Justaret;15;17;32;direct;5;Venerque - Vernet (15 min), Montlaur (20 min);3333;37;;0;1;0;0;0;0;0;0;0;394;140;1290;;18;8;9;84;;40;110
-Azas;31380;31;675;Montastruc-la-Conseillère;15;17;32;direct;7;Gragnague (20 min), Saint-Sulpice (Tarn) (15 min), Les Cauquillous (15 min), Rabastens - Coufouleux (20 min);2455;41;;0;1;0;0;0;0;0;0;0;334;126;2501;;8;16;4;10;;40;
-Espanès;31450;31;273;Pins-Justaret;15;17;32;direct;5;Venerque - Vernet (15 min), Montlaur (20 min);2555;11;;0;0;0;0;0;0;0;0;0;264;96;1784;;14;18;7;66;;40;100
-Garrigues;81500;81;333;Montastruc-la-Conseillère;15;17;32;direct;7;Gragnague (20 min), Saint-Sulpice (Tarn) (20 min), Les Cauquillous (15 min), Lavaur (15 min);2333;13;;0;1;0;0;0;0;0;0;1;272;112;1735;;13;9;4;0;;40;
-Goyrans;31120;31;867;Pins-Justaret;15;17;32;direct;5;Venerque - Vernet (15 min);3952;31;;3;2;0;0;0;0;0;0;0;533;134;2262;;16;25;8;79;;40;110
-Grépiac;31190;31;1017;Venerque - Vernet;10;22;32;direct;5;Pins-Justaret (20 min), Auterive (20 min);2538;62;;0;1;0;0;1;0;0;0;0;250;106;1025;;11;11;2;21;;45;100
-Labarthe-sur-Lèze;31860;31;6585;Venerque - Vernet;10;22;32;direct;5;Pins-Justaret (15 min);2888;235;2417;52;3;1;2;0;7;16;2;1;282;97;731;139;13;4;5;33;;40;100
-Paulhac;31380;31;1256;Montastruc-la-Conseillère;15;17;32;direct;7;Gragnague (20 min), Saint-Sulpice (Tarn) (20 min);2663;71;;3;1;0;0;0;0;0;0;0;305;106;1831;;0;14;10;17;;40;120
-Rebigue;31320;31;505;Pins-Justaret;15;17;32;direct;5;Escalquens (20 min), Montlaur (20 min), Venerque - Vernet (20 min);3583;27;;0;0;0;0;0;0;0;0;0;511;134;2520;;17;15;10;94;;40;110
-Saint-Agnan;81500;81;304;Montastruc-la-Conseillère;15;17;32;direct;7;Gragnague (20 min), Les Cauquillous (10 min), Saint-Sulpice (Tarn) (20 min), Rabastens - Coufouleux (20 min), Lavaur (15 min);2528;16;;0;1;0;0;0;0;0;0;0;239;104;798;;14;5;5;0;;45;
-Bruguières;31150;31;6202;Saint-Jory;15;18;33;direct;6;;2912;279;2566;124;3;0;1;1;3;8;2;2;284;98;670;135;8;10;3;20;;25;120
-Gagnac-sur-Garonne;31150;31;3198;Saint-Jory;15;18;33;direct;6;;2963;89;2531;145;2;0;2;0;1;4;1;1;280;98;639;140;9;16;0;51;;20;120
-Gargas;31620;31;785;Gragnague;15;18;33;direct;3;Montastruc-la-Conseillère (20 min), Saint-Jory (20 min);2732;28;;0;1;0;0;0;0;0;0;0;330;108;1763;;4;9;9;17;;40;
-Labastide-Saint-Sernin;31620;31;1925;Gragnague;15;18;33;direct;3;Montastruc-la-Conseillère (20 min);2721;92;2646;12;1;0;0;0;1;6;1;0;273;100;900;169;6;28;7;17;;35;120
-Mauremont;31290;31;349;Baziège;10;23;33;direct;5;Montlaur (15 min), Villenouvelle (10 min), Villefranche-de-Lauragais (15 min);2494;20;;0;1;0;0;0;1;0;0;0;321;105;2200;;7;7;7;33;;45;100
-Pechbonnieu;31140;31;4922;Gragnague;15;18;33;direct;3;Montastruc-la-Conseillère (20 min);2888;213;2839;46;2;1;1;1;4;2;1;1;287;96;578;138;10;13;6;31;;35;120
-Saint-Geniès-Bellevue;31180;31;2495;Gragnague;15;18;33;direct;3;Montastruc-la-Conseillère (20 min);3046;92;2712;53;1;0;0;1;1;0;1;1;308;101;784;119;11;12;6;34;;30;120
-Villariès;31380;31;921;Gragnague;15;18;33;direct;3;Montastruc-la-Conseillère (20 min);2597;45;;0;1;0;0;0;0;1;0;0;305;112;1372;;5;6;10;27;;40;120
-Aigrefeuille;31280;31;1369;Labège Village;20;14;34;direct;3;;3437;57;3413;9;2;0;0;0;1;0;0;0;450;122;1064;243;19;7;6;31;;40;110
-Auterive;31190;31;10456;Auterive;5;29;34;direct;5;Venerque - Vernet (20 min), Cintegabelle (15 min);2270;447;1810;289;6;1;5;6;9;13;3;5;220;95;631;83;6;4;7;7;;55;100
-Mervilla;31320;31;303;Labège Village;20;14;34;direct;3;Escalquens (20 min), Pins-Justaret (20 min), Montlaur (20 min);3619;13;;0;0;0;0;0;0;0;0;0;516;142;3890;;18;23;11;91;;35;110
-Sainte-Foy-d'Aigrefeuille;31570;31;2576;Labège Village;20;14;34;direct;3;Montlaur (20 min);3433;90;2777;14;1;0;0;1;1;3;0;2;400;116;1170;152;16;7;4;33;;45;110
-Capens;31410;31;637;Muret;20;15;35;direct;8;Longages - Noé (10 min), Le Fauga (20 min), Carbonne (20 min), Cazères (20 min);2370;22;;0;1;0;1;0;0;0;0;0;232;102;912;;12;12;7;27;;40;70
-Castelnau-d'Estrétefonds;31620;31;7003;Castelnau-d'Estrétefonds;10;25;35;direct;9;Saint-Jory (15 min), Grisolles (15 min);2740;332;2377;237;4;1;2;4;6;5;1;2;280;99;768;107;8;18;9;0;;35;120
-Corronsac;31450;31;901;Escalquens;20;15;35;direct;5;Pins-Justaret (20 min), Montlaur (20 min), Venerque - Vernet (20 min);3273;33;;3;1;0;0;0;0;0;0;0;388;124;1846;;14;14;10;74;;40;100
-Eaunes;31600;31;6539;Muret;20;15;35;direct;8;Pins-Justaret (20 min), Venerque - Vernet (20 min), Longages - Noé (20 min);2710;319;2291;152;3;0;2;2;3;6;1;1;277;98;891;116;11;15;4;34;;45;90
-Grenade;31330;31;9062;Castelnau-d'Estrétefonds;10;25;35;direct;9;Saint-Jory (20 min), Grisolles (15 min);2559;381;2075;192;6;1;3;4;9;6;3;3;245;96;376;120;5;10;10;0;;30;
-Grisolles;82170;82;4214;Grisolles;5;30;35;direct;5;Castelnau-d'Estrétefonds (15 min), Dieupentale (15 min), Montbartier (20 min);2166;216;1977;29;2;1;1;1;3;5;1;1;204;94;578;102;10;13;15;0;;45;
-Labastidette;31600;31;2930;Muret;20;15;35;direct;8;Le Fauga (20 min);2629;99;2273;32;2;0;0;1;1;4;1;1;268;102;900;89;0;20;5;4;;40;90
-Lamasquère;31600;31;1682;Muret;20;15;35;direct;8;Le Fauga (20 min);2507;96;;0;1;0;0;1;1;0;0;1;271;102;905;;2;10;5;3;;40;90
-Lherm;31600;31;3880;Muret;20;15;35;direct;8;Le Fauga (15 min), Longages - Noé (20 min);2536;181;2000;16;2;1;1;0;5;3;1;1;263;106;1030;110;3;9;5;0;;45;90
-Marquefave;31390;31;991;Muret;20;15;35;direct;8;Longages - Noé (10 min), Le Fauga (15 min), Carbonne (15 min);2324;62;;0;1;0;0;0;0;0;0;1;249;100;1938;;11;13;5;28;;45;80
-Montaut;31410;31;578;Muret;20;15;35;direct;8;Longages - Noé (10 min), Le Fauga (15 min), Carbonne (20 min);2357;18;;0;0;0;0;0;1;0;0;0;287;120;2500;;12;8;9;23;;45;80
-Ondes;31330;31;822;Castelnau-d'Estrétefonds;10;25;35;direct;9;Saint-Jory (20 min), Grisolles (15 min), Dieupentale (20 min);2658;50;;2;1;0;0;0;0;0;0;0;262;97;562;;7;7;11;0;;35;
-Pompignan;82170;82;1866;Grisolles;5;30;35;direct;5;Castelnau-d'Estrétefonds (10 min), Saint-Jory (20 min), Dieupentale (15 min), Montbartier (20 min);2430;96;;0;1;0;0;0;2;2;0;1;241;100;1307;;10;25;14;0;;40;
-Saint-Clar-de-Rivière;31600;31;1720;Muret;20;15;35;direct;8;;2626;80;2164;12;2;0;0;1;1;0;0;0;255;99;662;126;0;20;3;3;;40;90
-Saint-Rome;31290;31;57;Villenouvelle;5;30;35;direct;3;Villefranche-de-Lauragais (10 min), Baziège (15 min), Montlaur (20 min);;;;;0;0;0;0;0;0;0;0;;;;;3;2;7;19;;45;90
-Saint-Rustice;31620;31;439;Castelnau-d'Estrétefonds;10;25;35;direct;9;Grisolles (10 min), Saint-Jory (20 min), Dieupentale (20 min);2366;27;;0;1;0;0;0;0;0;0;0;254;100;2308;;10;7;12;0;;35;
-Villefranche-de-Lauragais;31290;31;5072;Villefranche-de-Lauragais;5;30;35;direct;5;Montlaur (20 min), Villenouvelle (15 min), Baziège (20 min), Avignonet-Lauragais (20 min);2697;259;1910;31;4;1;5;4;7;7;3;1;253;94;427;129;6;2;7;19;;45;100
-Villenouvelle;31290;31;1487;Villenouvelle;5;30;35;direct;3;Baziège (10 min), Montlaur (15 min), Villefranche-de-Lauragais (10 min);2375;81;;2;1;0;0;1;1;4;0;1;233;94;443;;4;4;9;35;;40;100
-Labastide-Beauvoir;31450;31;1254;Montlaur;15;21;36;direct;3;Escalquens (20 min), Baziège (15 min), Villenouvelle (15 min), Villefranche-de-Lauragais (20 min);2755;40;1879;5;1;0;0;1;0;4;0;0;288;100;948;;10;11;6;42;;45;100
-Lavernose-Lacasse;31410;31;3798;Le Fauga;10;26;36;direct;4;Muret (20 min), Longages - Noé (15 min), Carbonne (20 min);2495;225;2146;31;2;0;1;0;1;6;1;1;236;95;571;104;8;6;5;14;;40;80
-Longages;31410;31;3392;Longages - Noé;5;31;36;direct;4;Le Fauga (15 min), Carbonne (20 min);2304;182;1876;24;3;1;1;0;3;3;1;1;223;94;758;97;11;11;6;22;;45;80
-Montbrun-Lauragais;31450;31;730;Montlaur;15;21;36;direct;3;Pins-Justaret (20 min), Venerque - Vernet (20 min), Baziège (20 min);2903;36;;0;1;0;0;0;1;0;0;0;363;124;1844;;11;14;10;67;;45;100
-Montesquieu-Lauragais;31450;31;1032;Montlaur;15;21;36;direct;3;Villenouvelle (10 min), Baziège (15 min), Villefranche-de-Lauragais (15 min);2415;53;;0;1;0;0;0;1;0;0;0;240;108;1020;;2;12;7;23;;45;90
-Mézens;81800;81;536;Saint-Sulpice (Tarn);10;26;36;direct;8;Gragnague (20 min), Rabastens - Coufouleux (15 min), Les Cauquillous (20 min);2343;27;;0;1;0;0;0;0;0;0;0;246;112;848;;7;40;10;15;;40;
-Noé;31410;31;3067;Longages - Noé;5;31;36;direct;4;Muret (20 min), Le Fauga (15 min), Carbonne (15 min);2357;165;2145;10;2;1;1;1;1;3;1;0;230;95;915;97;12;10;9;28;;40;80
-Pouze;31450;31;89;Montlaur;15;21;36;direct;3;Venerque - Vernet (20 min), Baziège (20 min);;;;;0;0;0;0;0;0;0;0;;;;;10;10;9;46;;45;100
-Préserville;31570;31;786;Montlaur;15;21;36;direct;3;Labège Village (20 min), Escalquens (20 min), Baziège (20 min), Villenouvelle (20 min);3466;34;;0;1;0;0;0;0;1;0;0;407;126;1308;;14;9;3;39;;45;100
-Saint-Léon;31560;31;1265;Montlaur;15;21;36;direct;3;Venerque - Vernet (20 min), Baziège (20 min), Villefranche-de-Lauragais (20 min), Villenouvelle (20 min);2462;41;;0;1;0;0;1;0;2;0;0;244;98;982;;6;8;8;12;;45;90
-Varennes;31450;31;255;Montlaur;15;21;36;direct;3;Villenouvelle (10 min), Baziège (15 min), Villefranche-de-Lauragais (20 min);2952;13;;0;1;0;0;0;0;0;0;0;310;144;2515;;9;7;5;26;;45;100
-Auragne;31190;31;480;Venerque - Vernet;15;22;37;direct;5;Auterive (15 min), Cintegabelle (20 min);2518;8;;0;1;0;0;0;0;0;0;0;267;120;2215;;10;7;7;18;;50;100
-Buzet-sur-Tarn;31660;31;2963;Montastruc-la-Conseillère;20;17;37;direct;7;Gragnague (20 min), Saint-Sulpice (Tarn) (15 min), Les Cauquillous (15 min), Rabastens - Coufouleux (20 min);2516;168;2061;29;2;0;1;0;1;2;1;0;258;97;616;92;3;34;9;10;;35;120
-Coufouleux;81800;81;3057;Rabastens - Coufouleux;5;32;37;direct;4;Saint-Sulpice (Tarn) (15 min), Les Cauquillous (15 min), Lisle-sur-Tarn (20 min);2357;131;;1;2;0;0;0;2;4;1;2;259;106;1360;;11;6;11;22;;45;
-Issus;31450;31;655;Venerque - Vernet;15;22;37;direct;5;Pins-Justaret (20 min), Montlaur (20 min), Baziège (20 min), Auterive (20 min);2726;24;;0;1;0;0;0;0;0;0;0;297;110;1218;;11;6;7;36;;45;100
-Labruyère-Dorsa;31190;31;317;Venerque - Vernet;15;22;37;direct;5;Pins-Justaret (20 min), Auterive (20 min);2797;8;;0;0;0;0;0;0;0;0;0;288;112;823;;11;2;4;25;;50;100
-Lagardelle-sur-Lèze;31870;31;3303;Venerque - Vernet;15;22;37;direct;5;Muret (20 min), Pins-Justaret (20 min), Le Fauga (20 min), Auterive (20 min), Longages - Noé (20 min);2670;172;2156;8;2;0;0;1;1;5;1;1;261;99;627;175;13;2;2;26;;45;90
-Lugan;81500;81;419;Montastruc-la-Conseillère;20;17;37;direct;7;Saint-Sulpice (Tarn) (15 min), Les Cauquillous (10 min), Rabastens - Coufouleux (15 min), Lavaur (15 min), Lisle-sur-Tarn (20 min);2453;16;;0;1;0;0;0;0;0;0;0;248;126;3502;;11;13;5;5;;40;
-Miremont;31190;31;2838;Venerque - Vernet;15;22;37;direct;5;Pins-Justaret (20 min), Auterive (15 min), Cintegabelle (20 min);2381;134;1735;5;3;0;0;2;1;4;1;1;240;98;822;121;7;8;3;23;;50;90
-Montjoire;31380;31;1243;Montastruc-la-Conseillère;20;17;37;direct;7;Gragnague (20 min);2730;52;;0;1;0;0;0;1;0;0;0;276;103;2146;;2;19;13;21;;40;
-Noueilles;31450;31;387;Venerque - Vernet;15;22;37;direct;5;Montlaur (20 min), Baziège (20 min), Auterive (20 min);2361;11;;0;1;0;0;0;0;0;0;0;270;117;1450;;9;21;8;25;;45;100
-Pechbusque;31320;31;975;Pins-Justaret;20;17;37;direct;5;;3503;38;;0;1;0;0;0;2;2;0;2;524;134;1356;;19;17;10;85;;30;110
-Pibrac;31820;31;8977;Pibrac;5;32;37;direct;5;Colomiers Lycée International (10 min), Colomiers (15 min), Brax - Léguevin (15 min);3269;304;2830;146;6;2;2;0;6;9;3;2;390;117;750;144;3;27;7;37;;25;120
-Rabastens;81800;81;5867;Rabastens - Coufouleux;5;32;37;direct;4;Saint-Sulpice (Tarn) (15 min), Lisle-sur-Tarn (15 min), Les Cauquillous (20 min);2150;278;1935;21;2;2;2;0;9;4;2;1;225;102;674;124;10;7;12;22;;45;
-Saint-Loup-Cammas;31140;31;2334;Montastruc-la-Conseillère;20;17;37;direct;7;Gragnague (20 min);3341;85;;4;1;0;0;0;2;4;0;1;333;104;768;194;10;9;7;29;;35;120
-Vacquiers;31340;31;1492;Montastruc-la-Conseillère;20;17;37;direct;7;Gragnague (20 min);2725;48;;0;2;0;0;2;1;1;0;0;281;104;1521;;2;21;11;20;;40;
-Vieille-Toulouse;31320;31;1230;Pins-Justaret;20;17;37;direct;5;;4019;50;3781;10;1;0;0;0;1;0;0;0;760;179;5104;371;18;10;9;83;;30;110
-Vigoulet-Auzil;31320;31;1040;Pins-Justaret;20;17;37;direct;5;;3644;42;;3;1;0;0;0;0;0;0;0;601;169;2800;;19;7;10;94;;35;110
-Aucamville;31140;31;9623;Saint-Jory;20;18;38;direct;6;;2952;294;2633;502;5;1;1;1;6;12;3;4;275;90;451;128;13;0;2;69;;20;110
-Castelginest;31780;31;11271;Saint-Jory;20;18;38;direct;6;;2940;456;2655;336;4;1;2;0;4;11;3;2;274;94;490;133;11;2;3;52;;30;120
-Cépet;31620;31;2389;Gragnague;20;18;38;direct;3;Saint-Jory (20 min), Castelnau-d'Estrétefonds (20 min);2848;97;2468;39;1;0;0;1;1;4;1;1;257;90;754;120;5;23;6;5;;35;
-Fenouillet;31150;31;5784;Saint-Jory;20;18;38;direct;6;;2792;217;2391;183;3;1;3;3;4;5;1;2;248;94;498;119;10;8;1;66;;25;110
-Gratentour;31150;31;4906;Gragnague;20;18;38;direct;3;Saint-Jory (20 min);2882;237;2705;46;3;1;1;0;2;3;1;1;271;95;626;140;8;2;4;24;;30;120
-Saint-Alban;31140;31;6534;Saint-Jory;20;18;38;direct;6;;2818;223;2599;72;2;0;2;1;3;6;2;1;280;93;632;115;11;0;1;56;;30;120
-Seilh;31840;31;3356;Saint-Jory;20;18;38;direct;6;Colomiers (20 min);3130;128;3122;210;3;1;0;1;4;3;1;1;333;98;748;145;7;15;3;40;;15;110
-Tarabel;31570;31;601;Baziège;15;23;38;direct;5;Montlaur (20 min), Villenouvelle (20 min);2389;27;;0;1;0;0;0;0;0;0;0;302;111;1210;;13;5;3;19;;50;110
-Teulat;81500;81;495;Gragnague;20;18;38;direct;3;Les Cauquillous (20 min);1949;15;;0;1;0;0;0;0;0;0;1;340;131;2500;;17;4;0;5;;35;120
-Villeneuve-lès-Bouloc;31620;31;1687;Gragnague;20;18;38;direct;3;Saint-Jory (20 min), Castelnau-d'Estrétefonds (20 min);2708;75;;0;1;0;0;1;1;2;0;0;299;107;1202;;3;9;8;9;;35;
-Caujac;31190;31;869;Auterive;10;29;39;direct;5;Cintegabelle (10 min), Saverdun (20 min);2100;50;;0;1;0;0;0;0;0;0;0;203;100;764;;2;24;11;3;;60;90
-Grazac;31190;31;816;Auterive;10;29;39;direct;5;Cintegabelle (15 min), Saverdun (20 min);2155;41;;0;1;0;0;0;0;0;0;0;249;110;1615;;1;38;10;1;;60;100
-La Salvetat-Saint-Gilles;31880;31;8511;Colomiers;15;24;39;direct;9;Colomiers Lycée International (15 min), Pibrac (15 min), Brax - Léguevin (20 min);3003;331;2537;167;4;2;1;0;2;7;2;4;291;96;632;126;6;6;5;25;;25;110
-Lagrâce-Dieu;31190;31;551;Auterive;10;29;39;direct;5;Venerque - Vernet (20 min), Cintegabelle (20 min);2127;20;;1;1;0;0;0;0;0;0;0;226;100;601;;4;26;6;2;;55;90
-Mauressac;31190;31;492;Auterive;10;29;39;direct;5;Cintegabelle (15 min);2098;26;;0;1;0;0;0;0;0;0;0;242;100;563;;2;38;8;0;;55;100
-Puydaniel;31190;31;575;Auterive;10;29;39;direct;5;Venerque - Vernet (20 min), Cintegabelle (15 min);2156;36;;0;1;0;0;0;0;0;0;0;240;100;670;;3;35;7;0;;55;90
-Saint-Jean-de-Rives;81500;81;516;Les Cauquillous;5;34;39;direct;4;Saint-Sulpice (Tarn) (15 min), Rabastens - Coufouleux (20 min), Lavaur (15 min);2585;17;;0;1;0;0;0;1;0;0;0;307;120;1512;;15;13;10;0;;45;
-Tournefeuille;31170;31;30168;Colomiers;15;24;39;direct;9;;3448;949;3020;649;12;3;5;5;16;21;9;7;366;107;602;154;9;1;0;49;;20;110
-Avignonet-Lauragais;31290;31;1573;Villefranche-de-Lauragais;10;30;40;direct;5;Avignonet-Lauragais (10 min), Villenouvelle (20 min);2033;96;1822;9;1;0;0;0;2;4;0;1;199;94;457;118;11;5;4;32;;50;100
-Bouloc;31620;31;4618;Castelnau-d'Estrétefonds;15;25;40;direct;9;Saint-Jory (20 min);2652;236;2203;8;2;0;1;1;4;1;1;2;283;100;1082;145;4;25;9;3;;35;120
-Canals;82170;82;798;Grisolles;10;30;40;direct;5;Dieupentale (10 min), Castelnau-d'Estrétefonds (20 min), Montbartier (15 min);1943;40;;0;1;0;0;0;1;2;1;1;184;115;1740;;8;17;13;0;;50;
-Carbonne;31390;31;5563;Carbonne;5;35;40;direct;5;Le Fauga (20 min), Longages - Noé (20 min);2314;275;1984;74;3;1;3;3;4;9;2;2;230;100;897;86;10;11;2;31;;50;80
-Cessales;31290;31;168;Villefranche-de-Lauragais;10;30;40;direct;5;Montlaur (20 min), Villenouvelle (15 min), Baziège (20 min);;;;;1;0;0;0;0;0;0;0;;;;;10;3;6;7;;50;100
-Dieupentale;82170;82;1655;Dieupentale;5;35;40;direct;5;Grisolles (10 min), Castelnau-d'Estrétefonds (20 min), Montbartier (15 min);2080;121;1694;20;1;1;0;0;2;0;0;0;217;101;844;84;7;15;11;0;;50;
-Gardouch;31290;31;1370;Villefranche-de-Lauragais;10;30;40;direct;5;Villenouvelle (10 min), Baziège (15 min), Montlaur (20 min);2248;81;1966;23;1;0;0;1;0;5;0;0;230;97;782;121;3;10;5;15;;45;90
-Montgaillard-Lauragais;31290;31;683;Villefranche-de-Lauragais;10;30;40;direct;5;Villenouvelle (10 min), Baziège (15 min), Montlaur (20 min);2515;22;;2;1;0;0;0;0;0;0;0;292;134;1482;;6;4;9;21;;45;100
-Renneville;31290;31;573;Villefranche-de-Lauragais;10;30;40;direct;5;Montlaur (20 min), Villenouvelle (15 min), Avignonet-Lauragais (20 min);2621;28;;0;1;0;0;0;0;0;0;0;269;116;1463;;6;3;7;19;;45;100
-Vallègue;31290;31;509;Villefranche-de-Lauragais;10;30;40;direct;5;Villenouvelle (15 min), Baziège (20 min), Avignonet-Lauragais (20 min);2764;16;;0;1;0;0;0;0;0;0;0;307;107;1178;;9;4;9;12;;50;100
-Vieillevigne;31290;31;344;Villenouvelle;10;30;40;direct;3;Baziège (15 min), Montlaur (20 min), Villefranche-de-Lauragais (15 min);2162;10;;0;1;0;0;0;0;0;0;0;191;92;568;;1;4;5;14;;45;90
-Aurin;31570;31;338;Montlaur;20;21;41;direct;3;Baziège (20 min);2275;7;;0;0;0;0;0;1;0;0;0;296;164;2082;;16;7;2;2;;55;110
-Brax;31490;31;3037;Brax - Léguevin;5;36;41;direct;5;Colomiers (20 min), Pibrac (15 min), Colomiers Lycée International (20 min), Mérenvielle (20 min);3145;101;2473;24;1;0;0;2;1;4;1;0;326;109;1000;145;2;28;10;29;;30;120
-Caragoudes;31460;31;239;Montlaur;20;21;41;direct;3;Baziège (20 min), Villefranche-de-Lauragais (20 min), Villenouvelle (20 min);2137;10;;0;0;0;0;0;0;0;0;0;379;121;2237;;12;5;3;11;;50;110
-Cintegabelle;31550;31;3006;Cintegabelle;5;36;41;direct;5;Auterive (15 min), Saverdun (15 min), Le Vernet d'Ariège (20 min);2071;185;;2;5;1;0;2;3;2;1;1;200;95;962;;5;10;10;6;;60;90
-Giroussens;81500;81;1571;Saint-Sulpice (Tarn);15;26;41;direct;8;Les Cauquillous (10 min), Rabastens - Coufouleux (15 min), Lavaur (15 min), Lisle-sur-Tarn (20 min);2199;64;;0;2;1;0;0;1;0;1;0;257;119;1997;;15;29;11;0;;45;
-Lanta;31570;31;2283;Montlaur;20;21;41;direct;3;;2859;86;2479;12;2;0;1;0;4;2;1;2;344;112;898;115;18;9;2;0;;45;110
-Maureville;31460;31;296;Montlaur;20;21;41;direct;3;Baziège (20 min), Villenouvelle (20 min);2464;11;;0;0;0;0;0;0;0;0;1;332;109;2475;;15;8;3;4;;50;110
-Montclar-Lauragais;31290;31;253;Montlaur;20;21;41;direct;3;Villefranche-de-Lauragais (15 min), Villenouvelle (20 min), Avignonet-Lauragais (20 min);2595;10;;0;1;0;0;0;0;0;0;0;270;104;2000;;6;4;6;11;;45;100
-Mourvilles-Basses;31460;31;79;Montlaur;20;21;41;direct;3;Villenouvelle (15 min), Baziège (20 min), Villefranche-de-Lauragais (20 min);;;;;0;0;0;0;0;0;0;0;;;;;11;10;4;13;;50;110
-Nailloux;31560;31;4211;Montlaur;20;21;41;direct;3;Villenouvelle (15 min), Baziège (20 min), Villefranche-de-Lauragais (20 min), Cintegabelle (20 min);2260;209;1697;246;2;1;1;1;7;6;1;2;221;95;611;81;4;6;1;12;;45;90
-Roquemaure;81800;81;465;Saint-Sulpice (Tarn);15;26;41;direct;8;Rabastens - Coufouleux (20 min);2212;23;;0;1;0;0;0;1;0;0;0;265;122;3478;;5;20;13;0;;45;
-Saint-Germier;31290;31;133;Montlaur;20;21;41;direct;3;Villefranche-de-Lauragais (15 min), Villenouvelle (15 min), Baziège (20 min);;;;;0;0;0;0;0;0;0;0;;;;;11;4;4;2;;50;100
-Saint-Lieux-lès-Lavaur;81500;81;1269;Saint-Sulpice (Tarn);15;26;41;direct;8;Les Cauquillous (10 min), Rabastens - Coufouleux (15 min), Lisle-sur-Tarn (20 min), Lavaur (20 min);2486;35;;0;1;0;0;0;1;0;0;0;270;116;2068;;14;5;11;0;;45;
-Seyre;31560;31;129;Montlaur;20;21;41;direct;3;Villefranche-de-Lauragais (15 min), Villenouvelle (15 min), Baziège (20 min);2259;12;;0;0;0;0;0;0;0;0;0;263;121;2503;;3;9;2;16;;45;90
-Toutens;31460;31;430;Montlaur;20;21;41;direct;3;Villefranche-de-Lauragais (15 min), Baziège (20 min), Villenouvelle (20 min);2876;20;;0;0;0;0;0;0;0;0;0;284;105;1001;;12;5;4;4;;50;100
-Trébons-sur-la-Grasse;31290;31;505;Montlaur;20;21;41;direct;3;Villefranche-de-Lauragais (15 min), Villenouvelle (15 min), Baziège (20 min);2417;24;;0;1;0;0;0;1;0;0;0;319;112;2040;;8;7;7;11;;50;100
-Auribail;31190;31;193;Venerque - Vernet;20;22;42;direct;5;Auterive (20 min), Longages - Noé (20 min);2224;7;;0;0;0;0;0;0;0;0;0;234;108;3703;;7;12;6;15;;50;90
-Beaumont-sur-Lèze;31870;31;1647;Venerque - Vernet;20;22;42;direct;5;Le Fauga (20 min), Longages - Noé (20 min);2339;88;;1;1;0;0;1;0;0;0;0;236;109;1488;;10;12;5;33;;45;90
-Cornebarrieu;31700;31;8978;Colomiers Lycée International;15;27;42;direct;5;Colomiers (20 min), Pibrac (15 min);3022;334;2553;228;4;0;4;2;8;24;1;4;269;89;526;138;4;10;7;35;;15;110
-Loupiac;81800;81;445;Rabastens - Coufouleux;10;32;42;direct;4;Saint-Sulpice (Tarn) (20 min), Lisle-sur-Tarn (15 min), Les Cauquillous (20 min);2322;14;;0;1;1;0;0;0;0;0;0;284;109;3129;;9;13;7;12;;45;
-Mauvaisin;31190;31;233;Venerque - Vernet;20;22;42;direct;5;Cintegabelle (15 min), Auterive (20 min), Saverdun (20 min);2263;8;;0;0;0;0;0;0;0;0;0;241;140;2101;;8;8;7;6;;50;100
-Beauville;31460;31;168;Baziège;20;23;43;direct;5;Villefranche-de-Lauragais (20 min), Villenouvelle (20 min);2497;6;;0;0;0;0;0;0;0;0;0;302;126;2636;;13;4;3;8;;55;110
-Lisle-sur-Tarn;81310;81;4939;Lisle-sur-Tarn;5;38;43;direct;5;Saint-Sulpice (Tarn) (20 min), Rabastens - Coufouleux (20 min), Les Cauquillous (20 min), Gaillac (20 min);1965;242;1773;33;3;1;2;1;7;6;2;1;204;100;792;77;8;32;5;13;;50;
-Beauzelle;31700;31;8713;Colomiers;20;24;44;direct;9;;3352;203;2855;247;3;1;3;2;3;10;2;2;324;94;488;155;8;14;3;69;;15;110
-Blagnac;31700;31;27604;Colomiers;20;24;44;direct;9;;3703;575;3003;1304;9;3;6;7;16;22;8;10;360;94;388;165;10;4;2;63;;15;110
-Esperce;31190;31;296;Auterive;15;29;44;direct;5;Cintegabelle (20 min);1926;12;;0;1;0;0;0;0;0;0;0;232;101;1380;;2;22;11;0;;55;90
-Fontenilles;31470;31;5906;Colomiers;20;24;44;direct;9;Colomiers Lycée International (20 min), Pibrac (20 min), Brax - Léguevin (20 min);2784;208;2330;10;3;1;1;0;2;7;1;1;325;116;1166;122;5;11;8;33;;30;110
-Lias;32600;32;794;Colomiers;20;24;44;direct;9;Colomiers Lycée International (20 min), Mérenvielle (20 min), L'Isle-Jourdain (20 min);2774;27;;0;1;0;0;0;0;0;0;1;305;120;1211;;4;27;7;44;;30;110
-Plaisance-du-Touch;31830;31;21079;Colomiers;20;24;44;direct;9;;3101;827;2623;295;9;1;5;7;6;10;5;5;305;99;604;135;9;5;3;26;;30;110
-Pujaudran;32600;32;1750;Colomiers;20;24;44;direct;9;Colomiers Lycée International (20 min), Mérenvielle (10 min), Pibrac (20 min), Brax - Léguevin (20 min), L'Isle-Jourdain (15 min);3044;65;2789;9;2;0;0;0;1;2;1;0;329;116;1681;103;1;38;7;54;;30;110
-Aucamville;82600;82;1562;Grisolles;15;30;45;direct;5;Castelnau-d'Estrétefonds (20 min), Dieupentale (20 min);2348;75;;0;1;0;2;1;1;1;1;1;236;101;900;;5;10;11;0;;40;
-Beauteville;31290;31;193;Villefranche-de-Lauragais;15;30;45;direct;5;Villenouvelle (20 min), Avignonet-Lauragais (20 min);1452;16;;0;0;0;0;0;0;0;0;0;235;109;1982;;9;7;5;10;;50;100
-Bessens;82170;82;1470;Dieupentale;10;35;45;direct;5;Grisolles (15 min), Montbartier (15 min);2172;77;1429;5;1;0;0;0;2;0;0;1;227;101;1243;80;5;21;9;0;;50;
-Boussens;31360;31;1135;Boussens;5;40;45;direct;6;Carbonne (20 min), Martres-Tolosane (10 min), Cazères (15 min);1810;50;;4;2;0;0;1;1;2;0;1;145;84;852;90;0;30;11;32;;55;60
-Campsas;82370;82;1473;Dieupentale;10;35;45;direct;5;Grisolles (15 min), Montbartier (15 min), Montauban Ville Bourbon (20 min);2270;69;;0;1;0;0;1;0;0;0;0;235;103;2002;;5;15;15;0;;45;
-Fabas;82170;82;714;Grisolles;15;30;45;direct;5;Dieupentale (15 min), Montbartier (20 min);2273;33;;0;1;0;0;0;0;0;0;0;293;126;2003;;9;14;17;0;;50;
-Folcarde;31290;31;118;Villefranche-de-Lauragais;15;30;45;direct;5;Villenouvelle (20 min), Avignonet-Lauragais (20 min);2090;6;;0;0;0;0;0;0;0;0;0;268;110;2283;;12;5;8;25;;50;100
-Fronton;31620;31;6671;Grisolles;15;30;45;direct;5;Castelnau-d'Estrétefonds (20 min);2605;302;2081;66;4;1;2;5;6;11;2;1;273;108;1032;118;7;13;15;0;;45;
-Juzes;31540;31;73;Villefranche-de-Lauragais;15;30;45;direct;5;Villenouvelle (20 min);1999;5;;0;0;0;0;0;0;0;0;0;208;104;731;;13;4;5;13;;55;110
-Lafitte-Vigordane;31390;31;1142;Carbonne;10;35;45;direct;5;Le Fauga (20 min), Longages - Noé (20 min), Boussens (20 min), Cazères (20 min), Martres-Tolosane (20 min);2238;62;;1;2;0;0;2;1;0;0;0;210;104;1520;;5;3;3;4;;50;70
-Lagarde;31290;31;432;Villefranche-de-Lauragais;15;30;45;direct;5;Villenouvelle (20 min);2382;26;;0;1;0;0;0;1;0;0;0;234;100;575;;7;6;5;1;;50;100
-Larra;31330;31;2273;Castelnau-d'Estrétefonds;20;25;45;direct;9;;2493;97;;0;2;0;0;0;4;4;0;0;276;114;1470;;0;16;7;0;;35;
-Lavaur;81500;81;10965;Lavaur;5;40;45;direct;4;Les Cauquillous (15 min), Damiatte - Saint-Paul (20 min);2208;514;1786;181;8;1;6;5;10;10;4;3;220;97;616;93;20;12;7;10;;50;
-Lavelanet-de-Comminges;31220;31;653;Carbonne;10;35;45;direct;5;Le Fauga (20 min), Cazères (10 min), Longages - Noé (20 min), Boussens (15 min), Martres-Tolosane (15 min);1871;32;;0;1;0;0;0;0;0;0;0;181;108;1287;;5;3;5;23;;50;70
-Lux;31290;31;342;Villefranche-de-Lauragais;15;30;45;direct;5;Villenouvelle (20 min);2186;17;;0;1;0;0;0;0;0;0;0;325;137;1220;;12;5;7;10;;50;100
-Monbéqui;82170;82;665;Dieupentale;10;35;45;direct;5;Grisolles (20 min), Montbartier (15 min);2024;43;;0;1;0;0;0;0;0;0;0;236;122;1456;;4;11;8;0;;55;
-Montauban;82000;82;62945;Montauban Ville Bourbon;5;40;45;direct;9;;2214;2458;1940;2216;42;9;19;42;62;63;14;23;220;100;831;108;8;10;7;0;;50;
-Montbartier;82700;82;1789;Montbartier;5;40;45;direct;5;Grisolles (15 min), Dieupentale (15 min);2241;98;1723;33;1;0;0;1;0;0;0;1;226;100;956;92;1;25;10;4;;45;
-Rieumajou;31290;31;134;Villefranche-de-Lauragais;15;30;45;direct;5;Villenouvelle (20 min), Avignonet-Lauragais (20 min);2437;5;;0;0;0;0;0;0;0;0;0;402;140;2772;;12;8;9;19;;55;110
-Rieux-Volvestre;31310;31;2639;Carbonne;10;35;45;direct;5;;1921;146;;3;2;0;0;1;5;5;1;1;170;92;908;;10;16;2;37;;55;80
-Saint-Michel-de-Lanès;11410;11;484;Villefranche-de-Lauragais;15;30;45;direct;5;Villenouvelle (20 min), Avignonet-Lauragais (20 min);2467;33;;3;0;0;0;1;0;0;0;0;238;84;587;;11;8;2;11;;50;100
-Saint-Vincent;31290;31;215;Villefranche-de-Lauragais;15;30;45;direct;5;Villenouvelle (15 min);2174;6;;0;0;0;0;0;0;0;0;0;313;146;3637;;10;3;7;11;;50;100
-Saint-Élix-le-Château;31430;31;933;Carbonne;10;35;45;direct;5;Le Fauga (20 min), Longages - Noé (20 min), Cazères (15 min), Boussens (20 min), Martres-Tolosane (15 min);2055;43;;0;1;0;0;1;0;0;0;0;205;108;1670;;4;5;3;15;;50;70
-Salles-sur-Garonne;31390;31;584;Carbonne;10;35;45;direct;5;Le Fauga (20 min), Longages - Noé (20 min), Boussens (20 min), Cazères (20 min), Martres-Tolosane (20 min);2426;22;;0;1;0;0;0;0;0;0;0;269;104;2392;;7;3;0;32;;50;70
-Savenès;82600;82;810;Castelnau-d'Estrétefonds;20;25;45;direct;9;Dieupentale (15 min), Grisolles (20 min);1943;34;;0;1;0;0;0;0;3;0;0;247;104;1585;;6;6;9;0;;45;
-Verdun-sur-Garonne;82600;82;4961;Dieupentale;10;35;45;direct;5;Grisolles (15 min), Castelnau-d'Estrétefonds (20 min), Montbartier (20 min);1965;289;1693;100;3;1;2;1;4;2;1;1;187;94;552;86;8;14;9;0;;45;
-Villaudric;31620;31;1653;Castelnau-d'Estrétefonds;20;25;45;direct;9;;2518;88;;0;2;0;0;0;1;0;0;0;254;104;1235;;4;21;15;1;;45;
-Bessières;31660;31;4310;Saint-Sulpice (Tarn);20;26;46;direct;8;Rabastens - Coufouleux (20 min), Les Cauquillous (20 min);2493;217;1875;67;3;1;2;1;5;4;2;1;230;95;698;97;3;9;12;1;;40;
-Bois-de-la-Pierre;31390;31;470;Longages - Noé;15;31;46;direct;4;Carbonne (20 min);2455;11;;0;0;0;0;0;0;0;0;0;268;110;7482;;5;13;2;1;;55;80
-Bérat;31370;31;3087;Longages - Noé;15;31;46;direct;4;Le Fauga (20 min), Carbonne (20 min);2360;156;2044;13;2;0;0;1;2;2;1;1;251;105;936;112;6;13;4;1;;55;80
-Canté;09700;09;222;Cintegabelle;10;36;46;direct;5;Saverdun (10 min), Auterive (20 min), Le Vernet d'Ariège (15 min);1096;12;;0;1;0;0;0;0;0;0;0;96;80;450;;0;;13;0;;60;80
-Gaillac-Toulza;31550;31;1342;Cintegabelle;10;36;46;direct;5;Auterive (20 min), Saverdun (15 min), Le Vernet d'Ariège (20 min);1727;53;;2;1;0;0;0;2;0;0;0;180;101;1367;;2;21;14;0;;65;90
-Labatut;09700;09;178;Cintegabelle;10;36;46;direct;5;Saverdun (10 min), Auterive (20 min), Le Vernet d'Ariège (20 min);1613;17;;0;0;0;0;0;0;0;0;0;218;105;1379;;1;;14;0;;60;90
-Lissac;09700;09;237;Cintegabelle;10;36;46;direct;5;Saverdun (10 min), Auterive (20 min), Le Vernet d'Ariège (20 min);1507;16;;0;1;0;0;0;0;0;0;0;150;94;495;;0;;14;1;;65;90
-Léguevin;31490;31;9945;Brax - Léguevin;10;36;46;direct;5;Colomiers (20 min), Colomiers Lycée International (20 min), Pibrac (20 min), Mérenvielle (15 min);2976;377;2435;355;5;1;2;2;3;2;2;4;298;100;633;120;2;14;9;35;;30;120
-Mirepoix-sur-Tarn;31340;31;1139;Saint-Sulpice (Tarn);20;26;46;direct;8;;2373;68;;0;1;0;0;0;0;0;0;0;235;100;863;;3;11;14;1;;45;
-Montgazin;31410;31;164;Longages - Noé;15;31;46;direct;4;Le Fauga (20 min), Carbonne (20 min);2067;8;;0;0;0;0;0;0;0;0;0;285;128;1249;;10;6;9;9;;45;80
-Peyssies;31390;31;723;Longages - Noé;15;31;46;direct;4;Le Fauga (20 min), Carbonne (15 min), Cazères (20 min), Martres-Tolosane (20 min);2329;20;;0;1;0;0;1;1;0;0;0;257;102;2500;;5;5;0;8;;50;70
-Poucharramet;31370;31;974;Le Fauga;20;26;46;direct;4;Longages - Noé (20 min);2295;46;;0;1;0;0;0;2;0;0;0;250;97;1604;;2;14;1;2;;50;90
-Saint-Quirc;09700;09;366;Cintegabelle;10;36;46;direct;5;Auterive (15 min), Saverdun (15 min), Le Vernet d'Ariège (20 min);2020;15;;1;1;0;0;0;0;0;0;0;202;108;1008;;0;;14;3;;65;90
-Saint-Sulpice-sur-Lèze;31410;31;2277;Longages - Noé;15;31;46;direct;4;Le Fauga (20 min), Auterive (20 min), Carbonne (20 min);2105;116;;1;2;0;1;0;2;5;1;1;202;98;569;;9;4;11;12;;45;80
-Castelnaudary;11400;11;12151;Castelnaudary;5;42;47;direct;5;;1543;574;1310;232;8;3;5;6;14;8;4;4;143;90;287;64;10;2;9;6;;55;110
-Grazac;81800;81;650;Rabastens - Coufouleux;15;32;47;direct;4;Saint-Sulpice (Tarn) (20 min);2080;25;;0;1;0;0;0;1;0;0;1;262;126;2432;;9;25;16;11;;50;
-Mondonville;31700;31;6060;Pibrac;15;32;47;direct;5;;2930;218;2500;223;2;0;1;0;2;6;1;2;280;94;719;115;1;29;9;13;;20;120
-Parisot;81310;81;1033;Rabastens - Coufouleux;15;32;47;direct;4;Saint-Sulpice (Tarn) (20 min), Lisle-sur-Tarn (15 min), Les Cauquillous (20 min), Lavaur (20 min), Gaillac (20 min);2134;44;;0;1;0;0;0;3;0;0;0;252;118;1892;;14;20;5;12;;45;
-Palaminy;31220;31;751;Cazères;5;44;49;direct;5;Carbonne (20 min), Martres-Tolosane (10 min), Boussens (20 min);1648;46;;1;1;0;0;0;2;0;0;0;159;100;1079;;0;34;2;29;;55;70
-Saverdun;09700;09;4808;Saverdun;5;44;49;direct;5;Cintegabelle (15 min), Le Vernet d'Ariège (15 min), Pamiers (20 min);1751;246;1589;41;3;2;2;0;6;5;1;2;160;100;701;72;5;;13;0;;55;80
-Airoux;11320;11;201;Villefranche-de-Lauragais;20;30;50;direct;5;Avignonet-Lauragais (15 min), Castelnaudary (20 min);2021;15;;1;0;0;0;0;0;0;0;0;176;94;989;;17;5;6;37;;60;110
-Baraigne;11410;11;163;Villefranche-de-Lauragais;20;30;50;direct;5;Avignonet-Lauragais (15 min), Castelnaudary (20 min);1630;11;;0;0;0;0;0;0;0;0;0;186;97;809;;16;7;0;32;;55;100
-Belflou;11410;11;111;Villefranche-de-Lauragais;20;30;50;direct;5;Avignonet-Lauragais (15 min);;;;;0;0;0;0;0;0;0;0;;;;;14;11;0;21;;55;100
-Bélesta-en-Lauragais;31540;31;114;Villefranche-de-Lauragais;20;30;50;direct;5;Villenouvelle (20 min);2008;7;;0;0;0;0;0;0;0;0;0;208;116;422;;15;16;6;25;;55;110
-Caignac;31560;31;405;Villefranche-de-Lauragais;20;30;50;direct;5;Villenouvelle (20 min);2274;16;;1;1;0;0;1;0;0;0;0;266;110;1042;;9;5;6;0;;55;90
-Cambiac;31460;31;236;Villefranche-de-Lauragais;20;30;50;direct;5;Villenouvelle (20 min);2478;15;;0;0;0;0;0;0;0;0;0;248;101;1510;;16;5;0;9;;55;110
-Finhan;82700;82;1471;Montbartier;10;40;50;direct;5;Dieupentale (15 min);1949;96;;1;2;0;1;0;1;1;1;0;182;93;852;;3;21;6;1;;50;
-Gaillac;81600;81;16162;Gaillac;5;45;50;direct;5;Rabastens - Coufouleux (20 min), Lisle-sur-Tarn (20 min);1986;801;1667;221;10;4;5;7;16;18;5;2;188;96;528;82;9;8;7;30;;50;
-Gourvieille;11410;11;68;Villefranche-de-Lauragais;20;30;50;direct;5;Avignonet-Lauragais (15 min);2474;5;;0;0;0;0;0;0;0;0;0;;;;;12;10;1;29;;55;100
-Gratens;31430;31;805;Carbonne;15;35;50;direct;5;Longages - Noé (20 min), Cazères (20 min);2120;51;;0;1;0;0;0;0;0;0;0;193;102;2727;;0;12;5;0;;55;80
-Labastide-Saint-Georges;81500;81;2002;Lavaur;10;40;50;direct;4;Les Cauquillous (20 min), Damiatte - Saint-Paul (15 min);2316;65;;0;1;0;0;0;1;0;0;0;270;108;981;;22;10;8;13;;55;
-Labastide-Saint-Pierre;82370;82;3745;Grisolles;20;30;50;direct;5;Dieupentale (20 min), Montbartier (20 min);2097;155;1862;10;2;1;3;1;3;6;1;1;210;96;1224;122;6;7;12;0;;45;
-Labastide-d'Anjou;11320;11;1255;Villefranche-de-Lauragais;20;30;50;direct;5;Avignonet-Lauragais (15 min), Castelnaudary (15 min);1890;93;;1;1;0;0;1;1;2;1;1;180;98;602;;17;3;3;31;;60;110
-Lacaugne;31390;31;252;Carbonne;15;35;50;direct;5;Longages - Noé (20 min);2421;10;;0;1;0;0;0;0;0;0;0;198;98;1250;;13;10;5;24;;50;80
-Latrape;31310;31;444;Carbonne;15;35;50;direct;5;;1615;32;;0;1;0;0;0;0;0;0;0;166;90;1693;;13;13;8;7;;55;90
-Le Burgaud;31330;31;944;Grisolles;20;30;50;direct;5;Dieupentale (20 min);2014;58;;0;1;0;0;0;0;0;0;0;224;105;1253;;2;19;7;0;;45;
-Le Fréchet;31360;31;129;Boussens;10;40;50;direct;6;Martres-Tolosane (15 min), Cazères (20 min);;;;;0;0;0;0;0;0;0;0;;;;;0;53;13;47;;60;60
-Les Cassés;11320;11;319;Villefranche-de-Lauragais;20;30;50;direct;5;Avignonet-Lauragais (20 min);1868;15;;0;1;0;0;0;0;0;0;0;192;112;1325;;15;9;10;41;;60;110
-Mailholas;31310;31;34;Carbonne;15;35;50;direct;5;Longages - Noé (20 min);;;;;0;0;0;0;0;0;0;0;;;;;13;14;5;27;;55;80
-Mancioux;31360;31;386;Boussens;10;40;50;direct;6;Martres-Tolosane (20 min);1379;32;;0;1;0;0;0;0;0;0;0;140;118;2001;;0;48;13;31;;65;60
-Marquein;11410;11;78;Villefranche-de-Lauragais;20;30;50;direct;5;;1714;5;;0;0;0;0;0;0;0;0;0;;;;;11;15;5;0;;55;90
-Maurens;31540;31;207;Villefranche-de-Lauragais;20;30;50;direct;5;Villenouvelle (20 min);1602;7;;0;0;0;0;0;0;0;0;0;189;110;328;;14;8;3;14;;55;110
-Molleville;11410;11;128;Villefranche-de-Lauragais;20;30;50;direct;5;Avignonet-Lauragais (15 min), Castelnaudary (20 min);2067;12;;0;0;0;0;0;0;0;0;0;187;102;1262;;16;5;0;24;;60;100
-Monestrol;31560;31;57;Villefranche-de-Lauragais;20;30;50;direct;5;Villenouvelle (20 min);;;;;0;0;0;0;0;0;0;0;;;;;6;12;2;10;;50;90
-Montech;82700;82;6663;Montbartier;10;40;50;direct;5;La Ville-Dieu-du-Temple (20 min);2104;312;1762;47;3;1;3;1;6;10;2;1;208;100;798;81;2;35;9;9;;55;
-Montgeard;31560;31;568;Villefranche-de-Lauragais;20;30;50;direct;5;Villenouvelle (20 min), Cintegabelle (20 min);2408;28;;1;1;0;0;0;0;0;0;0;282;102;921;;5;7;0;12;;50;90
-Montmaur;11320;11;356;Villefranche-de-Lauragais;20;30;50;direct;5;Avignonet-Lauragais (20 min);1401;27;;1;1;0;0;0;0;0;0;0;179;109;398;;16;10;7;44;;60;110
-Mourvilles-Hautes;31540;31;172;Villefranche-de-Lauragais;20;30;50;direct;5;Avignonet-Lauragais (20 min);1904;6;;0;1;0;0;0;0;0;0;0;205;115;2662;;14;8;8;31;;55;110
-Mérenvielle;31530;31;474;Mérenvielle;5;45;50;direct;4;Brax - Léguevin (20 min), L'Isle-Jourdain (15 min);2541;18;;0;0;0;0;0;0;0;0;1;359;132;2079;;2;24;7;37;;35;120
-Roquefort-sur-Garonne;31360;31;801;Boussens;10;40;50;direct;6;Martres-Tolosane (15 min), Cazères (20 min);1315;61;;0;1;0;0;0;0;0;0;0;140;90;1016;;0;54;11;34;;55;60
-Saint-Cézert;31330;31;447;Grisolles;20;30;50;direct;5;;2031;17;1788;47;1;0;0;0;0;0;0;0;165;124;1525;115;2;11;9;0;;45;
-Saint-Julien-sur-Garonne;31220;31;549;Carbonne;15;35;50;direct;5;Longages - Noé (20 min), Cazères (15 min), Boussens (20 min), Martres-Tolosane (20 min);2095;38;;2;1;0;0;0;0;0;0;0;197;100;1351;;8;7;3;28;;50;70
-Saint-Paulet;11320;11;205;Villefranche-de-Lauragais;20;30;50;direct;5;Avignonet-Lauragais (20 min);1538;9;;0;1;0;0;0;2;0;0;0;156;111;1783;;14;9;10;40;;60;110
-Salles-sur-l'Hers;11410;11;770;Villefranche-de-Lauragais;20;30;50;direct;5;Avignonet-Lauragais (20 min);1625;55;;0;1;0;0;1;2;1;1;1;150;90;594;;16;9;2;6;;55;90
-Ségreville;31460;31;329;Villefranche-de-Lauragais;20;30;50;direct;5;Villenouvelle (20 min);3010;9;;0;0;0;0;0;0;0;0;0;334;120;2000;;13;6;2;1;;55;110
-Vaux;31540;31;310;Villefranche-de-Lauragais;20;30;50;direct;5;;1610;13;;0;1;0;0;0;0;0;0;0;213;120;2215;;17;4;5;20;;55;110
-Aignes;31550;31;242;Cintegabelle;15;36;51;direct;5;;2068;15;;0;0;0;0;0;0;0;0;0;222;105;1969;;9;8;5;11;;55;90
-Labastide-Clermont;31370;31;690;Longages - Noé;20;31;51;direct;4;Carbonne (20 min);2094;38;;0;1;0;0;1;0;0;0;0;245;111;2481;;4;16;3;5;;55;80
-Lévignac;31530;31;2206;Brax - Léguevin;15;36;51;direct;5;Mérenvielle (10 min), Pibrac (20 min), L'Isle-Jourdain (20 min);2748;150;2121;17;2;0;0;2;4;8;1;0;259;98;490;132;2;35;5;9;;35;
-Marliac;31550;31;129;Cintegabelle;15;36;51;direct;5;Saverdun (15 min);1980;9;;0;0;0;0;0;0;0;0;0;240;125;7112;;2;21;11;8;;70;90
-Montferrand;11320;11;622;Avignonet-Lauragais;10;41;51;direct;3;Villefranche-de-Lauragais (20 min), Castelnaudary (20 min);2000;37;;0;1;0;0;0;0;0;0;0;220;114;1347;;14;11;4;46;;55;110
-Rieumes;31370;31;3517;Longages - Noé;20;31;51;direct;4;;2017;165;1815;45;2;1;2;1;3;6;1;1;200;96;744;101;2;22;1;22;;55;90
-Savères;31370;31;209;Longages - Noé;20;31;51;direct;4;;2121;9;;0;0;0;0;0;0;0;0;0;278;107;3000;;2;20;0;15;;60;90
-Ambres;81500;81;1033;Rabastens - Coufouleux;20;32;52;direct;4;Lavaur (15 min), Les Cauquillous (20 min);2400;48;;0;1;0;0;0;2;0;0;0;250;104;1734;;18;11;10;3;;50;
-Aussonne;31840;31;7997;Pibrac;20;32;52;direct;5;;2931;311;2705;154;2;1;1;2;2;7;2;3;305;104;825;160;4;5;6;24;;20;120
-Daux;31700;31;2643;Pibrac;20;32;52;direct;5;;2811;122;2380;48;1;0;0;1;0;5;0;0;292;104;777;112;3;21;9;3;;25;120
-Menville;31530;31;805;Pibrac;20;32;52;direct;5;Brax - Léguevin (20 min), Mérenvielle (15 min), L'Isle-Jourdain (20 min);2612;37;;0;1;0;0;0;0;0;0;0;298;107;1150;;2;25;4;4;;35;
-Montaigut-sur-Save;31530;31;1984;Pibrac;20;32;52;direct;5;Brax - Léguevin (20 min), Mérenvielle (20 min);2909;94;2087;10;2;0;0;0;3;6;1;1;321;106;1424;139;2;37;6;3;;25;120
-Montvalen;81630;81;243;Rabastens - Coufouleux;20;32;52;direct;4;;2644;12;;0;0;0;0;0;0;0;0;0;311;125;6631;;9;16;14;7;;55;
-Peyrole;81310;81;545;Rabastens - Coufouleux;20;32;52;direct;4;Lisle-sur-Tarn (20 min), Gaillac (20 min);2078;22;;0;1;0;0;0;0;0;0;1;240;113;1342;;16;27;3;10;;50;
-Salvagnac;81630;81;1237;Rabastens - Coufouleux;20;32;52;direct;4;Lisle-sur-Tarn (20 min);1813;64;;0;1;0;0;2;3;2;1;0;206;107;2110;;5;26;11;23;;60;
-Belcastel;81500;81;216;Les Cauquillous;20;34;54;direct;4;Lavaur (20 min);;;;;0;0;0;0;0;0;0;0;;;;;19;8;1;0;;45;
-Brie;09700;09;207;Saverdun;10;44;54;direct;5;Cintegabelle (20 min), Le Vernet d'Ariège (20 min);1739;12;;0;0;0;0;0;0;0;0;0;145;96;900;;3;;13;2;;65;90
-Cazères;31220;31;4854;Cazères;10;44;54;direct;5;Carbonne (20 min), Boussens (20 min), Martres-Tolosane (15 min);1765;285;1643;133;5;1;3;1;5;5;3;1;169;92;542;85;1;6;1;34;;55;70
-Couladère;31220;31;415;Cazères;10;44;54;direct;5;Martres-Tolosane (10 min), Boussens (20 min);1670;47;;0;0;0;0;0;0;0;0;0;170;93;515;;1;14;0;36;;60;70
-La Ville-Dieu-du-Temple;82290;82;3358;La Ville-Dieu-du-Temple;5;49;54;direct;3;Montauban Ville Bourbon (20 min), Castelsarrasin (20 min);1902;204;1699;30;1;0;1;0;3;0;1;0;195;98;1108;70;2;13;12;0;;60;
-Mondavezan;31220;31;880;Cazères;10;44;54;direct;5;Boussens (15 min), Carbonne (20 min), Martres-Tolosane (10 min);1742;35;;0;1;0;0;0;1;0;0;0;213;104;3002;;5;14;6;12;;55;70
-Montcabrier;81500;81;304;Les Cauquillous;20;34;54;direct;4;Lavaur (20 min);;;;;1;0;0;0;0;0;0;0;371;122;5084;;19;3;3;0;;40;
-Alan;31420;31;292;Boussens;15;40;55;direct;6;Martres-Tolosane (15 min), Cazères (20 min);1132;27;;0;1;0;0;0;1;0;0;0;155;136;1245;;2;40;10;41;;60;70
-Bax;31310;31;101;Carbonne;20;35;55;direct;5;;1794;7;;0;0;0;0;0;0;0;0;0;264;148;4580;;13;27;9;6;;60;90
-Beaupuy;82600;82;273;Dieupentale;20;35;55;direct;5;;2039;22;;0;1;0;0;0;0;0;0;0;219;116;3309;;3;28;3;0;;50;
-Bellegarde-Sainte-Marie;31530;31;204;Mérenvielle;10;45;55;direct;4;L'Isle-Jourdain (20 min);2725;10;;0;0;0;0;0;0;0;0;0;274;116;2474;;7;14;3;0;;40;
-Bouillac;82600;82;584;Dieupentale;20;35;55;direct;5;;1700;40;;0;1;0;0;0;0;0;0;0;202;108;2760;;5;20;4;0;;55;
-Brens;81600;81;2423;Gaillac;10;45;55;direct;5;Lisle-sur-Tarn (15 min), Rabastens - Coufouleux (20 min);2111;137;;1;1;0;0;0;1;2;1;1;213;102;1316;;11;9;6;19;;50;
-Bressols;82710;82;4036;Montauban Ville Bourbon;15;40;55;direct;9;Montbartier (15 min), Dieupentale (20 min);2217;205;1882;6;2;0;1;2;2;2;1;1;232;100;1167;116;4;4;11;0;;45;
-Broze;81600;81;107;Gaillac;10;45;55;direct;5;;1292;5;;0;0;0;0;0;0;0;0;0;221;161;1560;;9;21;13;58;;65;
-Canens;31310;31;63;Carbonne;20;35;55;direct;5;;;;;;0;0;0;0;0;0;0;0;;;;;12;11;8;7;;60;90
-Cassagne;31260;31;641;Boussens;15;40;55;direct;6;Martres-Tolosane (20 min);1493;48;;0;1;0;0;1;0;0;0;0;134;92;1450;;3;27;13;26;;65;60
-Comberouger;82600;82;268;Dieupentale;20;35;55;direct;5;;1844;20;;0;1;0;0;0;0;0;0;0;189;109;2104;;7;19;3;7;;55;
-Fiac;81500;81;930;Lavaur;15;40;55;direct;4;Damiatte - Saint-Paul (15 min);2200;63;;0;1;0;0;0;0;0;0;0;210;102;1122;;26;12;11;22;;60;
-Gensac-sur-Garonne;31310;31;451;Carbonne;20;35;55;direct;5;Cazères (15 min), Martres-Tolosane (20 min);2292;20;;0;1;0;0;0;0;0;0;0;220;97;895;;5;20;1;34;;55;80
-Goutevernisse;31310;31;185;Carbonne;20;35;55;direct;5;Cazères (20 min);;;;;0;0;0;0;0;0;0;0;;;;;8;13;4;24;;55;80
-Lacougotte-Cadoul;81500;81;173;Lavaur;15;40;55;direct;4;Les Cauquillous (20 min), Damiatte - Saint-Paul (20 min);;;;;1;0;0;0;0;0;0;0;270;110;2036;;24;12;1;11;;50;
-Lasserre-Pradère;31530;31;1574;Mérenvielle;10;45;55;direct;4;Brax - Léguevin (20 min), L'Isle-Jourdain (15 min);2869;77;;1;2;0;0;0;1;0;0;0;305;110;1087;;2;37;7;24;;40;120
-Le Castéra;31530;31;802;Mérenvielle;10;45;55;direct;4;Brax - Léguevin (20 min), L'Isle-Jourdain (20 min);2547;29;;0;1;0;0;0;0;0;0;0;316;122;3370;;6;17;3;0;;40;
-Le Fousseret;31430;31;1863;Carbonne;20;35;55;direct;5;Cazères (15 min), Boussens (20 min), Martres-Tolosane (15 min);1536;112;;1;3;1;1;0;2;1;1;1;170;95;1352;;2;14;9;3;;55;70
-Lézat-sur-Lèze;09210;09;2321;Carbonne;20;35;55;direct;5;;1758;152;1347;12;2;1;1;0;3;3;1;0;166;93;700;90;7;;12;0;;55;90
-Marignac-Lasclares;31430;31;479;Carbonne;20;35;55;direct;5;Cazères (20 min), Martres-Tolosane (20 min);1925;25;;0;0;0;0;0;0;4;0;0;210;100;2500;;0;15;6;3;;55;70
-Marignac-Laspeyres;31220;31;194;Boussens;15;40;55;direct;6;Martres-Tolosane (10 min), Cazères (20 min);1617;14;;0;0;0;0;0;0;0;0;0;222;130;4200;;1;49;11;37;;60;70
-Marzens;81500;81;311;Lavaur;15;40;55;direct;4;Les Cauquillous (20 min), Damiatte - Saint-Paul (20 min);2177;14;;0;0;0;0;0;0;0;0;0;307;135;4652;;24;9;3;18;;55;
-Mas-Grenier;82600;82;1282;Dieupentale;20;35;55;direct;5;;1488;75;778;5;1;0;0;0;0;1;1;1;155;96;461;;6;23;5;0;;55;
-Massac-Séran;81500;81;523;Lavaur;15;40;55;direct;4;Damiatte - Saint-Paul (20 min);2271;14;;4;2;2;0;0;0;0;0;0;282;143;1664;190;25;8;5;20;;60;
-Mazères-sur-Salat;31260;31;628;Boussens;15;40;55;direct;6;Martres-Tolosane (20 min);1541;44;;0;1;0;0;1;1;1;1;0;140;97;724;;2;19;13;29;;65;60
-Montans;81600;81;1558;Gaillac;10;45;55;direct;5;Lisle-sur-Tarn (15 min), Rabastens - Coufouleux (20 min), Les Cauquillous (20 min);2028;72;;1;1;0;0;1;0;0;0;0;209;108;1311;;10;10;3;12;;50;
-Montbeton;82290;82;4400;Montauban Ville Bourbon;15;40;55;direct;9;La Ville-Dieu-du-Temple (15 min);2141;202;1835;78;2;0;1;1;2;0;1;1;222;101;1554;85;4;13;11;0;;55;
-Montclar-de-Comminges;31220;31;79;Boussens;15;40;55;direct;6;Martres-Tolosane (10 min), Cazères (20 min);654;5;;0;0;0;0;0;0;0;0;0;;;;;0;44;7;24;;65;70
-Montesquieu-Volvestre;31310;31;3050;Carbonne;20;35;55;direct;5;;1509;172;1117;6;2;1;1;2;2;3;1;1;148;100;834;55;11;31;8;16;;60;80
-Montoussin;31430;31;126;Carbonne;20;35;55;direct;5;Cazères (15 min), Boussens (20 min), Martres-Tolosane (20 min);1683;10;;0;0;0;0;0;0;0;0;0;200;99;2226;;4;13;11;5;;55;70
-Montsaunès;31260;31;455;Boussens;15;40;55;direct;6;Cazères (20 min), Martres-Tolosane (20 min);1274;28;;1;1;0;0;0;0;0;0;0;148;108;1156;;0;25;17;25;;60;50
-Orgueil;82370;82;1720;Dieupentale;20;35;55;direct;5;Montbartier (20 min);2242;76;;0;1;0;0;0;0;0;0;0;235;103;1262;;10;18;12;0;;50;
-Reyniès;82370;82;872;Dieupentale;20;35;55;direct;5;Montbartier (20 min);1943;31;;1;1;0;0;0;1;0;0;0;196;106;2000;;8;22;11;0;;50;
-Saint-Gauzens;81390;81;905;Lavaur;15;40;55;direct;4;Damiatte - Saint-Paul (20 min);1887;38;;0;0;0;0;0;0;0;0;0;205;106;2134;;21;15;9;34;;60;
-Saint-Martory;31360;31;1027;Boussens;15;40;55;direct;6;Martres-Tolosane (20 min);1155;70;640;5;1;0;1;0;1;0;1;1;131;99;776;;0;42;16;35;;65;60
-Sainte-Livrade;31530;31;255;Mérenvielle;10;45;55;direct;4;L'Isle-Jourdain (15 min);2274;8;;0;0;0;0;0;0;0;0;0;200;101;2001;;7;6;4;14;;45;
-Sana;31220;31;236;Boussens;15;40;55;direct;6;Carbonne (20 min), Martres-Tolosane (10 min), Cazères (15 min);1646;10;;0;0;0;0;0;0;0;0;0;215;104;2968;;4;23;8;20;;55;70
-Ségoufielle;32600;32;1197;Mérenvielle;10;45;55;direct;4;L'Isle-Jourdain (10 min);2671;41;;0;1;0;1;0;1;0;0;0;232;91;746;;4;5;5;23;;40;120
-Albias;82350;82;3240;Albias;5;51;56;direct;2;Caussade (20 min);1964;156;1630;30;3;0;0;1;2;2;1;0;196;97;992;82;9;10;4;0;;60;
-Calmont;31560;31;2494;Cintegabelle;20;36;56;direct;5;Saverdun (15 min), Le Vernet d'Ariège (20 min), Pamiers (20 min);1970;169;;2;2;0;0;1;2;1;1;1;190;94;829;;10;13;7;5;;55;80
-Damiatte;81220;81;1062;Damiatte - Saint-Paul;5;51;56;direct;4;Vielmur-sur-Agout (20 min);1846;51;;2;1;0;0;0;0;1;0;0;180;107;971;;23;35;12;26;;65;
-Durfort;09130;09;185;Cintegabelle;20;36;56;direct;5;Saverdun (20 min);883;6;;0;0;0;0;0;0;0;0;0;225;130;6480;;5;;9;17;;70;90
-Justiniac;09700;09;57;Cintegabelle;20;36;56;direct;5;Saverdun (15 min);;;;;0;0;0;0;0;0;0;0;;;;;3;;11;7;;70;90
-L'Isle-Jourdain;32600;32;9537;L'Isle-Jourdain;5;51;56;direct;5;Mérenvielle (15 min);2678;422;2379;196;6;3;3;4;11;12;3;7;260;99;632;124;7;6;0;28;;35;120
-Martres-Tolosane;31220;31;2387;Martres-Tolosane;5;51;56;direct;6;Boussens (15 min), Carbonne (20 min), Cazères (15 min);1606;145;1618;20;2;0;2;2;3;3;1;1;161;100;1061;72;2;21;7;29;;55;60
-Mauran;31220;31;201;Martres-Tolosane;5;51;56;direct;6;Boussens (15 min), Cazères (15 min);1732;16;;1;0;0;0;0;0;0;0;0;156;96;1740;;0;69;6;31;;60;70
-Mazères;09270;09;3852;Cintegabelle;20;36;56;direct;5;Saverdun (15 min), Le Vernet d'Ariège (10 min), Pamiers (20 min);1624;277;1329;30;2;1;1;2;3;6;1;1;141;93;191;62;13;;11;5;;55;80
-Montaut;09700;09;707;Cintegabelle;20;36;56;direct;5;Saverdun (15 min), Le Vernet d'Ariège (10 min), Pamiers (20 min);1321;49;;0;1;0;0;1;2;0;0;0;140;115;572;;12;;17;0;;55;80
-Saint-Paul-Cap-de-Joux;81220;81;1054;Damiatte - Saint-Paul;5;51;56;direct;4;Lavaur (20 min), Vielmur-sur-Agout (15 min);1610;55;;0;1;0;0;2;1;2;1;1;150;95;543;;23;15;12;27;;65;
-Saint-Paul-sur-Save;31530;31;1816;Brax - Léguevin;20;36;56;direct;5;Mérenvielle (20 min);2558;79;2070;57;3;1;1;0;1;0;0;0;250;94;474;94;2;11;5;2;;30;
-Saint-Ybars;09210;09;651;Cintegabelle;20;36;56;direct;5;;1369;58;;0;1;0;0;0;1;1;1;0;114;96;334;;8;;10;2;;60;90
-Villeneuve-du-Latou;09130;09;154;Cintegabelle;20;36;56;direct;5;Saverdun (20 min);2082;7;;0;2;1;0;0;0;0;0;0;230;110;3766;;6;;7;20;;65;90
-Bram;11150;11;3233;Bram;5;52;57;direct;5;Castelnaudary (20 min);1472;207;1158;5;3;2;1;0;4;4;1;1;135;96;296;94;7;4;17;14;;60;90
-Fendeille;11400;11;658;Castelnaudary;15;42;57;direct;5;Bram (20 min);1775;49;;2;1;0;0;0;1;0;0;0;182;114;618;;6;10;9;22;;55;90
-Lasbordes;11400;11;846;Castelnaudary;15;42;57;direct;5;Bram (15 min);1408;46;;1;1;0;0;1;0;0;0;0;119;91;360;;7;9;12;19;;60;100
-Mas-Saintes-Puelles;11400;11;923;Castelnaudary;15;42;57;direct;5;Avignonet-Lauragais (20 min);1721;49;;1;1;0;0;1;0;0;0;0;169;102;812;;14;19;3;22;;60;100
-Pexiora;11150;11;1266;Castelnaudary;15;42;57;direct;5;Bram (10 min);1367;74;;0;1;0;0;1;1;0;0;0;140;95;259;;5;1;15;16;;60;100
-Peyrens;11400;11;454;Castelnaudary;15;42;57;direct;5;;1774;15;;0;1;0;0;1;0;0;0;0;164;94;730;;10;0;10;0;;65;120
-Puginier;11400;11;153;Castelnaudary;15;42;57;direct;5;;1574;14;;0;1;0;0;0;0;0;0;0;185;127;411;;12;20;10;6;;70;120
-Ricaud;11400;11;331;Castelnaudary;15;42;57;direct;5;Avignonet-Lauragais (20 min);1726;13;;0;0;0;0;0;0;0;0;0;176;90;304;;16;1;6;14;;65;110
-Saint-Martin-Lalande;11400;11;1107;Castelnaudary;15;42;57;direct;5;Bram (20 min);2000;65;;0;1;0;0;2;1;0;0;0;186;97;1290;;7;8;13;17;;60;100
-Saint-Papoul;11400;11;835;Castelnaudary;15;42;57;direct;5;Bram (20 min);1343;55;;2;1;0;0;0;1;1;1;1;150;111;464;;5;34;9;21;;65;100
-Souilhanels;11400;11;356;Castelnaudary;15;42;57;direct;5;Avignonet-Lauragais (20 min);1721;14;;0;1;0;0;0;0;0;0;0;191;110;1050;;14;5;8;2;;65;110
-Souilhe;11400;11;354;Castelnaudary;15;42;57;direct;5;;2095;20;;0;1;0;0;0;0;0;0;0;208;102;1432;;13;2;9;11;;65;110
-Villeneuve-la-Comptal;11400;11;1448;Castelnaudary;15;42;57;direct;5;Bram (20 min);1752;60;;0;1;0;0;0;1;0;0;0;206;114;1294;;9;16;6;22;;55;90
-Le Vernet;09700;09;682;Le Vernet d'Ariège;5;53;58;direct;5;Cintegabelle (20 min), Saverdun (20 min), Pamiers (20 min);1827;40;;0;1;0;0;1;1;0;0;0;202;110;1174;;9;;18;0;;60;80
-Puybegon;81390;81;661;Lisle-sur-Tarn;20;38;58;direct;5;Lavaur (20 min), Gaillac (20 min);2201;41;;0;0;0;0;0;0;0;0;0;252;106;2500;;17;21;5;21;;55;
-Barry-d'Islemade;82290;82;940;La Ville-Dieu-du-Temple;10;49;59;direct;3;Castelsarrasin (20 min);1837;40;;0;1;0;0;0;0;0;0;0;210;106;1485;;7;11;14;0;;70;
-Bonnac;09100;09;801;Saverdun;15;44;59;direct;5;Le Vernet d'Ariège (10 min), Pamiers (15 min);1303;56;;0;1;0;0;0;0;0;0;0;112;90;368;;9;;17;0;;60;80
-Esplas;09700;09;104;Saverdun;15;44;59;direct;5;;1500;10;;0;0;0;0;0;0;0;0;0;100;70;5112;;5;;10;10;;70;90
-Labastide-du-Temple;82100;82;1132;La Ville-Dieu-du-Temple;10;49;59;direct;3;Castelsarrasin (15 min);1885;63;;0;1;0;0;2;0;0;0;1;190;102;2062;;7;16;11;0;;65;
-Lacourt-Saint-Pierre;82290;82;1255;La Ville-Dieu-du-Temple;10;49;59;direct;3;Montauban Ville Bourbon (20 min), Montbartier (20 min);1965;54;;0;1;0;0;1;1;0;0;0;212;120;2095;;0;14;13;9;;50;
-Le Plan;31220;31;441;Cazères;15;44;59;direct;5;Martres-Tolosane (20 min);1548;46;;1;1;0;0;1;0;0;0;0;159;100;1333;;3;30;4;21;;65;80
-Lescuns;31220;31;75;Cazères;15;44;59;direct;5;Boussens (20 min), Martres-Tolosane (15 min);;;;;0;0;0;0;1;0;0;0;;;;;5;34;8;9;;60;70
-Meauzac;82290;82;1504;La Ville-Dieu-du-Temple;10;49;59;direct;3;Castelsarrasin (20 min);1794;93;;1;2;0;0;1;1;1;1;0;195;101;1700;;8;14;14;0;;65;
-Plagne;31220;31;95;Cazères;15;44;59;direct;5;Boussens (20 min), Martres-Tolosane (15 min);1282;6;;0;0;0;0;0;0;0;0;0;129;107;2887;;0;53;6;14;;65;70
-Saint-Christaud;31310;31;235;Cazères;15;44;59;direct;5;Martres-Tolosane (20 min);1304;7;;0;0;0;0;0;0;0;0;0;132;106;1140;;5;27;2;31;;60;80
-Saint-Michel;31220;31;306;Cazères;15;44;59;direct;5;Martres-Tolosane (20 min);1219;28;;0;1;0;0;0;0;0;0;0;133;100;3167;;2;56;4;24;;65;80
-Unzent;09100;09;122;Saverdun;15;44;59;direct;5;Le Vernet d'Ariège (20 min);;;;;0;0;0;0;0;0;0;0;360;170;2011;;7;;12;0;;70;90
-Albefeuille-Lagarde;82290;82;582;Montauban Ville Bourbon;20;40;60;direct;9;La Ville-Dieu-du-Temple (15 min);1978;30;;0;1;0;0;0;1;0;0;0;181;100;1553;;7;7;11;0;;65;
-Arnaud-Guilhem;31360;31;230;Boussens;20;40;60;direct;6;;1565;12;;0;0;0;0;0;1;0;0;0;157;97;2500;;2;36;17;52;;65;60
-Aurignac;31420;31;1229;Boussens;20;40;60;direct;6;Martres-Tolosane (20 min);1435;82;1205;29;2;1;1;0;2;6;1;0;155;110;890;52;1;28;9;80;;70;70
-Ausseing;31260;31;91;Boussens;20;40;60;direct;6;Martres-Tolosane (15 min), Cazères (20 min);1818;7;;0;0;0;0;0;0;0;0;0;164;106;1672;;0;68;9;18;;70;60
-Auzas;31360;31;222;Boussens;20;40;60;direct;6;Martres-Tolosane (20 min);1586;14;;0;0;0;0;0;0;0;0;0;144;130;3060;;1;50;14;61;;70;60
-Bachas;31420;31;90;Boussens;20;40;60;direct;6;Martres-Tolosane (15 min), Cazères (20 min);775;7;;0;0;0;0;0;0;0;0;0;140;130;2800;;0;16;8;35;;65;70
-Bannières;81500;81;210;Lavaur;20;40;60;direct;4;;2416;8;;0;0;0;0;0;0;0;0;0;387;162;1734;;20;4;2;0;;40;
-Beauchalot;31360;31;662;Boussens;20;40;60;direct;6;Martres-Tolosane (20 min);1524;25;;0;1;0;0;0;1;0;0;0;153;103;1232;;0;31;21;34;;65;50
-Belbèze-en-Comminges;31260;31;108;Boussens;20;40;60;direct;6;Martres-Tolosane (20 min);1649;10;;0;0;0;0;0;0;0;0;0;215;107;4176;;1;46;10;9;;70;60
-Bourret;82700;82;971;Montbartier;20;40;60;direct;5;;1490;41;;1;1;0;0;0;1;0;0;0;205;103;1700;;7;19;4;2;;60;
-Bouzin;31420;31;82;Boussens;20;40;60;direct;6;Martres-Tolosane (20 min);;;;;0;0;0;0;0;0;0;0;;;;;0;30;12;83;;70;70
-Briatexte;81390;81;1938;Lavaur;20;40;60;direct;4;Damiatte - Saint-Paul (20 min);1645;118;;0;2;0;0;1;2;2;1;0;160;94;697;;21;22;9;34;;60;
-Cabanès;81500;81;307;Lavaur;20;40;60;direct;4;Damiatte - Saint-Paul (15 min);2006;9;;0;0;0;0;0;0;0;0;0;260;140;5586;;25;37;12;29;;60;
-Castelnau-de-Montmiral;81140;81;1062;Gaillac;15;45;60;direct;5;;1905;65;;2;1;0;0;1;1;3;1;0;204;110;2110;;5;59;15;30;;65;
-Cazeneuve-Montaut;31420;31;82;Boussens;20;40;60;direct;6;;;;;;0;0;0;0;0;0;0;0;;;;;2;26;12;69;;70;60
-Corbarieu;82370;82;1725;Montauban Ville Bourbon;20;40;60;direct;9;;1994;102;1719;17;2;0;0;1;1;2;0;0;192;100;805;89;6;15;10;0;;55;
-Cérizols;09230;09;138;Boussens;20;40;60;direct;6;Martres-Tolosane (20 min);1252;15;;0;0;0;0;0;0;0;0;0;140;96;2729;;0;;9;6;;75;70
-Escatalens;82700;82;1148;Montbartier;20;40;60;direct;5;La Ville-Dieu-du-Temple (15 min);1875;61;;1;1;0;0;0;3;0;0;1;200;110;1264;;2;19;9;1;;60;
-Escoulis;31260;31;76;Boussens;20;40;60;direct;6;Martres-Tolosane (20 min);1217;12;;0;0;0;0;0;0;0;0;0;140;120;5432;;2;29;12;14;;70;60
-Figarol;31260;31;311;Boussens;20;40;60;direct;6;;1394;16;;0;1;0;0;0;0;0;0;0;145;115;3090;;0;30;21;12;;65;40
-Francon;31420;31;236;Boussens;20;40;60;direct;6;Cazères (20 min), Martres-Tolosane (20 min);1664;13;;0;1;0;0;0;0;0;0;0;217;100;2872;;2;4;9;7;;65;70
-Garac;31480;31;168;Mérenvielle;15;45;60;direct;4;L'Isle-Jourdain (20 min);1975;12;;0;0;0;0;0;0;0;0;0;262;110;2500;;8;9;1;3;;45;
-Laffite-Toupière;31360;31;98;Boussens;20;40;60;direct;6;Martres-Tolosane (20 min);1478;7;;0;0;0;0;0;0;0;0;0;192;118;4675;;0;52;15;59;;65;60
-Le Verdier;81140;81;225;Gaillac;15;45;60;direct;5;;2000;19;;0;1;0;0;0;0;0;0;0;168;105;4249;;4;20;17;28;;65;
-Lestelle-de-Saint-Martory;31360;31;430;Boussens;20;40;60;direct;6;Martres-Tolosane (20 min);1103;18;;0;1;0;0;0;0;0;0;0;98;104;767;;0;26;18;33;;60;50
-Marsoulas;31260;31;143;Boussens;20;40;60;direct;6;;;;;;1;0;0;0;0;0;0;0;;;;;1;39;14;26;;70;60
-Montels;81140;81;110;Gaillac;15;45;60;direct;5;;;;;;0;0;0;0;0;0;0;0;;;;;9;16;14;56;;65;
-Montoulieu-Saint-Bernard;31420;31;230;Boussens;20;40;60;direct;6;Martres-Tolosane (20 min);1868;17;;0;0;0;0;0;0;0;0;0;192;118;3136;;1;32;8;68;;65;70
-Pratviel;81500;81;91;Lavaur;20;40;60;direct;4;Damiatte - Saint-Paul (15 min);;;;;0;0;0;0;0;0;0;0;;;;;26;12;5;18;;55;
-Proupiary;31360;31;61;Boussens;20;40;60;direct;6;;;;;;0;0;0;0;0;0;0;0;;;;;3;43;15;62;;70;60
-Rivières;81600;81;1061;Gaillac;15;45;60;direct;5;;2220;57;;4;1;0;0;0;0;0;0;1;214;100;673;74;14;5;11;25;;55;
-Roquevidal;81470;81;141;Lavaur;20;40;60;direct;4;Damiatte - Saint-Paul (20 min);;;;;0;0;0;0;0;0;0;0;283;175;2500;;26;6;3;13;;55;
-Saint-Gaudens;31800;31;12139;Saint-Gaudens;5;55;60;direct;4;;1436;500;1134;534;8;3;2;6;14;12;7;4;138;95;643;54;2;14;13;45;;60;50
-Saint-Élix-Séglan;31420;31;51;Boussens;20;40;60;direct;6;Martres-Tolosane (20 min);;;;;0;0;0;0;0;0;0;0;;;;;3;15;11;77;;70;70
-Salies-du-Salat;31260;31;1733;Boussens;20;40;60;direct;6;;1382;97;1934;21;1;1;1;1;4;6;1;1;140;92;655;127;3;39;16;25;;65;60
-Samouillan;31420;31;110;Boussens;20;40;60;direct;6;Cazères (20 min), Martres-Tolosane (20 min);2148;11;;0;0;0;0;0;0;0;0;0;165;77;2058;;0;13;8;15;;65;70
-Senouillac;81600;81;1123;Gaillac;15;45;60;direct;5;;1960;54;;0;1;0;0;0;1;0;0;0;198;98;1393;;13;6;12;29;;60;
-Terrebasse;31420;31;135;Boussens;20;40;60;direct;6;Martres-Tolosane (15 min), Cazères (20 min);1897;6;;0;1;0;0;0;0;0;0;0;290;128;6636;;2;16;10;21;;60;70
-Veilhes;81500;81;143;Lavaur;20;40;60;direct;4;;1727;5;;0;1;0;0;0;0;0;0;0;300;142;4130;;25;8;1;2;;50;
-Vieux;81140;81;230;Gaillac;15;45;60;direct;5;;1705;15;;0;0;0;0;0;0;0;0;0;209;98;3427;;6;10;17;35;;70;
-Vignaux;31480;31;157;Mérenvielle;15;45;60;direct;4;L'Isle-Jourdain (20 min);2500;5;;0;0;0;0;0;0;0;0;0;;;;;9;1;3;7;;45;
-Villemade;82130;82;834;Montauban Ville Bourbon;20;40;60;direct;9;La Ville-Dieu-du-Temple (20 min);2029;32;;0;1;0;0;0;0;0;0;0;198;102;2001;;8;9;11;0;;65;
-Viviers-lès-Lavaur;81500;81;268;Lavaur;20;40;60;direct;4;;2547;6;;0;1;0;0;0;0;0;0;0;251;116;2698;;23;8;0;4;;45;
-Castelsarrasin;82100;82;14343;Castelsarrasin;5;56;61;direct;3;La Ville-Dieu-du-Temple (20 min);1645;720;1416;168;12;2;5;3;14;3;4;6;160;100;1175;70;8;8;3;0;;55;
-Cayrac;82440;82;570;Albias;10;51;61;direct;2;Caussade (15 min);2035;23;;2;0;0;0;0;0;0;0;0;215;100;2120;;10;7;8;5;;65;
-Cumiès;11410;11;44;Avignonet-Lauragais;20;41;61;direct;3;Castelnaudary (20 min);;;;;0;0;0;0;0;0;0;0;;;;;15;10;0;19;;60;100
-Réalville;82440;82;1869;Albias;10;51;61;direct;2;Caussade (15 min);1654;112;;3;2;0;0;0;1;1;1;0;160;100;1352;;10;13;8;3;;65;
-Saint-Étienne-de-Tulmont;82410;82;4051;Albias;10;51;61;direct;2;;2172;187;1868;8;3;0;1;1;2;1;1;1;214;105;1461;89;5;17;3;6;;60;
-Serviès;81220;81;584;Damiatte - Saint-Paul;10;51;61;direct;4;Vielmur-sur-Agout (15 min);1474;30;;2;1;0;0;0;0;0;0;0;138;95;1484;;22;37;11;35;;70;
-Soupex;11320;11;243;Avignonet-Lauragais;20;41;61;direct;3;Castelnaudary (20 min);1393;8;;0;1;0;0;0;0;0;0;0;148;102;670;;14;4;8;27;;65;110
-Teyssode;81220;81;382;Damiatte - Saint-Paul;10;51;61;direct;4;Lavaur (20 min), Vielmur-sur-Agout (20 min);2098;17;;0;1;0;0;0;0;0;0;0;259;125;4286;;25;13;9;24;;60;
-Viterbe;81220;81;361;Damiatte - Saint-Paul;10;51;61;direct;4;Lavaur (20 min);2256;25;;0;1;0;0;0;1;0;0;0;208;94;2000;;28;5;10;22;;65;
-Alzonne;11170;11;1586;Bram;10;52;62;direct;5;;1251;101;1472;18;1;0;1;0;2;1;1;0;122;96;250;152;7;25;16;11;;60;100
-Carlipa;11170;11;332;Bram;10;52;62;direct;5;;1445;34;;0;1;0;0;0;0;0;0;0;155;100;947;;4;16;10;21;;70;100
+Montrabé;31850;31;4473;Montrabé;5;9;14;direct;5;Gragnague (15 min), Montastruc-la-Conseillère (20 min);3564;135;2918;149;2;1;1;0;2;4;1;2;383;109;724;152;13;5;9;49;;25;110
+Labège;31670;31;4392;Labège Village;5;13;18;direct;2;Labège Innopole (10 min), Escalquens (10 min), Montlaur (20 min);3515;101;3105;30;4;0;1;3;8;8;2;5;376;109;786;220;17;5;10;76;;35;110
+Beaupuy;31850;31;1283;Montrabé;10;9;19;direct;5;Gragnague (15 min), Montastruc-la-Conseillère (20 min);3162;30;;0;2;0;0;0;0;1;0;0;403;124;1009;;13;17;9;43;;30;120
+Mondouzil;31850;31;210;Montrabé;10;9;19;direct;5;Gragnague (20 min), Montastruc-la-Conseillère (20 min);4407;9;;0;0;0;0;0;0;4;0;0;397;96;2274;;14;17;10;44;;30;120
+Pin-Balma;31130;31;1081;Montrabé;10;9;19;direct;5;Gragnague (15 min);3935;34;4304;21;0;0;0;0;0;0;0;0;587;160;2000;165;15;16;9;59;;30;110
+Rouffiac-Tolosan;31180;31;2363;Montrabé;10;9;19;direct;5;Gragnague (15 min), Montastruc-la-Conseillère (20 min);3563;106;2395;81;2;0;0;0;2;1;1;1;475;129;1200;91;11;7;8;30;;30;120
+Saint-Jean;31240;31;11261;Montrabé;10;9;19;direct;5;Gragnague (15 min), Montastruc-la-Conseillère (20 min);3167;474;3098;274;4;1;2;1;3;27;3;2;310;99;463;144;12;5;7;35;;25;120
+Saint-Orens-de-Gameville;31650;31;14646;Labège Innopole;10;9;19;direct;4;Labège Village (10 min), Escalquens (15 min);3350;482;3089;448;6;2;5;3;10;22;4;5;330;95;600;161;19;2;10;66;;35;110
+Garidech;31380;31;1893;Gragnague;5;16;21;direct;3;Montastruc-la-Conseillère (10 min), Montrabé (20 min), Saint-Sulpice (Tarn) (20 min), Rabastens - Coufouleux (20 min), Les Cauquillous (20 min);2810;71;2440;5;2;0;2;0;3;1;1;1;276;105;479;187;6;4;7;20;;30;120
+Gragnague;31380;31;2553;Gragnague;5;16;21;direct;3;Montrabé (15 min), Montastruc-la-Conseillère (10 min);3182;101;2848;27;1;0;1;0;1;4;0;0;353;106;842;174;9;10;5;20;;30;110
+Muret;31600;31;26079;Muret;5;17;22;direct;8;Portet Saint-Simon (20 min), Le Fauga (15 min), Longages - Noé (20 min);2667;793;2131;914;15;3;6;8;15;35;9;4;252;96;626;109;8;10;3;21;;35;90
+Portet-sur-Garonne;31120;31;9782;Portet Saint-Simon;10;12;22;direct;9;Pins-Justaret (15 min);2965;341;2478;115;7;1;2;7;9;11;3;1;278;93;506;120;15;6;5;60;;30;100
+Auzielle;31650;31;1635;Labège Village;10;13;23;direct;2;Escalquens (15 min), Labège Innopole (20 min), Montlaur (20 min);3178;74;3407;11;1;0;0;1;0;0;1;0;366;112;747;164;17;7;7;50;;40;110
+Escalquens;31750;31;6924;Labège Village;10;13;23;direct;2;Escalquens (10 min), Labège Innopole (20 min), Montlaur (15 min), Baziège (20 min);3372;234;3047;149;2;1;2;0;4;5;2;4;351;102;699;166;15;2;8;66;;40;100
+Belberaud;31450;31;1597;Escalquens;10;14;24;direct;4;Montlaur (10 min), Labège Village (15 min), Labège Innopole (20 min), Baziège (20 min);3103;54;3263;14;1;0;1;1;0;1;0;0;354;122;950;190;14;5;8;76;;40;100
+Flourens;31130;31;2084;Montrabé;15;9;24;direct;5;Labège Innopole (20 min), Labège Village (20 min);3377;78;3282;19;2;0;1;0;1;5;1;1;378;108;709;169;18;13;9;48;;35;110
+L'Union;31240;31;12638;Montrabé;15;9;24;direct;5;Gragnague (15 min);3308;574;3264;168;5;1;4;2;8;15;5;6;335;100;514;166;13;2;5;40;;25;110
+Lavalette;31590;31;793;Montrabé;15;9;24;direct;5;Gragnague (15 min), Montastruc-la-Conseillère (20 min);3256;34;;2;2;0;0;0;0;0;0;1;335;113;1577;;14;13;8;40;;35;120
+Mons;31280;31;1861;Montrabé;15;9;24;direct;5;;3738;47;3472;5;1;0;0;0;0;1;0;0;477;130;1047;;17;13;10;44;;35;110
+Montastruc-la-Conseillère;31380;31;3708;Montastruc-la-Conseillère;5;19;24;direct;7;Gragnague (10 min), Montrabé (20 min), Les Cauquillous (20 min);2929;161;2589;21;3;1;0;2;6;12;1;1;329;120;808;148;5;9;5;19;;35;120
+Saint-Jean-Lherm;31380;31;443;Montastruc-la-Conseillère;5;19;24;direct;7;Gragnague (10 min), Montrabé (20 min), Les Cauquillous (20 min);3019;10;;0;0;0;0;0;0;0;0;0;582;189;2991;;7;11;3;22;;35;120
+Saint-Jory;31790;31;8662;Saint-Jory;5;19;24;direct;6;Castelnau-d'Estrétefonds (15 min);2884;280;2712;127;5;2;2;2;5;10;2;3;260;96;752;139;9;7;5;6;;30;120
+Montgiscard;31450;31;2587;Montlaur;5;20;25;direct;2;Baziège (10 min), Labège Village (20 min), Escalquens (20 min), Villenouvelle (15 min), Villefranche-de-Lauragais (20 min);2775;135;2396;10;2;0;1;1;2;7;1;1;285;101;509;160;9;5;11;65;;35;100
+Montlaur;31450;31;1791;Montlaur;5;20;25;direct;2;Escalquens (10 min), Labège Village (15 min), Labège Innopole (20 min), Baziège (15 min), Villefranche-de-Lauragais (20 min), Villenouvelle (20 min);3288;78;2782;5;2;0;0;0;1;0;0;1;308;97;675;173;12;4;9;77;;35;100
+Baziège;31450;31;3583;Baziège;5;21;26;direct;4;Montlaur (10 min), Labège Village (20 min), Escalquens (20 min), Villenouvelle (10 min), Villefranche-de-Lauragais (20 min);2639;248;2000;19;2;0;0;1;3;5;1;2;237;86;353;150;7;3;10;58;;35;90
+Bazus;31380;31;603;Gragnague;10;16;26;direct;3;Montastruc-la-Conseillère (15 min), Les Cauquillous (20 min);2732;24;;0;1;0;0;0;0;0;0;0;264;106;1680;;5;11;11;18;;35;120
+Bonrepos-Riquet;31590;31;324;Gragnague;10;16;26;direct;3;Montastruc-la-Conseillère (10 min), Montrabé (20 min);3105;14;;0;0;0;0;0;1;0;0;0;357;112;937;;10;7;3;28;;35;120
+Castelmaurou;31180;31;4524;Gragnague;10;16;26;direct;3;Montrabé (15 min), Montastruc-la-Conseillère (15 min);3300;189;;4;2;0;0;0;2;4;1;0;351;106;826;;10;20;9;24;;30;120
+Montberon;31140;31;3158;Gragnague;10;16;26;direct;3;Montastruc-la-Conseillère (15 min);2929;149;2809;18;2;0;0;1;1;1;1;1;300;100;725;115;8;14;7;12;;35;120
+Saint-Marcel-Paulel;31590;31;483;Gragnague;10;16;26;direct;3;Montrabé (15 min), Montastruc-la-Conseillère (15 min);2600;15;;0;0;0;0;0;0;0;0;0;341;136;1613;;11;13;5;36;;35;120
+Colomiers;31770;31;40882;Colomiers;5;22;27;direct;4;Colomiers Lycée International (10 min), Pibrac (15 min), Brax - Léguevin (20 min);3134;993;2591;1629;18;7;9;7;21;50;11;9;300;97;436;140;7;5;4;49;;20;110
+Cugnaux;31270;31;20662;Portet Saint-Simon;15;12;27;direct;9;;2876;650;2579;663;9;1;6;6;12;27;5;9;275;96;485;138;12;3;3;33;;35;100
+Roques;31120;31;5436;Portet Saint-Simon;15;12;27;direct;9;Muret (15 min), Pins-Justaret (15 min), Venerque - Vernet (20 min);2865;193;2725;136;3;0;1;1;3;7;1;3;262;95;519;132;12;2;3;46;;30;100
+Roquettes;31120;31;4280;Portet Saint-Simon;15;12;27;direct;9;Pins-Justaret (15 min), Muret (20 min), Venerque - Vernet (20 min);2881;160;2444;87;2;0;0;1;1;5;1;1;300;104;787;120;11;1;2;38;;30;100
+Villeneuve-Tolosane;31270;31;11044;Portet Saint-Simon;15;12;27;direct;9;Muret (20 min), Pins-Justaret (20 min);2856;430;2500;193;5;1;1;1;4;7;3;4;264;90;521;139;11;1;2;27;;35;100
+Castanet-Tolosan;31320;31;15317;Labège Village;15;13;28;direct;2;Escalquens (15 min), Labège Innopole (20 min), Montlaur (20 min);3386;333;3119;723;9;1;3;4;11;24;4;5;370;106;576;173;18;14;13;81;;35;110
+Clermont-le-Fort;31810;31;531;Pins-Justaret;10;18;28;direct;4;Venerque - Vernet (10 min), Portet Saint-Simon (20 min);2665;24;;0;1;0;0;0;0;0;0;0;428;130;1423;;16;21;6;52;;35;100
+Lacroix-Falgarde;31120;31;2030;Pins-Justaret;10;18;28;direct;4;Portet Saint-Simon (20 min), Venerque - Vernet (20 min);3386;81;3095;27;2;0;1;0;1;2;1;1;455;130;1145;161;15;8;6;63;;35;110
+Lauzerville;31650;31;1582;Labège Village;15;13;28;direct;2;Labège Innopole (20 min), Escalquens (20 min);3614;50;;1;1;0;0;0;0;0;0;0;509;148;1071;;19;2;8;48;;35;110
+Odars;31450;31;916;Labège Village;15;13;28;direct;2;Escalquens (15 min), Labège Innopole (20 min), Montlaur (15 min), Baziège (20 min);2741;30;;0;1;0;0;0;0;0;0;1;290;106;1200;;15;7;6;52;;45;100
+Pins-Justaret;31860;31;4378;Pins-Justaret;10;18;28;direct;4;Portet Saint-Simon (20 min), Venerque - Vernet (20 min);2857;187;2440;75;1;1;2;1;1;8;2;1;266;90;623;108;12;0;4;44;;35;100
+Pinsaguel;31120;31;2786;Pins-Justaret;10;18;28;direct;4;Portet Saint-Simon (15 min), Venerque - Vernet (20 min);2716;141;2852;61;2;0;1;0;4;5;1;2;274;94;556;155;13;7;4;54;;30;100
+Péchabou;31320;31;2449;Labège Village;15;13;28;direct;2;Escalquens (15 min), Labège Innopole (20 min), Montlaur (20 min);3486;78;2762;55;2;0;0;0;1;2;1;1;345;100;697;158;16;11;13;81;;40;110
+Venerque;31810;31;2974;Venerque - Vernet;5;23;28;direct;4;Pins-Justaret (15 min);2850;140;1648;9;2;0;1;1;3;7;2;1;272;98;900;158;14;13;4;42;;45;100
+Vernet;31810;31;3381;Venerque - Vernet;5;23;28;direct;4;Pins-Justaret (15 min), Auterive (20 min);2764;152;;4;2;1;3;1;4;5;1;1;255;96;756;;14;4;3;35;;40;100
+Villate;31860;31;1233;Pins-Justaret;10;18;28;direct;4;Venerque - Vernet (15 min), Muret (20 min);2702;34;;3;1;0;0;0;0;0;0;0;295;105;660;;12;0;5;39;;40;100
+Auzeville-Tolosane;31320;31;4665;Labège Innopole;20;9;29;direct;4;Labège Village (20 min), Escalquens (20 min);3455;86;3133;151;3;0;2;0;0;4;1;4;422;117;934;154;19;6;11;80;;35;110
+Balma;31130;31;17772;Labège Innopole;20;9;29;direct;4;Montrabé (20 min), Gragnague (20 min);4135;464;3383;726;7;1;4;5;11;23;5;8;450;111;621;198;18;4;8;69;;25;100
+Deyme;31450;31;1468;Escalquens;15;14;29;direct;4;Montlaur (15 min), Labège Village (20 min), Baziège (20 min), Venerque - Vernet (20 min);3283;35;;3;1;0;0;0;1;2;0;0;402;114;1203;;13;11;12;76;;45;100
+Drémil-Lafage;31280;31;2608;Montrabé;20;9;29;direct;5;;3162;96;3284;19;2;0;0;2;1;2;1;1;370;116;1057;215;18;12;7;25;;40;120
+Gauré;31590;31;464;Montrabé;20;9;29;direct;5;Gragnague (20 min), Montastruc-la-Conseillère (20 min);2856;19;;0;1;0;0;0;0;0;0;0;311;100;2010;;18;9;5;17;;40;120
+Gémil;31380;31;483;Montastruc-la-Conseillère;10;19;29;direct;7;Gragnague (15 min), Montrabé (20 min), Saint-Sulpice (Tarn) (20 min), Les Cauquillous (20 min);2852;18;;1;0;0;0;0;0;0;0;0;280;114;894;;3;3;6;15;;30;120
+Launaguet;31140;31;9173;Montrabé;20;9;29;direct;5;Gragnague (20 min);2886;312;2567;272;5;1;3;2;5;5;2;3;263;90;374;129;13;4;4;53;;25;110
+Lespinasse;31150;31;3251;Saint-Jory;10;19;29;direct;6;;2827;156;2541;39;1;0;0;0;4;2;1;1;253;86;480;148;10;0;0;37;;25;110
+Montpitol;31380;31;335;Montastruc-la-Conseillère;10;19;29;direct;7;Gragnague (15 min), Saint-Sulpice (Tarn) (20 min), Les Cauquillous (20 min);2934;18;;1;1;0;0;0;0;0;0;0;329;120;2745;;8;9;0;19;;35;120
+Pompertuzat;31450;31;2155;Escalquens;15;14;29;direct;4;Montlaur (15 min), Labège Village (20 min), Pins-Justaret (20 min), Baziège (20 min);3268;67;3050;54;2;0;1;1;0;0;0;2;359;118;1068;174;14;10;12;76;;40;110
+Quint-Fonsegrives;31130;31;6133;Labège Innopole;20;9;29;direct;4;Montrabé (20 min), Labège Village (20 min);3499;266;3633;144;2;1;0;2;4;18;2;4;348;99;487;209;20;8;11;62;;30;110
+Ramonville-Saint-Agne;31520;31;15158;Labège Innopole;20;9;29;direct;4;Labège Village (20 min), Montlaur (20 min);3413;245;2927;715;10;1;4;6;8;16;4;9;382;111;542;164;20;4;10;83;;30;100
+Roquesérière;31380;31;942;Montastruc-la-Conseillère;10;19;29;direct;7;Gragnague (15 min), Saint-Sulpice (Tarn) (15 min), Les Cauquillous (15 min), Rabastens - Coufouleux (20 min);2723;43;;0;1;0;0;0;0;0;0;0;316;109;1187;;5;18;4;16;;35;120
+Saint-Pierre;31590;31;268;Montrabé;20;9;29;direct;5;Gragnague (20 min), Montastruc-la-Conseillère (20 min);2815;8;;0;0;0;0;0;0;0;0;0;253;110;2144;;16;11;4;20;;35;120
+Saint-Sauveur;31790;31;2243;Saint-Jory;10;19;29;direct;6;Castelnau-d'Estrétefonds (20 min);2673;77;3636;6;2;0;2;0;1;2;0;0;268;94;1001;236;6;7;5;0;;30;120
+Vallesvilles;31570;31;462;Montrabé;20;9;29;direct;5;;3338;13;;0;1;0;0;0;0;0;0;2;372;118;1803;;20;19;5;5;;40;120
+Ayguesvives;31450;31;2812;Montlaur;10;20;30;direct;2;Baziège (10 min), Escalquens (20 min), Villenouvelle (10 min), Villefranche-de-Lauragais (20 min);2763;144;2566;5;1;1;2;0;2;2;1;1;276;96;626;;6;6;10;44;;35;90
+Belbèze-de-Lauragais;31450;31;125;Montlaur;10;20;30;direct;2;Baziège (15 min), Venerque - Vernet (20 min), Villenouvelle (20 min);;;;;0;0;0;0;0;0;0;0;;;;;8;13;11;55;;40;90
+Donneville;31450;31;1139;Montlaur;10;20;30;direct;2;Escalquens (15 min), Labège Village (20 min), Baziège (15 min), Villenouvelle (20 min);2804;45;;0;1;0;0;0;0;0;0;1;330;106;892;;11;1;12;64;;40;100
+Fourquevaux;31450;31;851;Montlaur;10;20;30;direct;2;Escalquens (15 min), Labège Village (20 min), Baziège (15 min), Villenouvelle (20 min);2719;42;;1;1;0;0;1;1;0;0;0;295;117;872;;12;7;5;54;;40;100
+Gargas;31620;31;785;Gragnague;15;16;31;direct;3;Montastruc-la-Conseillère (20 min), Saint-Jory (20 min);2732;28;;0;1;0;0;0;0;0;0;0;330;108;1763;;4;9;9;17;;40;
+Labastide-Saint-Sernin;31620;31;1925;Gragnague;15;16;31;direct;3;Montastruc-la-Conseillère (20 min);2721;92;2646;12;1;0;0;0;1;6;1;0;273;100;900;169;6;28;7;17;;35;120
+Lapeyrouse-Fossat;31180;31;3043;Gragnague;15;16;31;direct;3;Montrabé (20 min), Montastruc-la-Conseillère (20 min);3178;126;;4;1;0;1;0;2;5;1;1;376;122;1615;;9;11;9;19;;35;120
+Mauremont;31290;31;349;Baziège;10;21;31;direct;4;Montlaur (15 min), Villenouvelle (10 min), Villefranche-de-Lauragais (15 min);2494;20;;0;1;0;0;0;1;0;0;0;321;105;2200;;7;7;7;33;;45;100
+Pechbonnieu;31140;31;4922;Gragnague;15;16;31;direct;3;Montastruc-la-Conseillère (20 min);2888;213;2839;46;2;1;1;1;4;2;1;1;287;96;578;138;10;13;6;31;;35;120
+Saint-Geniès-Bellevue;31180;31;2495;Gragnague;15;16;31;direct;3;Montastruc-la-Conseillère (20 min);3046;92;2712;53;1;0;0;1;1;0;1;1;308;101;784;119;11;12;6;34;;30;120
+Verfeil;31590;31;3954;Gragnague;15;16;31;direct;3;Montrabé (20 min), Montastruc-la-Conseillère (15 min), Les Cauquillous (20 min), Lavaur (20 min);2628;206;2231;18;3;3;1;2;3;7;1;1;275;98;887;110;13;9;3;17;;35;120
+Villariès;31380;31;921;Gragnague;15;16;31;direct;3;Montastruc-la-Conseillère (20 min);2597;45;;0;1;0;0;0;0;1;0;0;305;112;1372;;5;6;10;27;;40;120
+Villenouvelle;31290;31;1487;Baziège;10;21;31;direct;4;Villenouvelle (5 min), Montlaur (15 min), Villefranche-de-Lauragais (10 min);2375;81;;2;1;0;0;1;1;4;0;1;233;94;443;;4;4;9;35;;40;100
+Frouzins;31270;31;9805;Portet Saint-Simon;20;12;32;direct;9;Muret (20 min), Pins-Justaret (20 min);2899;306;2667;191;4;1;1;1;7;8;2;1;270;96;592;134;9;7;1;18;;40;90
+Le Fauga;31410;31;2603;Muret;15;17;32;direct;8;Le Fauga (10 min), Portet Saint-Simon (20 min), Longages - Noé (15 min), Carbonne (20 min);2514;112;2014;16;1;0;0;0;1;1;0;0;265;102;1003;142;9;18;4;27;;35;80
+Mauzac;31410;31;1351;Muret;15;17;32;direct;8;Le Fauga (10 min), Portet Saint-Simon (20 min), Longages - Noé (10 min), Carbonne (20 min);2538;45;;0;1;0;1;2;1;1;0;0;269;106;1057;;11;14;7;26;;35;80
+Saint-Hilaire;31410;31;1807;Muret;15;17;32;direct;8;Le Fauga (10 min), Portet Saint-Simon (20 min), Longages - Noé (20 min);2730;104;2047;14;1;0;0;0;2;0;0;1;235;90;437;98;6;1;2;16;;35;90
+Saint-Sulpice-la-Pointe;81370;81;9719;Saint-Sulpice (Tarn);5;27;32;direct;8;Gragnague (20 min), Montastruc-la-Conseillère (20 min), Rabastens - Coufouleux (15 min), Les Cauquillous (15 min);2602;499;2153;66;4;2;5;7;9;7;2;3;249;96;621;105;7;10;9;14;;40;
+Saubens;31600;31;2364;Muret;15;17;32;direct;8;Pins-Justaret (15 min);2905;86;1791;12;2;0;0;1;1;3;0;1;337;110;1336;104;10;2;3;23;;40;100
+Seysses;31600;31;10539;Muret;15;17;32;direct;8;Portet Saint-Simon (20 min), Le Fauga (20 min);2619;379;2433;197;5;1;1;1;7;7;2;2;250;97;645;119;7;4;2;16;;35;90
+Aigrefeuille;31280;31;1369;Labège Village;20;13;33;direct;2;;3437;57;3413;9;2;0;0;0;1;0;0;0;450;122;1064;243;19;7;6;31;;40;110
+Aureville;31320;31;1048;Pins-Justaret;15;18;33;direct;4;Venerque - Vernet (15 min), Montlaur (20 min);3333;37;;0;1;0;0;0;0;0;0;0;394;140;1290;;18;8;9;84;;40;110
+Castelnau-d'Estrétefonds;31620;31;7003;Castelnau-d'Estrétefonds;10;23;33;direct;9;Saint-Jory (15 min), Grisolles (15 min);2740;332;2377;237;4;1;2;4;6;5;1;2;280;99;768;107;8;18;9;0;;35;120
+Espanès;31450;31;273;Pins-Justaret;15;18;33;direct;4;Venerque - Vernet (15 min), Montlaur (20 min);2555;11;;0;0;0;0;0;0;0;0;0;264;96;1784;;14;18;7;66;;40;100
+Goyrans;31120;31;867;Pins-Justaret;15;18;33;direct;4;Venerque - Vernet (15 min);3952;31;;3;2;0;0;0;0;0;0;0;533;134;2262;;16;25;8;79;;40;110
+Grenade;31330;31;9062;Castelnau-d'Estrétefonds;10;23;33;direct;9;Saint-Jory (20 min), Grisolles (15 min);2559;381;2075;192;6;1;3;4;9;6;3;3;245;96;376;120;5;10;10;0;;30;
+Grépiac;31190;31;1017;Venerque - Vernet;10;23;33;direct;4;Pins-Justaret (20 min), Auterive (20 min);2538;62;;0;1;0;0;1;0;0;0;0;250;106;1025;;11;11;2;21;;45;100
+Labarthe-sur-Lèze;31860;31;6585;Venerque - Vernet;10;23;33;direct;4;Pins-Justaret (15 min);2888;235;2417;52;3;1;2;0;7;16;2;1;282;97;731;139;13;4;5;33;;40;100
+Mervilla;31320;31;303;Labège Village;20;13;33;direct;2;Escalquens (20 min), Pins-Justaret (20 min), Montlaur (20 min);3619;13;;0;0;0;0;0;0;0;0;0;516;142;3890;;18;23;11;91;;35;110
+Ondes;31330;31;822;Castelnau-d'Estrétefonds;10;23;33;direct;9;Saint-Jory (20 min), Grisolles (15 min), Dieupentale (20 min);2658;50;;2;1;0;0;0;0;0;0;0;262;97;562;;7;7;11;0;;35;
+Pompignan;82170;82;1866;Castelnau-d'Estrétefonds;10;23;33;direct;9;Grisolles (5 min), Saint-Jory (20 min), Dieupentale (15 min), Montbartier (20 min);2430;96;;0;1;0;0;0;2;2;0;1;241;100;1307;;10;25;14;0;;40;
+Rebigue;31320;31;505;Pins-Justaret;15;18;33;direct;4;Escalquens (20 min), Montlaur (20 min), Venerque - Vernet (20 min);3583;27;;0;0;0;0;0;0;0;0;0;511;134;2520;;17;15;10;94;;40;110
+Saint-Rustice;31620;31;439;Castelnau-d'Estrétefonds;10;23;33;direct;9;Grisolles (10 min), Saint-Jory (20 min), Dieupentale (20 min);2366;27;;0;1;0;0;0;0;0;0;0;254;100;2308;;10;7;12;0;;35;
+Sainte-Foy-d'Aigrefeuille;31570;31;2576;Labège Village;20;13;33;direct;2;Montlaur (20 min);3433;90;2777;14;1;0;0;1;1;3;0;2;400;116;1170;152;16;7;4;33;;45;110
+Villefranche-de-Lauragais;31290;31;5072;Villefranche-de-Lauragais;5;28;33;direct;4;Montlaur (20 min), Baziège (20 min), Villenouvelle (15 min), Avignonet-Lauragais (20 min);2697;259;1910;31;4;1;5;4;7;7;3;1;253;94;427;129;6;2;7;19;;45;100
+Azas;31380;31;675;Montastruc-la-Conseillère;15;19;34;direct;7;Gragnague (20 min), Saint-Sulpice (Tarn) (15 min), Les Cauquillous (15 min), Rabastens - Coufouleux (20 min);2455;41;;0;1;0;0;0;0;0;0;0;334;126;2501;;8;16;4;10;;40;
+Bruguières;31150;31;6202;Saint-Jory;15;19;34;direct;6;;2912;279;2566;124;3;0;1;1;3;8;2;2;284;98;670;135;8;10;3;20;;25;120
+Corronsac;31450;31;901;Escalquens;20;14;34;direct;4;Pins-Justaret (20 min), Montlaur (20 min), Venerque - Vernet (20 min);3273;33;;3;1;0;0;0;0;0;0;0;388;124;1846;;14;14;10;74;;40;100
+Gagnac-sur-Garonne;31150;31;3198;Saint-Jory;15;19;34;direct;6;;2963;89;2531;145;2;0;2;0;1;4;1;1;280;98;639;140;9;16;0;51;;20;120
+Garrigues;81500;81;333;Montastruc-la-Conseillère;15;19;34;direct;7;Gragnague (20 min), Saint-Sulpice (Tarn) (20 min), Les Cauquillous (15 min), Lavaur (15 min);2333;13;;0;1;0;0;0;0;0;0;1;272;112;1735;;13;9;4;0;;40;
+Paulhac;31380;31;1256;Montastruc-la-Conseillère;15;19;34;direct;7;Gragnague (20 min), Saint-Sulpice (Tarn) (20 min);2663;71;;3;1;0;0;0;0;0;0;0;305;106;1831;;0;14;10;17;;40;120
+Saint-Agnan;81500;81;304;Montastruc-la-Conseillère;15;19;34;direct;7;Gragnague (20 min), Les Cauquillous (10 min), Saint-Sulpice (Tarn) (20 min), Lavaur (15 min), Rabastens - Coufouleux (20 min);2528;16;;0;1;0;0;0;0;0;0;0;239;104;798;;14;5;5;0;;45;
+Labastide-Beauvoir;31450;31;1254;Montlaur;15;20;35;direct;2;Baziège (15 min), Escalquens (20 min), Villenouvelle (15 min), Villefranche-de-Lauragais (20 min);2755;40;1879;5;1;0;0;1;0;4;0;0;288;100;948;;10;11;6;42;;45;100
+Lavernose-Lacasse;31410;31;3798;Le Fauga;10;25;35;direct;3;Muret (20 min), Longages - Noé (15 min), Carbonne (20 min);2495;225;2146;31;2;0;1;0;1;6;1;1;236;95;571;104;8;6;5;14;;40;80
+Longages;31410;31;3392;Longages - Noé;5;30;35;direct;3;Le Fauga (15 min), Carbonne (20 min);2304;182;1876;24;3;1;1;0;3;3;1;1;223;94;758;97;11;11;6;22;;45;80
+Montbrun-Lauragais;31450;31;730;Montlaur;15;20;35;direct;2;Pins-Justaret (20 min), Baziège (20 min), Venerque - Vernet (20 min);2903;36;;0;1;0;0;0;1;0;0;0;363;124;1844;;11;14;10;67;;45;100
+Montesquieu-Lauragais;31450;31;1032;Montlaur;15;20;35;direct;2;Baziège (15 min), Villenouvelle (10 min), Villefranche-de-Lauragais (15 min);2415;53;;0;1;0;0;0;1;0;0;0;240;108;1020;;2;12;7;23;;45;90
+Noé;31410;31;3067;Longages - Noé;5;30;35;direct;3;Muret (20 min), Le Fauga (15 min), Carbonne (15 min);2357;165;2145;10;2;1;1;1;1;3;1;0;230;95;915;97;12;10;9;28;;40;80
+Pibrac;31820;31;8977;Pibrac;5;30;35;direct;4;Colomiers Lycée International (10 min), Colomiers (15 min), Brax - Léguevin (15 min);3269;304;2830;146;6;2;2;0;6;9;3;2;390;117;750;144;3;27;7;37;;25;120
+Pouze;31450;31;89;Montlaur;15;20;35;direct;2;Baziège (20 min), Venerque - Vernet (20 min);;;;;0;0;0;0;0;0;0;0;;;;;10;10;9;46;;45;100
+Préserville;31570;31;786;Montlaur;15;20;35;direct;2;Labège Village (20 min), Escalquens (20 min), Baziège (20 min), Villenouvelle (20 min);3466;34;;0;1;0;0;0;0;1;0;0;407;126;1308;;14;9;3;39;;45;100
+Saint-Léon;31560;31;1265;Montlaur;15;20;35;direct;2;Baziège (20 min), Venerque - Vernet (20 min), Villefranche-de-Lauragais (20 min), Villenouvelle (20 min);2462;41;;0;1;0;0;1;0;2;0;0;244;98;982;;6;8;8;12;;45;90
+Saint-Rome;31290;31;57;Villenouvelle;5;30;35;direct;2;Villefranche-de-Lauragais (10 min), Baziège (15 min), Montlaur (20 min);;;;;0;0;0;0;0;0;0;0;;;;;3;2;7;19;;45;90
+Varennes;31450;31;255;Montlaur;15;20;35;direct;2;Baziège (15 min), Villenouvelle (10 min), Villefranche-de-Lauragais (20 min);2952;13;;0;1;0;0;0;0;0;0;0;310;144;2515;;9;7;5;26;;45;100
+Auterive;31190;31;10456;Auterive;5;31;36;direct;4;Venerque - Vernet (20 min), Cintegabelle (15 min);2270;447;1810;289;6;1;5;6;9;13;3;5;220;95;631;83;6;4;7;7;;55;100
+Buzet-sur-Tarn;31660;31;2963;Gragnague;20;16;36;direct;3;Montastruc-la-Conseillère (20 min), Saint-Sulpice (Tarn) (15 min), Les Cauquillous (15 min), Rabastens - Coufouleux (20 min);2516;168;2061;29;2;0;1;0;1;2;1;0;258;97;616;92;3;34;9;10;;35;120
+Cépet;31620;31;2389;Gragnague;20;16;36;direct;3;Saint-Jory (20 min), Castelnau-d'Estrétefonds (20 min);2848;97;2468;39;1;0;0;1;1;4;1;1;257;90;754;120;5;23;6;5;;35;
+Gratentour;31150;31;4906;Gragnague;20;16;36;direct;3;Saint-Jory (20 min);2882;237;2705;46;3;1;1;0;2;3;1;1;271;95;626;140;8;2;4;24;;30;120
+Grisolles;82170;82;4214;Grisolles;5;31;36;direct;5;Castelnau-d'Estrétefonds (15 min), Dieupentale (15 min), Montbartier (20 min);2166;216;1977;29;2;1;1;1;3;5;1;1;204;94;578;102;10;13;15;0;;45;
+Montjoire;31380;31;1243;Gragnague;20;16;36;direct;3;Montastruc-la-Conseillère (20 min);2730;52;;0;1;0;0;0;1;0;0;0;276;103;2146;;2;19;13;21;;40;
+Saint-Loup-Cammas;31140;31;2334;Gragnague;20;16;36;direct;3;Montastruc-la-Conseillère (20 min);3341;85;;4;1;0;0;0;2;4;0;1;333;104;768;194;10;9;7;29;;35;120
+Tarabel;31570;31;601;Baziège;15;21;36;direct;4;Montlaur (20 min), Villenouvelle (20 min);2389;27;;0;1;0;0;0;0;0;0;0;302;111;1210;;13;5;3;19;;50;110
+Teulat;81500;81;495;Gragnague;20;16;36;direct;3;Les Cauquillous (20 min);1949;15;;0;1;0;0;0;0;0;0;1;340;131;2500;;17;4;0;5;;35;120
+Vacquiers;31340;31;1492;Gragnague;20;16;36;direct;3;Montastruc-la-Conseillère (20 min);2725;48;;0;2;0;0;2;1;1;0;0;281;104;1521;;2;21;11;20;;40;
+Vieillevigne;31290;31;344;Baziège;15;21;36;direct;4;Villenouvelle (10 min), Montlaur (20 min), Villefranche-de-Lauragais (15 min);2162;10;;0;1;0;0;0;0;0;0;0;191;92;568;;1;4;5;14;;45;90
+Villeneuve-lès-Bouloc;31620;31;1687;Gragnague;20;16;36;direct;3;Saint-Jory (20 min), Castelnau-d'Estrétefonds (20 min);2708;75;;0;1;0;0;1;1;2;0;0;299;107;1202;;3;9;8;9;;35;
+Eaunes;31600;31;6539;Muret;20;17;37;direct;8;Pins-Justaret (20 min), Venerque - Vernet (20 min), Longages - Noé (20 min);2710;319;2291;152;3;0;2;2;3;6;1;1;277;98;891;116;11;15;4;34;;45;90
+La Salvetat-Saint-Gilles;31880;31;8511;Colomiers;15;22;37;direct;4;Colomiers Lycée International (15 min), Pibrac (15 min), Brax - Léguevin (20 min);3003;331;2537;167;4;2;1;0;2;7;2;4;291;96;632;126;6;6;5;25;;25;110
+Labastidette;31600;31;2930;Muret;20;17;37;direct;8;Le Fauga (20 min);2629;99;2273;32;2;0;0;1;1;4;1;1;268;102;900;89;0;20;5;4;;40;90
+Lamasquère;31600;31;1682;Muret;20;17;37;direct;8;Le Fauga (20 min);2507;96;;0;1;0;0;1;1;0;0;1;271;102;905;;2;10;5;3;;40;90
+Lherm;31600;31;3880;Muret;20;17;37;direct;8;Le Fauga (15 min), Longages - Noé (20 min);2536;181;2000;16;2;1;1;0;5;3;1;1;263;106;1030;110;3;9;5;0;;45;90
+Mézens;81800;81;536;Saint-Sulpice (Tarn);10;27;37;direct;8;Gragnague (20 min), Rabastens - Coufouleux (15 min), Les Cauquillous (20 min);2343;27;;0;1;0;0;0;0;0;0;0;246;112;848;;7;40;10;15;;40;
+Saint-Clar-de-Rivière;31600;31;1720;Muret;20;17;37;direct;8;;2626;80;2164;12;2;0;0;1;1;0;0;0;255;99;662;126;0;20;3;3;;40;90
+Tournefeuille;31170;31;30168;Colomiers;15;22;37;direct;4;;3448;949;3020;649;12;3;5;5;16;21;9;7;366;107;602;154;9;1;0;49;;20;110
+Auragne;31190;31;480;Venerque - Vernet;15;23;38;direct;4;Auterive (15 min), Cintegabelle (20 min);2518;8;;0;1;0;0;0;0;0;0;0;267;120;2215;;10;7;7;18;;50;100
+Avignonet-Lauragais;31290;31;1573;Villefranche-de-Lauragais;10;28;38;direct;4;Avignonet-Lauragais (10 min), Villenouvelle (20 min);2033;96;1822;9;1;0;0;0;2;4;0;1;199;94;457;118;11;5;4;32;;50;100
+Bouloc;31620;31;4618;Castelnau-d'Estrétefonds;15;23;38;direct;9;Saint-Jory (20 min);2652;236;2203;8;2;0;1;1;4;1;1;2;283;100;1082;145;4;25;9;3;;35;120
+Cessales;31290;31;168;Villefranche-de-Lauragais;10;28;38;direct;4;Montlaur (20 min), Baziège (20 min), Villenouvelle (15 min);;;;;1;0;0;0;0;0;0;0;;;;;10;3;6;7;;50;100
+Gardouch;31290;31;1370;Villefranche-de-Lauragais;10;28;38;direct;4;Baziège (15 min), Villenouvelle (10 min), Montlaur (20 min);2248;81;1966;23;1;0;0;1;0;5;0;0;230;97;782;121;3;10;5;15;;45;90
+Issus;31450;31;655;Venerque - Vernet;15;23;38;direct;4;Pins-Justaret (20 min), Montlaur (20 min), Baziège (20 min), Auterive (20 min);2726;24;;0;1;0;0;0;0;0;0;0;297;110;1218;;11;6;7;36;;45;100
+Labruyère-Dorsa;31190;31;317;Venerque - Vernet;15;23;38;direct;4;Pins-Justaret (20 min), Auterive (20 min);2797;8;;0;0;0;0;0;0;0;0;0;288;112;823;;11;2;4;25;;50;100
+Lagardelle-sur-Lèze;31870;31;3303;Venerque - Vernet;15;23;38;direct;4;Muret (20 min), Pins-Justaret (20 min), Le Fauga (20 min), Longages - Noé (20 min), Auterive (20 min);2670;172;2156;8;2;0;0;1;1;5;1;1;261;99;627;175;13;2;2;26;;45;90
+Miremont;31190;31;2838;Venerque - Vernet;15;23;38;direct;4;Pins-Justaret (20 min), Auterive (15 min), Cintegabelle (20 min);2381;134;1735;5;3;0;0;2;1;4;1;1;240;98;822;121;7;8;3;23;;50;90
+Montgaillard-Lauragais;31290;31;683;Villefranche-de-Lauragais;10;28;38;direct;4;Baziège (15 min), Villenouvelle (10 min), Montlaur (20 min);2515;22;;2;1;0;0;0;0;0;0;0;292;134;1482;;6;4;9;21;;45;100
+Noueilles;31450;31;387;Venerque - Vernet;15;23;38;direct;4;Montlaur (20 min), Baziège (20 min), Auterive (20 min);2361;11;;0;1;0;0;0;0;0;0;0;270;117;1450;;9;21;8;25;;45;100
+Pechbusque;31320;31;975;Pins-Justaret;20;18;38;direct;4;;3503;38;;0;1;0;0;0;2;2;0;2;524;134;1356;;19;17;10;85;;30;110
+Renneville;31290;31;573;Villefranche-de-Lauragais;10;28;38;direct;4;Montlaur (20 min), Villenouvelle (15 min), Avignonet-Lauragais (20 min);2621;28;;0;1;0;0;0;0;0;0;0;269;116;1463;;6;3;7;19;;45;100
+Vallègue;31290;31;509;Villefranche-de-Lauragais;10;28;38;direct;4;Baziège (20 min), Villenouvelle (15 min), Avignonet-Lauragais (20 min);2764;16;;0;1;0;0;0;0;0;0;0;307;107;1178;;9;4;9;12;;50;100
+Vieille-Toulouse;31320;31;1230;Pins-Justaret;20;18;38;direct;4;;4019;50;3781;10;1;0;0;0;1;0;0;0;760;179;5104;371;18;10;9;83;;30;110
+Vigoulet-Auzil;31320;31;1040;Pins-Justaret;20;18;38;direct;4;;3644;42;;3;1;0;0;0;0;0;0;0;601;169;2800;;19;7;10;94;;35;110
+Aucamville;31140;31;9623;Saint-Jory;20;19;39;direct;6;;2952;294;2633;502;5;1;1;1;6;12;3;4;275;90;451;128;13;0;2;69;;20;110
+Castelginest;31780;31;11271;Saint-Jory;20;19;39;direct;6;;2940;456;2655;336;4;1;2;0;4;11;3;2;274;94;490;133;11;2;3;52;;30;120
+Coufouleux;81800;81;3057;Rabastens - Coufouleux;5;34;39;direct;4;Saint-Sulpice (Tarn) (15 min), Les Cauquillous (15 min), Lisle-sur-Tarn (20 min);2357;131;;1;2;0;0;0;2;4;1;2;259;106;1360;;11;6;11;22;;45;
+Fenouillet;31150;31;5784;Saint-Jory;20;19;39;direct;6;;2792;217;2391;183;3;1;3;3;4;5;1;2;248;94;498;119;10;8;1;66;;25;110
+Lugan;81500;81;419;Montastruc-la-Conseillère;20;19;39;direct;7;Saint-Sulpice (Tarn) (15 min), Les Cauquillous (10 min), Rabastens - Coufouleux (15 min), Lavaur (15 min), Lisle-sur-Tarn (20 min);2453;16;;0;1;0;0;0;0;0;0;0;248;126;3502;;11;13;5;5;;40;
+Rabastens;81800;81;5867;Rabastens - Coufouleux;5;34;39;direct;4;Saint-Sulpice (Tarn) (15 min), Lisle-sur-Tarn (15 min), Les Cauquillous (20 min);2150;278;1935;21;2;2;2;0;9;4;2;1;225;102;674;124;10;7;12;22;;45;
+Saint-Alban;31140;31;6534;Saint-Jory;20;19;39;direct;6;;2818;223;2599;72;2;0;2;1;3;6;2;1;280;93;632;115;11;0;1;56;;30;120
+Seilh;31840;31;3356;Saint-Jory;20;19;39;direct;6;Colomiers (20 min);3130;128;3122;210;3;1;0;1;4;3;1;1;333;98;748;145;7;15;3;40;;15;110
+Aurin;31570;31;338;Montlaur;20;20;40;direct;2;Baziège (20 min);2275;7;;0;0;0;0;0;1;0;0;0;296;164;2082;;16;7;2;2;;55;110
+Brax;31490;31;3037;Brax - Léguevin;5;35;40;direct;4;Colomiers (20 min), Pibrac (15 min), Colomiers Lycée International (20 min), Mérenvielle (20 min);3145;101;2473;24;1;0;0;2;1;4;1;0;326;109;1000;145;2;28;10;29;;30;120
+Capens;31410;31;637;Longages - Noé;10;30;40;direct;3;Muret (20 min), Le Fauga (20 min), Carbonne (20 min), Cazères (20 min);2370;22;;0;1;0;1;0;0;0;0;0;232;102;912;;12;12;7;27;;40;70
+Caragoudes;31460;31;239;Montlaur;20;20;40;direct;2;Baziège (20 min), Villefranche-de-Lauragais (20 min), Villenouvelle (20 min);2137;10;;0;0;0;0;0;0;0;0;0;379;121;2237;;12;5;3;11;;50;110
+Lanta;31570;31;2283;Montlaur;20;20;40;direct;2;;2859;86;2479;12;2;0;1;0;4;2;1;2;344;112;898;115;18;9;2;0;;45;110
+Marquefave;31390;31;991;Longages - Noé;10;30;40;direct;3;Muret (20 min), Le Fauga (15 min), Carbonne (15 min);2324;62;;0;1;0;0;0;0;0;0;1;249;100;1938;;11;13;5;28;;45;80
+Maureville;31460;31;296;Montlaur;20;20;40;direct;2;Baziège (20 min), Villenouvelle (20 min);2464;11;;0;0;0;0;0;0;0;0;1;332;109;2475;;15;8;3;4;;50;110
+Montaut;31410;31;578;Longages - Noé;10;30;40;direct;3;Muret (20 min), Le Fauga (15 min), Carbonne (20 min);2357;18;;0;0;0;0;0;1;0;0;0;287;120;2500;;12;8;9;23;;45;80
+Montclar-Lauragais;31290;31;253;Montlaur;20;20;40;direct;2;Villefranche-de-Lauragais (15 min), Villenouvelle (20 min), Avignonet-Lauragais (20 min);2595;10;;0;1;0;0;0;0;0;0;0;270;104;2000;;6;4;6;11;;45;100
+Mourvilles-Basses;31460;31;79;Montlaur;20;20;40;direct;2;Baziège (20 min), Villenouvelle (15 min), Villefranche-de-Lauragais (20 min);;;;;0;0;0;0;0;0;0;0;;;;;11;10;4;13;;50;110
+Nailloux;31560;31;4211;Montlaur;20;20;40;direct;2;Baziège (20 min), Villenouvelle (15 min), Villefranche-de-Lauragais (20 min), Cintegabelle (20 min);2260;209;1697;246;2;1;1;1;7;6;1;2;221;95;611;81;4;6;1;12;;45;90
+Saint-Germier;31290;31;133;Montlaur;20;20;40;direct;2;Villefranche-de-Lauragais (15 min), Baziège (20 min), Villenouvelle (15 min);;;;;0;0;0;0;0;0;0;0;;;;;11;4;4;2;;50;100
+Saint-Jean-de-Rives;81500;81;516;Les Cauquillous;5;35;40;direct;3;Saint-Sulpice (Tarn) (15 min), Lavaur (15 min), Rabastens - Coufouleux (20 min);2585;17;;0;1;0;0;0;1;0;0;0;307;120;1512;;15;13;10;0;;45;
+Seyre;31560;31;129;Montlaur;20;20;40;direct;2;Villefranche-de-Lauragais (15 min), Baziège (20 min), Villenouvelle (15 min);2259;12;;0;0;0;0;0;0;0;0;0;263;121;2503;;3;9;2;16;;45;90
+Toutens;31460;31;430;Montlaur;20;20;40;direct;2;Villefranche-de-Lauragais (15 min), Baziège (20 min), Villenouvelle (20 min);2876;20;;0;0;0;0;0;0;0;0;0;284;105;1001;;12;5;4;4;;50;100
+Trébons-sur-la-Grasse;31290;31;505;Montlaur;20;20;40;direct;2;Villefranche-de-Lauragais (15 min), Baziège (20 min), Villenouvelle (15 min);2417;24;;0;1;0;0;0;1;0;0;0;319;112;2040;;8;7;7;11;;50;100
+Beauville;31460;31;168;Baziège;20;21;41;direct;4;Villefranche-de-Lauragais (20 min), Villenouvelle (20 min);2497;6;;0;0;0;0;0;0;0;0;0;302;126;2636;;13;4;3;8;;55;110
+Canals;82170;82;798;Grisolles;10;31;41;direct;5;Dieupentale (10 min), Castelnau-d'Estrétefonds (20 min), Montbartier (15 min);1943;40;;0;1;0;0;0;1;2;1;1;184;115;1740;;8;17;13;0;;50;
+Carbonne;31390;31;5563;Carbonne;5;36;41;direct;4;Le Fauga (20 min), Longages - Noé (20 min);2314;275;1984;74;3;1;3;3;4;9;2;2;230;100;897;86;10;11;2;31;;50;80
+Caujac;31190;31;869;Auterive;10;31;41;direct;4;Cintegabelle (10 min), Saverdun (20 min);2100;50;;0;1;0;0;0;0;0;0;0;203;100;764;;2;24;11;3;;60;90
+Cornebarrieu;31700;31;8978;Colomiers Lycée International;15;26;41;direct;4;Colomiers (20 min), Pibrac (15 min);3022;334;2553;228;4;0;4;2;8;24;1;4;269;89;526;138;4;10;7;35;;15;110
+Dieupentale;82170;82;1655;Dieupentale;5;36;41;direct;5;Grisolles (10 min), Castelnau-d'Estrétefonds (20 min), Montbartier (15 min);2080;121;1694;20;1;1;0;0;2;0;0;0;217;101;844;84;7;15;11;0;;50;
+Grazac;31190;31;816;Auterive;10;31;41;direct;4;Cintegabelle (15 min), Saverdun (20 min);2155;41;;0;1;0;0;0;0;0;0;0;249;110;1615;;1;38;10;1;;60;100
+Lagrâce-Dieu;31190;31;551;Auterive;10;31;41;direct;4;Venerque - Vernet (20 min), Cintegabelle (20 min);2127;20;;1;1;0;0;0;0;0;0;0;226;100;601;;4;26;6;2;;55;90
+Mauressac;31190;31;492;Auterive;10;31;41;direct;4;Cintegabelle (15 min);2098;26;;0;1;0;0;0;0;0;0;0;242;100;563;;2;38;8;0;;55;100
+Puydaniel;31190;31;575;Auterive;10;31;41;direct;4;Venerque - Vernet (20 min), Cintegabelle (15 min);2156;36;;0;1;0;0;0;0;0;0;0;240;100;670;;3;35;7;0;;55;90
+Beauzelle;31700;31;8713;Colomiers;20;22;42;direct;4;;3352;203;2855;247;3;1;3;2;3;10;2;2;324;94;488;155;8;14;3;69;;15;110
+Blagnac;31700;31;27604;Colomiers;20;22;42;direct;4;;3703;575;3003;1304;9;3;6;7;16;22;8;10;360;94;388;165;10;4;2;63;;15;110
+Fontenilles;31470;31;5906;Colomiers;20;22;42;direct;4;Colomiers Lycée International (20 min), Pibrac (20 min), Brax - Léguevin (20 min);2784;208;2330;10;3;1;1;0;2;7;1;1;325;116;1166;122;5;11;8;33;;30;110
+Giroussens;81500;81;1571;Saint-Sulpice (Tarn);15;27;42;direct;8;Les Cauquillous (10 min), Rabastens - Coufouleux (15 min), Lavaur (15 min), Lisle-sur-Tarn (20 min);2199;64;;0;2;1;0;0;1;0;1;0;257;119;1997;;15;29;11;0;;45;
+Lias;32600;32;794;Colomiers;20;22;42;direct;4;Colomiers Lycée International (20 min), Mérenvielle (20 min), L'Isle-Jourdain (20 min);2774;27;;0;1;0;0;0;0;0;0;1;305;120;1211;;4;27;7;44;;30;110
+Plaisance-du-Touch;31830;31;21079;Colomiers;20;22;42;direct;4;;3101;827;2623;295;9;1;5;7;6;10;5;5;305;99;604;135;9;5;3;26;;30;110
+Pujaudran;32600;32;1750;Colomiers;20;22;42;direct;4;Colomiers Lycée International (20 min), Mérenvielle (10 min), Pibrac (20 min), Brax - Léguevin (20 min), L'Isle-Jourdain (15 min);3044;65;2789;9;2;0;0;0;1;2;1;0;329;116;1681;103;1;38;7;54;;30;110
+Roquemaure;81800;81;465;Saint-Sulpice (Tarn);15;27;42;direct;8;Rabastens - Coufouleux (20 min);2212;23;;0;1;0;0;0;1;0;0;0;265;122;3478;;5;20;13;0;;45;
+Saint-Lieux-lès-Lavaur;81500;81;1269;Saint-Sulpice (Tarn);15;27;42;direct;8;Les Cauquillous (10 min), Rabastens - Coufouleux (15 min), Lisle-sur-Tarn (20 min), Lavaur (20 min);2486;35;;0;1;0;0;0;1;0;0;0;270;116;2068;;14;5;11;0;;45;
+Aucamville;82600;82;1562;Castelnau-d'Estrétefonds;20;23;43;direct;9;Grisolles (15 min), Dieupentale (20 min);2348;75;;0;1;0;2;1;1;1;1;1;236;101;900;;5;10;11;0;;40;
+Auribail;31190;31;193;Venerque - Vernet;20;23;43;direct;4;Longages - Noé (20 min), Auterive (20 min);2224;7;;0;0;0;0;0;0;0;0;0;234;108;3703;;7;12;6;15;;50;90
+Beaumont-sur-Lèze;31870;31;1647;Venerque - Vernet;20;23;43;direct;4;Le Fauga (20 min), Longages - Noé (20 min);2339;88;;1;1;0;0;1;0;0;0;0;236;109;1488;;10;12;5;33;;45;90
+Beauteville;31290;31;193;Villefranche-de-Lauragais;15;28;43;direct;4;Villenouvelle (20 min), Avignonet-Lauragais (20 min);1452;16;;0;0;0;0;0;0;0;0;0;235;109;1982;;9;7;5;10;;50;100
+Cintegabelle;31550;31;3006;Cintegabelle;5;38;43;direct;4;Auterive (15 min), Saverdun (15 min), Le Vernet d'Ariège (20 min);2071;185;;2;5;1;0;2;3;2;1;1;200;95;962;;5;10;10;6;;60;90
+Folcarde;31290;31;118;Villefranche-de-Lauragais;15;28;43;direct;4;Villenouvelle (20 min), Avignonet-Lauragais (20 min);2090;6;;0;0;0;0;0;0;0;0;0;268;110;2283;;12;5;8;25;;50;100
+Fronton;31620;31;6671;Castelnau-d'Estrétefonds;20;23;43;direct;9;Grisolles (15 min);2605;302;2081;66;4;1;2;5;6;11;2;1;273;108;1032;118;7;13;15;0;;45;
+Juzes;31540;31;73;Villefranche-de-Lauragais;15;28;43;direct;4;Villenouvelle (20 min);1999;5;;0;0;0;0;0;0;0;0;0;208;104;731;;13;4;5;13;;55;110
+Lagarde;31290;31;432;Villefranche-de-Lauragais;15;28;43;direct;4;Villenouvelle (20 min);2382;26;;0;1;0;0;0;1;0;0;0;234;100;575;;7;6;5;1;;50;100
+Larra;31330;31;2273;Castelnau-d'Estrétefonds;20;23;43;direct;9;;2493;97;;0;2;0;0;0;4;4;0;0;276;114;1470;;0;16;7;0;;35;
+Lux;31290;31;342;Villefranche-de-Lauragais;15;28;43;direct;4;Villenouvelle (20 min);2186;17;;0;1;0;0;0;0;0;0;0;325;137;1220;;12;5;7;10;;50;100
+Mauvaisin;31190;31;233;Venerque - Vernet;20;23;43;direct;4;Cintegabelle (15 min), Auterive (20 min), Saverdun (20 min);2263;8;;0;0;0;0;0;0;0;0;0;241;140;2101;;8;8;7;6;;50;100
+Montauban;82000;82;62945;Montauban Ville Bourbon;5;38;43;direct;9;;2214;2458;1940;2216;42;9;19;42;62;63;14;23;220;100;831;108;8;10;7;0;;50;
+Rieumajou;31290;31;134;Villefranche-de-Lauragais;15;28;43;direct;4;Villenouvelle (20 min), Avignonet-Lauragais (20 min);2437;5;;0;0;0;0;0;0;0;0;0;402;140;2772;;12;8;9;19;;55;110
+Saint-Michel-de-Lanès;11410;11;484;Villefranche-de-Lauragais;15;28;43;direct;4;Villenouvelle (20 min), Avignonet-Lauragais (20 min);2467;33;;3;0;0;0;1;0;0;0;0;238;84;587;;11;8;2;11;;50;100
+Saint-Vincent;31290;31;215;Villefranche-de-Lauragais;15;28;43;direct;4;Villenouvelle (15 min);2174;6;;0;0;0;0;0;0;0;0;0;313;146;3637;;10;3;7;11;;50;100
+Savenès;82600;82;810;Castelnau-d'Estrétefonds;20;23;43;direct;9;Dieupentale (15 min), Grisolles (20 min);1943;34;;0;1;0;0;0;0;3;0;0;247;104;1585;;6;6;9;0;;45;
+Villaudric;31620;31;1653;Castelnau-d'Estrétefonds;20;23;43;direct;9;;2518;88;;0;2;0;0;0;1;0;0;0;254;104;1235;;4;21;15;1;;45;
+Loupiac;81800;81;445;Rabastens - Coufouleux;10;34;44;direct;4;Saint-Sulpice (Tarn) (20 min), Lisle-sur-Tarn (15 min), Les Cauquillous (20 min);2322;14;;0;1;1;0;0;0;0;0;0;284;109;3129;;9;13;7;12;;45;
+Bois-de-la-Pierre;31390;31;470;Longages - Noé;15;30;45;direct;3;Carbonne (20 min);2455;11;;0;0;0;0;0;0;0;0;0;268;110;7482;;5;13;2;1;;55;80
+Bérat;31370;31;3087;Longages - Noé;15;30;45;direct;3;Le Fauga (20 min), Carbonne (20 min);2360;156;2044;13;2;0;0;1;2;2;1;1;251;105;936;112;6;13;4;1;;55;80
+Castelnaudary;11400;11;12151;Castelnaudary;5;40;45;direct;4;;1543;574;1310;232;8;3;5;6;14;8;4;4;143;90;287;64;10;2;9;6;;55;110
+Lisle-sur-Tarn;81310;81;4939;Lisle-sur-Tarn;5;40;45;direct;5;Saint-Sulpice (Tarn) (20 min), Rabastens - Coufouleux (20 min), Les Cauquillous (20 min), Gaillac (20 min);1965;242;1773;33;3;1;2;1;7;6;2;1;204;100;792;77;8;32;5;13;;50;
+Léguevin;31490;31;9945;Brax - Léguevin;10;35;45;direct;4;Colomiers (20 min), Colomiers Lycée International (20 min), Pibrac (20 min), Mérenvielle (15 min);2976;377;2435;355;5;1;2;2;3;2;2;4;298;100;633;120;2;14;9;35;;30;120
+Mondonville;31700;31;6060;Pibrac;15;30;45;direct;4;;2930;218;2500;223;2;0;1;0;2;6;1;2;280;94;719;115;1;29;9;13;;20;120
+Montgazin;31410;31;164;Longages - Noé;15;30;45;direct;3;Le Fauga (20 min), Carbonne (20 min);2067;8;;0;0;0;0;0;0;0;0;0;285;128;1249;;10;6;9;9;;45;80
+Peyssies;31390;31;723;Longages - Noé;15;30;45;direct;3;Le Fauga (20 min), Carbonne (15 min), Cazères (20 min), Martres-Tolosane (20 min);2329;20;;0;1;0;0;1;1;0;0;0;257;102;2500;;5;5;0;8;;50;70
+Poucharramet;31370;31;974;Le Fauga;20;25;45;direct;3;Longages - Noé (20 min);2295;46;;0;1;0;0;0;2;0;0;0;250;97;1604;;2;14;1;2;;50;90
+Saint-Sulpice-sur-Lèze;31410;31;2277;Longages - Noé;15;30;45;direct;3;Le Fauga (20 min), Auterive (20 min), Carbonne (20 min);2105;116;;1;2;0;1;0;2;5;1;1;202;98;569;;9;4;11;12;;45;80
+Bessens;82170;82;1470;Dieupentale;10;36;46;direct;5;Grisolles (15 min), Montbartier (15 min);2172;77;1429;5;1;0;0;0;2;0;0;1;227;101;1243;80;5;21;9;0;;50;
+Campsas;82370;82;1473;Dieupentale;10;36;46;direct;5;Grisolles (15 min), Montbartier (15 min), Montauban Ville Bourbon (20 min);2270;69;;0;1;0;0;1;0;0;0;0;235;103;2002;;5;15;15;0;;45;
+Esperce;31190;31;296;Auterive;15;31;46;direct;4;Cintegabelle (20 min);1926;12;;0;1;0;0;0;0;0;0;0;232;101;1380;;2;22;11;0;;55;90
+Fabas;82170;82;714;Grisolles;15;31;46;direct;5;Dieupentale (15 min), Montbartier (20 min);2273;33;;0;1;0;0;0;0;0;0;0;293;126;2003;;9;14;17;0;;50;
+Lafitte-Vigordane;31390;31;1142;Carbonne;10;36;46;direct;4;Le Fauga (20 min), Longages - Noé (20 min), Boussens (20 min), Cazères (20 min), Martres-Tolosane (20 min);2238;62;;1;2;0;0;2;1;0;0;0;210;104;1520;;5;3;3;4;;50;70
+Lavaur;81500;81;10965;Lavaur;5;41;46;direct;3;Les Cauquillous (15 min), Damiatte - Saint-Paul (20 min);2208;514;1786;181;8;1;6;5;10;10;4;3;220;97;616;93;20;12;7;10;;50;
+Lavelanet-de-Comminges;31220;31;653;Carbonne;10;36;46;direct;4;Le Fauga (20 min), Cazères (10 min), Longages - Noé (20 min), Boussens (15 min), Martres-Tolosane (15 min);1871;32;;0;1;0;0;0;0;0;0;0;181;108;1287;;5;3;5;23;;50;70
+Monbéqui;82170;82;665;Dieupentale;10;36;46;direct;5;Grisolles (20 min), Montbartier (15 min);2024;43;;0;1;0;0;0;0;0;0;0;236;122;1456;;4;11;8;0;;55;
+Montbartier;82700;82;1789;Montbartier;5;41;46;direct;5;Grisolles (15 min), Dieupentale (15 min);2241;98;1723;33;1;0;0;1;0;0;0;1;226;100;956;92;1;25;10;4;;45;
+Rieux-Volvestre;31310;31;2639;Carbonne;10;36;46;direct;4;;1921;146;;3;2;0;0;1;5;5;1;1;170;92;908;;10;16;2;37;;55;80
+Saint-Élix-le-Château;31430;31;933;Carbonne;10;36;46;direct;4;Le Fauga (20 min), Longages - Noé (20 min), Cazères (15 min), Boussens (20 min), Martres-Tolosane (15 min);2055;43;;0;1;0;0;1;0;0;0;0;205;108;1670;;4;5;3;15;;50;70
+Salles-sur-Garonne;31390;31;584;Carbonne;10;36;46;direct;4;Le Fauga (20 min), Longages - Noé (20 min), Boussens (20 min), Cazères (20 min), Martres-Tolosane (20 min);2426;22;;0;1;0;0;0;0;0;0;0;269;104;2392;;7;3;0;32;;50;70
+Verdun-sur-Garonne;82600;82;4961;Dieupentale;10;36;46;direct;5;Castelnau-d'Estrétefonds (20 min), Grisolles (15 min), Montbartier (20 min);1965;289;1693;100;3;1;2;1;4;2;1;1;187;94;552;86;8;14;9;0;;45;
+Bessières;31660;31;4310;Saint-Sulpice (Tarn);20;27;47;direct;8;Rabastens - Coufouleux (20 min), Les Cauquillous (20 min);2493;217;1875;67;3;1;2;1;5;4;2;1;230;95;698;97;3;9;12;1;;40;
+Boussens;31360;31;1135;Boussens;5;42;47;direct;6;Martres-Tolosane (10 min), Carbonne (20 min), Cazères (15 min);1810;50;;4;2;0;0;1;1;2;0;1;145;84;852;90;0;30;11;32;;55;60
+Mirepoix-sur-Tarn;31340;31;1139;Saint-Sulpice (Tarn);20;27;47;direct;8;;2373;68;;0;1;0;0;0;0;0;0;0;235;100;863;;3;11;14;1;;45;
+Airoux;11320;11;201;Villefranche-de-Lauragais;20;28;48;direct;4;Avignonet-Lauragais (15 min), Castelnaudary (20 min);2021;15;;1;0;0;0;0;0;0;0;0;176;94;989;;17;5;6;37;;60;110
+Baraigne;11410;11;163;Villefranche-de-Lauragais;20;28;48;direct;4;Avignonet-Lauragais (15 min), Castelnaudary (20 min);1630;11;;0;0;0;0;0;0;0;0;0;186;97;809;;16;7;0;32;;55;100
+Belflou;11410;11;111;Villefranche-de-Lauragais;20;28;48;direct;4;Avignonet-Lauragais (15 min);;;;;0;0;0;0;0;0;0;0;;;;;14;11;0;21;;55;100
+Bélesta-en-Lauragais;31540;31;114;Villefranche-de-Lauragais;20;28;48;direct;4;Villenouvelle (20 min);2008;7;;0;0;0;0;0;0;0;0;0;208;116;422;;15;16;6;25;;55;110
+Caignac;31560;31;405;Villefranche-de-Lauragais;20;28;48;direct;4;Villenouvelle (20 min);2274;16;;1;1;0;0;1;0;0;0;0;266;110;1042;;9;5;6;0;;55;90
+Cambiac;31460;31;236;Villefranche-de-Lauragais;20;28;48;direct;4;Villenouvelle (20 min);2478;15;;0;0;0;0;0;0;0;0;0;248;101;1510;;16;5;0;9;;55;110
+Canté;09700;09;222;Cintegabelle;10;38;48;direct;4;Saverdun (10 min), Auterive (20 min), Le Vernet d'Ariège (15 min);1096;12;;0;1;0;0;0;0;0;0;0;96;80;450;;0;;13;0;;60;80
+Gaillac-Toulza;31550;31;1342;Cintegabelle;10;38;48;direct;4;Auterive (20 min), Saverdun (15 min), Le Vernet d'Ariège (20 min);1727;53;;2;1;0;0;0;2;0;0;0;180;101;1367;;2;21;14;0;;65;90
+Gourvieille;11410;11;68;Villefranche-de-Lauragais;20;28;48;direct;4;Avignonet-Lauragais (15 min);2474;5;;0;0;0;0;0;0;0;0;0;;;;;12;10;1;29;;55;100
+Labastide-d'Anjou;11320;11;1255;Villefranche-de-Lauragais;20;28;48;direct;4;Avignonet-Lauragais (15 min), Castelnaudary (15 min);1890;93;;1;1;0;0;1;1;2;1;1;180;98;602;;17;3;3;31;;60;110
+Labatut;09700;09;178;Cintegabelle;10;38;48;direct;4;Saverdun (10 min), Auterive (20 min), Le Vernet d'Ariège (20 min);1613;17;;0;0;0;0;0;0;0;0;0;218;105;1379;;1;;14;0;;60;90
+Les Cassés;11320;11;319;Villefranche-de-Lauragais;20;28;48;direct;4;Avignonet-Lauragais (20 min);1868;15;;0;1;0;0;0;0;0;0;0;192;112;1325;;15;9;10;41;;60;110
+Lissac;09700;09;237;Cintegabelle;10;38;48;direct;4;Saverdun (10 min), Auterive (20 min), Le Vernet d'Ariège (20 min);1507;16;;0;1;0;0;0;0;0;0;0;150;94;495;;0;;14;1;;65;90
+Marquein;11410;11;78;Villefranche-de-Lauragais;20;28;48;direct;4;;1714;5;;0;0;0;0;0;0;0;0;0;;;;;11;15;5;0;;55;90
+Maurens;31540;31;207;Villefranche-de-Lauragais;20;28;48;direct;4;Villenouvelle (20 min);1602;7;;0;0;0;0;0;0;0;0;0;189;110;328;;14;8;3;14;;55;110
+Molleville;11410;11;128;Villefranche-de-Lauragais;20;28;48;direct;4;Avignonet-Lauragais (15 min), Castelnaudary (20 min);2067;12;;0;0;0;0;0;0;0;0;0;187;102;1262;;16;5;0;24;;60;100
+Monestrol;31560;31;57;Villefranche-de-Lauragais;20;28;48;direct;4;Villenouvelle (20 min);;;;;0;0;0;0;0;0;0;0;;;;;6;12;2;10;;50;90
+Montgeard;31560;31;568;Villefranche-de-Lauragais;20;28;48;direct;4;Villenouvelle (20 min), Cintegabelle (20 min);2408;28;;1;1;0;0;0;0;0;0;0;282;102;921;;5;7;0;12;;50;90
+Montmaur;11320;11;356;Villefranche-de-Lauragais;20;28;48;direct;4;Avignonet-Lauragais (20 min);1401;27;;1;1;0;0;0;0;0;0;0;179;109;398;;16;10;7;44;;60;110
+Mourvilles-Hautes;31540;31;172;Villefranche-de-Lauragais;20;28;48;direct;4;Avignonet-Lauragais (20 min);1904;6;;0;1;0;0;0;0;0;0;0;205;115;2662;;14;8;8;31;;55;110
+Saint-Paulet;11320;11;205;Villefranche-de-Lauragais;20;28;48;direct;4;Avignonet-Lauragais (20 min);1538;9;;0;1;0;0;0;2;0;0;0;156;111;1783;;14;9;10;40;;60;110
+Saint-Quirc;09700;09;366;Cintegabelle;10;38;48;direct;4;Auterive (15 min), Saverdun (15 min), Le Vernet d'Ariège (20 min);2020;15;;1;1;0;0;0;0;0;0;0;202;108;1008;;0;;14;3;;65;90
+Salles-sur-l'Hers;11410;11;770;Villefranche-de-Lauragais;20;28;48;direct;4;Avignonet-Lauragais (20 min);1625;55;;0;1;0;0;1;2;1;1;1;150;90;594;;16;9;2;6;;55;90
+Ségreville;31460;31;329;Villefranche-de-Lauragais;20;28;48;direct;4;Villenouvelle (20 min);3010;9;;0;0;0;0;0;0;0;0;0;334;120;2000;;13;6;2;1;;55;110
+Vaux;31540;31;310;Villefranche-de-Lauragais;20;28;48;direct;4;;1610;13;;0;1;0;0;0;0;0;0;0;213;120;2215;;17;4;5;20;;55;110
+Grazac;81800;81;650;Rabastens - Coufouleux;15;34;49;direct;4;Saint-Sulpice (Tarn) (20 min);2080;25;;0;1;0;0;0;1;0;0;1;262;126;2432;;9;25;16;11;;50;
+Mérenvielle;31530;31;474;Mérenvielle;5;44;49;direct;3;Brax - Léguevin (20 min), L'Isle-Jourdain (15 min);2541;18;;0;0;0;0;0;0;0;0;1;359;132;2079;;2;24;7;37;;35;120
+Parisot;81310;81;1033;Rabastens - Coufouleux;15;34;49;direct;4;Saint-Sulpice (Tarn) (20 min), Lisle-sur-Tarn (15 min), Les Cauquillous (20 min), Lavaur (20 min), Gaillac (20 min);2134;44;;0;1;0;0;0;3;0;0;0;252;118;1892;;14;20;5;12;;45;
+Aussonne;31840;31;7997;Pibrac;20;30;50;direct;4;;2931;311;2705;154;2;1;1;2;2;7;2;3;305;104;825;160;4;5;6;24;;20;120
+Daux;31700;31;2643;Pibrac;20;30;50;direct;4;;2811;122;2380;48;1;0;0;1;0;5;0;0;292;104;777;112;3;21;9;3;;25;120
+Labastide-Clermont;31370;31;690;Longages - Noé;20;30;50;direct;3;Carbonne (20 min);2094;38;;0;1;0;0;1;0;0;0;0;245;111;2481;;4;16;3;5;;55;80
+Lévignac;31530;31;2206;Brax - Léguevin;15;35;50;direct;4;Mérenvielle (10 min), Pibrac (20 min), L'Isle-Jourdain (20 min);2748;150;2121;17;2;0;0;2;4;8;1;0;259;98;490;132;2;35;5;9;;35;
+Menville;31530;31;805;Pibrac;20;30;50;direct;4;Brax - Léguevin (20 min), Mérenvielle (15 min), L'Isle-Jourdain (20 min);2612;37;;0;1;0;0;0;0;0;0;0;298;107;1150;;2;25;4;4;;35;
+Montaigut-sur-Save;31530;31;1984;Pibrac;20;30;50;direct;4;Brax - Léguevin (20 min), Mérenvielle (20 min);2909;94;2087;10;2;0;0;0;3;6;1;1;321;106;1424;139;2;37;6;3;;25;120
+Montferrand;11320;11;622;Avignonet-Lauragais;10;40;50;direct;2;Villefranche-de-Lauragais (20 min), Castelnaudary (20 min);2000;37;;0;1;0;0;0;0;0;0;0;220;114;1347;;14;11;4;46;;55;110
+Palaminy;31220;31;751;Cazères;5;45;50;direct;4;Martres-Tolosane (10 min), Carbonne (20 min), Boussens (20 min);1648;46;;1;1;0;0;0;2;0;0;0;159;100;1079;;0;34;2;29;;55;70
+Rieumes;31370;31;3517;Longages - Noé;20;30;50;direct;3;;2017;165;1815;45;2;1;2;1;3;6;1;1;200;96;744;101;2;22;1;22;;55;90
+Savères;31370;31;209;Longages - Noé;20;30;50;direct;3;;2121;9;;0;0;0;0;0;0;0;0;0;278;107;3000;;2;20;0;15;;60;90
+Finhan;82700;82;1471;Montbartier;10;41;51;direct;5;Dieupentale (15 min);1949;96;;1;2;0;1;0;1;1;1;0;182;93;852;;3;21;6;1;;50;
+Gratens;31430;31;805;Carbonne;15;36;51;direct;4;Longages - Noé (20 min), Cazères (20 min);2120;51;;0;1;0;0;0;0;0;0;0;193;102;2727;;0;12;5;0;;55;80
+Labastide-Saint-Georges;81500;81;2002;Lavaur;10;41;51;direct;3;Les Cauquillous (20 min), Damiatte - Saint-Paul (15 min);2316;65;;0;1;0;0;0;1;0;0;0;270;108;981;;22;10;8;13;;55;
+Labastide-Saint-Pierre;82370;82;3745;Grisolles;20;31;51;direct;5;Dieupentale (20 min), Montbartier (20 min);2097;155;1862;10;2;1;3;1;3;6;1;1;210;96;1224;122;6;7;12;0;;45;
+Lacaugne;31390;31;252;Carbonne;15;36;51;direct;4;Longages - Noé (20 min);2421;10;;0;1;0;0;0;0;0;0;0;198;98;1250;;13;10;5;24;;50;80
+Latrape;31310;31;444;Carbonne;15;36;51;direct;4;;1615;32;;0;1;0;0;0;0;0;0;0;166;90;1693;;13;13;8;7;;55;90
+Le Burgaud;31330;31;944;Grisolles;20;31;51;direct;5;Dieupentale (20 min);2014;58;;0;1;0;0;0;0;0;0;0;224;105;1253;;2;19;7;0;;45;
+Mailholas;31310;31;34;Carbonne;15;36;51;direct;4;Longages - Noé (20 min);;;;;0;0;0;0;0;0;0;0;;;;;13;14;5;27;;55;80
+Montech;82700;82;6663;Montbartier;10;41;51;direct;5;La Ville-Dieu-du-Temple (20 min);2104;312;1762;47;3;1;3;1;6;10;2;1;208;100;798;81;2;35;9;9;;55;
+Saint-Cézert;31330;31;447;Grisolles;20;31;51;direct;5;;2031;17;1788;47;1;0;0;0;0;0;0;0;165;124;1525;115;2;11;9;0;;45;
+Saint-Julien-sur-Garonne;31220;31;549;Carbonne;15;36;51;direct;4;Longages - Noé (20 min), Cazères (15 min), Boussens (20 min), Martres-Tolosane (20 min);2095;38;;2;1;0;0;0;0;0;0;0;197;100;1351;;8;7;3;28;;50;70
+Saverdun;09700;09;4808;Saverdun;5;46;51;direct;4;Cintegabelle (15 min), Le Vernet d'Ariège (15 min), Pamiers (20 min);1751;246;1589;41;3;2;2;0;6;5;1;2;160;100;701;72;5;;13;0;;55;80
+Gaillac;81600;81;16162;Gaillac;5;47;52;direct;5;Rabastens - Coufouleux (20 min), Lisle-sur-Tarn (20 min), Tessonnières (15 min);1986;801;1667;221;10;4;5;7;16;18;5;2;188;96;528;82;9;8;7;30;;50;
+La Ville-Dieu-du-Temple;82290;82;3358;La Ville-Dieu-du-Temple;5;47;52;direct;2;Montauban Ville Bourbon (20 min), Castelsarrasin (20 min);1902;204;1699;30;1;0;1;0;3;0;1;0;195;98;1108;70;2;13;12;0;;60;
+Le Fréchet;31360;31;129;Boussens;10;42;52;direct;6;Martres-Tolosane (15 min), Cazères (20 min);;;;;0;0;0;0;0;0;0;0;;;;;0;53;13;47;;60;60
+Mancioux;31360;31;386;Boussens;10;42;52;direct;6;Martres-Tolosane (20 min);1379;32;;0;1;0;0;0;0;0;0;0;140;118;2001;;0;48;13;31;;65;60
+Roquefort-sur-Garonne;31360;31;801;Boussens;10;42;52;direct;6;Martres-Tolosane (15 min), Cazères (20 min);1315;61;;0;1;0;0;0;0;0;0;0;140;90;1016;;0;54;11;34;;55;60
+Aignes;31550;31;242;Cintegabelle;15;38;53;direct;4;;2068;15;;0;0;0;0;0;0;0;0;0;222;105;1969;;9;8;5;11;;55;90
+Bressols;82710;82;4036;Montauban Ville Bourbon;15;38;53;direct;9;Montbartier (15 min), Dieupentale (20 min);2217;205;1882;6;2;0;1;2;2;2;1;1;232;100;1167;116;4;4;11;0;;45;
+Marliac;31550;31;129;Cintegabelle;15;38;53;direct;4;Saverdun (15 min);1980;9;;0;0;0;0;0;0;0;0;0;240;125;7112;;2;21;11;8;;70;90
+Montbeton;82290;82;4400;Montauban Ville Bourbon;15;38;53;direct;9;La Ville-Dieu-du-Temple (15 min);2141;202;1835;78;2;0;1;1;2;0;1;1;222;101;1554;85;4;13;11;0;;55;
+Bellegarde-Sainte-Marie;31530;31;204;Mérenvielle;10;44;54;direct;3;L'Isle-Jourdain (20 min);2725;10;;0;0;0;0;0;0;0;0;0;274;116;2474;;7;14;3;0;;40;
+Lasserre-Pradère;31530;31;1574;Mérenvielle;10;44;54;direct;3;Brax - Léguevin (20 min), L'Isle-Jourdain (15 min);2869;77;;1;2;0;0;0;1;0;0;0;305;110;1087;;2;37;7;24;;40;120
+Le Castéra;31530;31;802;Mérenvielle;10;44;54;direct;3;Brax - Léguevin (20 min), L'Isle-Jourdain (20 min);2547;29;;0;1;0;0;0;0;0;0;0;316;122;3370;;6;17;3;0;;40;
+Montvalen;81630;81;243;Rabastens - Coufouleux;20;34;54;direct;4;;2644;12;;0;0;0;0;0;0;0;0;0;311;125;6631;;9;16;14;7;;55;
+Peyrole;81310;81;545;Rabastens - Coufouleux;20;34;54;direct;4;Lisle-sur-Tarn (20 min), Gaillac (20 min);2078;22;;0;1;0;0;0;0;0;0;1;240;113;1342;;16;27;3;10;;50;
+Sainte-Livrade;31530;31;255;Mérenvielle;10;44;54;direct;3;L'Isle-Jourdain (15 min);2274;8;;0;0;0;0;0;0;0;0;0;200;101;2001;;7;6;4;14;;45;
+Salvagnac;81630;81;1237;Rabastens - Coufouleux;20;34;54;direct;4;Lisle-sur-Tarn (20 min);1813;64;;0;1;0;0;2;3;2;1;0;206;107;2110;;5;26;11;23;;60;
+Ségoufielle;32600;32;1197;Mérenvielle;10;44;54;direct;3;L'Isle-Jourdain (10 min);2671;41;;0;1;0;1;0;1;0;0;0;232;91;746;;4;5;5;23;;40;120
+Albias;82350;82;3240;Albias;5;50;55;direct;2;Caussade (20 min);1964;156;1630;30;3;0;0;1;2;2;1;0;196;97;992;82;9;10;4;0;;60;
+Belcastel;81500;81;216;Les Cauquillous;20;35;55;direct;3;Lavaur (20 min);;;;;0;0;0;0;0;0;0;0;;;;;19;8;1;0;;45;
+Bram;11150;11;3233;Bram;5;50;55;direct;4;Castelnaudary (20 min);1472;207;1158;5;3;2;1;0;4;4;1;1;135;96;296;94;7;4;17;14;;60;90
+Cazères;31220;31;4854;Cazères;10;45;55;direct;4;Carbonne (20 min), Boussens (20 min), Martres-Tolosane (15 min);1765;285;1643;133;5;1;3;1;5;5;3;1;169;92;542;85;1;6;1;34;;55;70
+Couladère;31220;31;415;Cazères;10;45;55;direct;4;Martres-Tolosane (10 min), Boussens (20 min);1670;47;;0;0;0;0;0;0;0;0;0;170;93;515;;1;14;0;36;;60;70
+Fendeille;11400;11;658;Castelnaudary;15;40;55;direct;4;Bram (20 min);1775;49;;2;1;0;0;0;1;0;0;0;182;114;618;;6;10;9;22;;55;90
+L'Isle-Jourdain;32600;32;9537;L'Isle-Jourdain;5;50;55;direct;4;Mérenvielle (15 min);2678;422;2379;196;6;3;3;4;11;12;3;7;260;99;632;124;7;6;0;28;;35;120
+Lasbordes;11400;11;846;Castelnaudary;15;40;55;direct;4;Bram (15 min);1408;46;;1;1;0;0;1;0;0;0;0;119;91;360;;7;9;12;19;;60;100
+Martres-Tolosane;31220;31;2387;Martres-Tolosane;5;50;55;direct;5;Boussens (15 min), Carbonne (20 min), Cazères (15 min);1606;145;1618;20;2;0;2;2;3;3;1;1;161;100;1061;72;2;21;7;29;;55;60
+Mas-Saintes-Puelles;11400;11;923;Castelnaudary;15;40;55;direct;4;Avignonet-Lauragais (20 min);1721;49;;1;1;0;0;1;0;0;0;0;169;102;812;;14;19;3;22;;60;100
+Mauran;31220;31;201;Martres-Tolosane;5;50;55;direct;5;Boussens (15 min), Cazères (15 min);1732;16;;1;0;0;0;0;0;0;0;0;156;96;1740;;0;69;6;31;;60;70
+Mondavezan;31220;31;880;Cazères;10;45;55;direct;4;Boussens (15 min), Martres-Tolosane (10 min), Carbonne (20 min);1742;35;;0;1;0;0;0;1;0;0;0;213;104;3002;;5;14;6;12;;55;70
+Montcabrier;81500;81;304;Les Cauquillous;20;35;55;direct;3;Lavaur (20 min);;;;;1;0;0;0;0;0;0;0;371;122;5084;;19;3;3;0;;40;
+Pexiora;11150;11;1266;Castelnaudary;15;40;55;direct;4;Bram (10 min);1367;74;;0;1;0;0;1;1;0;0;0;140;95;259;;5;1;15;16;;60;100
+Peyrens;11400;11;454;Castelnaudary;15;40;55;direct;4;;1774;15;;0;1;0;0;1;0;0;0;0;164;94;730;;10;0;10;0;;65;120
+Puginier;11400;11;153;Castelnaudary;15;40;55;direct;4;;1574;14;;0;1;0;0;0;0;0;0;0;185;127;411;;12;20;10;6;;70;120
+Ricaud;11400;11;331;Castelnaudary;15;40;55;direct;4;Avignonet-Lauragais (20 min);1726;13;;0;0;0;0;0;0;0;0;0;176;90;304;;16;1;6;14;;65;110
+Saint-Martin-Lalande;11400;11;1107;Castelnaudary;15;40;55;direct;4;Bram (20 min);2000;65;;0;1;0;0;2;1;0;0;0;186;97;1290;;7;8;13;17;;60;100
+Saint-Papoul;11400;11;835;Castelnaudary;15;40;55;direct;4;Bram (20 min);1343;55;;2;1;0;0;0;1;1;1;1;150;111;464;;5;34;9;21;;65;100
+Saint-Paul-sur-Save;31530;31;1816;Brax - Léguevin;20;35;55;direct;4;Mérenvielle (20 min);2558;79;2070;57;3;1;1;0;1;0;0;0;250;94;474;94;2;11;5;2;;30;
+Souilhanels;11400;11;356;Castelnaudary;15;40;55;direct;4;Avignonet-Lauragais (20 min);1721;14;;0;1;0;0;0;0;0;0;0;191;110;1050;;14;5;8;2;;65;110
+Souilhe;11400;11;354;Castelnaudary;15;40;55;direct;4;;2095;20;;0;1;0;0;0;0;0;0;0;208;102;1432;;13;2;9;11;;65;110
+Villeneuve-la-Comptal;11400;11;1448;Castelnaudary;15;40;55;direct;4;Bram (20 min);1752;60;;0;1;0;0;0;1;0;0;0;206;114;1294;;9;16;6;22;;55;90
+Ambres;81500;81;1033;Lavaur;15;41;56;direct;3;Rabastens - Coufouleux (20 min), Les Cauquillous (20 min);2400;48;;0;1;0;0;0;2;0;0;0;250;104;1734;;18;11;10;3;;50;
+Bax;31310;31;101;Carbonne;20;36;56;direct;4;;1794;7;;0;0;0;0;0;0;0;0;0;264;148;4580;;13;27;9;6;;60;90
+Beaupuy;82600;82;273;Dieupentale;20;36;56;direct;5;;2039;22;;0;1;0;0;0;0;0;0;0;219;116;3309;;3;28;3;0;;50;
+Bouillac;82600;82;584;Dieupentale;20;36;56;direct;5;;1700;40;;0;1;0;0;0;0;0;0;0;202;108;2760;;5;20;4;0;;55;
+Brie;09700;09;207;Saverdun;10;46;56;direct;4;Cintegabelle (20 min), Le Vernet d'Ariège (20 min);1739;12;;0;0;0;0;0;0;0;0;0;145;96;900;;3;;13;2;;65;90
+Canens;31310;31;63;Carbonne;20;36;56;direct;4;;;;;;0;0;0;0;0;0;0;0;;;;;12;11;8;7;;60;90
+Comberouger;82600;82;268;Dieupentale;20;36;56;direct;5;;1844;20;;0;1;0;0;0;0;0;0;0;189;109;2104;;7;19;3;7;;55;
+Fiac;81500;81;930;Lavaur;15;41;56;direct;3;Damiatte - Saint-Paul (15 min);2200;63;;0;1;0;0;0;0;0;0;0;210;102;1122;;26;12;11;22;;60;
+Gensac-sur-Garonne;31310;31;451;Carbonne;20;36;56;direct;4;Cazères (15 min), Martres-Tolosane (20 min);2292;20;;0;1;0;0;0;0;0;0;0;220;97;895;;5;20;1;34;;55;80
+Goutevernisse;31310;31;185;Carbonne;20;36;56;direct;4;Cazères (20 min);;;;;0;0;0;0;0;0;0;0;;;;;8;13;4;24;;55;80
+Lacougotte-Cadoul;81500;81;173;Lavaur;15;41;56;direct;3;Les Cauquillous (20 min), Damiatte - Saint-Paul (20 min);;;;;1;0;0;0;0;0;0;0;270;110;2036;;24;12;1;11;;50;
+Le Fousseret;31430;31;1863;Carbonne;20;36;56;direct;4;Cazères (15 min), Boussens (20 min), Martres-Tolosane (15 min);1536;112;;1;3;1;1;0;2;1;1;1;170;95;1352;;2;14;9;3;;55;70
+Lézat-sur-Lèze;09210;09;2321;Carbonne;20;36;56;direct;4;;1758;152;1347;12;2;1;1;0;3;3;1;0;166;93;700;90;7;;12;0;;55;90
+Marignac-Lasclares;31430;31;479;Carbonne;20;36;56;direct;4;Cazères (20 min), Martres-Tolosane (20 min);1925;25;;0;0;0;0;0;0;4;0;0;210;100;2500;;0;15;6;3;;55;70
+Marzens;81500;81;311;Lavaur;15;41;56;direct;3;Les Cauquillous (20 min), Damiatte - Saint-Paul (20 min);2177;14;;0;0;0;0;0;0;0;0;0;307;135;4652;;24;9;3;18;;55;
+Mas-Grenier;82600;82;1282;Dieupentale;20;36;56;direct;5;;1488;75;778;5;1;0;0;0;0;1;1;1;155;96;461;;6;23;5;0;;55;
+Massac-Séran;81500;81;523;Lavaur;15;41;56;direct;3;Damiatte - Saint-Paul (20 min);2271;14;;4;2;2;0;0;0;0;0;0;282;143;1664;190;25;8;5;20;;60;
+Montesquieu-Volvestre;31310;31;3050;Carbonne;20;36;56;direct;4;;1509;172;1117;6;2;1;1;2;2;3;1;1;148;100;834;55;11;31;8;16;;60;80
+Montoussin;31430;31;126;Carbonne;20;36;56;direct;4;Cazères (15 min), Boussens (20 min), Martres-Tolosane (20 min);1683;10;;0;0;0;0;0;0;0;0;0;200;99;2226;;4;13;11;5;;55;70
+Orgueil;82370;82;1720;Dieupentale;20;36;56;direct;5;Montbartier (20 min);2242;76;;0;1;0;0;0;0;0;0;0;235;103;1262;;10;18;12;0;;50;
+Reyniès;82370;82;872;Dieupentale;20;36;56;direct;5;Montbartier (20 min);1943;31;;1;1;0;0;0;1;0;0;0;196;106;2000;;8;22;11;0;;50;
+Saint-Gauzens;81390;81;905;Lavaur;15;41;56;direct;3;Damiatte - Saint-Paul (20 min);1887;38;;0;0;0;0;0;0;0;0;0;205;106;2134;;21;15;9;34;;60;
+Alan;31420;31;292;Boussens;15;42;57;direct;6;Martres-Tolosane (15 min), Cazères (20 min);1132;27;;0;1;0;0;0;1;0;0;0;155;136;1245;;2;40;10;41;;60;70
+Barry-d'Islemade;82290;82;940;La Ville-Dieu-du-Temple;10;47;57;direct;2;Castelsarrasin (20 min);1837;40;;0;1;0;0;0;0;0;0;0;210;106;1485;;7;11;14;0;;70;
+Brens;81600;81;2423;Gaillac;10;47;57;direct;5;Lisle-sur-Tarn (15 min), Rabastens - Coufouleux (20 min), Tessonnières (15 min);2111;137;;1;1;0;0;0;1;2;1;1;213;102;1316;;11;9;6;19;;50;
+Broze;81600;81;107;Gaillac;10;47;57;direct;5;Tessonnières (10 min);1292;5;;0;0;0;0;0;0;0;0;0;221;161;1560;;9;21;13;58;;65;
+Cassagne;31260;31;641;Boussens;15;42;57;direct;6;Martres-Tolosane (20 min);1493;48;;0;1;0;0;1;0;0;0;0;134;92;1450;;3;27;13;26;;65;60
+Damiatte;81220;81;1062;Damiatte - Saint-Paul;5;52;57;direct;3;;1846;51;;2;1;0;0;0;0;1;0;0;180;107;971;;23;35;12;26;;65;
+Labastide-du-Temple;82100;82;1132;La Ville-Dieu-du-Temple;10;47;57;direct;2;Castelsarrasin (15 min), Moissac (20 min);1885;63;;0;1;0;0;2;0;0;0;1;190;102;2062;;7;16;11;0;;65;
+Lacourt-Saint-Pierre;82290;82;1255;La Ville-Dieu-du-Temple;10;47;57;direct;2;Montauban Ville Bourbon (20 min), Montbartier (20 min);1965;54;;0;1;0;0;1;1;0;0;0;212;120;2095;;0;14;13;9;;50;
+Marignac-Laspeyres;31220;31;194;Boussens;15;42;57;direct;6;Martres-Tolosane (10 min), Cazères (20 min);1617;14;;0;0;0;0;0;0;0;0;0;222;130;4200;;1;49;11;37;;60;70
+Mazères-sur-Salat;31260;31;628;Boussens;15;42;57;direct;6;Martres-Tolosane (20 min);1541;44;;0;1;0;0;1;1;1;1;0;140;97;724;;2;19;13;29;;65;60
+Meauzac;82290;82;1504;La Ville-Dieu-du-Temple;10;47;57;direct;2;Castelsarrasin (20 min);1794;93;;1;2;0;0;1;1;1;1;0;195;101;1700;;8;14;14;0;;65;
+Montans;81600;81;1558;Gaillac;10;47;57;direct;5;Lisle-sur-Tarn (15 min), Rabastens - Coufouleux (20 min), Les Cauquillous (20 min), Tessonnières (20 min);2028;72;;1;1;0;0;1;0;0;0;0;209;108;1311;;10;10;3;12;;50;
+Montclar-de-Comminges;31220;31;79;Boussens;15;42;57;direct;6;Martres-Tolosane (10 min), Cazères (20 min);654;5;;0;0;0;0;0;0;0;0;0;;;;;0;44;7;24;;65;70
+Montsaunès;31260;31;455;Boussens;15;42;57;direct;6;Cazères (20 min), Martres-Tolosane (20 min);1274;28;;1;1;0;0;0;0;0;0;0;148;108;1156;;0;25;17;25;;60;50
+Saint-Martory;31360;31;1027;Boussens;15;42;57;direct;6;Martres-Tolosane (20 min);1155;70;640;5;1;0;1;0;1;0;1;1;131;99;776;;0;42;16;35;;65;60
+Saint-Paul-Cap-de-Joux;81220;81;1054;Damiatte - Saint-Paul;5;52;57;direct;3;Lavaur (20 min);1610;55;;0;1;0;0;2;1;2;1;1;150;95;543;;23;15;12;27;;65;
+Sana;31220;31;236;Boussens;15;42;57;direct;6;Martres-Tolosane (10 min), Carbonne (20 min), Cazères (15 min);1646;10;;0;0;0;0;0;0;0;0;0;215;104;2968;;4;23;8;20;;55;70
+Albefeuille-Lagarde;82290;82;582;Montauban Ville Bourbon;20;38;58;direct;9;La Ville-Dieu-du-Temple (15 min);1978;30;;0;1;0;0;0;1;0;0;0;181;100;1553;;7;7;11;0;;65;
+Calmont;31560;31;2494;Cintegabelle;20;38;58;direct;4;Saverdun (15 min), Le Vernet d'Ariège (20 min), Pamiers (20 min);1970;169;;2;2;0;0;1;2;1;1;1;190;94;829;;10;13;7;5;;55;80
+Corbarieu;82370;82;1725;Montauban Ville Bourbon;20;38;58;direct;9;;1994;102;1719;17;2;0;0;1;1;2;0;0;192;100;805;89;6;15;10;0;;55;
+Durfort;09130;09;185;Cintegabelle;20;38;58;direct;4;Saverdun (20 min);883;6;;0;0;0;0;0;0;0;0;0;225;130;6480;;5;;9;17;;70;90
+Justiniac;09700;09;57;Cintegabelle;20;38;58;direct;4;Saverdun (15 min);;;;;0;0;0;0;0;0;0;0;;;;;3;;11;7;;70;90
+Le Vernet;09700;09;682;Le Vernet d'Ariège;5;53;58;direct;4;Cintegabelle (20 min), Saverdun (20 min), Pamiers (20 min);1827;40;;0;1;0;0;1;1;0;0;0;202;110;1174;;9;;18;0;;60;80
+Saint-Ybars;09210;09;651;Cintegabelle;20;38;58;direct;4;;1369;58;;0;1;0;0;0;1;1;1;0;114;96;334;;8;;10;2;;60;90
+Villemade;82130;82;834;Montauban Ville Bourbon;20;38;58;direct;9;La Ville-Dieu-du-Temple (20 min);2029;32;;0;1;0;0;0;0;0;0;0;198;102;2001;;8;9;11;0;;65;
+Villeneuve-du-Latou;09130;09;154;Cintegabelle;20;38;58;direct;4;Saverdun (20 min);2082;7;;0;2;1;0;0;0;0;0;0;230;110;3766;;6;;7;20;;65;90
+Castelsarrasin;82100;82;14343;Castelsarrasin;5;54;59;direct;2;La Ville-Dieu-du-Temple (20 min), Moissac (20 min);1645;720;1416;168;12;2;5;3;14;3;4;6;160;100;1175;70;8;8;3;0;;55;
+Garac;31480;31;168;Mérenvielle;15;44;59;direct;3;L'Isle-Jourdain (20 min);1975;12;;0;0;0;0;0;0;0;0;0;262;110;2500;;8;9;1;3;;45;
+Vignaux;31480;31;157;Mérenvielle;15;44;59;direct;3;L'Isle-Jourdain (20 min);2500;5;;0;0;0;0;0;0;0;0;0;;;;;9;1;3;7;;45;
+Alzonne;11170;11;1586;Bram;10;50;60;direct;4;;1251;101;1472;18;1;0;1;0;2;1;1;0;122;96;250;152;7;25;16;11;;60;100
+Carlipa;11170;11;332;Bram;10;50;60;direct;4;;1445;34;;0;1;0;0;0;0;0;0;0;155;100;947;;4;16;10;21;;70;100
+Cayrac;82440;82;570;Albias;10;50;60;direct;2;Caussade (15 min);2035;23;;2;0;0;0;0;0;0;0;0;215;100;2120;;10;7;8;5;;65;
+Cumiès;11410;11;44;Avignonet-Lauragais;20;40;60;direct;2;Castelnaudary (20 min);;;;;0;0;0;0;0;0;0;0;;;;;15;10;0;19;;60;100
+Fonters-du-Razès;11400;11;71;Castelnaudary;20;40;60;direct;4;;;;;;0;0;0;0;0;0;0;0;;;;;6;21;11;22;;60;80
+Issel;11400;11;483;Castelnaudary;20;40;60;direct;4;;1807;23;;0;1;0;0;0;0;0;0;0;190;105;1821;;8;38;8;3;;70;110
+La Pomarède;11400;11;188;Castelnaudary;20;40;60;direct;4;;1739;10;;0;1;0;0;0;0;0;0;0;280;138;2937;;9;27;7;13;;70;120
+Labécède-Lauragais;11400;11;420;Castelnaudary;20;40;60;direct;4;;1671;48;;0;1;0;0;0;1;0;0;0;137;108;2026;;5;42;5;9;;75;110
+Laurabuc;11400;11;431;Castelnaudary;20;40;60;direct;4;Bram (20 min);1291;26;;0;0;0;0;0;0;0;0;0;170;99;2100;;2;2;12;15;;55;90
+Laurac;11270;11;182;Castelnaudary;20;40;60;direct;4;Bram (20 min);1264;37;;0;0;0;0;0;0;0;0;0;130;94;134;;2;17;13;16;;60;90
+Le Plan;31220;31;441;Cazères;15;45;60;direct;4;Martres-Tolosane (20 min);1548;46;;1;1;0;0;1;0;0;0;0;159;100;1333;;3;30;4;21;;65;80
+Lescuns;31220;31;75;Cazères;15;45;60;direct;4;Boussens (20 min), Martres-Tolosane (15 min);;;;;0;0;0;0;1;0;0;0;;;;;5;34;8;9;;60;70
+Mireval-Lauragais;11400;11;193;Castelnaudary;20;40;60;direct;4;Bram (20 min);1846;9;;0;0;0;0;0;0;0;0;0;274;120;3063;;4;11;10;20;;55;90
+Montauriol;11410;11;85;Castelnaudary;20;40;60;direct;4;;;;;;0;0;0;0;0;0;0;0;;;;;15;23;2;16;;60;90
+Payra-sur-l'Hers;11410;11;210;Castelnaudary;20;40;60;direct;4;;1314;9;;0;1;0;0;0;0;0;0;0;128;116;1141;;13;30;4;19;;65;90
+Plagne;31220;31;95;Cazères;15;45;60;direct;4;Boussens (20 min), Martres-Tolosane (15 min);1282;6;;0;0;0;0;0;0;0;0;0;129;107;2887;;0;53;6;14;;65;70
+Puybegon;81390;81;661;Lisle-sur-Tarn;20;40;60;direct;5;Lavaur (20 min), Gaillac (20 min);2201;41;;0;0;0;0;0;0;0;0;0;252;106;2500;;17;21;5;21;;55;
+Raissac-sur-Lampy;11170;11;454;Bram;10;50;60;direct;4;;1368;37;;0;0;0;0;0;0;0;0;0;154;94;655;;8;20;13;20;;65;100
+Réalville;82440;82;1869;Albias;10;50;60;direct;2;Caussade (15 min);1654;112;;3;2;0;0;0;1;1;1;0;160;100;1352;;10;13;8;3;;65;
+Saint-Christaud;31310;31;235;Cazères;15;45;60;direct;4;Martres-Tolosane (20 min);1304;7;;0;0;0;0;0;0;0;0;0;132;106;1140;;5;27;2;31;;60;80
+Saint-Martin-le-Vieil;11170;11;211;Bram;10;50;60;direct;4;;1309;17;;0;0;0;0;0;0;0;0;0;118;90;383;;6;40;12;17;;65;100
+Saint-Michel;31220;31;306;Cazères;15;45;60;direct;4;Martres-Tolosane (20 min);1219;28;;0;1;0;0;0;0;0;0;0;133;100;3167;;2;56;4;24;;65;80
+Saint-Étienne-de-Tulmont;82410;82;4051;Albias;10;50;60;direct;2;;2172;187;1868;8;3;0;1;1;2;1;1;1;214;105;1461;89;5;17;3;6;;60;
+Soupex;11320;11;243;Avignonet-Lauragais;20;40;60;direct;2;Castelnaudary (20 min);1393;8;;0;1;0;0;0;0;0;0;0;148;102;670;;14;4;8;27;;65;110
+Tréville;11400;11;110;Castelnaudary;20;40;60;direct;4;;1047;7;;0;0;0;0;0;0;1;0;0;120;94;410;;9;24;8;1;;70;120
+Vaudreuille;31250;31;392;Castelnaudary;20;40;60;direct;4;;2088;18;;0;1;0;0;0;0;0;0;0;265;112;1820;;6;53;3;26;;75;
+Villasavary;11150;11;1220;Castelnaudary;20;40;60;direct;4;Bram (15 min);1367;85;;0;1;0;0;1;2;1;1;0;146;96;356;;1;8;18;20;;65;90
+Villepinte;11150;11;1243;Bram;10;50;60;direct;4;Castelnaudary (20 min);1212;76;;2;1;0;0;0;1;2;1;0;111;92;358;;6;5;13;15;;65;100
+Villesiscle;11150;11;362;Bram;10;50;60;direct;4;Castelnaudary (20 min);1547;19;;0;0;0;0;0;0;0;0;0;170;105;637;;6;0;19;18;;60;90
+Bannières;81500;81;210;Lavaur;20;41;61;direct;3;;2416;8;;0;0;0;0;0;0;0;0;0;387;162;1734;;20;4;2;0;;40;
+Bourret;82700;82;971;Montbartier;20;41;61;direct;5;;1490;41;;1;1;0;0;0;1;0;0;0;205;103;1700;;7;19;4;2;;60;
+Briatexte;81390;81;1938;Lavaur;20;41;61;direct;3;Damiatte - Saint-Paul (20 min);1645;118;;0;2;0;0;1;2;2;1;0;160;94;697;;21;22;9;34;;60;
+Cabanès;81500;81;307;Lavaur;20;41;61;direct;3;Damiatte - Saint-Paul (15 min);2006;9;;0;0;0;0;0;0;0;0;0;260;140;5586;;25;37;12;29;;60;
+Esplas;09700;09;104;Saverdun;15;46;61;direct;4;;1500;10;;0;0;0;0;0;0;0;0;0;100;70;5112;;5;;10;10;;70;90
+Pratviel;81500;81;91;Lavaur;20;41;61;direct;3;Damiatte - Saint-Paul (15 min);;;;;0;0;0;0;0;0;0;0;;;;;26;12;5;18;;55;
+Roquevidal;81470;81;141;Lavaur;20;41;61;direct;3;Damiatte - Saint-Paul (20 min);;;;;0;0;0;0;0;0;0;0;283;175;2500;;26;6;3;13;;55;
+Unzent;09100;09;122;Saverdun;15;46;61;direct;4;Le Vernet d'Ariège (20 min);;;;;0;0;0;0;0;0;0;0;360;170;2011;;7;;12;0;;70;90
+Veilhes;81500;81;143;Lavaur;20;41;61;direct;3;;1727;5;;0;1;0;0;0;0;0;0;0;300;142;4130;;25;8;1;2;;50;
+Viviers-lès-Lavaur;81500;81;268;Lavaur;20;41;61;direct;3;;2547;6;;0;1;0;0;0;0;0;0;0;251;116;2698;;23;8;0;4;;45;
+Arnaud-Guilhem;31360;31;230;Boussens;20;42;62;direct;6;;1565;12;;0;0;0;0;0;1;0;0;0;157;97;2500;;2;36;17;52;;65;60
+Aurignac;31420;31;1229;Boussens;20;42;62;direct;6;Martres-Tolosane (20 min);1435;82;1205;29;2;1;1;0;2;6;1;0;155;110;890;52;1;28;9;80;;70;70
+Ausseing;31260;31;91;Boussens;20;42;62;direct;6;Martres-Tolosane (15 min), Cazères (20 min);1818;7;;0;0;0;0;0;0;0;0;0;164;106;1672;;0;68;9;18;;70;60
+Auzas;31360;31;222;Boussens;20;42;62;direct;6;Martres-Tolosane (20 min);1586;14;;0;0;0;0;0;0;0;0;0;144;130;3060;;1;50;14;61;;70;60
+Bachas;31420;31;90;Boussens;20;42;62;direct;6;Martres-Tolosane (15 min), Cazères (20 min);775;7;;0;0;0;0;0;0;0;0;0;140;130;2800;;0;16;8;35;;65;70
+Beauchalot;31360;31;662;Boussens;20;42;62;direct;6;Martres-Tolosane (20 min);1524;25;;0;1;0;0;0;1;0;0;0;153;103;1232;;0;31;21;34;;65;50
+Belbèze-en-Comminges;31260;31;108;Boussens;20;42;62;direct;6;Martres-Tolosane (20 min);1649;10;;0;0;0;0;0;0;0;0;0;215;107;4176;;1;46;10;9;;70;60
+Bouzin;31420;31;82;Boussens;20;42;62;direct;6;Martres-Tolosane (20 min);;;;;0;0;0;0;0;0;0;0;;;;;0;30;12;83;;70;70
+Castelnau-de-Montmiral;81140;81;1062;Gaillac;15;47;62;direct;5;Tessonnières (15 min);1905;65;;2;1;0;0;1;1;3;1;0;204;110;2110;;5;59;15;30;;65;
 Caussade;82300;82;6803;Caussade;5;57;62;direct;2;Albias (20 min);1711;353;1425;98;5;2;4;6;8;9;3;3;150;90;598;70;15;10;13;25;;65;
-Fonters-du-Razès;11400;11;71;Castelnaudary;20;42;62;direct;5;;;;;;0;0;0;0;0;0;0;0;;;;;6;21;11;22;;60;80
-Issel;11400;11;483;Castelnaudary;20;42;62;direct;5;;1807;23;;0;1;0;0;0;0;0;0;0;190;105;1821;;8;38;8;3;;70;110
-La Pomarède;11400;11;188;Castelnaudary;20;42;62;direct;5;;1739;10;;0;1;0;0;0;0;0;0;0;280;138;2937;;9;27;7;13;;70;120
-Labécède-Lauragais;11400;11;420;Castelnaudary;20;42;62;direct;5;;1671;48;;0;1;0;0;0;1;0;0;0;137;108;2026;;5;42;5;9;;75;110
-Laurabuc;11400;11;431;Castelnaudary;20;42;62;direct;5;Bram (20 min);1291;26;;0;0;0;0;0;0;0;0;0;170;99;2100;;2;2;12;15;;55;90
-Laurac;11270;11;182;Castelnaudary;20;42;62;direct;5;Bram (20 min);1264;37;;0;0;0;0;0;0;0;0;0;130;94;134;;2;17;13;16;;60;90
-Mireval-Lauragais;11400;11;193;Castelnaudary;20;42;62;direct;5;Bram (20 min);1846;9;;0;0;0;0;0;0;0;0;0;274;120;3063;;4;11;10;20;;55;90
-Montauriol;11410;11;85;Castelnaudary;20;42;62;direct;5;;;;;;0;0;0;0;0;0;0;0;;;;;15;23;2;16;;60;90
-Payra-sur-l'Hers;11410;11;210;Castelnaudary;20;42;62;direct;5;;1314;9;;0;1;0;0;0;0;0;0;0;128;116;1141;;13;30;4;19;;65;90
-Raissac-sur-Lampy;11170;11;454;Bram;10;52;62;direct;5;;1368;37;;0;0;0;0;0;0;0;0;0;154;94;655;;8;20;13;20;;65;100
-Saint-Martin-le-Vieil;11170;11;211;Bram;10;52;62;direct;5;;1309;17;;0;0;0;0;0;0;0;0;0;118;90;383;;6;40;12;17;;65;100
-Tréville;11400;11;110;Castelnaudary;20;42;62;direct;5;;1047;7;;0;0;0;0;0;0;1;0;0;120;94;410;;9;24;8;1;;70;120
-Vaudreuille;31250;31;392;Castelnaudary;20;42;62;direct;5;;2088;18;;0;1;0;0;0;0;0;0;0;265;112;1820;;6;53;3;26;;75;
-Villasavary;11150;11;1220;Castelnaudary;20;42;62;direct;5;Bram (15 min);1367;85;;0;1;0;0;1;2;1;1;0;146;96;356;;1;8;18;20;;65;90
-Villepinte;11150;11;1243;Bram;10;52;62;direct;5;Castelnaudary (20 min);1212;76;;2;1;0;0;0;1;2;1;0;111;92;358;;6;5;13;15;;65;100
-Villesiscle;11150;11;362;Bram;10;52;62;direct;5;Castelnaudary (20 min);1547;19;;0;0;0;0;0;0;0;0;0;170;105;637;;6;0;19;18;;60;90
-Villeneuve-du-Paréage;09100;09;739;Le Vernet d'Ariège;10;53;63;direct;5;Saverdun (20 min), Pamiers (15 min);1631;34;;1;1;0;0;2;0;0;0;0;138;100;476;;8;;19;7;;60;70
-Castelnau-Picampeau;31430;31;234;Cazères;20;44;64;direct;5;;1568;14;;0;2;1;0;0;0;0;0;0;211;117;4486;;6;25;10;10;;60;80
-Fustignac;31430;31;70;Cazères;20;44;64;direct;5;;;;;;0;0;0;0;0;0;0;0;;;;;3;14;9;9;;60;80
-Gouzens;31310;31;81;Cazères;20;44;64;direct;5;;;;;;0;0;0;0;0;0;0;0;;;;;8;32;6;17;;60;80
-Les Barthes;82100;82;596;La Ville-Dieu-du-Temple;15;49;64;direct;3;Castelsarrasin (15 min);2015;21;;0;1;0;0;0;0;0;0;0;197;110;2560;;9;8;9;0;;65;
-Lescousse;09100;09;82;Saverdun;20;44;64;direct;5;Le Vernet d'Ariège (20 min), Pamiers (20 min);;;;;0;0;0;0;0;0;0;0;;;;;9;;10;4;;70;90
-Montberaud;31220;31;192;Cazères;20;44;64;direct;5;;1864;13;;0;0;0;0;0;0;0;0;0;147;96;2079;;3;55;6;34;;65;80
-Montégut-Bourjac;31430;31;129;Cazères;20;44;64;direct;5;Martres-Tolosane (20 min);;;;;0;0;0;0;0;0;0;0;;;;;2;6;10;1;;60;70
-Saint-Martin-d'Oydes;09100;09;250;Saverdun;20;44;64;direct;5;;1224;22;;0;1;0;0;0;0;0;0;0;118;84;529;;7;;9;11;;70;90
-Saint-Porquier;82700;82;1326;La Ville-Dieu-du-Temple;15;49;64;direct;3;Castelsarrasin (20 min);1717;69;;0;1;0;0;0;1;0;0;0;185;100;2176;;2;17;10;0;;65;
-Sainte-Croix-Volvestre;09230;09;649;Cazères;20;44;64;direct;5;;1542;51;;0;1;0;0;1;0;0;1;1;138;90;2239;;1;;10;29;;70;70
-Alos;81140;81;93;Gaillac;20;45;65;direct;5;;;;;;0;0;0;0;0;0;0;0;;;;;6;26;17;20;;75;
-Andillac;81140;81;127;Gaillac;20;45;65;direct;5;;;;;;0;0;0;0;0;0;0;0;;;;;7;19;16;39;;75;
-Bonrepos-sur-Aussonnelle;31470;31;1241;Mérenvielle;20;45;65;direct;4;L'Isle-Jourdain (20 min);2927;65;;0;1;0;0;0;0;1;0;0;328;113;1419;;3;24;5;35;;35;110
-Bretx;31530;31;673;Mérenvielle;20;45;65;direct;4;;2857;32;;1;1;0;0;0;0;0;0;1;310;120;2718;;3;20;3;0;;35;
-Cadalen;81600;81;1547;Gaillac;20;45;65;direct;5;;1867;54;;0;1;0;0;1;2;3;1;1;203;111;1460;;18;14;8;16;;55;
-Cadours;31480;31;1142;Mérenvielle;20;45;65;direct;4;;2037;71;;3;2;1;1;2;1;3;1;1;188;97;645;;7;2;5;11;;50;
-Cahuzac-sur-Vère;81140;81;1239;Gaillac;20;45;65;direct;5;;1794;69;;2;1;0;0;1;1;2;1;1;171;100;1952;;9;13;14;54;;70;
-Campagnac;81140;81;157;Gaillac;20;45;65;direct;5;;1584;8;;0;0;0;0;0;0;0;0;0;160;92;3001;;3;38;18;7;;75;
-Caubiac;31480;31;441;Mérenvielle;20;45;65;direct;4;;1926;26;;0;0;0;0;0;0;0;0;0;253;112;1646;;6;5;2;3;;45;
-Cestayrols;81150;81;455;Gaillac;20;45;65;direct;5;;1512;38;;0;1;0;0;0;0;0;0;0;197;115;1373;;14;14;8;27;;70;
-Encausse;32430;32;445;Mérenvielle;20;45;65;direct;4;L'Isle-Jourdain (20 min);2166;31;;0;1;0;0;0;0;0;0;0;282;124;2500;;10;4;3;24;;50;
-Fayssac;81150;81;354;Gaillac;20;45;65;direct;5;;1948;26;;0;1;0;0;0;0;0;0;0;210;99;3000;;15;7;10;28;;65;
-Labastide-de-Lévis;81150;81;971;Gaillac;20;45;65;direct;5;;2040;61;;0;1;0;0;0;0;0;0;1;210;105;1678;;18;4;10;29;;60;
-Lagrave;81150;81;2305;Gaillac;20;45;65;direct;5;;2308;109;;0;1;0;0;1;1;4;1;1;227;103;782;;17;9;12;23;;55;
-Le Grès;31480;31;463;Mérenvielle;20;45;65;direct;4;;2079;24;;0;0;0;0;0;0;0;0;1;242;107;2056;;4;10;2;0;;40;
-Marssac-sur-Tarn;81150;81;3518;Gaillac;20;45;65;direct;5;;2264;189;;2;1;0;0;3;4;5;1;1;221;97;700;;19;7;10;36;;60;
-Miramont-de-Comminges;31800;31;736;Saint-Gaudens;10;55;65;direct;4;;800;46;;4;1;0;0;0;2;0;1;0;79;90;439;;0;48;15;47;;60;50
-Saint-Beauzile;81140;81;125;Gaillac;20;45;65;direct;5;;1444;11;;0;0;0;0;0;0;0;0;0;230;151;8854;;2;52;17;15;;70;
-Saint-Cricq;32430;32;293;Mérenvielle;20;45;65;direct;4;L'Isle-Jourdain (20 min);2322;17;;0;0;0;0;0;0;0;0;1;272;114;1692;;12;8;0;53;;50;
-Sainte-Cécile-du-Cayrou;81140;81;126;Gaillac;20;45;65;direct;5;;;;;;0;0;0;0;0;0;0;0;;;;;1;44;16;19;;70;
-Terssac;81150;81;1195;Gaillac;20;45;65;direct;5;;2416;51;;0;1;0;0;1;0;1;0;1;248;106;690;;16;5;8;44;;60;
-Thil;31530;31;1136;Mérenvielle;20;45;65;direct;4;;2520;62;1777;18;2;0;0;2;0;2;0;0;245;114;1710;90;4;17;0;0;;35;
-Técou;81600;81;1103;Gaillac;20;45;65;direct;5;;1985;45;;0;1;0;0;0;1;0;0;0;210;117;2068;;16;15;6;9;;55;
-Valentine;31800;31;869;Saint-Gaudens;10;55;65;direct;4;;823;50;741;7;1;0;1;0;0;0;0;0;94;82;416;41;0;38;11;50;;60;50
-Vielmur-sur-Agout;81570;81;1375;Vielmur-sur-Agout;5;60;65;direct;3;Damiatte - Saint-Paul (20 min);1710;79;;0;1;1;0;1;3;2;1;1;160;106;619;;16;11;5;32;;75;
-Auradé;32600;32;679;L'Isle-Jourdain;15;51;66;direct;5;;2374;21;;0;1;0;0;0;0;0;0;0;264;128;2222;;6;11;5;14;;40;120
-Beaupuy;32600;32;210;L'Isle-Jourdain;15;51;66;direct;5;Mérenvielle (20 min);2355;10;;0;0;0;0;0;0;0;0;0;249;103;2581;;13;4;4;28;;45;
-Bertre;81700;81;112;Damiatte - Saint-Paul;15;51;66;direct;4;;2022;7;;0;0;0;0;0;0;0;0;0;217;108;12202;;21;12;8;21;;60;
-Brousse;81440;81;438;Damiatte - Saint-Paul;15;51;66;direct;4;Vielmur-sur-Agout (20 min);1683;23;;0;1;0;0;0;0;0;0;0;176;128;1300;;22;20;12;6;;75;
-Clermont-Savès;32600;32;387;L'Isle-Jourdain;15;51;66;direct;5;Mérenvielle (20 min);2554;8;;0;0;0;0;0;0;0;0;0;304;136;2500;;11;4;3;31;;40;120
-Cuq;81570;81;482;Damiatte - Saint-Paul;15;51;66;direct;4;Vielmur-sur-Agout (10 min);1586;23;;0;1;0;0;0;0;0;0;0;211;110;2444;;19;21;5;33;;80;
-Guitalens-L'Albarède;81220;81;871;Damiatte - Saint-Paul;15;51;66;direct;4;Vielmur-sur-Agout (10 min);1445;51;;0;1;0;0;1;1;2;1;0;170;100;870;;20;20;9;40;;75;
-Lamothe-Capdeville;82130;82;1068;Albias;15;51;66;direct;2;;2037;49;;0;1;0;0;1;1;0;1;0;210;103;1950;;13;38;4;0;;60;
-Magrin;81220;81;140;Damiatte - Saint-Paul;15;51;66;direct;4;;1200;5;;0;0;0;0;0;0;0;0;0;231;110;7579;;22;10;7;18;;60;
-Mirabel;82440;82;1045;Albias;15;51;66;direct;2;Caussade (20 min);1712;36;;0;1;0;0;0;1;0;0;0;165;99;3188;;15;21;9;0;;70;
-Missècle;81300;81;93;Damiatte - Saint-Paul;15;51;66;direct;4;Vielmur-sur-Agout (20 min);;;;;0;0;0;0;0;0;0;0;;;;;28;28;15;17;;65;
-Monbrun;32600;32;394;L'Isle-Jourdain;15;51;66;direct;5;Mérenvielle (20 min);2356;18;;1;1;0;0;0;0;0;0;0;293;130;2238;;13;4;2;35;;45;
-Moulayrès;81300;81;217;Damiatte - Saint-Paul;15;51;66;direct;4;Vielmur-sur-Agout (20 min);1989;12;;0;1;0;0;0;0;0;0;0;224;121;20414;;25;22;13;28;;70;
-Nègrepelisse;82800;82;5917;Albias;15;51;66;direct;2;Caussade (20 min);1938;276;1457;39;3;1;3;1;4;4;2;2;194;100;1048;72;6;13;7;1;;65;
-Prades;81220;81;123;Damiatte - Saint-Paul;15;51;66;direct;4;Vielmur-sur-Agout (20 min);;;;;0;0;0;0;0;0;0;0;;;;;20;7;11;33;;65;
-Puylaurens;81700;81;3257;Damiatte - Saint-Paul;15;51;66;direct;4;Vielmur-sur-Agout (20 min);1513;186;1043;8;2;1;2;1;4;3;1;1;156;100;946;50;15;15;10;25;;65;
-Saint-Aignan;82100;82;422;Castelsarrasin;10;56;66;direct;3;;1486;15;1350;9;0;0;0;0;0;0;0;0;160;107;1285;70;10;14;3;0;;60;
-Saint-Vincent-d'Autéjac;82300;82;282;Albias;15;51;66;direct;2;Caussade (15 min);1000;7;;0;0;0;0;0;0;0;0;0;152;128;3326;;16;20;12;0;;65;
+Cazeneuve-Montaut;31420;31;82;Boussens;20;42;62;direct;6;;;;;;0;0;0;0;0;0;0;0;;;;;2;26;12;69;;70;60
+Cérizols;09230;09;138;Boussens;20;42;62;direct;6;Martres-Tolosane (20 min);1252;15;;0;0;0;0;0;0;0;0;0;140;96;2729;;0;;9;6;;75;70
+Escatalens;82700;82;1148;La Ville-Dieu-du-Temple;15;47;62;direct;2;Montbartier (20 min);1875;61;;1;1;0;0;0;3;0;0;1;200;110;1264;;2;19;9;1;;60;
+Escoulis;31260;31;76;Boussens;20;42;62;direct;6;Martres-Tolosane (20 min);1217;12;;0;0;0;0;0;0;0;0;0;140;120;5432;;2;29;12;14;;70;60
+Figarol;31260;31;311;Boussens;20;42;62;direct;6;;1394;16;;0;1;0;0;0;0;0;0;0;145;115;3090;;0;30;21;12;;65;40
+Francon;31420;31;236;Boussens;20;42;62;direct;6;Cazères (20 min), Martres-Tolosane (20 min);1664;13;;0;1;0;0;0;0;0;0;0;217;100;2872;;2;4;9;7;;65;70
+Laffite-Toupière;31360;31;98;Boussens;20;42;62;direct;6;Martres-Tolosane (20 min);1478;7;;0;0;0;0;0;0;0;0;0;192;118;4675;;0;52;15;59;;65;60
+Le Verdier;81140;81;225;Gaillac;15;47;62;direct;5;Tessonnières (15 min);2000;19;;0;1;0;0;0;0;0;0;0;168;105;4249;;4;20;17;28;;65;
+Les Barthes;82100;82;596;La Ville-Dieu-du-Temple;15;47;62;direct;2;Castelsarrasin (15 min), Moissac (20 min);2015;21;;0;1;0;0;0;0;0;0;0;197;110;2560;;9;8;9;0;;65;
+Lestelle-de-Saint-Martory;31360;31;430;Boussens;20;42;62;direct;6;Martres-Tolosane (20 min);1103;18;;0;1;0;0;0;0;0;0;0;98;104;767;;0;26;18;33;;60;50
+Marsoulas;31260;31;143;Boussens;20;42;62;direct;6;;;;;;1;0;0;0;0;0;0;0;;;;;1;39;14;26;;70;60
+Montels;81140;81;110;Gaillac;15;47;62;direct;5;Tessonnières (15 min);;;;;0;0;0;0;0;0;0;0;;;;;9;16;14;56;;65;
+Montoulieu-Saint-Bernard;31420;31;230;Boussens;20;42;62;direct;6;Martres-Tolosane (20 min);1868;17;;0;0;0;0;0;0;0;0;0;192;118;3136;;1;32;8;68;;65;70
+Proupiary;31360;31;61;Boussens;20;42;62;direct;6;;;;;;0;0;0;0;0;0;0;0;;;;;3;43;15;62;;70;60
+Rivières;81600;81;1061;Gaillac;15;47;62;direct;5;Tessonnières (10 min);2220;57;;4;1;0;0;0;0;0;0;1;214;100;673;74;14;5;11;25;;55;
+Saint-Gaudens;31800;31;12139;Saint-Gaudens;5;57;62;direct;4;;1436;500;1134;534;8;3;2;6;14;12;7;4;138;95;643;54;2;14;13;45;;60;50
+Saint-Porquier;82700;82;1326;La Ville-Dieu-du-Temple;15;47;62;direct;2;Castelsarrasin (20 min);1717;69;;0;1;0;0;0;1;0;0;0;185;100;2176;;2;17;10;0;;65;
+Saint-Élix-Séglan;31420;31;51;Boussens;20;42;62;direct;6;Martres-Tolosane (20 min);;;;;0;0;0;0;0;0;0;0;;;;;3;15;11;77;;70;70
+Salies-du-Salat;31260;31;1733;Boussens;20;42;62;direct;6;;1382;97;1934;21;1;1;1;1;4;6;1;1;140;92;655;127;3;39;16;25;;65;60
+Samouillan;31420;31;110;Boussens;20;42;62;direct;6;Cazères (20 min), Martres-Tolosane (20 min);2148;11;;0;0;0;0;0;0;0;0;0;165;77;2058;;0;13;8;15;;65;70
+Senouillac;81600;81;1123;Tessonnières;5;57;62;direct;3;Gaillac (15 min);1960;54;;0;1;0;0;0;1;0;0;0;198;98;1393;;13;6;12;29;;60;
+Serviès;81220;81;584;Damiatte - Saint-Paul;10;52;62;direct;3;;1474;30;;2;1;0;0;0;0;0;0;0;138;95;1484;;22;37;11;35;;70;
+Terrebasse;31420;31;135;Boussens;20;42;62;direct;6;Martres-Tolosane (15 min), Cazères (20 min);1897;6;;0;1;0;0;0;0;0;0;0;290;128;6636;;2;16;10;21;;60;70
+Teyssode;81220;81;382;Damiatte - Saint-Paul;10;52;62;direct;3;Lavaur (20 min);2098;17;;0;1;0;0;0;0;0;0;0;259;125;4286;;25;13;9;24;;60;
+Vieux;81140;81;230;Gaillac;15;47;62;direct;5;Tessonnières (20 min);1705;15;;0;0;0;0;0;0;0;0;0;209;98;3427;;6;10;17;35;;70;
+Viterbe;81220;81;361;Damiatte - Saint-Paul;10;52;62;direct;3;Lavaur (20 min);2256;25;;0;1;0;0;0;1;0;0;0;208;94;2000;;28;5;10;22;;65;
+Bonnac;09100;09;801;Le Vernet d'Ariège;10;53;63;direct;4;Saverdun (15 min), Pamiers (15 min);1303;56;;0;1;0;0;0;0;0;0;0;112;90;368;;9;;17;0;;60;80
+Mazères;09270;09;3852;Le Vernet d'Ariège;10;53;63;direct;4;Cintegabelle (20 min), Saverdun (15 min), Pamiers (20 min);1624;277;1329;30;2;1;1;2;3;6;1;1;141;93;191;62;13;;11;5;;55;80
+Montaut;09700;09;707;Le Vernet d'Ariège;10;53;63;direct;4;Cintegabelle (20 min), Saverdun (15 min), Pamiers (20 min);1321;49;;0;1;0;0;1;2;0;0;0;140;115;572;;12;;17;0;;55;80
+Villeneuve-du-Paréage;09100;09;739;Le Vernet d'Ariège;10;53;63;direct;4;Saverdun (20 min), Pamiers (15 min);1631;34;;1;1;0;0;2;0;0;0;0;138;100;476;;8;;19;7;;60;70
+Bonrepos-sur-Aussonnelle;31470;31;1241;Mérenvielle;20;44;64;direct;3;L'Isle-Jourdain (20 min);2927;65;;0;1;0;0;0;0;1;0;0;328;113;1419;;3;24;5;35;;35;110
+Bretx;31530;31;673;Mérenvielle;20;44;64;direct;3;;2857;32;;1;1;0;0;0;0;0;0;1;310;120;2718;;3;20;3;0;;35;
+Cadours;31480;31;1142;Mérenvielle;20;44;64;direct;3;;2037;71;;3;2;1;1;2;1;3;1;1;188;97;645;;7;2;5;11;;50;
+Caubiac;31480;31;441;Mérenvielle;20;44;64;direct;3;;1926;26;;0;0;0;0;0;0;0;0;0;253;112;1646;;6;5;2;3;;45;
+Encausse;32430;32;445;Mérenvielle;20;44;64;direct;3;L'Isle-Jourdain (20 min);2166;31;;0;1;0;0;0;0;0;0;0;282;124;2500;;10;4;3;24;;50;
+Le Grès;31480;31;463;Mérenvielle;20;44;64;direct;3;;2079;24;;0;0;0;0;0;0;0;0;1;242;107;2056;;4;10;2;0;;40;
+Saint-Aignan;82100;82;422;Castelsarrasin;10;54;64;direct;2;Moissac (20 min);1486;15;1350;9;0;0;0;0;0;0;0;0;160;107;1285;70;10;14;3;0;;60;
+Saint-Cricq;32430;32;293;Mérenvielle;20;44;64;direct;3;L'Isle-Jourdain (20 min);2322;17;;0;0;0;0;0;0;0;0;1;272;114;1692;;12;8;0;53;;50;
+Thil;31530;31;1136;Mérenvielle;20;44;64;direct;3;;2520;62;1777;18;2;0;0;2;0;2;0;0;245;114;1710;90;4;17;0;0;;35;
+Auradé;32600;32;679;L'Isle-Jourdain;15;50;65;direct;4;;2374;21;;0;1;0;0;0;0;0;0;0;264;128;2222;;6;11;5;14;;40;120
+Beaupuy;32600;32;210;L'Isle-Jourdain;15;50;65;direct;4;Mérenvielle (20 min);2355;10;;0;0;0;0;0;0;0;0;0;249;103;2581;;13;4;4;28;;45;
+Castelnau-Picampeau;31430;31;234;Cazères;20;45;65;direct;4;;1568;14;;0;2;1;0;0;0;0;0;0;211;117;4486;;6;25;10;10;;60;80
+Clermont-Savès;32600;32;387;L'Isle-Jourdain;15;50;65;direct;4;Mérenvielle (20 min);2554;8;;0;0;0;0;0;0;0;0;0;304;136;2500;;11;4;3;31;;40;120
+Fustignac;31430;31;70;Cazères;20;45;65;direct;4;;;;;;0;0;0;0;0;0;0;0;;;;;3;14;9;9;;60;80
+Gouzens;31310;31;81;Cazères;20;45;65;direct;4;;;;;;0;0;0;0;0;0;0;0;;;;;8;32;6;17;;60;80
+La Force;11270;11;264;Bram;15;50;65;direct;4;;1689;19;;0;1;0;0;0;2;0;0;0;127;101;252;;5;3;22;33;;65;90
+Lamothe-Capdeville;82130;82;1068;Albias;15;50;65;direct;2;;2037;49;;0;1;0;0;1;1;0;1;0;210;103;1950;;13;38;4;0;;60;
+Lasserre-de-Prouille;11270;11;292;Bram;15;50;65;direct;4;;1097;18;;0;1;0;0;0;0;0;0;0;114;90;443;;6;3;23;36;;65;90
+Mirabel;82440;82;1045;Albias;15;50;65;direct;2;Caussade (20 min);1712;36;;0;1;0;0;0;1;0;0;0;165;99;3188;;15;21;9;0;;70;
+Moissac;82200;82;13419;Moissac;5;60;65;direct;2;Castelsarrasin (20 min);1446;635;1146;118;9;2;5;12;10;9;3;4;138;96;931;65;13;28;6;23;;60;
+Monbrun;32600;32;394;L'Isle-Jourdain;15;50;65;direct;4;Mérenvielle (20 min);2356;18;;1;1;0;0;0;0;0;0;0;293;130;2238;;13;4;2;35;;45;
+Montberaud;31220;31;192;Cazères;20;45;65;direct;4;;1864;13;;0;0;0;0;0;0;0;0;0;147;96;2079;;3;55;6;34;;65;80
+Montréal;11290;11;2136;Bram;15;50;65;direct;4;;1512;136;1161;7;3;0;0;1;2;1;1;1;142;90;190;94;2;18;22;24;;60;90
+Montégut-Bourjac;31430;31;129;Cazères;20;45;65;direct;4;Martres-Tolosane (20 min);;;;;0;0;0;0;0;0;0;0;;;;;2;6;10;1;;60;70
+Nègrepelisse;82800;82;5917;Albias;15;50;65;direct;2;Caussade (20 min);1938;276;1457;39;3;1;3;1;4;4;2;2;194;100;1048;72;6;13;7;1;;65;
+Saint-Vincent-d'Autéjac;82300;82;282;Albias;15;50;65;direct;2;Caussade (15 min);1000;7;;0;0;0;0;0;0;0;0;0;170;120;3382;;16;20;12;0;;65;
+Sainte-Croix-Volvestre;09230;09;649;Cazères;20;45;65;direct;4;;1542;51;;0;1;0;0;1;0;0;1;1;138;90;2239;;1;;10;29;;70;70
+Sainte-Eulalie;11170;11;595;Bram;15;50;65;direct;4;;1261;26;;0;1;0;0;0;0;0;0;0;145;106;514;;6;4;17;14;;55;100
+Villeneuve-lès-Montréal;11290;11;330;Bram;15;50;65;direct;4;;1960;23;;1;0;0;0;0;0;0;0;0;225;90;1603;;4;1;24;33;;65;90
+Villesèquelande;11170;11;882;Bram;15;50;65;direct;4;;1664;55;;1;1;0;0;1;0;0;0;1;149;90;322;;6;5;16;10;;55;100
+Lescousse;09100;09;82;Saverdun;20;46;66;direct;4;Le Vernet d'Ariège (20 min), Pamiers (20 min);;;;;0;0;0;0;0;0;0;0;;;;;9;;10;4;;70;90
+Saint-Martin-d'Oydes;09100;09;250;Saverdun;20;46;66;direct;4;;1224;22;;0;1;0;0;0;0;0;0;0;118;84;529;;7;;9;11;;70;90
+Alos;81140;81;93;Gaillac;20;47;67;direct;5;;;;;;0;0;0;0;0;0;0;0;;;;;6;26;17;20;;75;
+Andillac;81140;81;127;Gaillac;20;47;67;direct;5;Tessonnières (20 min);;;;;0;0;0;0;0;0;0;0;;;;;7;19;16;39;;75;
 Auty;82220;82;142;Caussade;10;57;67;direct;2;Albias (20 min);1496;6;;0;0;0;0;0;0;0;0;0;180;112;5602;;19;21;15;9;;70;
-La Force;11270;11;264;Bram;15;52;67;direct;5;;1689;19;;0;1;0;0;0;2;0;0;0;127;101;252;;5;3;22;33;;65;90
-Lasserre-de-Prouille;11270;11;292;Bram;15;52;67;direct;5;;1097;18;;0;1;0;0;0;0;0;0;0;114;90;443;;6;3;23;36;;65;90
+Bertre;81700;81;112;Damiatte - Saint-Paul;15;52;67;direct;3;;2022;7;;0;0;0;0;0;0;0;0;0;217;108;12202;;21;12;8;21;;60;
+Brousse;81440;81;438;Damiatte - Saint-Paul;15;52;67;direct;3;;1683;23;;0;1;0;0;0;0;0;0;0;176;128;1300;;22;20;12;6;;75;
+Cadalen;81600;81;1547;Gaillac;20;47;67;direct;5;Tessonnières (20 min);1867;54;;0;1;0;0;1;2;3;1;1;206;111;1684;;18;14;8;16;;55;
+Cahuzac-sur-Vère;81140;81;1239;Gaillac;20;47;67;direct;5;Tessonnières (15 min);1794;69;;2;1;0;0;1;1;2;1;1;171;100;1952;;9;13;14;54;;70;
+Campagnac;81140;81;157;Gaillac;20;47;67;direct;5;Tessonnières (20 min);1584;8;;0;0;0;0;0;0;0;0;0;160;92;3001;;3;38;18;7;;75;
+Cestayrols;81150;81;455;Gaillac;20;47;67;direct;5;Tessonnières (15 min);1512;38;;0;1;0;0;0;0;0;0;0;197;115;1373;;14;14;8;27;;70;
+Cordes-Tolosannes;82700;82;357;La Ville-Dieu-du-Temple;20;47;67;direct;2;Castelsarrasin (20 min);1600;30;;0;0;0;0;1;0;0;0;0;210;116;3710;;4;19;8;0;;65;
+Cuq;81570;81;482;Damiatte - Saint-Paul;15;52;67;direct;3;;1586;23;;0;1;0;0;0;0;0;0;0;211;110;2444;;19;21;5;33;;80;
+Fayssac;81150;81;354;Tessonnières;10;57;67;direct;3;Gaillac (20 min);1948;26;;0;1;0;0;0;0;0;0;0;210;99;3000;;15;7;10;28;;65;
+Guitalens-L'Albarède;81220;81;871;Damiatte - Saint-Paul;15;52;67;direct;3;;1445;51;;0;1;0;0;1;1;2;1;0;170;100;870;;20;20;9;40;;75;
+Labastide-de-Lévis;81150;81;971;Gaillac;20;47;67;direct;5;Tessonnières (15 min);2040;61;;0;1;0;0;0;0;0;0;1;210;105;1678;;18;4;10;29;;60;
+Labourgade;82100;82;163;La Ville-Dieu-du-Temple;20;47;67;direct;2;;965;19;;0;0;0;0;0;0;0;0;0;119;90;787;;10;22;5;4;;65;
+Lafitte;82100;82;235;La Ville-Dieu-du-Temple;20;47;67;direct;2;Castelsarrasin (20 min);1475;19;;0;0;0;0;1;0;0;0;0;152;100;2136;;7;26;7;0;;65;
+Lafrançaise;82130;82;2865;La Ville-Dieu-du-Temple;20;47;67;direct;2;;1733;129;;1;3;1;2;2;2;3;1;1;179;103;2339;;12;28;16;0;;75;
+Lagrave;81150;81;2305;Gaillac;20;47;67;direct;5;Tessonnières (20 min);2308;109;;0;1;0;0;1;1;4;1;1;227;103;782;;17;9;12;23;;55;
+Magrin;81220;81;140;Damiatte - Saint-Paul;15;52;67;direct;3;;1200;5;;0;0;0;0;0;0;0;0;0;231;110;7579;;22;10;7;18;;60;
+Marssac-sur-Tarn;81150;81;3518;Gaillac;20;47;67;direct;5;Tessonnières (15 min);2264;189;;2;1;0;0;3;4;5;1;1;221;97;700;;19;7;10;36;;60;
+Miramont-de-Comminges;31800;31;736;Saint-Gaudens;10;57;67;direct;4;;800;46;;4;1;0;0;0;2;0;1;0;79;90;439;;0;48;15;47;;60;50
+Missècle;81300;81;93;Damiatte - Saint-Paul;15;52;67;direct;3;;;;;;0;0;0;0;0;0;0;0;;;;;28;28;15;17;;65;
+Montastruc;82130;82;303;La Ville-Dieu-du-Temple;20;47;67;direct;2;;1859;12;;0;0;0;0;0;0;0;0;0;205;104;2800;;11;37;11;0;;70;
 Monteils;82300;82;1379;Caussade;10;57;67;direct;2;;1949;61;;2;1;0;1;1;1;0;0;1;189;100;1634;;14;17;13;31;;70;
-Montréal;11290;11;2136;Bram;15;52;67;direct;5;;1512;136;1161;7;3;0;0;1;2;1;1;1;142;90;190;94;2;18;22;24;;60;90
-Sainte-Eulalie;11170;11;595;Bram;15;52;67;direct;5;;1261;26;;0;1;0;0;0;0;0;0;0;145;106;514;;6;4;17;14;;55;100
-Villeneuve-lès-Montréal;11290;11;330;Bram;15;52;67;direct;5;;1960;23;;1;0;0;0;0;0;0;0;0;225;90;1603;;4;1;24;33;;65;90
-Villesèquelande;11170;11;882;Bram;15;52;67;direct;5;;1664;55;;1;1;0;0;1;0;0;0;1;149;90;322;;6;5;16;10;;55;100
-Bézac;09100;09;485;Le Vernet d'Ariège;15;53;68;direct;5;Pamiers (15 min);2192;18;;0;1;0;0;0;0;0;0;0;227;103;1434;;7;;15;5;;70;80
-La Bastide-de-Lordat;09700;09;330;Le Vernet d'Ariège;15;53;68;direct;5;Pamiers (15 min);1641;14;;0;0;0;0;0;0;0;0;0;154;94;310;;5;;20;10;;65;70
-Cordes-Tolosannes;82700;82;357;La Ville-Dieu-du-Temple;20;49;69;direct;3;Castelsarrasin (20 min);1600;30;;0;0;0;0;1;0;0;0;0;210;116;3710;;4;19;8;0;;65;
-La Tour-du-Crieu;09100;09;3230;Pamiers;10;59;69;direct;5;Le Vernet d'Ariège (20 min);2053;179;;3;2;0;2;0;2;8;1;1;197;96;642;;4;;18;17;;60;70
-Labourgade;82100;82;163;La Ville-Dieu-du-Temple;20;49;69;direct;3;;965;19;;0;0;0;0;0;0;0;0;0;119;90;787;;10;22;5;4;;65;
-Lafitte;82100;82;235;La Ville-Dieu-du-Temple;20;49;69;direct;3;Castelsarrasin (20 min);1475;19;;0;0;0;0;1;0;0;0;0;152;100;2136;;7;26;7;0;;65;
-Lafrançaise;82130;82;2865;La Ville-Dieu-du-Temple;20;49;69;direct;3;;1733;129;;1;3;1;2;2;2;3;1;1;179;103;2339;;12;28;16;0;;75;
-Le Carlaret;09100;09;295;Pamiers;10;59;69;direct;5;Le Vernet d'Ariège (15 min);1921;10;;0;0;0;0;0;0;0;0;0;240;117;1504;;5;;21;11;;60;70
-Montastruc;82130;82;303;La Ville-Dieu-du-Temple;20;49;69;direct;3;;1859;12;;0;0;0;0;0;0;0;0;0;205;104;2800;;11;37;11;0;;70;
-Pamiers;09100;09;16473;Pamiers;10;59;69;direct;5;Le Vernet d'Ariège (20 min);1614;743;1411;392;11;4;4;13;17;11;5;6;143;90;422;72;3;;15;19;;60;70
-Saint-Jean-du-Falga;09100;09;2851;Pamiers;10;59;69;direct;5;;1892;139;1723;26;2;0;2;1;7;4;1;1;171;92;629;77;1;;15;23;;65;70
-Aspret-Sarrat;31800;31;130;Saint-Gaudens;15;55;70;direct;4;;1830;10;;0;0;0;0;0;0;0;0;0;148;98;2351;;0;66;12;53;;65;40
-Carbes;81570;81;247;Vielmur-sur-Agout;10;60;70;direct;3;;;;;;1;0;0;0;0;0;0;0;;;;;14;6;2;10;;85;
-Estancarbon;31800;31;612;Saint-Gaudens;15;55;70;direct;4;;1726;36;;0;1;0;2;1;3;0;0;0;185;117;1937;;2;13;18;51;;55;50
-Fréjeville;81570;81;712;Vielmur-sur-Agout;10;60;70;direct;3;;2000;21;;0;1;0;0;0;0;0;0;0;252;123;1638;;13;6;1;25;;85;
-Jonquières;81440;81;439;Vielmur-sur-Agout;10;60;70;direct;3;Damiatte - Saint-Paul (20 min);1071;13;;0;1;0;0;0;0;0;0;0;90;104;802;;16;1;3;8;;80;
-Labarthe-Rivière;31800;31;1298;Saint-Gaudens;15;55;70;direct;4;;1381;100;;0;2;0;0;0;2;2;1;0;135;106;1410;;1;36;9;56;;55;50
-Landorthe;31800;31;1030;Saint-Gaudens;15;55;70;direct;4;;1801;60;;0;1;0;1;0;0;0;0;0;229;135;2707;;4;23;19;43;;60;60
-Lespiteau;31160;31;78;Saint-Gaudens;15;55;70;direct;4;;1203;6;;0;0;0;0;0;0;0;0;0;;;;;0;34;16;43;;65;40
-Lieoux;31800;31;126;Saint-Gaudens;15;55;70;direct;4;;1453;11;;0;1;0;0;0;0;0;0;0;179;122;3697;;7;23;17;30;;60;60
-Martres-de-Rivière;31210;31;418;Saint-Gaudens;15;55;70;direct;4;;1572;20;;0;1;0;0;0;2;0;0;0;169;113;1517;;0;3;7;46;;50;50
-Rieucazé;31800;31;52;Saint-Gaudens;15;55;70;direct;4;;;;;;0;0;0;0;0;0;0;0;;;;;0;70;16;47;;65;40
-Saux-et-Pomarède;31800;31;245;Saint-Gaudens;15;55;70;direct;4;;1779;10;;0;1;0;0;0;0;0;0;0;197;115;1625;;5;24;15;14;;60;60
-Sémalens;81570;81;2020;Vielmur-sur-Agout;10;60;70;direct;3;;1737;115;;0;1;0;0;1;1;4;1;1;170;100;1054;;13;9;2;31;;80;
-Villeneuve-de-Rivière;31800;31;1725;Saint-Gaudens;15;55;70;direct;4;;1729;97;;4;1;0;0;1;1;0;1;0;190;116;1826;;3;21;9;35;;50;60
-Algans;81470;81;223;Damiatte - Saint-Paul;20;51;71;direct;4;;;;;;0;0;0;0;0;0;0;0;;;;;22;16;5;11;;55;
-Angeville;82210;82;239;Castelsarrasin;15;56;71;direct;3;;1685;8;;0;1;0;0;0;0;0;0;0;212;111;3092;;14;11;6;0;;65;
-Appelle;81700;81;66;Damiatte - Saint-Paul;20;51;71;direct;4;;;;;;0;0;0;0;2;0;0;0;;;;;18;9;10;27;;60;
-Benque;31420;31;177;Martres-Tolosane;20;51;71;direct;6;;1466;9;;2;0;0;0;0;0;0;0;0;169;110;4158;;1;11;6;35;;65;70
-Boussan;31420;31;227;Martres-Tolosane;20;51;71;direct;6;;1371;14;;0;0;0;0;0;0;0;0;0;157;112;5358;;0;38;6;73;;70;70
-Cambon-lès-Lavaur;81470;81;362;Damiatte - Saint-Paul;20;51;71;direct;4;;2056;18;;0;0;0;0;0;0;0;0;0;266;111;3372;;23;11;2;0;;50;
-Castelferrus;82100;82;488;Castelsarrasin;15;56;71;direct;3;La Ville-Dieu-du-Temple (20 min);1333;33;;1;1;0;0;1;0;0;0;0;152;100;1392;;9;21;5;0;;65;
-Castillon-Savès;32490;32;332;L'Isle-Jourdain;20;51;71;direct;5;;2293;11;;0;0;0;0;1;0;0;0;0;362;148;3638;;11;9;8;14;;45;110
-Cazaux-Savès;32130;32;326;L'Isle-Jourdain;20;51;71;direct;5;;2400;22;;1;0;0;0;0;0;0;0;0;265;124;1950;;10;20;11;9;;45;110
-Empeaux;31470;31;314;L'Isle-Jourdain;20;51;71;direct;5;;2644;12;;0;1;0;0;0;0;0;0;0;269;114;2413;;2;12;4;13;;40;110
-Endoufielle;32600;32;542;L'Isle-Jourdain;20;51;71;direct;5;;1756;30;;0;1;0;0;0;0;0;0;0;243;120;1659;;8;3;8;9;;40;110
-Frégouville;32490;32;369;L'Isle-Jourdain;20;51;71;direct;5;;2104;13;;0;1;0;0;0;0;0;0;0;266;118;1470;;14;6;9;12;;45;120
-Graulhet;81300;81;13129;Damiatte - Saint-Paul;20;51;71;direct;4;;1451;770;1149;134;6;1;5;5;11;8;4;2;135;93;630;59;24;16;12;7;;65;
-L'Honor-de-Cos;82130;82;1610;Albias;20;51;71;direct;2;;1906;62;;0;1;0;1;1;0;3;0;1;190;100;2136;;15;37;9;0;;70;
-Labastide-Savès;32130;32;193;L'Isle-Jourdain;20;51;71;direct;5;;2001;14;;0;0;0;0;0;0;0;0;0;225;105;2100;;10;1;11;9;;45;110
-Lacroisille;81470;81;98;Damiatte - Saint-Paul;20;51;71;direct;4;;2141;5;;0;0;0;0;0;0;0;0;0;227;142;4697;;19;9;8;19;;60;
-Léojac;82230;82;1282;Albias;20;51;71;direct;2;;2264;76;;0;1;0;0;0;0;0;0;0;237;109;2000;;6;28;0;9;;60;
-Marestaing;32490;32;331;L'Isle-Jourdain;20;51;71;direct;5;;2527;12;;0;0;0;0;0;0;0;0;0;284;120;1951;;9;4;6;19;;40;110
-Monferran-Savès;32490;32;790;L'Isle-Jourdain;20;51;71;direct;5;;2018;43;;2;1;0;0;1;0;0;0;0;220;109;1253;;13;5;7;17;;40;120
-Piquecos;82130;82;450;Albias;20;51;71;direct;2;;1570;18;;0;1;0;0;0;1;0;0;0;167;100;1793;;12;37;9;0;;65;
-Puycalvel;81440;81;217;Damiatte - Saint-Paul;20;51;71;direct;4;Vielmur-sur-Agout (15 min);1595;5;;0;1;0;0;0;0;0;0;0;232;112;5278;;19;32;8;19;;80;
-Razengues;32600;32;263;L'Isle-Jourdain;20;51;71;direct;5;;2589;14;;0;0;0;0;0;0;0;0;0;286;107;1757;;14;4;5;29;;45;
-Roquelaure-Saint-Aubin;32430;32;102;L'Isle-Jourdain;20;51;71;direct;5;;2397;6;;0;0;0;0;0;0;0;0;0;258;104;2491;;15;9;3;50;;50;
-Saint-Germain-des-Prés;81700;81;928;Damiatte - Saint-Paul;20;51;71;direct;4;Vielmur-sur-Agout (15 min);1682;43;;0;1;0;0;1;0;0;0;0;200;114;2000;;11;7;6;11;;70;
-Thoux;32430;32;260;L'Isle-Jourdain;20;51;71;direct;5;;2520;8;;0;0;0;0;0;0;0;0;0;238;97;1469;;13;3;0;62;;50;
-Vaïssac;82800;82;964;Albias;20;51;71;direct;2;;1869;37;;1;1;0;0;0;0;0;0;0;220;115;2370;;4;32;3;15;;70;
-Arzens;11290;11;1174;Bram;20;52;72;direct;5;;1308;72;;0;2;0;0;1;2;3;1;0;150;103;503;;3;22;17;19;;55;100
+Moulayrès;81300;81;217;Damiatte - Saint-Paul;15;52;67;direct;3;;1989;12;;0;1;0;0;0;0;0;0;0;224;121;20414;;25;22;13;28;;70;
+Prades;81220;81;123;Damiatte - Saint-Paul;15;52;67;direct;3;;;;;;0;0;0;0;0;0;0;0;;;;;20;7;11;33;;65;
+Puylaurens;81700;81;3257;Damiatte - Saint-Paul;15;52;67;direct;3;;1513;186;1043;8;2;1;2;1;4;3;1;1;156;100;946;50;15;15;10;25;;65;
+Saint-Beauzile;81140;81;125;Gaillac;20;47;67;direct;5;Tessonnières (20 min);1444;11;;0;0;0;0;0;0;0;0;0;230;151;8854;;2;52;17;15;;70;
+Sainte-Cécile-du-Cayrou;81140;81;126;Gaillac;20;47;67;direct;5;Tessonnières (20 min);;;;;0;0;0;0;0;0;0;0;;;;;1;44;16;19;;70;
+Terssac;81150;81;1195;Gaillac;20;47;67;direct;5;Tessonnières (20 min);2416;51;;0;1;0;0;1;0;1;0;1;248;106;690;;16;5;8;44;;60;
+Técou;81600;81;1103;Gaillac;20;47;67;direct;5;Tessonnières (20 min);1985;45;;0;1;0;0;0;1;0;0;0;210;117;2068;;16;15;6;9;;55;
+Valentine;31800;31;869;Saint-Gaudens;10;57;67;direct;4;;823;50;741;7;1;0;1;0;0;0;0;0;94;82;416;41;0;38;11;50;;60;50
+Bézac;09100;09;485;Le Vernet d'Ariège;15;53;68;direct;4;Pamiers (15 min);2192;18;;0;1;0;0;0;0;0;0;0;227;103;1434;;7;;15;5;;70;80
+La Bastide-de-Lordat;09700;09;330;Le Vernet d'Ariège;15;53;68;direct;4;Pamiers (15 min);1641;14;;0;0;0;0;0;0;0;0;0;154;94;310;;5;;20;10;;65;70
+Angeville;82210;82;239;Castelsarrasin;15;54;69;direct;2;;1685;8;;0;1;0;0;0;0;0;0;0;212;111;3092;;14;11;6;0;;65;
+Castelferrus;82100;82;488;Castelsarrasin;15;54;69;direct;2;La Ville-Dieu-du-Temple (20 min);1333;33;;1;1;0;0;1;0;0;0;0;152;100;1392;;9;21;5;0;;65;
+Arzens;11290;11;1174;Bram;20;50;70;direct;4;;1308;72;;0;2;0;0;1;2;3;1;0;150;103;503;;3;22;17;19;;55;100
+Benque;31420;31;177;Martres-Tolosane;20;50;70;direct;5;;1466;9;;2;0;0;0;0;0;0;0;0;169;110;4158;;1;11;6;35;;65;70
+Boudou;82200;82;757;Moissac;10;60;70;direct;2;;1274;40;;0;1;0;0;0;1;0;0;0;168;118;3070;;18;24;3;28;;65;
+Boussan;31420;31;227;Martres-Tolosane;20;50;70;direct;5;;1371;14;;0;0;0;0;0;0;0;0;0;157;112;5358;;0;38;6;73;;70;70
+Brézilhac;11270;11;172;Bram;20;50;70;direct;4;;1326;17;;0;0;0;0;0;0;0;0;0;105;117;1108;;6;7;22;34;;70;90
+Cailhau;11240;11;247;Bram;20;50;70;direct;4;;1604;33;;0;0;0;0;0;0;0;0;0;187;106;2018;;2;11;22;13;;70;90
+Cailhavel;11240;11;154;Bram;20;50;70;direct;4;;1925;8;;0;0;0;0;0;0;0;0;0;206;108;1500;;2;7;23;32;;65;90
+Castillon-Savès;32490;32;332;L'Isle-Jourdain;20;50;70;direct;4;;2293;11;;0;0;0;0;1;0;0;0;0;362;148;3638;;11;9;8;14;;45;110
+Caux-et-Sauzens;11170;11;1025;Bram;20;50;70;direct;4;;1812;54;;0;1;0;0;2;0;0;0;0;192;101;709;;7;5;14;12;;50;100
+Cazaux-Savès;32130;32;326;L'Isle-Jourdain;20;50;70;direct;4;;2400;22;;1;0;0;0;0;0;0;0;0;265;124;1950;;10;20;11;9;;45;110
+Cenne-Monestiés;11170;11;413;Bram;20;50;70;direct;4;;1100;41;;1;1;0;0;0;0;0;0;0;92;105;366;;1;46;7;25;;75;110
+Empeaux;31470;31;314;L'Isle-Jourdain;20;50;70;direct;4;;2644;12;;0;1;0;0;0;0;0;0;0;269;114;2413;;2;12;4;13;;40;110
+Endoufielle;32600;32;542;L'Isle-Jourdain;20;50;70;direct;4;;1756;30;;0;1;0;0;0;0;0;0;0;243;120;1659;;8;3;8;9;;40;110
+Fanjeaux;11270;11;885;Bram;20;50;70;direct;4;;1111;41;;1;2;0;0;1;1;0;1;0;140;120;512;;3;8;20;29;;65;80
+Ferran;11240;11;125;Bram;20;50;70;direct;4;;1336;10;;0;0;0;0;0;0;0;0;0;214;134;1108;;5;5;21;25;;70;90
+Frégouville;32490;32;369;L'Isle-Jourdain;20;50;70;direct;4;;2104;13;;0;1;0;0;0;0;0;0;0;266;118;1470;;14;6;9;12;;45;120
+L'Honor-de-Cos;82130;82;1610;Albias;20;50;70;direct;2;;1906;62;;0;1;0;1;1;0;3;0;1;190;100;2136;;15;37;9;0;;70;
+La Cassaigne;11270;11;200;Bram;20;50;70;direct;4;;1339;16;;0;0;0;0;0;0;0;0;0;128;113;460;;2;15;16;21;;65;80
+La Tour-du-Crieu;09100;09;3230;Pamiers;10;60;70;direct;4;Le Vernet d'Ariège (20 min);2053;179;;3;2;0;2;0;2;8;1;1;197;96;642;;4;;18;17;;60;70
+Labastide-Savès;32130;32;193;L'Isle-Jourdain;20;50;70;direct;4;;2001;14;;0;0;0;0;0;0;0;0;0;225;105;2100;;10;1;11;9;;45;110
+Le Carlaret;09100;09;295;Pamiers;10;60;70;direct;4;Le Vernet d'Ariège (15 min);1921;10;;0;0;0;0;0;0;0;0;0;240;117;1504;;5;;21;11;;60;70
+Léojac;82230;82;1282;Albias;20;50;70;direct;2;;2264;76;;0;1;0;0;0;0;0;0;0;237;109;2000;;6;28;0;9;;60;
+Marestaing;32490;32;331;L'Isle-Jourdain;20;50;70;direct;4;;2527;12;;0;0;0;0;0;0;0;0;0;284;120;1951;;9;4;6;19;;40;110
+Monferran-Savès;32490;32;790;L'Isle-Jourdain;20;50;70;direct;4;;2018;43;;2;1;0;0;1;0;0;0;0;220;109;1253;;13;5;7;17;;40;120
+Montolieu;11170;11;829;Bram;20;50;70;direct;4;;1583;48;;2;1;0;0;1;2;2;1;0;137;90;178;;3;45;10;46;;65;110
+Moussoulens;11170;11;956;Bram;20;50;70;direct;4;;1643;57;;0;1;0;0;0;1;0;0;0;148;90;473;;3;31;14;30;;60;110
+Pamiers;09100;09;16473;Pamiers;10;60;70;direct;4;Le Vernet d'Ariège (20 min);1614;743;1411;392;11;4;4;13;17;11;5;6;143;90;422;72;3;;15;19;;60;70
+Pezens;11170;11;1611;Bram;20;50;70;direct;4;;1594;105;;2;1;0;0;1;3;0;1;0;150;88;400;;4;7;14;21;;55;110
+Piquecos;82130;82;450;Albias;20;50;70;direct;2;;1570;18;;0;1;0;0;0;1;0;0;0;167;100;1793;;12;37;9;0;;65;
+Razengues;32600;32;263;L'Isle-Jourdain;20;50;70;direct;4;;2589;14;;0;0;0;0;0;0;0;0;0;286;107;1757;;14;4;5;29;;45;
+Roquelaure-Saint-Aubin;32430;32;102;L'Isle-Jourdain;20;50;70;direct;4;;2397;6;;0;0;0;0;0;0;0;0;0;258;104;2491;;15;9;3;50;;50;
+Saint-Jean-du-Falga;09100;09;2851;Pamiers;10;60;70;direct;4;;1892;139;1723;26;2;0;2;1;7;4;1;1;171;92;629;77;1;;15;23;;65;70
+Thoux;32430;32;260;L'Isle-Jourdain;20;50;70;direct;4;;2520;8;;0;0;0;0;0;0;0;0;0;238;97;1469;;13;3;0;62;;50;
+Vaïssac;82800;82;964;Albias;20;50;70;direct;2;;1869;37;;1;1;0;0;0;0;0;0;0;220;115;2370;;4;32;3;15;;70;
+Villespy;11170;11;419;Bram;20;50;70;direct;4;;1048;33;;0;1;0;0;0;0;0;0;0;95;90;678;;2;22;8;20;;70;110
+Algans;81470;81;223;Damiatte - Saint-Paul;20;52;72;direct;3;;;;;;0;0;0;0;0;0;0;0;;;;;22;16;5;11;;55;
+Appelle;81700;81;66;Damiatte - Saint-Paul;20;52;72;direct;3;;;;;;0;0;0;0;2;0;0;0;;;;;18;9;10;27;;60;
+Aspret-Sarrat;31800;31;130;Saint-Gaudens;15;57;72;direct;4;;1830;10;;0;0;0;0;0;0;0;0;0;148;98;2351;;0;66;12;53;;65;40
+Bernac;81150;81;186;Tessonnières;15;57;72;direct;3;;1957;8;;0;1;0;0;0;0;0;0;0;187;101;1600;;14;2;6;22;;65;
 Bioule;82800;82;1201;Caussade;15;57;72;direct;2;Albias (20 min);1873;74;;1;1;0;0;0;1;0;0;0;206;110;2274;;7;6;6;8;;70;
-Brézilhac;11270;11;172;Bram;20;52;72;direct;5;;1326;17;;0;0;0;0;0;0;0;0;0;105;117;1108;;6;7;22;34;;70;90
-Cailhau;11240;11;247;Bram;20;52;72;direct;5;;1604;33;;0;0;0;0;0;0;0;0;0;187;106;2018;;2;11;22;13;;70;90
-Cailhavel;11240;11;154;Bram;20;52;72;direct;5;;1925;8;;0;0;0;0;0;0;0;0;0;206;108;1500;;2;7;23;32;;65;90
-Caux-et-Sauzens;11170;11;1025;Bram;20;52;72;direct;5;;1812;54;;0;1;0;0;2;0;0;0;0;192;101;709;;7;5;14;12;;50;100
+Cambon-lès-Lavaur;81470;81;362;Damiatte - Saint-Paul;20;52;72;direct;3;;2056;18;;0;0;0;0;0;0;0;0;0;266;111;3372;;23;11;2;0;;50;
+Castanet;81150;81;210;Tessonnières;15;57;72;direct;3;;2901;8;;0;0;0;0;0;0;0;0;0;330;136;3620;;12;9;5;18;;70;
 Cayriech;82240;82;270;Caussade;15;57;72;direct;2;;2306;9;;0;0;0;0;0;0;0;0;0;182;106;3948;;14;19;18;49;;75;
-Cenne-Monestiés;11170;11;413;Bram;20;52;72;direct;5;;1100;41;;1;1;0;0;0;0;0;0;0;92;105;366;;1;46;7;25;;75;110
-Fanjeaux;11270;11;885;Bram;20;52;72;direct;5;;1111;41;;1;2;0;0;1;1;0;1;0;140;120;512;;3;8;20;29;;65;80
-Ferran;11240;11;125;Bram;20;52;72;direct;5;;1336;10;;0;0;0;0;0;0;0;0;0;214;134;1108;;5;5;21;25;;70;90
-La Cassaigne;11270;11;200;Bram;20;52;72;direct;5;;1339;16;;0;0;0;0;0;0;0;0;0;128;113;460;;2;15;16;21;;65;80
+Estancarbon;31800;31;612;Saint-Gaudens;15;57;72;direct;4;;1726;36;;0;1;0;2;1;3;0;0;0;185;117;1937;;2;13;18;51;;55;50
+Graulhet;81300;81;13129;Damiatte - Saint-Paul;20;52;72;direct;3;;1451;770;1149;134;6;1;5;5;11;8;4;2;135;93;630;59;24;16;12;7;;65;
+Jonquières;81440;81;439;Damiatte - Saint-Paul;20;52;72;direct;3;;1071;13;;0;1;0;0;0;0;0;0;0;90;104;802;;16;1;3;8;;80;
+Labarthe-Rivière;31800;31;1298;Saint-Gaudens;15;57;72;direct;4;;1381;100;;0;2;0;0;0;2;2;1;0;135;106;1410;;1;36;9;56;;55;50
+Lacroisille;81470;81;98;Damiatte - Saint-Paul;20;52;72;direct;3;;2141;5;;0;0;0;0;0;0;0;0;0;227;142;4697;;19;9;8;19;;60;
+Landorthe;31800;31;1030;Saint-Gaudens;15;57;72;direct;4;;1801;60;;0;1;0;1;0;0;0;0;0;229;135;2707;;4;23;19;43;;60;60
 Lapenche;82240;82;274;Caussade;15;57;72;direct;2;;1772;17;;0;0;0;0;0;0;0;0;0;174;95;2131;;16;6;19;27;;75;
+Lespiteau;31160;31;78;Saint-Gaudens;15;57;72;direct;4;;1203;6;;0;0;0;0;0;0;0;0;0;;;;;0;34;16;43;;65;40
+Lieoux;31800;31;126;Saint-Gaudens;15;57;72;direct;4;;1453;11;;0;1;0;0;0;0;0;0;0;179;122;3697;;7;23;17;30;;60;60
+Martres-de-Rivière;31210;31;418;Saint-Gaudens;15;57;72;direct;4;;1572;20;;0;1;0;0;0;2;0;0;0;169;113;1517;;0;3;7;46;;50;50
 Montalzat;82270;82;663;Caussade;15;57;72;direct;2;;1588;34;;0;0;0;0;0;0;0;0;0;165;100;3870;;20;8;18;11;;70;
-Montolieu;11170;11;829;Bram;20;52;72;direct;5;;1583;48;;2;1;0;0;1;2;2;1;0;137;90;178;;3;45;10;46;;65;110
 Montpezat-de-Quercy;82270;82;1590;Caussade;15;57;72;direct;2;;1480;130;1369;10;2;0;1;0;1;3;1;0;140;95;919;138;23;22;20;17;;70;
-Moussoulens;11170;11;956;Bram;20;52;72;direct;5;;1643;57;;0;1;0;0;0;1;0;0;0;148;90;473;;3;31;14;30;;60;110
-Pezens;11170;11;1611;Bram;20;52;72;direct;5;;1594;105;;2;1;0;0;1;3;0;1;0;150;88;400;;4;7;14;21;;55;110
+Puycalvel;81440;81;217;Damiatte - Saint-Paul;20;52;72;direct;3;;1595;5;;0;1;0;0;0;0;0;0;0;232;112;5278;;19;32;8;19;;80;
+Rieucazé;31800;31;52;Saint-Gaudens;15;57;72;direct;4;;;;;;0;0;0;0;0;0;0;0;;;;;0;70;16;47;;65;40
 Saint-Cirq;82300;82;558;Caussade;15;57;72;direct;2;;1682;29;;0;1;0;0;0;0;0;0;0;186;104;2200;;10;15;10;39;;75;
+Saint-Germain-des-Prés;81700;81;928;Damiatte - Saint-Paul;20;52;72;direct;3;;1682;43;;0;1;0;0;1;0;0;0;0;200;114;2000;;11;7;6;11;;70;
+Saux-et-Pomarède;31800;31;245;Saint-Gaudens;15;57;72;direct;4;;1779;10;;0;1;0;0;0;0;0;0;0;197;115;1625;;5;24;15;14;;60;60
 Septfonds;82240;82;2261;Caussade;15;57;72;direct;2;;1708;147;1300;9;2;0;0;1;2;2;1;1;138;89;554;82;10;39;14;44;;75;
-Villespy;11170;11;419;Bram;20;52;72;direct;5;;1048;33;;0;1;0;0;0;0;0;0;0;95;90;678;;2;22;8;20;;70;110
-Belpech;11420;11;1343;Le Vernet d'Ariège;20;53;73;direct;5;Pamiers (20 min);1371;93;;1;1;0;0;2;2;2;1;1;140;95;573;;10;12;13;0;;60;80
-Escosse;09100;09;356;Le Vernet d'Ariège;20;53;73;direct;5;Pamiers (20 min);855;20;;0;1;0;0;0;0;0;0;0;82;103;200;;6;;12;10;;70;80
-Fajac-la-Relenque;11410;11;48;Le Vernet d'Ariège;20;53;73;direct;5;;;;;;0;0;0;0;0;0;0;0;;;;;14;12;7;0;;60;90
-Gibel;31560;31;393;Le Vernet d'Ariège;20;53;73;direct;5;;2287;25;;0;1;0;0;0;0;0;0;0;262;116;2046;;11;12;6;5;;55;90
-Lapenne;09500;09;119;Le Vernet d'Ariège;20;53;73;direct;5;Pamiers (20 min);894;7;;0;0;0;0;0;0;0;0;0;90;102;398;;4;;18;9;;70;70
-Molandier;11420;11;252;Le Vernet d'Ariège;20;53;73;direct;5;;1524;17;;0;0;0;0;0;0;0;0;0;135;100;217;;15;13;10;1;;60;80
-Saint-Amadou;09100;09;283;Le Vernet d'Ariège;20;53;73;direct;5;Pamiers (20 min);1395;16;;3;1;0;0;0;1;0;0;0;137;114;460;;1;;22;15;;70;70
-Coussa;09120;09;268;Pamiers;15;59;74;direct;5;;1576;17;;0;1;0;0;0;0;0;0;0;149;92;896;;6;;19;2;;65;60
-Gaudiès;09700;09;235;Pamiers;15;59;74;direct;5;Le Vernet d'Ariège (20 min);1325;16;;0;0;0;0;0;0;0;0;0;141;114;2849;;7;;16;0;;65;80
-Ludiès;09100;09;102;Pamiers;15;59;74;direct;5;Le Vernet d'Ariège (20 min);2527;5;;0;0;0;0;0;0;0;0;0;352;148;1550;;2;;22;14;;65;70
-Trémoulet;09700;09;102;Pamiers;15;59;74;direct;5;Le Vernet d'Ariège (20 min);;;;;0;0;0;0;0;0;0;0;50;80;700;;6;;18;8;;65;80
-Verniolle;09340;09;2397;Pamiers;15;59;74;direct;5;;1885;127;1816;6;2;0;1;1;0;3;1;1;200;101;902;;3;;17;17;;60;60
-Ardiège;31210;31;381;Saint-Gaudens;20;55;75;direct;4;;1025;15;;0;1;0;0;0;0;0;0;0;145;116;1625;;0;43;6;53;;50;40
-Bordes-de-Rivière;31210;31;461;Saint-Gaudens;20;55;75;direct;4;;1649;19;;0;1;0;0;0;0;0;0;0;160;95;2407;;2;24;6;55;;50;50
-Cambounet-sur-le-Sor;81580;81;978;Vielmur-sur-Agout;15;60;75;direct;3;;1956;48;;0;1;0;0;1;1;0;0;0;210;105;1307;;11;11;2;24;;75;
-Cier-de-Rivière;31510;31;266;Saint-Gaudens;20;55;75;direct;4;;1127;15;;0;0;0;0;0;0;0;0;0;128;115;1598;;0;61;6;58;;55;40
-Clarac;31210;31;672;Saint-Gaudens;20;55;75;direct;4;;1880;27;;0;1;0;0;0;1;0;0;0;193;107;1485;;2;29;5;59;;45;50
-Encausse-les-Thermes;31160;31;641;Saint-Gaudens;20;55;75;direct;4;;1505;53;;3;2;0;0;0;1;3;1;0;150;91;1000;;0;56;15;34;;65;40
-Labarthe-Inard;31800;31;871;Saint-Gaudens;20;55;75;direct;4;;1449;51;;0;1;0;0;0;0;0;0;0;190;132;2200;;2;15;21;42;;65;50
-Larcan;31800;31;178;Saint-Gaudens;20;55;75;direct;4;;2143;7;;0;0;0;0;0;0;0;0;0;186;108;2724;;3;22;15;25;;65;70
-Latoue;31800;31;310;Saint-Gaudens;20;55;75;direct;4;;1972;18;;0;1;0;0;0;0;0;0;0;172;108;4600;;6;44;15;37;;65;60
-Lautrec;81440;81;1673;Vielmur-sur-Agout;15;60;75;direct;3;;1670;60;;0;1;1;0;1;3;2;1;1;152;106;1130;;17;10;9;19;;85;
-Lodes;31800;31;308;Saint-Gaudens;20;55;75;direct;4;;1510;12;;0;1;0;0;0;0;0;0;0;177;118;1871;;2;40;13;37;;60;70
-Payssous;31510;31;80;Saint-Gaudens;20;55;75;direct;4;;851;6;;0;0;0;0;0;0;0;0;0;124;156;1333;;0;54;13;45;;65;40
-Pointis-Inard;31800;31;919;Saint-Gaudens;20;55;75;direct;4;;1389;53;;0;1;0;0;1;0;0;0;0;145;108;1230;;0;33;20;34;;70;40
-Pointis-de-Rivière;31210;31;825;Saint-Gaudens;20;55;75;direct;4;;1299;39;;1;1;0;0;0;0;0;0;0;146;108;1710;;3;6;4;64;;50;50
-Ponlat-Taillebourg;31210;31;633;Saint-Gaudens;20;55;75;direct;4;;1679;22;;0;1;0;0;0;0;0;0;0;210;123;2514;;0;29;5;76;;45;50
-Régades;31800;31;137;Saint-Gaudens;20;55;75;direct;4;;1144;7;;0;0;0;0;0;0;0;0;0;100;83;1905;;0;59;13;41;;65;40
-Saint-Ignan;31800;31;218;Saint-Gaudens;20;55;75;direct;4;;1115;8;;0;1;0;0;0;0;0;0;0;180;150;3921;;3;11;14;29;;60;60
-Saint-Marcet;31800;31;368;Saint-Gaudens;20;55;75;direct;4;;1300;21;;1;1;0;0;0;1;0;0;0;142;116;6856;;3;26;14;31;;65;70
-Sauveterre-de-Comminges;31510;31;702;Saint-Gaudens;20;55;75;direct;4;;1252;62;;0;1;0;0;0;0;0;0;1;129;100;1375;;0;66;10;64;;60;40
-Savarthès;31800;31;195;Saint-Gaudens;20;55;75;direct;4;;1885;8;;0;0;0;0;0;0;0;0;0;255;122;2428;;4;16;20;51;;60;50
-Soueich;31160;31;514;Saint-Gaudens;20;55;75;direct;4;;1344;40;;0;1;0;0;1;0;1;0;0;145;112;1692;;1;32;18;31;;70;40
-Castelmayran;82210;82;1186;Castelsarrasin;20;56;76;direct;3;;1631;54;;0;1;0;0;0;1;0;0;0;179;99;2012;;13;11;3;5;;60;
-Garganvillar;82100;82;675;Castelsarrasin;20;56;76;direct;3;;1643;45;;0;1;0;0;0;0;0;0;0;172;100;2190;;11;5;8;0;;70;
-Moissac;82200;82;13419;Castelsarrasin;20;56;76;direct;3;;1446;635;1146;118;9;2;5;12;10;9;3;4;138;96;931;65;13;28;6;23;;60;
-Saint-Arroumex;82210;82;145;Castelsarrasin;20;56;76;direct;3;;1140;7;;1;1;0;0;0;0;0;0;0;130;105;4000;;12;20;4;0;;65;
+Vielmur-sur-Agout;81570;81;1375;Damiatte - Saint-Paul;20;52;72;direct;3;;1710;79;;0;1;1;0;1;3;2;1;1;160;106;619;;16;11;5;32;;75;
+Villeneuve-de-Rivière;31800;31;1725;Saint-Gaudens;15;57;72;direct;4;;1729;97;;4;1;0;0;1;1;0;1;0;190;116;1826;;3;21;9;35;;50;60
+Villeneuve-sur-Vère;81130;81;528;Tessonnières;15;57;72;direct;3;;2061;27;;0;1;0;0;0;2;0;0;1;223;116;2507;;10;12;4;14;;70;
+Belpech;11420;11;1343;Le Vernet d'Ariège;20;53;73;direct;4;Pamiers (20 min);1371;93;;1;1;0;0;2;2;2;1;1;140;95;573;;10;12;13;0;;60;80
+Escosse;09100;09;356;Le Vernet d'Ariège;20;53;73;direct;4;Pamiers (20 min);855;20;;0;1;0;0;0;0;0;0;0;82;103;200;;6;;12;10;;70;80
+Fajac-la-Relenque;11410;11;48;Le Vernet d'Ariège;20;53;73;direct;4;;;;;;0;0;0;0;0;0;0;0;;;;;14;12;7;0;;60;90
+Gibel;31560;31;393;Le Vernet d'Ariège;20;53;73;direct;4;;2287;25;;0;1;0;0;0;0;0;0;0;262;116;2046;;11;12;6;5;;55;90
+Lapenne;09500;09;119;Le Vernet d'Ariège;20;53;73;direct;4;Pamiers (20 min);894;7;;0;0;0;0;0;0;0;0;0;90;102;398;;4;;18;9;;70;70
+Molandier;11420;11;252;Le Vernet d'Ariège;20;53;73;direct;4;;1524;17;;0;0;0;0;0;0;0;0;0;135;100;217;;15;13;10;1;;60;80
+Saint-Amadou;09100;09;283;Le Vernet d'Ariège;20;53;73;direct;4;Pamiers (20 min);1395;16;;3;1;0;0;0;1;0;0;0;137;114;460;;1;;22;15;;70;70
+Castelmayran;82210;82;1186;Castelsarrasin;20;54;74;direct;2;Moissac (20 min);1631;54;;0;1;0;0;0;1;0;0;0;179;99;2012;;13;11;3;5;;60;
+Garganvillar;82100;82;675;Castelsarrasin;20;54;74;direct;2;;1643;45;;0;1;0;0;0;0;0;0;0;172;100;2190;;11;5;8;0;;70;
+Saint-Arroumex;82210;82;145;Castelsarrasin;20;54;74;direct;2;;1140;7;;1;1;0;0;0;0;0;0;0;130;105;4000;;12;20;4;0;;65;
+Coussa;09120;09;268;Pamiers;15;60;75;direct;4;;1576;17;;0;1;0;0;0;0;0;0;0;149;92;896;;6;;19;2;;65;60
+Gaudiès;09700;09;235;Pamiers;15;60;75;direct;4;Le Vernet d'Ariège (20 min);1325;16;;0;0;0;0;0;0;0;0;0;141;114;2849;;7;;16;0;;65;80
+Ludiès;09100;09;102;Pamiers;15;60;75;direct;4;Le Vernet d'Ariège (20 min);2527;5;;0;0;0;0;0;0;0;0;0;352;148;1550;;2;;22;14;;65;70
+Malause;82200;82;1253;Moissac;15;60;75;direct;2;;1477;73;;1;1;0;0;1;1;1;1;0;143;103;927;;18;26;0;19;;65;
+Saint-Nicolas-de-la-Grave;82210;82;2281;Moissac;15;60;75;direct;2;;1538;115;;2;2;0;1;0;2;4;1;1;165;110;1189;;15;10;4;25;;60;
+Trémoulet;09700;09;102;Pamiers;15;60;75;direct;4;Le Vernet d'Ariège (20 min);;;;;0;0;0;0;0;0;0;0;50;80;700;;6;;18;8;;65;80
+Verniolle;09340;09;2397;Pamiers;15;60;75;direct;4;;1885;127;1816;6;2;0;1;1;0;3;1;1;200;101;902;;3;;17;17;;60;60
+Ardiège;31210;31;381;Saint-Gaudens;20;57;77;direct;4;;1025;15;;0;1;0;0;0;0;0;0;0;145;116;1625;;0;43;6;53;;50;40
+Aussac;81600;81;255;Tessonnières;20;57;77;direct;3;;2034;9;;0;0;0;0;0;0;0;0;0;253;124;4226;;21;2;13;18;;60;
 Belfort-du-Quercy;46230;46;504;Caussade;20;57;77;direct;2;;1462;26;;0;1;0;0;0;1;0;0;0;120;120;4180;;22;21;24;8;;70;
+Bordes-de-Rivière;31210;31;461;Saint-Gaudens;20;57;77;direct;4;;1649;19;;0;1;0;0;0;0;0;0;0;160;95;2407;;2;24;6;55;;50;50
+Castelnau-de-Lévis;81150;81;1603;Tessonnières;20;57;77;direct;3;;1926;61;;0;1;0;0;1;0;2;1;1;220;123;1704;;15;15;6;39;;70;
+Cier-de-Rivière;31510;31;266;Saint-Gaudens;20;57;77;direct;4;;1127;15;;0;0;0;0;0;0;0;0;0;128;115;1598;;0;61;6;58;;55;40
+Clarac;31210;31;672;Saint-Gaudens;20;57;77;direct;4;;1880;27;;0;1;0;0;0;1;0;0;0;193;107;1485;;2;29;5;59;;45;50
+Donnazac;81170;81;56;Tessonnières;20;57;77;direct;3;;;;;;1;0;0;0;0;0;0;0;;;;;10;6;11;34;;75;
+Encausse-les-Thermes;31160;31;641;Saint-Gaudens;20;57;77;direct;4;;1505;53;;3;2;0;0;0;1;3;1;0;150;91;1000;;0;56;15;34;;65;40
+Florentin;81150;81;762;Tessonnières;20;57;77;direct;3;;2173;31;;0;1;0;0;0;0;0;0;0;230;102;940;;20;9;13;35;;60;
+Frausseilles;81170;81;75;Tessonnières;20;57;77;direct;3;;1826;7;;0;0;0;0;0;0;0;0;0;317;118;16990;;8;14;13;37;;75;
+Labarthe-Inard;31800;31;871;Saint-Gaudens;20;57;77;direct;4;;1449;51;;0;1;0;0;0;0;0;0;0;190;132;2200;;2;15;21;42;;65;50
+Larcan;31800;31;178;Saint-Gaudens;20;57;77;direct;4;;2143;7;;0;0;0;0;0;0;0;0;0;186;108;2724;;3;22;15;25;;65;70
+Latoue;31800;31;310;Saint-Gaudens;20;57;77;direct;4;;1972;18;;0;1;0;0;0;0;0;0;0;172;108;4600;;6;44;15;37;;65;60
+Lodes;31800;31;308;Saint-Gaudens;20;57;77;direct;4;;1510;12;;0;1;0;0;0;0;0;0;0;177;118;1871;;2;40;13;37;;60;70
+Mailhoc;81130;81;304;Tessonnières;20;57;77;direct;3;;2132;25;;1;0;0;0;0;0;0;0;0;228;114;3240;;8;7;1;12;;75;
+Milhavet;81130;81;102;Tessonnières;20;57;77;direct;3;;2206;6;;0;0;0;0;0;0;0;0;0;184;78;3252;;8;14;6;15;;75;
 Montdoumerc;46230;46;577;Caussade;20;57;77;direct;2;;1680;22;;0;1;0;0;0;0;0;0;0;179;102;2072;;24;22;26;12;;65;
 Montfermier;82270;82;111;Caussade;20;57;77;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;23;5;18;8;;75;
 Montricoux;82800;82;1172;Caussade;20;57;77;direct;2;;1714;104;;1;1;0;0;2;2;4;1;0;142;98;1235;;8;39;2;29;;75;
+Noailles;81170;81;205;Tessonnières;20;57;77;direct;3;;1787;15;;0;0;0;0;0;0;0;0;0;210;124;1861;;12;21;8;14;;70;
+Payssous;31510;31;80;Saint-Gaudens;20;57;77;direct;4;;851;6;;0;0;0;0;0;0;0;0;0;124;156;1333;;0;54;13;45;;65;40
+Pointis-Inard;31800;31;919;Saint-Gaudens;20;57;77;direct;4;;1389;53;;0;1;0;0;1;0;0;0;0;145;108;1230;;0;33;20;34;;70;40
+Pointis-de-Rivière;31210;31;825;Saint-Gaudens;20;57;77;direct;4;;1299;39;;1;1;0;0;0;0;0;0;0;146;108;1710;;3;6;4;64;;50;50
+Ponlat-Taillebourg;31210;31;633;Saint-Gaudens;20;57;77;direct;4;;1679;22;;0;1;0;0;0;0;0;0;0;210;123;2514;;0;29;5;76;;45;50
 Puylaroque;82240;82;719;Caussade;20;57;77;direct;2;;1434;87;;2;1;0;0;0;1;0;1;0;121;90;312;;17;48;22;41;;75;
+Régades;31800;31;137;Saint-Gaudens;20;57;77;direct;4;;1144;7;;0;0;0;0;0;0;0;0;0;100;83;1905;;0;59;13;41;;65;40
 Saint-Georges;82240;82;273;Caussade;20;57;77;direct;2;;2024;16;;0;0;0;0;0;0;0;0;0;200;100;2830;;12;42;18;60;;80;
-Artix;09120;09;113;Pamiers;20;59;79;direct;5;;;;;;0;0;0;0;0;0;0;0;245;135;3329;;3;;10;22;;75;70
-Benagues;09100;09;488;Pamiers;20;59;79;direct;5;;2021;21;;1;1;0;0;0;0;0;0;0;198;100;1267;;0;;13;22;;70;70
-Crampagna;09120;09;980;Pamiers;20;59;79;direct;5;;1908;61;;0;1;0;0;0;0;0;0;1;195;107;959;;2;;13;9;;65;60
-Dalou;09120;09;775;Pamiers;20;59;79;direct;5;;1455;40;;0;1;0;0;0;0;0;0;0;134;84;455;;4;;16;7;;70;60
-Les Issards;09100;09;250;Pamiers;20;59;79;direct;5;;1643;21;;0;0;0;0;0;0;0;0;0;203;118;1791;;2;;19;11;;70;60
-Les Pujols;09100;09;873;Pamiers;20;59;79;direct;5;;1650;31;;0;1;0;0;0;2;1;0;0;172;116;1085;;2;;21;12;;65;70
-Madière;09100;09;283;Pamiers;20;59;79;direct;5;;1230;17;;0;0;0;0;0;0;0;0;0;165;110;1286;;7;;8;14;;75;80
-Malléon;09120;09;77;Pamiers;20;59;79;direct;5;;1786;5;;0;0;0;0;0;0;0;0;0;175;109;310;;5;;17;5;;70;50
-Rieux-de-Pelleport;09120;09;1253;Pamiers;20;59;79;direct;5;;1857;73;;0;1;0;0;0;0;0;0;0;190;98;822;;2;;13;11;;75;70
-Saint-Bauzeil;09120;09;52;Pamiers;20;59;79;direct;5;;;;;;0;0;0;0;0;0;0;0;;;;;2;;10;26;;75;70
-Saint-Félix-de-Rieutord;09120;09;468;Pamiers;20;59;79;direct;5;;2196;16;;1;1;0;0;0;0;0;0;0;205;103;826;;6;;17;4;;65;60
-Saint-Félix-de-Tournegat;09500;09;155;Pamiers;20;59;79;direct;5;;1171;5;;0;0;0;0;0;0;0;0;0;144;128;3968;;3;;20;13;;70;70
-Saint-Jean-de-Verges;09000;09;1290;Pamiers;20;59;79;direct;5;;1773;70;;2;1;0;0;0;0;13;1;0;183;98;892;;0;;13;12;;70;60
-Saint-Victor-Rouzaud;09100;09;210;Pamiers;20;59;79;direct;5;;1750;5;;0;0;0;0;0;0;0;0;0;275;113;2429;;4;;10;21;;75;70
-Ségura;09120;09;199;Pamiers;20;59;79;direct;5;;1045;7;;0;1;0;0;0;0;0;0;0;70;87;604;;6;;17;2;;70;50
-Vals;09500;09;92;Pamiers;20;59;79;direct;5;;;;;;0;0;0;0;0;0;0;0;;;;;1;;19;14;;70;70
-Varilhes;09120;09;3487;Pamiers;20;59;79;direct;5;;1742;221;;2;2;0;1;2;5;4;1;1;169;92;520;;4;;14;5;;70;60
-Castres;81100;81;42505;Vielmur-sur-Agout;20;60;80;direct;3;;1607;1898;1667;822;30;7;15;17;37;41;15;16;152;96;411;85;8;13;7;23;;90;
-Laboulbène;81100;81;172;Vielmur-sur-Agout;20;60;80;direct;3;;;;;;0;0;0;0;0;0;0;0;;;;;10;4;6;11;;90;
-Montfa;81210;81;464;Vielmur-sur-Agout;20;60;80;direct;3;;1739;15;;0;1;0;0;0;0;0;0;0;190;108;2820;;9;15;9;14;;100;
-Montpinier;81440;81;182;Vielmur-sur-Agout;20;60;80;direct;3;;1750;5;;0;0;0;0;0;0;0;0;0;272;120;2199;;10;5;6;10;;90;
-Navès;81710;81;690;Vielmur-sur-Agout;20;60;80;direct;3;;2041;33;;0;1;0;0;1;0;0;0;0;214;115;1386;;7;10;7;24;;85;
-Peyregoux;81440;81;86;Vielmur-sur-Agout;20;60;80;direct;3;;1412;8;;0;0;0;0;0;0;0;0;0;160;94;4887;;12;5;9;18;;90;
-Saint-Germier;81210;81;169;Vielmur-sur-Agout;20;60;80;direct;3;;2096;8;;0;0;0;0;1;0;0;0;0;260;134;1536;;9;3;8;11;;90;
-Saint-Jean-de-Vals;81210;81;85;Vielmur-sur-Agout;20;60;80;direct;3;;;;;;0;0;0;0;0;0;0;0;;;;;7;30;10;22;;100;
-Saïx;81710;81;3748;Vielmur-sur-Agout;20;60;80;direct;3;;1818;184;;3;3;0;0;1;1;2;1;2;201;101;1044;;10;14;3;31;;85;
-Soual;81580;81;2637;Vielmur-sur-Agout;20;60;80;direct;3;;1862;109;;4;1;0;1;1;2;4;1;0;185;98;861;;8;5;3;15;;75;
+Saint-Ignan;31800;31;218;Saint-Gaudens;20;57;77;direct;4;;1115;8;;0;1;0;0;0;0;0;0;0;180;150;3921;;3;11;14;29;;60;60
+Saint-Marcet;31800;31;368;Saint-Gaudens;20;57;77;direct;4;;1300;21;;1;1;0;0;0;1;0;0;0;142;116;6856;;3;26;14;31;;65;70
+Sainte-Croix;81150;81;417;Tessonnières;20;57;77;direct;3;;2000;15;;0;1;0;0;0;0;0;0;0;188;96;1600;;12;6;3;23;;70;
+Sauveterre-de-Comminges;31510;31;702;Saint-Gaudens;20;57;77;direct;4;;1252;62;;0;1;0;0;0;0;0;0;1;129;100;1375;;0;66;10;64;;60;40
+Savarthès;31800;31;195;Saint-Gaudens;20;57;77;direct;4;;1885;8;;0;0;0;0;0;0;0;0;0;255;122;2428;;4;16;20;51;;60;50
+Soueich;31160;31;514;Saint-Gaudens;20;57;77;direct;4;;1344;40;;0;1;0;0;1;0;1;0;0;145;112;1692;;1;32;18;31;;70;40
+Souel;81170;81;175;Tessonnières;20;57;77;direct;3;;1558;13;;0;0;0;0;0;0;0;0;0;230;142;6948;;9;15;11;35;;75;
+Artix;09120;09;113;Pamiers;20;60;80;direct;4;;;;;;0;0;0;0;0;0;0;0;245;135;3329;;3;;10;22;;75;70
+Benagues;09100;09;488;Pamiers;20;60;80;direct;4;;2021;21;;1;1;0;0;0;0;0;0;0;198;100;1267;;0;;13;22;;70;70
+Caumont;82210;82;346;Moissac;20;60;80;direct;2;;1630;28;;0;1;0;0;1;0;0;0;0;200;137;2835;;14;8;6;0;;60;
+Crampagna;09120;09;980;Pamiers;20;60;80;direct;4;;1908;61;;0;1;0;0;0;0;0;0;1;195;107;959;;2;;13;9;;65;60
+Dalou;09120;09;775;Pamiers;20;60;80;direct;4;;1455;40;;0;1;0;0;0;0;0;0;0;134;84;455;;4;;16;7;;70;60
+Goudourville;82400;82;976;Moissac;20;60;80;direct;2;;1691;47;;0;1;1;0;0;1;0;0;0;180;109;1902;;19;12;3;10;;70;
+Le Pin;82340;82;111;Moissac;20;60;80;direct;2;;1044;8;;0;0;0;0;0;0;0;0;0;200;136;1577;;13;10;5;0;;60;
+Les Issards;09100;09;250;Pamiers;20;60;80;direct;4;;1643;21;;0;0;0;0;0;0;0;0;0;203;118;1791;;2;;19;11;;70;60
+Les Pujols;09100;09;873;Pamiers;20;60;80;direct;4;;1650;31;;0;1;0;0;0;2;1;0;0;172;116;1085;;2;;21;12;;65;70
+Madière;09100;09;283;Pamiers;20;60;80;direct;4;;1230;17;;0;0;0;0;0;0;0;0;0;165;110;1286;;7;;8;14;;75;80
+Malléon;09120;09;77;Pamiers;20;60;80;direct;4;;1786;5;;0;0;0;0;0;0;0;0;0;175;109;310;;5;;17;5;;70;50
+Merles;82210;82;200;Moissac;20;60;80;direct;2;;1288;9;;0;0;0;0;0;0;0;0;0;122;114;2002;;15;14;3;10;;60;
+Montesquieu;82200;82;748;Moissac;20;60;80;direct;2;;1584;36;;0;1;0;0;0;0;0;0;0;175;110;10510;;21;26;14;15;;75;
+Pommevic;82400;82;599;Moissac;20;60;80;direct;2;;1277;34;;2;1;0;0;0;0;0;0;0;137;109;1684;;17;7;2;13;;65;
+Rieux-de-Pelleport;09120;09;1253;Pamiers;20;60;80;direct;4;;1857;73;;0;1;0;0;0;0;0;0;0;190;98;822;;2;;13;11;;75;70
+Saint-Bauzeil;09120;09;52;Pamiers;20;60;80;direct;4;;;;;;0;0;0;0;0;0;0;0;;;;;2;;10;26;;75;70
+Saint-Clair;82400;82;260;Moissac;20;60;80;direct;2;;1717;15;;0;0;0;0;0;0;0;0;0;185;104;3165;;24;13;8;2;;80;
+Saint-Félix-de-Rieutord;09120;09;468;Pamiers;20;60;80;direct;4;;2196;16;;1;1;0;0;0;0;0;0;0;205;103;826;;6;;17;4;;65;60
+Saint-Félix-de-Tournegat;09500;09;155;Pamiers;20;60;80;direct;4;;1171;5;;0;0;0;0;0;0;0;0;0;144;128;3968;;3;;20;13;;70;70
+Saint-Jean-de-Verges;09000;09;1290;Pamiers;20;60;80;direct;4;;1773;70;;2;1;0;0;0;0;13;1;0;183;98;892;;0;;13;12;;70;60
+Saint-Michel;82340;82;261;Moissac;20;60;80;direct;2;;1317;15;;2;0;0;0;0;1;0;0;0;133;96;1472;;11;19;6;2;;60;
+Saint-Paul-d'Espis;82400;82;559;Moissac;20;60;80;direct;2;;1409;28;;0;2;0;0;0;1;0;0;0;150;93;2677;;23;16;6;0;;75;
+Saint-Victor-Rouzaud;09100;09;210;Pamiers;20;60;80;direct;4;;1750;5;;0;0;0;0;0;0;0;0;0;275;113;2429;;4;;10;21;;75;70
+Saint-Vincent-Lespinasse;82400;82;284;Moissac;20;60;80;direct;2;;1783;5;;0;1;0;0;0;0;0;0;0;289;178;6941;;20;10;3;13;;70;
+Ségura;09120;09;199;Pamiers;20;60;80;direct;4;;1045;7;;0;1;0;0;0;0;0;0;0;70;87;604;;6;;17;2;;70;50
+Vals;09500;09;92;Pamiers;20;60;80;direct;4;;;;;;0;0;0;0;0;0;0;0;;;;;1;;19;14;;70;70
+Varilhes;09120;09;3487;Pamiers;20;60;80;direct;4;;1742;221;;2;2;0;1;2;5;4;1;1;169;92;520;;4;;14;5;;70;60

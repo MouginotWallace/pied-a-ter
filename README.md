@@ -26,22 +26,22 @@ Le trajet ne dit pas tout. Chaque commune a donc aussi ses prix, ses écoles et 
 
 | Ville | Gare d'arrivée | Gares | Communes | Tableau |
 |---|---|---:|---:|---|
-| [Lyon](https://soomzt.github.io/pied-a-ter/#lyon) | Part-Dieu | 91 | 652 | [CSV](docs/villes/lyon/communes.csv) |
-| [Lyon](https://soomzt.github.io/pied-a-ter/#lyon-perrache) | Perrache | 93 | 615 | [CSV](docs/villes/lyon/communes-perrache.csv) |
-| [Lyon](https://soomzt.github.io/pied-a-ter/#lyon-jean-mace) | Jean Macé | 86 | 598 | [CSV](docs/villes/lyon/communes-jean-mace.csv) |
-| [Paris](https://soomzt.github.io/pied-a-ter/#paris) | Châtelet - Les Halles | 366 | 1400 | [CSV](docs/villes/paris/communes.csv) |
-| [Marseille](https://soomzt.github.io/pied-a-ter/#marseille) | Marseille Saint-Charles | 31 | 88 | [CSV](docs/villes/marseille/communes.csv) |
-| [Toulouse](https://soomzt.github.io/pied-a-ter/#toulouse) | Toulouse Matabiau | 53 | 660 | [CSV](docs/villes/toulouse/communes.csv) |
-| [Lille](https://soomzt.github.io/pied-a-ter/#lille) | Lille Flandres | 86 | 753 | [CSV](docs/villes/lille/communes.csv) |
-| [Bordeaux](https://soomzt.github.io/pied-a-ter/#bordeaux) | Bordeaux Saint-Jean | 65 | 561 | [CSV](docs/villes/bordeaux/communes.csv) |
+| [Lyon](https://soomzt.github.io/pied-a-ter/#lyon) | Part-Dieu | 94 | 678 | [CSV](docs/villes/lyon/communes.csv) |
+| [Lyon](https://soomzt.github.io/pied-a-ter/#lyon-perrache) | Perrache | 89 | 590 | [CSV](docs/villes/lyon/communes-perrache.csv) |
+| [Lyon](https://soomzt.github.io/pied-a-ter/#lyon-jean-mace) | Jean Macé | 83 | 591 | [CSV](docs/villes/lyon/communes-jean-mace.csv) |
+| [Paris](https://soomzt.github.io/pied-a-ter/#paris) | Châtelet - Les Halles | 357 | 1347 | [CSV](docs/villes/paris/communes.csv) |
+| [Marseille](https://soomzt.github.io/pied-a-ter/#marseille) | Marseille Saint-Charles | 31 | 92 | [CSV](docs/villes/marseille/communes.csv) |
+| [Toulouse](https://soomzt.github.io/pied-a-ter/#toulouse) | Toulouse Matabiau | 54 | 671 | [CSV](docs/villes/toulouse/communes.csv) |
+| [Lille](https://soomzt.github.io/pied-a-ter/#lille) | Lille Flandres | 95 | 907 | [CSV](docs/villes/lille/communes.csv) |
+| [Bordeaux](https://soomzt.github.io/pied-a-ter/#bordeaux) | Bordeaux Saint-Jean | 62 | 558 | [CSV](docs/villes/bordeaux/communes.csv) |
 | [Bordeaux](https://soomzt.github.io/pied-a-ter/#bordeaux-pessac) | Pessac | 44 | 275 | [CSV](docs/villes/bordeaux/communes-pessac.csv) |
-| [Nantes](https://soomzt.github.io/pied-a-ter/#nantes) | Nantes | 53 | 234 | [CSV](docs/villes/nantes/communes.csv) |
-| [Strasbourg](https://soomzt.github.io/pied-a-ter/#strasbourg) | Strasbourg | 95 | 645 | [CSV](docs/villes/strasbourg/communes.csv) |
+| [Nantes](https://soomzt.github.io/pied-a-ter/#nantes) | Nantes | 62 | 264 | [CSV](docs/villes/nantes/communes.csv) |
+| [Strasbourg](https://soomzt.github.io/pied-a-ter/#strasbourg) | Strasbourg | 97 | 662 | [CSV](docs/villes/strasbourg/communes.csv) |
 | [Nice](https://soomzt.github.io/pied-a-ter/#nice) | Nice-Ville | 31 | 41 | [CSV](docs/villes/nice/communes.csv) |
 | [Nice](https://soomzt.github.io/pied-a-ter/#nice-riquier) | Nice Riquier | 27 | 37 | [CSV](docs/villes/nice/communes-riquier.csv) |
-| [Nice](https://soomzt.github.io/pied-a-ter/#nice-saint-augustin) | Nice Saint-Augustin | 33 | 44 | [CSV](docs/villes/nice/communes-saint-augustin.csv) |
+| [Nice](https://soomzt.github.io/pied-a-ter/#nice-saint-augustin) | Nice Saint-Augustin | 34 | 46 | [CSV](docs/villes/nice/communes-saint-augustin.csv) |
 | [Rennes](https://soomzt.github.io/pied-a-ter/#rennes) | Rennes | 50 | 384 | [CSV](docs/villes/rennes/communes.csv) |
-| [Montpellier](https://soomzt.github.io/pied-a-ter/#montpellier) | Montpellier Saint-Roch | 22 | 181 | [CSV](docs/villes/montpellier/communes.csv) |
+| [Montpellier](https://soomzt.github.io/pied-a-ter/#montpellier) | Montpellier Saint-Roch | 21 | 172 | [CSV](docs/villes/montpellier/communes.csv) |
 | [Grenoble](https://soomzt.github.io/pied-a-ter/#grenoble) | Grenoble | 34 | 371 | [CSV](docs/villes/grenoble/communes.csv) |
 | [Grenoble](https://soomzt.github.io/pied-a-ter/#grenoble-gieres) | Grenoble Universités - Gières | 28 | 308 | [CSV](docs/villes/grenoble/communes-gieres.csv) |
 | [Grenoble](https://soomzt.github.io/pied-a-ter/#grenoble-echirolles) | Échirolles | 27 | 313 | [CSV](docs/villes/grenoble/communes-echirolles.csv) |
@@ -53,10 +53,10 @@ Le trajet ne dit pas tout. Chaque commune a donc aussi ses prix, ses écoles et 
 | [Orléans](https://soomzt.github.io/pied-a-ter/#orleans) | Orléans | 27 | 253 | [CSV](docs/villes/orleans/communes.csv) |
 | [Rouen](https://soomzt.github.io/pied-a-ter/#rouen) | Rouen Rive Droite | 36 | 713 | [CSV](docs/villes/rouen/communes.csv) |
 | [Saint-Étienne](https://soomzt.github.io/pied-a-ter/#saintetienne) | Saint-Étienne Châteaucreux | 33 | 284 | [CSV](docs/villes/saintetienne/communes.csv) |
-| [Toulon](https://soomzt.github.io/pied-a-ter/#toulon) | Toulon | 20 | 53 | [CSV](docs/villes/toulon/communes.csv) |
+| [Toulon](https://soomzt.github.io/pied-a-ter/#toulon) | Toulon | 22 | 60 | [CSV](docs/villes/toulon/communes.csv) |
 | [Tours](https://soomzt.github.io/pied-a-ter/#tours) | Tours | 36 | 397 | [CSV](docs/villes/tours/communes.csv) |
 
-Neuf autres gares d'arrivée sont prévues dans `scripts/lib.py` : La Défense, Gare de Lyon, Gare du Nord, Montparnasse, Saint-Lazare, Lyon Vaise, Marseille Blancarde, Saint-Cyprien Arènes à Toulouse et Pontchaillou à Rennes. Le métro ou le RER y compte beaucoup : elles apparaîtront quand leurs horaires complets seront calculés.
+Neuf autres gares d'arrivée sont prévues dans `scripts/lib.py` : La Défense, Gare de Lyon, Gare du Nord, Montparnasse, Saint-Lazare, Lyon Vaise, Marseille Blancarde, Saint-Cyprien Arènes à Toulouse et Pontchaillou à Rennes.
 
 Les tableaux utilisent le point-virgule comme séparateur. Une commune entre deux métropoles peut figurer dans les deux listes. À Paris, les gares de Transilien et de RER sont comptées, y compris celles de la RATP.
 
@@ -98,15 +98,26 @@ Les polices [Outfit](https://github.com/Outfitio/Outfit-Fonts) et [Hanken Grotes
 | | Méthode |
 |---|---|
 | **Voiture** | De la mairie à la gare, par paliers de 5 minutes, sans bouchons |
-| **Train** | Médiane des trois trajets les plus rapides le matin du mardi 12 janvier 2027, métro et tram compris si besoin, sauf dans les villes calculées avec le seul fichier de la SNCF |
+| **Train** | Médiane des trois trajets les plus rapides pour arriver entre 7h20 et 9h30 le mardi 12 janvier 2027. Trains régionaux partout, métro et tram en plus à Lyon et à Paris. Trois correspondances au plus |
 | **Gare conseillée** | Celle qui minimise 1,5 × voiture + train, car la route est moins prévisible |
 | **Non compté** | Stationnement, attente sur le quai, marche jusqu'au travail, trajets du soir |
 | **Non listé** | La ville-centre (et Villeurbanne à Lyon), où les transports urbains suffisent |
 | **Frontières** | Seulement les gares et les communes françaises |
 
-**Précision du train.** Vers Part-Dieu, chaque gare a été calculée une par une. Pour les autres arrivées, le temps est estimé à partir de 25 heures d'arrivée entre 7h30 et 9h30, puis corrigé de 5 minutes, moins pour les trajets très courts. Cette correction a été mesurée sur les 91 gares de Lyon, où l'estimation tombe à 3 minutes près pour 88 d'entre elles. Un contrôle complet sur 49 gares, vers Perrache, Jean Macé et les 11 autres villes, en donne 48 à 5 minutes près ; l'écart le plus fort est de 7 minutes.
+**D'où viennent les temps de train.** Ils sont calculés à partir des fichiers d'horaires officiels des transporteurs, publiés sur [transport.data.gouv.fr](https://transport.data.gouv.fr/). Aucun service de calcul d'itinéraire n'est interrogé.
 
-**Villes calculées avec le fichier de la SNCF.** Clermont-Ferrand, Dijon, Metz, Nancy, Orléans, Rouen, Saint-Étienne, Toulon, Tours, et les arrivées Pessac, Nice Riquier, Nice Saint-Augustin, Gières et Échirolles. Seuls les trains régionaux y comptent : ni métro, ni tram, ni car, ni TGV, ni Intercités. Sur 528 gares de 11 villes déjà calculées autrement, hors Lyon et Paris, les deux méthodes donnent le même temps à 5 minutes près pour 497. Le plus gros écart atteint 26 minutes, sur un trajet avec correspondance.
+| Villes | Fichiers d'horaires |
+|---|---|
+| Lyon | SNCF et TCL (métro, tram, funiculaire) |
+| Paris | SNCF et Île-de-France Mobilités (Transilien, RER, métro, tram) |
+| Marseille, Nice, Toulon | SNCF et Transdev, qui exploite la ligne Marseille, Toulon, Nice |
+| Les 17 autres | SNCF |
+
+Dans ces 17 villes, le métro et le tram ne font pas gagner de temps jusqu'à la gare d'arrivée : ils ne sont pas comptés. Les bus, les cars, les TGV et les Intercités ne le sont nulle part.
+
+**Correspondances.** Il faut 5 minutes au moins pour passer d'un train à l'autre, et 3 minutes plus la marche pour prendre un métro ou un tram. Quand le réseau publie son propre temps de correspondance, c'est lui qui est retenu, comme à Paris et à Lyon.
+
+**Précision du train.** Les trains directs ont exactement la durée de l'horaire. Avec une correspondance, le temps réel peut être plus court si vous changez en moins de 5 minutes, ou plus long en cas de retard. Une gare qui n'a qu'un seul train utile le matin n'est pas retenue.
 
 **Précision de la voiture.** Sur 108 trajets recalculés avec un autre moteur dans 7 villes, 91 respectent leur palier à 1,5 minute près. Les autres le dépassent de 2 à 4 minutes environ, surtout près de Marseille et de Nice, avec un cas à 9 minutes dans l'arrière-pays niçois. Le même contrôle sur 120 trajets dans les 10 dernières villes ajoutées en donne 106 dans leur palier, et un écart maximal de 5 minutes.
 
@@ -188,34 +199,41 @@ Pour ajouter un filtre, ajoutez une ligne dans `CRIT` (`criteres.js`), sa valeur
 
 ### Recalculer une ville
 
-Il faut Python 3.10 ou plus, sans autre dépendance. Lancez les scripts depuis la racine du dépôt, après avoir mis l'adresse de votre dépôt dans la variable d'environnement `CONTACT` (demandé par Transitous).
+Il faut Python 3.10 ou plus, sans autre dépendance. Lancez les scripts depuis la racine du dépôt, après avoir téléchargé les horaires dans `data/gtfs/`.
+
+| Fichier | Pour | Où le trouver | Taille |
+|---|---|---|---:|
+| `sncf.zip` | Toutes les villes | [SNCF](https://transport.data.gouv.fr/datasets/horaires-sncf) | 5 Mo |
+| `transdev.zip` | Marseille, Nice, Toulon | [Transdev Rail Sud Intermétropole](https://transport.data.gouv.fr/datasets/zou) | 0,2 Mo |
+| `idfm.zip` | Paris | [Île-de-France Mobilités](https://transport.data.gouv.fr/datasets/reseau-urbain-et-interurbain-dile-de-france-mobilites) | 143 Mo |
+| `tcl.zip` | Lyon | [TCL](https://transport.data.gouv.fr/datasets/horaires-theoriques-du-reseau-transports-en-commun-lyonnais), avec un compte gratuit sur data.grandlyon.com | 17 Mo |
 
 ```
 python scripts/fetch_gares.py
 python scripts/communes.py lille
-python scripts/arrivees.py lille
+python scripts/horaires.py lille
 python scripts/select_gares.py lille
 python scripts/iso.py lille
 python scripts/croise.py lille
 python scripts/prep.py lille
 ```
 
-- `arrivees.py` et `iso.py` s'arrêtent au bout d'une minute environ : relancez-les jusqu'à avoir 25 horaires sur 25, puis plus aucun « reste » ni erreur.
-- Transitous demande de rester sous 720 requêtes environ **par 24 heures glissantes** et interdit l'usage commercial de son API. Chaque gare d'arrivée en demande 25. En cas de refus (erreur 429), arrêtez-vous et attendez le lendemain.
-- Pour n'ajouter qu'une gare d'arrivée : `python scripts/arrivees.py lyon/vaise`, puis les scripts suivants avec `lyon`.
-- Quand le métro et le tram ne comptent pas, préférez `horaires_sncf.py`, qui calcule tout sur place. Téléchargez [le fichier d'horaires de la SNCF](https://eu.ftp.opendatasoft.com/sncf/plandata/Export_OpenData_SNCF_GTFS_NewTripId.zip) dans `data/gtfs/sncf.zip`, ajoutez la gare d'arrivée à `SNCF` dans `scripts/lib.py`, puis lancez-le à la place de `arrivees.py`.
-- Pour Lyon Part-Dieu, `trains.py` remplace `arrivees.py` : environ 230 requêtes et une dizaine de minutes.
+- `horaires.py` calcule les temps de train sur place, en 2 secondes, ou 20 pour Paris. Pour une seule gare d'arrivée : `python scripts/horaires.py lyon/perrache`.
+- Les fichiers d'horaires ne couvrent que quelques semaines à quelques mois. Pour changer de jour de référence, modifiez `JOUR` dans `horaires.py`.
+- Pour ajouter un réseau de métro ou de tram, déposez son fichier GTFS dans `data/gtfs/`, puis indiquez son nom dans `FICHIERS` et `URBAINS` (`scripts/lib.py`). Vérifiez d'abord sa licence.
+- `comparer.py` compare les nouveaux temps à ceux d'une version précédente de `docs/villes`, gare par gare.
+- `iso.py` s'arrête au bout d'une minute environ : relancez-le jusqu'à n'avoir plus aucun « reste » ni erreur.
 - `prix.py` récupère en une minute les prix de toutes les communes. Lancez-le avant `prep.py`, sinon la ville n'aura pas de prix.
 - `equipements.py` compte les écoles et les commerces. Téléchargez [le fichier de l'Insee](https://api.insee.fr/melodi/file/DS_BPE/DS_BPE_2025_CSV_FR) (11 Mo) dans `data/insee/bpe.zip`, puis lancez-le après `croise.py` et avant `prep.py`.
 - `ventes.py` calcule les prix par nombre de pièces. Téléchargez les ventes de chaque année, de 2021 à 2025 (538 Mo, par exemple [2025](https://files.data.gouv.fr/geo-dvf/latest/csv/2025/full.csv.gz)), dans `data/dvf/<année>.csv.gz`.
 - `nature.py` relève les forêts, les lacs et les sentiers de toute la France, puis mesure les distances : environ 10 minutes la première fois.
 - `acces.py` mesure les temps de route vers les aéroports et le ski. Téléchargez [les stations d'OpenSkiMap](https://tiles.openskimap.org/csv/ski_areas.csv) (13 Mo) dans `data/ski/ski_areas.csv`. L'IGN accepte une demande par seconde : comptez 35 minutes, et relancez le script s'il s'arrête, il reprend où il en était.
 - `prep.py` appelle `traces.py`, qui dessine la carte : contours des communes et voies utiles, sans les lignes à grande vitesse. Il se lance aussi seul.
-- `verif_train.py` et `verif_route.py` contrôlent un échantillon des résultats ; `verif_route.py acces` fait de même pour les aéroports et le ski.
+- `verif_route.py` contrôle un échantillon des temps de route ; `verif_route.py acces` fait de même pour les aéroports et le ski.
 
 ### Ajouter une ville ou une gare d'arrivée
 
-Ajoutez une ligne dans `VILLES` (`scripts/lib.py`) et ses départements dans `DEP` (`scripts/communes.py`), puis lancez les commandes ci-dessus.
+Ajoutez une ligne dans `VILLES` (`scripts/lib.py`) et ses départements dans `DEP` (`scripts/communes.py`), puis lancez les commandes ci-dessus. Pour publier une des neuf arrivées prévues, retirez-la de `EN_ATTENTE`.
 
 </details>
 
@@ -235,16 +253,16 @@ Tout est ouvert : vous pouvez utiliser, copier, modifier et republier ce projet 
 
 Pour citer les données, vous pouvez recopier cette ligne :
 
-> Pied-à-TER par SooMzt, d'après SNCF Open Data, Transitous, IGN, geo.api.gouv.fr, Demandes de valeurs foncières (data.gouv.fr, DGFiP), Insee, OpenSkiMap et © les contributeurs OpenStreetMap. Données sous licence ODbL.
+> Pied-à-TER par SooMzt, d'après SNCF Open Data, Transdev Rail Sud Intermétropole, Île-de-France Mobilités, TCL (SYTRAL Mobilités), IGN, geo.api.gouv.fr, Demandes de valeurs foncières (data.gouv.fr, DGFiP), Insee, OpenSkiMap et © les contributeurs OpenStreetMap. Données sous licence ODbL.
 
-Si vous relancez les scripts, les services interrogés ont leurs propres règles. Transitous, par exemple, interdit l'usage commercial de son API.
+Les horaires d'Île-de-France Mobilités et de TCL sont sous [Licence Mobilités](https://data.grandlyon.com/portail/fr/assets/licences/Licence_mobilit%C3%A9s_V_02_2021.pdf). Elle autorise l'usage commercial, à condition de citer la source, de tenir les données à jour et de respecter la politique locale de transport. Le détail est dans [DONNEES.md](DONNEES.md).
 
 Le projet est fourni tel quel, sans garantie. Vérifiez les horaires et les temps de trajet avant de décider.
 
 ## Sources et remerciements
 
 - [SNCF Open Data](https://data.sncf.com/) pour les gares, les voies et les horaires ;
-- [Transitous](https://transitous.org/), service tenu par des bénévoles, et les réseaux de transport [dont il réunit les horaires](https://transitous.org/sources/) ;
+- [Transdev Rail Sud Intermétropole](https://transport.data.gouv.fr/datasets/zou), [Île-de-France Mobilités](https://transport.data.gouv.fr/datasets/reseau-urbain-et-interurbain-dile-de-france-mobilites) et [TCL](https://transport.data.gouv.fr/datasets/horaires-theoriques-du-reseau-transports-en-commun-lyonnais) pour leurs horaires ;
 - [IGN Géoplateforme](https://geoservices.ign.fr/) pour les zones et les temps de route, les forêts, les plans d'eau et les sentiers ;
 - [geo.api.gouv.fr](https://geo.api.gouv.fr/) pour les communes ;
 - [Statistiques DVF](https://www.data.gouv.fr/datasets/statistiques-dvf) et [ventes géolocalisées](https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres-geolocalisees), de data.gouv.fr et de la DGFiP, pour les prix ;
