@@ -204,6 +204,11 @@ summary::-webkit-details-marker{display:none}
 .ligne li:hover .nom{text-decoration-thickness:2px}
 .ligne .choisi i{background:var(--colza)}
 .libre li::before,.libre .depart{display:none}
+/* Liste coupée : la ligne continue et s'efface vers le bouton « Voir plus » */
+.coupee li:last-child::before{bottom:0}
+#suite{position:relative;padding:6px 0 0 40px}#suite p{margin:0 0 8px}
+#suite::before{content:"";position:absolute;left:10px;top:0;bottom:0;width:8px;background:linear-gradient(var(--tuile),transparent)}
+.libre+#suite{padding-left:0}.libre+#suite::before{display:none}
 .neuf li::before{transform-origin:top;animation:avance .4s ease-out}
 @keyframes avance{from{transform:scaleY(0)}}
 .neuf li{animation:monte .3s ease-out both}.neuf li:nth-child(2){animation-delay:.04s}.neuf li:nth-child(3){animation-delay:.08s}.neuf li:nth-child(4){animation-delay:.12s}.neuf li:nth-child(5){animation-delay:.16s}.neuf li:nth-child(6){animation-delay:.2s}.neuf li:nth-child(n+7){animation-delay:.24s}
@@ -352,7 +357,7 @@ footer{grid-template-columns:minmax(0,1fr);padding-top:0}.frise{order:0;width:au
 /* Écran bas ou page très agrandie : rien de collant ne doit occuper toute la hauteur */
 @media(max-height:480px){.carte{min-height:280px}.barre,.tetefiltres,.piedfiltres{position:static}@media(min-width:47.5em){.carte{position:static;height:380px}}}
 @media(prefers-reduced-motion:reduce){*,::before,::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
-@media(forced-colors:active){.legende i,.etq,.porte::after,.porte span::after,.porte .train::before,.ligne i,.ligne li::before,.barres i,.double i{forced-color-adjust:none}.btn{border-color:ButtonText}.segments input:checked+span{background:Highlight;color:HighlightText;forced-color-adjust:none}.onglets [aria-current]{color:Highlight}}
+@media(forced-colors:active){.legende i,.etq,.porte::after,.porte span::after,.porte .train::before,.ligne i,.ligne li::before,#suite::before,.barres i,.double i{forced-color-adjust:none}.btn{border-color:ButtonText}.segments input:checked+span{background:Highlight;color:HighlightText;forced-color-adjust:none}.onglets [aria-current]{color:Highlight}}
 /* Dossier imprimé : la sélection, une fiche par commune */
 @media print{
 @page{margin:14mm}

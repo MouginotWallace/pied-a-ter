@@ -7,8 +7,8 @@ import * as carte from './carte.js?v=21';
 import * as choix from './selection.js?v=21';
 import * as pret from './pret.js?v=21';
 import {etiquette,faits,fiche,apercu} from './fiche.js?v=21';
-const PAGE=30;
-let shown=PAGE,retour=null,tour=0;
+const PREMIERES=10,PAGE=20;// communes montrées d'abord, puis à chaque « Voir plus »
+let shown=PREMIERES,retour=null,tour=0;
 
 // Tris : valeur d'une ligne, et sens (-1 : du plus grand au plus petit). Les valeurs inconnues vont à la fin.
 const TRIS={t:['Temps total',r=>r.t],d:['Temps de voiture',r=>r.d],prix:['Prix habituel du bien',r=>vente(r.c)?.[2]],m2:['Prix au m²',r=>prixM2(r.c)],surf:['Surface habituelle',r=>vente(r.c)?.[4],-1],ter:['Terrain habituel',r=>vente(r.c)?.[5],-1],pop:['Nombre d\'habitants',r=>r.c.pop,-1],foret:['Forêt la plus proche',r=>foret(r.c)?.km],lac:['Lac le plus proche',r=>lac(r.c)?.km],sen:['Sentiers balisés',r=>sentiers(r.c),-1],mer:['Mer la plus proche',r=>mer(r.c)],aero:['Aéroport le plus proche',r=>aeroport(r.c)?.min],ski:['Ski le plus proche',r=>ski(r.c)?.min],nom:['Nom',()=>0]};
@@ -27,7 +27,7 @@ function liste(){
  if(F.gare!==''){const x=E.G[+F.gare];I.replaceChildren(el('strong','Gare '+de(x.nom)),el('div',`${x.t} min jusqu'à ${E.ARR[E.A].nom}, ${how(x)}, ${departs(x)}.`),bouton('Voir toutes les gares','second',()=>{F.gare='';lancer();$('res').focus()}))}
  const L=$('ligne'),d=el('li',null,'depart'),t=el('div');t.append(el('b',E.ARR[E.A].nom),el('small','Votre arrivée. Puis du plus proche au plus loin.'));d.append(el('i'),t);
  L.classList.toggle('libre',E.tri!=='t');L.hidden=!n;L.replaceChildren(d,...E.rows.slice(0,shown).map(arret));
- const reste=n-shown;$('more').hidden=reste<=0;$('more').textContent=`Voir ${Math.min(PAGE,reste)} communes de plus`;
+ const reste=n-shown,k=Math.min(PAGE,reste);$('suite').hidden=reste<=0;L.classList.toggle('coupee',reste>0);$('montrees').textContent=`${fr(shown)} communes affichées sur ${fr(n)}`;$('more').textContent=`Voir ${k} commune${k>1?'s':''} de plus`;
  $('exporter').hidden=!n;$('vide').hidden=!!n;if(!n)secours();
 }
 // Aucun résultat : on dit pourquoi, puis quoi faire
@@ -53,7 +53,7 @@ function lancer(){
  if(!E.C)return;carte.finir();E.q=plat($('q').value.trim());panneau.remplir();
  const [,val,sens=1]=TRIS[E.tri]||TRIS.t,cle=r=>{const v=val(r);return v==null?Infinity:v*sens};
  E.rows=trouver().sort((x,y)=>{const a=cle(x),b=cle(y);return (a===b?0:a<b?-1:1)||(E.tri==='nom'?0:x.t-y.t)||x.c.nom.localeCompare(y.c.nom,'fr')});
- E.par=new Map(E.rows.map(r=>[r.c,r]));shown=PAGE;
+ E.par=new Map(E.rows.map(r=>[r.c,r]));shown=PREMIERES;
  fermer(false);fermerApercu();panneau.etiquettes();liste();carte.peindre();carte.legende();carte.viser();dire(titre());ecrire();
 }
 // L'adresse suit les réglages : on peut la garder ou l'envoyer. Écriture groupée : les navigateurs refusent plus de 200 changements en 10 s.
