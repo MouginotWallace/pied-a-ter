@@ -1,8 +1,8 @@
 // Carte Leaflet : communes colorées, voies, gares, noms, repère d'arrivée et trajet de la fiche ouverte
 /* global L */
-import {$,el,css,flip,ico,calme,doigt,moyen,euros,parM2,duree} from './outils.js?v=20';
-import {E,F,classe,vente,prixM2,aeroport,ski} from './etat.js?v=20';
-import {bulleCommune,bulleGare} from './fiche.js?v=20';
+import {$,el,css,flip,ico,calme,doigt,moyen,euros,parM2,duree} from './outils.js?v=21';
+import {E,F,classe,vente,prixM2,aeroport,ski} from './etat.js?v=21';
+import {bulleCommune,bulleGare} from './fiche.js?v=21';
 // Leaflet rend chaque gare atteignable au clavier, sans nom : 91 arrêts inutiles à Lyon. La liste et le menu « Gare de départ » les remplacent.
 L.Layer.include({_addFocusListeners(){}});
 let map,R,P={},couches=[],ZO=[],tourC,hors,voies=[],RAIL=[],VOIES=[],gm=[],auto=true,surCommune,surGare;

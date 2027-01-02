@@ -1,14 +1,14 @@
 // Point d'entrée : ville, liste, vues (liste, carte, sélection), adresse de la page
-import {$,el,plat,de,fr,lieux,bouton,lire,calme,moyen,dire,montrer,copier} from './outils.js?v=20';
-import {E,F,DEFAUTS,total,how,departs,plageMatin,vente,prixM2,foret,lac,sentiers,mer,aeroport,ski} from './etat.js?v=20';
-import {trouver,actifs,retirer,toutRetirer,neuf,ecrireAdresse,lireAdresse} from './criteres.js?v=20';
-import * as panneau from './panneau.js?v=20';
-import * as carte from './carte.js?v=20';
-import * as choix from './selection.js?v=20';
-import * as pret from './pret.js?v=20';
-import {etiquette,faits,fiche,apercu} from './fiche.js?v=20';
-const PAGE=30;
-let shown=PAGE,retour=null,tour=0;
+import {$,el,plat,de,fr,lieux,bouton,lire,calme,moyen,dire,montrer,copier} from './outils.js?v=21';
+import {E,F,DEFAUTS,total,how,departs,plageMatin,vente,prixM2,foret,lac,sentiers,mer,aeroport,ski} from './etat.js?v=21';
+import {trouver,actifs,retirer,toutRetirer,neuf,ecrireAdresse,lireAdresse} from './criteres.js?v=21';
+import * as panneau from './panneau.js?v=21';
+import * as carte from './carte.js?v=21';
+import * as choix from './selection.js?v=21';
+import * as pret from './pret.js?v=21';
+import {etiquette,faits,fiche,apercu} from './fiche.js?v=21';
+const PREMIERES=10,PAGE=20;// communes montrées d'abord, puis à chaque « Voir plus »
+let shown=PREMIERES,retour=null,tour=0;
 
 // Tris : valeur d'une ligne, et sens (-1 : du plus grand au plus petit). Les valeurs inconnues vont à la fin.
 const TRIS={t:['Temps total',r=>r.t],d:['Temps de voiture',r=>r.d],prix:['Prix habituel du bien',r=>vente(r.c)?.[2]],m2:['Prix au m²',r=>prixM2(r.c)],surf:['Surface habituelle',r=>vente(r.c)?.[4],-1],ter:['Terrain habituel',r=>vente(r.c)?.[5],-1],pop:['Nombre d\'habitants',r=>r.c.pop,-1],foret:['Forêt la plus proche',r=>foret(r.c)?.km],lac:['Lac le plus proche',r=>lac(r.c)?.km],sen:['Sentiers balisés',r=>sentiers(r.c),-1],mer:['Mer la plus proche',r=>mer(r.c)],aero:['Aéroport le plus proche',r=>aeroport(r.c)?.min],ski:['Ski le plus proche',r=>ski(r.c)?.min],nom:['Nom',()=>0]};
@@ -27,7 +27,7 @@ function liste(){
  if(F.gare!==''){const x=E.G[+F.gare];I.replaceChildren(el('strong','Gare '+de(x.nom)),el('div',`${x.t} min jusqu'à ${E.ARR[E.A].nom}, ${how(x)}, ${departs(x)}.`),bouton('Voir toutes les gares','second',()=>{F.gare='';lancer();$('res').focus()}))}
  const L=$('ligne'),d=el('li',null,'depart'),t=el('div');t.append(el('b',E.ARR[E.A].nom),el('small','Votre arrivée. Puis du plus proche au plus loin.'));d.append(el('i'),t);
  L.classList.toggle('libre',E.tri!=='t');L.hidden=!n;L.replaceChildren(d,...E.rows.slice(0,shown).map(arret));
- const reste=n-shown;$('more').hidden=reste<=0;$('more').textContent=`Voir ${Math.min(PAGE,reste)} communes de plus`;
+ const reste=n-shown,k=Math.min(PAGE,reste);$('suite').hidden=reste<=0;L.classList.toggle('coupee',reste>0);$('montrees').textContent=`${fr(shown)} communes affichées sur ${fr(n)}`;$('more').textContent=`Voir ${k} commune${k>1?'s':''} de plus`;
  $('exporter').hidden=!n;$('vide').hidden=!!n;if(!n)secours();
 }
 // Aucun résultat : on dit pourquoi, puis quoi faire
@@ -53,7 +53,7 @@ function lancer(){
  if(!E.C)return;carte.finir();E.q=plat($('q').value.trim());panneau.remplir();
  const [,val,sens=1]=TRIS[E.tri]||TRIS.t,cle=r=>{const v=val(r);return v==null?Infinity:v*sens};
  E.rows=trouver().sort((x,y)=>{const a=cle(x),b=cle(y);return (a===b?0:a<b?-1:1)||(E.tri==='nom'?0:x.t-y.t)||x.c.nom.localeCompare(y.c.nom,'fr')});
- E.par=new Map(E.rows.map(r=>[r.c,r]));shown=PAGE;
+ E.par=new Map(E.rows.map(r=>[r.c,r]));shown=PREMIERES;
  fermer(false);fermerApercu();panneau.etiquettes();liste();carte.peindre();carte.legende();carte.viser();dire(titre());ecrire();
 }
 // L'adresse suit les réglages : on peut la garder ou l'envoyer. Écriture groupée : les navigateurs refusent plus de 200 changements en 10 s.
@@ -125,7 +125,7 @@ async function ville(id,arr,gare=''){
  const poser=()=>{const i=E.G.findIndex(g=>g.nom===gare&&g.a[Math.max(0,E.ARR.findIndex(a=>a.id===arr))]);F.gare=gare&&i>=0?String(i):''};
  if(E.V===v&&E.C){poser();arrivee(arr);return}
  $('resultats').setAttribute('aria-busy','true');if(E.C)fermer(false);$('res').textContent=`Chargement de ${v.nom}…`;dire(`Chargement de ${v.nom}`,0);
- const [d,geo]=await Promise.all(['data','geo'].map(f=>lire(`villes/${v.id}/${f}.json?v=20`)));
+ const [d,geo]=await Promise.all(['data','geo'].map(f=>lire(`villes/${v.id}/${f}.json?v=21`)));
  if(n!==tour)return;
  if(E.V){$('q').value='';fermerApercu()}
  E.V=v;E.sel=E.dernier=null;E.rows=[];E.par=new Map();
@@ -158,7 +158,7 @@ async function start(){
  // La page est vide tant que les données n'arrivent pas : sans cela, recharger mène en bas de page
  history.scrollRestoration='manual';
  document.body.dataset.vue='liste';
- E.IDX=await lire('villes/index.json?v=20');
+ E.IDX=await lire('villes/index.json?v=21');
  $('ville').append(...[...E.IDX].sort((a,b)=>a.nom.localeCompare(b.nom,'fr')).map(v=>{const o=el('option',v.nom);o.value=v.id;return o}));
  $('ville').addEventListener('change',()=>aller($('ville').value,''));
  $('arr').addEventListener('change',()=>aller(E.V.id,$('arr').selectedIndex?$('arr').value:''));
@@ -183,5 +183,9 @@ $('ouvrirfiltres').addEventListener('click',()=>panneau.ouvrir($('ouvrirfiltres'
 $('voir').addEventListener('click',()=>{panneau.fermer(false);if(document.body.dataset.vue==='carte'&&!moyen.matches)$('ouvrirfiltres').focus();else{$('res').focus({preventScroll:true});montrer($('resultats'))}});
 $('more').addEventListener('click',()=>{const k=shown;shown+=PAGE;liste();$('ligne').children[k+1]?.querySelector('button').focus()});
 $('partager').addEventListener('click',()=>copier(choix.adresse(),$('partager'),'Lien copié'));
+// Questions fréquentes : le bouton dit ce qu'il va faire, même quand les questions sont ouvertes une à une
+const questions=[...document.querySelectorAll('.questions details')],toutOuvert=()=>questions.every(d=>d.open);
+questions.forEach(d=>d.addEventListener('toggle',()=>$('toutouvrir').textContent=toutOuvert()?'Tout fermer':'Tout ouvrir'));
+$('toutouvrir').addEventListener('click',()=>{const o=!toutOuvert();questions.forEach(d=>d.open=o)});
 $('exporter').addEventListener('click',()=>choix.exporter(E.rows.map(r=>r.c),'recherche'));
 start().catch(rate);
