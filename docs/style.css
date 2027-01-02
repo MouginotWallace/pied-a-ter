@@ -87,18 +87,20 @@ input[type=range]:disabled{opacity:.5;cursor:not-allowed}
 /* Barre collante, sous 75em de large ou quand les filtres sont repliés */
 .barre{display:none}
 /* Filtres */
-#filtres{background:var(--fond);padding:0 20px 24px}
-.tetefiltres{position:sticky;z-index:3;top:0;display:flex;align-items:center;gap:8px;margin-inline:-20px;padding:14px 20px 10px;background:var(--fond)}
+#filtres{background:var(--fond);padding:0 14px 24px}
+.tetefiltres{position:sticky;z-index:3;top:0;display:flex;align-items:center;gap:8px;margin-inline:-14px;padding:14px 18px 10px;background:var(--fond)}
 .tetefiltres h2{flex:1;font-size:1.5rem}.tetefiltres .btn{min-height:44px;padding-block:8px}
 #fermerfiltres,.piedfiltres{display:none}
-.bloc{border-top:1px solid var(--trait)}
-.bloc>summary{display:flex;align-items:center;gap:8px;min-height:64px;padding:8px 0;list-style:none;cursor:pointer}
+/* Un cadre par groupe, comme dans la fiche : la couleur du prix suit le bien cherché, les autres groupes restent neutres */
+.bloc{--teinte:var(--surface-douce);flex:none;border:1px solid var(--trait);border-radius:var(--r-m);background:var(--surface);overflow:hidden}.bloc+.bloc{margin-top:12px}
+.bloc[data-g=bien]{--teinte:var(--terre)}.bloc[data-g=bien]:has([value=a]:checked){--teinte:var(--ciel)}
+.bloc>summary{display:flex;align-items:center;gap:8px;min-height:64px;padding:8px 14px;background:var(--teinte);list-style:none;cursor:pointer;transition:background .25s}.bloc>summary:focus-visible{outline-offset:-4px;border-radius:var(--r-m)}
 summary::-webkit-details-marker{display:none}
 .bloc h3{flex:1;display:flex;align-items:center;gap:12px;font-size:1.125rem;line-height:1.25}
 .bloc h3 small{font:400 .875rem/1.35 var(--corps)}
 .bloc>summary>.ico{width:20px;height:20px;transform:rotate(-90deg);transition:transform .2s}.bloc[open]>summary>.ico{transform:rotate(90deg)}
 .bloc>summary:hover h3>span{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-.dedans{display:grid;gap:16px;padding:4px 0 24px}
+.dedans{display:grid;gap:16px;padding:16px 14px 18px}
 .bloc[open] .dedans{animation:monte .25s ease-out}
 .groupe,.plage{border:0;margin:0;padding:0}
 .groupe legend,.plage legend{padding:0 0 6px;font-weight:700}
@@ -115,9 +117,11 @@ summary::-webkit-details-marker{display:none}
 .serre span{font-size:.9375rem;padding-inline:3px}
 .regle .ligne2 label{display:flex;align-items:center;gap:8px;font-weight:700}.regle .ligne2 label .ico{width:20px;height:20px}
 .champ.regle .ligne2 label{font-weight:400}
+/* Même lecture que les listes voisines : petit libellé, puis valeur en gras dessous */
+.bloc .regle .ligne2{display:block}.bloc .regle .ligne2 label{font-size:.875rem;line-height:1.3;font-weight:400;color:var(--encre-douce)}.bloc .regle .valeur{display:block;margin-left:28px;font:700 1rem/1.4 var(--corps)}.bloc .regle label .ico{color:var(--encre)}
 .equip{display:grid;grid-template-columns:repeat(auto-fill,minmax(8.5em,1fr));gap:0 8px}
 /* Curseur à deux poignées, sous les barres qui comptent les communes */
-.plage{position:relative}.plage legend{float:left;width:100%}.plage .ligne2{position:absolute;right:0;top:0}
+.plage{position:relative;margin-inline:-14px;padding:16px 14px 0;border-top:1px solid var(--trait)}.plage legend{float:left;width:100%}.plage .ligne2{position:absolute;right:14px;top:16px}
 .barres{clear:both;display:flex;align-items:flex-end;gap:2px;height:38px;padding-inline:13px}
 .barres i{flex:1;background:var(--trait);border-radius:3px 3px 0 0;transition:height .2s}.barres .dans{background:var(--t1)}
 .double{position:relative;height:28px;margin-top:-4px}
@@ -133,7 +137,7 @@ summary::-webkit-details-marker{display:none}
 .bornes input,.calcul input,.calcul select{display:block;width:100%;min-height:44px;margin-top:3px;padding:6px 12px;border:2px solid var(--trait-fort);border-radius:12px;background:var(--surface);color:var(--encre);font:700 1rem/1.4 var(--corps)}
 .bornes input::placeholder{color:var(--encre-douce);font-weight:400;opacity:1}
 .pret>summary{display:flex;align-items:center;gap:8px;min-height:44px;list-style:none;font-weight:700;color:var(--encre-tuile);text-decoration:underline;text-underline-offset:3px;cursor:pointer}.pret .ico{width:20px;height:20px}
-.calcul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 10px;align-items:end;padding:12px 14px 14px;border-radius:var(--r-m);background:var(--surface);border:1px solid var(--trait)}
+.calcul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 10px;align-items:end;padding:12px 12px 14px;border-radius:var(--r-m);background:var(--fond);border:1px solid var(--trait)}
 .calcul>:is(div,p,.btn){grid-column:1/-1}.calcul .encart{margin:0;padding:12px}.calcul strong{font:600 1.125rem/1.3 var(--titre)}
 
 /* Trois colonnes : filtres, liste, carte. La liste défile avec la page, le reste ne bouge pas. */
@@ -308,7 +312,7 @@ body[data-vue=selection] :is(.accroche,#f,.barre,.vue){display:none}body[data-vu
 .tiroir{overflow:hidden}.tiroir #filtres{visibility:visible;transform:none;transition:transform .25s ease-out}
 .tiroir #voile{display:block;position:fixed;z-index:890;inset:0;background:rgba(11,37,34,.55);animation:parait .2s}
 #fermerfiltres{display:inline-flex}.tetefiltres .sans{display:none}
-.piedfiltres{position:sticky;z-index:3;bottom:0;display:flex;align-items:center;gap:8px;margin:auto -20px 0;padding:12px 20px calc(12px + env(safe-area-inset-bottom));background:var(--fond);border-top:1px solid var(--trait)}#voir{flex:1}.piedfiltres .sans{padding-inline:8px}
+.piedfiltres{position:sticky;z-index:3;bottom:0;display:flex;align-items:center;gap:8px;margin:auto -14px 0;padding:12px 18px calc(12px + env(safe-area-inset-bottom));background:var(--fond);border-top:1px solid var(--trait)}#voir{flex:1}.piedfiltres .sans{padding-inline:8px}
 }
 @media(max-width:47.49em){
 :root{--onglets:calc(60px + env(safe-area-inset-bottom))}
