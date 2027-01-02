@@ -12,8 +12,8 @@
 "Perrache",
 "Jean Macé"
 ],
-"gares": 98,
-"communes": 685
+"gares": 100,
+"communes": 694
 },
 {
 "id": "paris",
@@ -26,8 +26,8 @@
 "arrivees": [
 "Châtelet - Les Halles"
 ],
-"gares": 366,
-"communes": 1400
+"gares": 357,
+"communes": 1347
 },
 {
 "id": "marseille",
@@ -41,7 +41,7 @@
 "Marseille Saint-Charles"
 ],
 "gares": 31,
-"communes": 88
+"communes": 92
 },
 {
 "id": "toulouse",
@@ -54,8 +54,8 @@
 "arrivees": [
 "Toulouse Matabiau"
 ],
-"gares": 53,
-"communes": 660
+"gares": 54,
+"communes": 671
 },
 {
 "id": "lille",
@@ -68,8 +68,8 @@
 "arrivees": [
 "Lille Flandres"
 ],
-"gares": 86,
-"communes": 753
+"gares": 95,
+"communes": 907
 },
 {
 "id": "bordeaux",
@@ -83,8 +83,8 @@
 "Bordeaux Saint-Jean",
 "Pessac"
 ],
-"gares": 66,
-"communes": 564
+"gares": 63,
+"communes": 561
 },
 {
 "id": "nantes",
@@ -97,8 +97,8 @@
 "arrivees": [
 "Nantes"
 ],
-"gares": 53,
-"communes": 234
+"gares": 62,
+"communes": 264
 },
 {
 "id": "strasbourg",
@@ -111,8 +111,8 @@
 "arrivees": [
 "Strasbourg"
 ],
-"gares": 95,
-"communes": 645
+"gares": 97,
+"communes": 662
 },
 {
 "id": "nice",
@@ -127,8 +127,8 @@
 "Nice Riquier",
 "Nice Saint-Augustin"
 ],
-"gares": 34,
-"communes": 44
+"gares": 35,
+"communes": 46
 },
 {
 "id": "rennes",
@@ -155,8 +155,8 @@
 "arrivees": [
 "Montpellier Saint-Roch"
 ],
-"gares": 22,
-"communes": 181
+"gares": 21,
+"communes": 172
 },
 {
 "id": "grenoble",
@@ -297,8 +297,8 @@
 "arrivees": [
 "Toulon"
 ],
-"gares": 20,
-"communes": 53
+"gares": 22,
+"communes": 60
 },
 {
 "id": "tours",

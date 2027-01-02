@@ -3,100 +3,158 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>À combien de minutes voulez-vous vivre ? | Pied-à-TER</title>
-<meta name="description" content="Les villes et villages à 20 minutes de voiture ou moins d'une gare, autour des 22 métropoles françaises, avec le temps de trajet jusqu'à votre arrivée.">
+<title>À combien de minutes voulez-vous vivre ? | Pied-à-TER</title>
+<meta name="description" content="Où habiter près d'une gare, autour des 22 métropoles françaises : temps de trajet, prix des maisons, écoles, forêts, lacs, aéroport et ski, commune par commune.">
 <meta name="author" content="SooMzt">
 <meta name="theme-color" content="#123B36">
-<link rel="icon" href="icone.svg?v=18" type="image/svg+xml">
-<link rel="apple-touch-icon" href="icone-180.png?v=18">
+<link rel="icon" href="icone.svg?v=20" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icone-180.png?v=20">
 <link rel="preload" href="polices/outfit.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="polices/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" integrity="sha384-c6Rcwz4e4CITMbu/NBmnNS8yN2sC3cUElMEMfP3vqqKFp7GOYaaBBCqmaWBjmkjb" crossorigin="anonymous">
-<link rel="stylesheet" href="style.css?v=18">
+<link rel="stylesheet" href="style.css?v=20">
 </head>
 <body>
-<svg class="symboles" aria-hidden="true"><symbol id="i-train" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="14" rx="4"/><path d="M5 10h14M9 14h.01M15 14h.01M8 17l-2 4M16 17l2 4"/></symbol><symbol id="i-voiture" viewBox="0 0 24 24"><path d="M4 17v-4.5l2-5.5q.5-1.5 2-1.5h8q1.5 0 2 1.5l2 5.5V17zM4.5 12h15M7.5 14.6h.01M16.5 14.6h.01M6 17v2.5M18 17v2.5"/></symbol><symbol id="i-horloge" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol><symbol id="i-maison" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M6 9.5V20h12V9.5M10 20v-5h4v5"/></symbol><symbol id="i-prix" viewBox="0 0 24 24"><path d="M12 3H20V11L11 20L3 12ZM16 8h.01"/></symbol><symbol id="i-sac" viewBox="0 0 24 24"><path d="M5 8H19L18 20H6ZM9 11V7a3 3 0 0 1 6 0V11"/></symbol><symbol id="i-croix" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol><symbol id="i-retour" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol><symbol id="i-recherche" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol><symbol id="i-alerte" viewBox="0 0 24 24"><path d="M12 4l9 16H3zM12 10v4M12 17h.01"/></symbol></svg>
+<svg class="symboles" aria-hidden="true"><symbol id="i-train" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="14" rx="4"/><path d="M5 10h14M9 14h.01M15 14h.01M8 17l-2 4M16 17l2 4"/></symbol><symbol id="i-voiture" viewBox="0 0 24 24"><path d="M4 17v-4.5l2-5.5q.5-1.5 2-1.5h8q1.5 0 2 1.5l2 5.5V17zM4.5 12h15M7.5 14.6h.01M16.5 14.6h.01M6 17v2.5M18 17v2.5"/></symbol><symbol id="i-horloge" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol><symbol id="i-maison" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M6 9.5V20h12V9.5M10 20v-5h4v5"/></symbol><symbol id="i-immeuble" viewBox="0 0 24 24"><path d="M5 20V4h10v16M15 9h4v11M3 20h18M8.5 8h3M8.5 12h3M8.5 16h3"/></symbol><symbol id="i-prix" viewBox="0 0 24 24"><path d="M12 3H20V11L11 20L3 12ZM16 8h.01"/></symbol><symbol id="i-sac" viewBox="0 0 24 24"><path d="M5 8H19L18 20H6ZM9 11V7a3 3 0 0 1 6 0V11"/></symbol><symbol id="i-croix" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol><symbol id="i-retour" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol><symbol id="i-recherche" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol><symbol id="i-alerte" viewBox="0 0 24 24"><path d="M12 4l9 16H3zM12 10v4M12 17h.01"/></symbol><symbol id="i-filtre" viewBox="0 0 24 24"><path d="M4 7h16M7 12h10M10 17h4"/></symbol><symbol id="i-carte" viewBox="0 0 24 24"><path d="M9 4 3.5 6.5v13L9 17l6 3 5.5-2.5v-13L15 7zM9 4v13M15 7v13"/></symbol><symbol id="i-liste" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></symbol><symbol id="i-marque" viewBox="0 0 24 24"><path d="M6.5 4h11v16L12 15.5 6.5 20z"/></symbol><symbol id="i-arbre" viewBox="0 0 24 24"><path d="M12 3 6.5 10.5H9L5 17h14l-4-6.5h2.5zM12 17v4"/></symbol><symbol id="i-eau" viewBox="0 0 24 24"><path d="M3 8q3-3 6 0t6 0 6 0M3 13q3-3 6 0t6 0 6 0M3 18q3-3 6 0t6 0 6 0"/></symbol><symbol id="i-sentier" viewBox="0 0 24 24"><path d="M12 3v18M5 6h11l3 2.5-3 2.5H5zM8 21h8"/></symbol><symbol id="i-avion" viewBox="0 0 24 24"><path d="M3 20h18M4 11l4 3 11-5q2-1 1-2.5T17 6l-4 2-6-3-2 1 4 4-3 1.5-2-1z"/></symbol><symbol id="i-ski" viewBox="0 0 24 24"><path d="M3 19 9.5 6.5l4 7 2-3L21 19zM7.3 11l2.2 1.6 2.2-1.6"/></symbol><symbol id="i-commune" viewBox="0 0 24 24"><path d="M4 20v-9l5-5 5 5v9M14 12h6v8M3 20h18M8 20v-4h2v4"/></symbol><symbol id="i-lien" viewBox="0 0 24 24"><path d="M10 14l4-4M8.5 10.5 6 13a3.5 3.5 0 0 0 5 5l2.5-2.5M15.5 13.5 18 11a3.5 3.5 0 0 0-5-5l-2.5 2.5"/></symbol><symbol id="i-imprimer" viewBox="0 0 24 24"><path d="M7 9V4h10v5M7 17H4V9h16v8h-3M7 14h10v6H7z"/></symbol><symbol id="i-fichier" viewBox="0 0 24 24"><path d="M12 4v11M7.5 11l4.5 4.5 4.5-4.5M5 20h14"/></symbol><symbol id="i-calcul" viewBox="0 0 24 24"><path d="M6 3h12v18H6zM9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16.5h.01M12 16.5h.01M15 16.5h.01"/></symbol></svg>
 <nav aria-label="Accès rapide"><ul class="evitement">
 <li><a href="#f">Aller à la recherche</a></li>
+<li><a href="#filtres">Aller aux filtres</a></li>
 <li><a href="#resultats">Aller à la liste des villes et villages</a></li>
 <li><a href="#methode">Aller au mode d'emploi</a></li>
 </ul></nav>
 
 <header class="bandeau">
 <p class="logo"><svg viewBox="0 12 867 138" aria-hidden="true" focusable="false"><path fill="#D9DDCB" d="M88 44h48v44H88z"/><path fill="#F6F5EC" d="M32 46L61 15L92 47V88H32z"/><path fill="#F2603C" d="M61 12h50l33 35H92z"/><path fill="#C6452A" d="M21 47L61 12l8 8.5L32 54z"/><rect x="50" y="48" width="18" height="22" rx="3" fill="#123B36"/><rect x="104" y="54" width="17" height="16" rx="3" fill="#123B36"/><path fill="#F2603C" d="M12 80H128q26 0 37 28l9 18q3 12-8 12H4V88q0-8 8-8z"/><path fill="#F6F5EC" d="M4 119H171l3.4 7H4z"/><rect x="16.0" y="92" width="31.3" height="19" rx="3" fill="#123B36"/><rect x="55.3" y="92" width="31.3" height="19" rx="3" fill="#123B36"/><rect x="94.7" y="92" width="31.3" height="19" rx="3" fill="#123B36"/><path fill="#123B36" d="M134 92h2q13 1 20 19h-22z"/><rect x="0" y="144" width="178" height="6" rx="3" fill="#F6F5EC"/><path fill="#F6F5EC" d="M222 104.6L222 90.4L242.9 90.4Q247 90.4 250.3 88.7Q253.6 87.1 255.6 83.9Q257.5 80.8 257.5 76.3Q257.5 72 255.6 68.8Q253.6 65.6 250.3 63.9Q247 62.2 242.9 62.2L222 62.2L222 48L244.7 48Q253.2 48 260.1 51.5Q266.9 54.9 270.9 61.3Q274.9 67.6 274.9 76.3Q274.9 85 270.9 91.3Q266.9 97.7 260.1 101.1Q253.2 104.6 244.7 104.6L222 104.6ZM209.2 138L209.2 48L226.6 48L226.6 138L209.2 138ZM285 138L285 76.2L301.9 76.2L301.9 138L285 138ZM293.4 66.2Q289.3 66.2 286.7 63.4Q284 60.7 284 56.6Q284 52.6 286.7 49.8Q289.3 47 293.4 47Q297.7 47 300.3 49.8Q302.9 52.6 302.9 56.6Q302.9 60.7 300.3 63.4Q297.7 66.2 293.4 66.2ZM345 139.3Q335.3 139.3 327.7 135.1Q320.2 131 315.8 123.7Q311.4 116.4 311.4 107Q311.4 97.8 315.6 90.6Q319.9 83.3 327.4 79.1Q334.8 74.8 343.9 74.8Q352.8 74.8 359.7 78.8Q366.5 82.8 370.4 89.8Q374.3 96.8 374.3 105.6Q374.3 107.3 374.1 109Q374 110.7 373.4 112.9L321.5 113L321.5 100.5L365.6 100.4L358.8 105.6Q358.6 100.1 356.9 96.4Q355.1 92.7 351.9 90.7Q348.6 88.7 343.9 88.7Q338.9 88.7 335.2 91Q331.5 93.2 329.5 97.2Q327.5 101.3 327.5 106.8Q327.5 112.4 329.6 116.6Q331.7 120.7 335.7 123Q339.6 125.2 344.9 125.2Q349.6 125.2 353.5 123.6Q357.3 122 360.1 118.8L370 128.7Q365.5 133.9 359 136.6Q352.6 139.3 345 139.3ZM409.5 139.3Q401 139.3 394.2 135.1Q387.4 130.8 383.5 123.5Q379.6 116.2 379.6 107.2Q379.6 97.9 383.5 90.6Q387.4 83.3 394.1 79.1Q400.8 74.9 409.5 74.9Q416.2 74.9 421.5 77.6Q426.8 80.3 430.1 85.1Q433.3 89.9 433.6 95.9L433.6 117.9Q433.3 123.9 430.1 128.8Q426.9 133.6 421.6 136.5Q416.2 139.3 409.5 139.3ZM412.4 123.8Q417.1 123.8 420.6 121.7Q424.1 119.6 426.1 115.8Q428.1 112 428.1 107Q428.1 102.2 426.1 98.4Q424.1 94.6 420.6 92.5Q417.1 90.4 412.5 90.4Q407.7 90.4 404.2 92.6Q400.7 94.7 398.7 98.4Q396.7 102.2 396.7 107Q396.7 112 398.7 115.8Q400.7 119.6 404.3 121.7Q407.9 123.8 412.4 123.8ZM443.8 138L427.2 138L427.2 121.4L429.9 106.3L427.1 91.4L427.1 45.5L443.8 45.5L443.8 138ZM457.4 112.9L457.4 97.7L501.7 97.7L501.7 112.9L457.4 112.9ZM543.7 139.3Q535.2 139.3 528.4 135.1Q521.7 130.8 517.8 123.5Q514 116.2 514 107.2Q514 97.9 517.8 90.6Q521.7 83.3 528.4 79.1Q535.2 74.9 543.7 74.9Q550.3 74.9 555.6 77.6Q560.8 80.3 564 85.1Q567.1 89.9 567.4 95.9L567.4 118.2Q567.1 124.3 564 129Q560.8 133.8 555.6 136.5Q550.3 139.3 543.7 139.3ZM546.8 123.8Q553.8 123.8 558.1 119.1Q562.5 114.4 562.5 107Q562.5 102.2 560.5 98.4Q558.5 94.6 555 92.5Q551.5 90.4 546.8 90.4Q542.1 90.4 538.6 92.5Q535.1 94.6 533.1 98.4Q531.1 102.2 531.1 107Q531.1 112 533.1 115.8Q535.1 119.6 538.6 121.7Q542.1 123.8 546.8 123.8ZM561.6 138L561.6 121.4L564.3 106.3L561.6 91.4L561.6 76.2L578.2 76.2L578.2 138L561.6 138ZM554.3 68.9L531.5 54L542.4 41L560.7 60.9L554.3 68.9ZM591.8 112.9L591.8 97.7L636.1 97.7L636.1 112.9L591.8 112.9Z"/><path fill="#F2603C" d="M665 138L665 49.9L682.6 49.9L682.6 138L665 138ZM636.4 63.5L636.4 48L711.2 48L711.2 63.5L636.4 63.5ZM722 138L722 48L739.4 48L739.4 138L722 138ZM734.8 138L734.8 122.6L784.6 122.6L784.6 138L734.8 138ZM734.8 99.5L734.8 84.6L780.1 84.6L780.1 99.5L734.8 99.5ZM734.8 63.4L734.8 48L783.9 48L783.9 63.4L734.8 63.4ZM810.6 100.4L810.6 86.8L831.4 86.8Q837.8 86.8 841.3 83.5Q844.9 80.3 844.9 74.5Q844.9 69.3 841.3 65.7Q837.8 62.2 831.4 62.2L810.6 62.2L810.6 48L833 48Q841.7 48 848.3 51.4Q854.8 54.8 858.5 60.7Q862.1 66.6 862.1 74.3Q862.1 82.2 858.5 88Q854.8 93.8 848.2 97.1Q841.5 100.4 832.7 100.4L810.6 100.4ZM797.8 138L797.8 48L815.2 48L815.2 138L797.8 138ZM846.9 138L817.2 99.1L833.2 94.1L868 138L846.9 138Z"/></svg><span class="sr">Pied-à-TER</span></p>
-<nav aria-label="Rubriques"><ul><li><a href="#methode">Mode d'emploi</a></li><li><a href="#accessibilite">Accessibilité</a></li></ul></nav>
+<nav aria-label="Rubriques"><ul><li><button type="button" class="btn clair" data-vue="selection"><svg class="ico" aria-hidden="true"><use href="#i-marque"/></svg>Ma sélection <b class="nbsel"></b></button></li><li><a href="#methode">Mode d'emploi</a></li><li><a href="#accessibilite">Accessibilité</a></li></ul></nav>
 </header>
 
 <main>
 <div class="accroche">
 <div>
 <h1>À combien de minutes <span class="tenir">voulez-vous</span> vivre ?</h1>
-<p>La ville ou le village où vous dormez, à portée de train. Nous comptons la voiture jusqu'à la gare, puis le train jusqu'à votre arrivée.</p>
+<p>Les villes et villages à portée de train, avec leurs prix, leurs commerces, leurs forêts, et la route vers l'aéroport ou les pistes.</p>
 </div>
-<img src="paysages/brume.svg?v=18" alt="" width="400" height="230">
+<img src="paysages/brume.svg?v=20" alt="" width="400" height="230">
 </div>
 
 <form id="f" tabindex="-1" aria-label="Recherche">
-<div class="choix">
 <div class="champ"><svg class="ico" aria-hidden="true"><use href="#i-maison"/></svg><div><label for="ville">Je travaille à</label><select id="ville"></select></div></div>
 <div class="champ"><svg class="ico" aria-hidden="true"><use href="#i-train"/></svg><div><label for="arr">Mon train arrive à</label><select id="arr"></select></div></div>
-<div class="champ regle"><div><div class="ligne2"><label for="tot">Voiture et train</label><span id="totv" aria-hidden="true">60 min</span></div><input id="tot" type="range" min="20" max="80" step="5" value="60"></div></div>
-<button class="btn" id="voir">Voir la liste</button>
-</div>
-<div class="affinage"><details class="plus" id="plus"><summary><svg class="ico" aria-hidden="true"><use href="#i-retour"/></svg><span>Affiner : prix, écoles, commerces, gare<span id="actifs"></span></span></summary>
-<div class="affiner">
-<div class="champ"><svg class="ico" aria-hidden="true"><use href="#i-maison"/></svg><div><label for="bien">Je cherche</label><select id="bien"><option value="maison">Une maison</option><option value="appartement">Un appartement</option></select></div></div>
-<div class="champ"><svg class="ico" aria-hidden="true"><use href="#i-prix"/></svg><div><label for="prix">Prix au m², au plus</label><select id="prix" aria-describedby="notep"><option value="">Sans limite</option><option value="1000">1 000 €</option><option value="1500">1 500 €</option><option value="2000">2 000 €</option><option value="2500">2 500 €</option><option value="3000">3 000 €</option><option value="3500">3 500 €</option><option value="4000">4 000 €</option><option value="5000">5 000 €</option><option value="6000">6 000 €</option><option value="8000">8 000 €</option></select></div></div>
-<p id="notep" class="petit doux"></p>
-<div class="champ"><svg class="ico" aria-hidden="true"><use href="#i-voiture"/></svg><div><label for="car">Voiture, au plus</label><select id="car"><option value="20">20 min</option><option value="15">15 min</option><option value="10">10 min</option><option value="5">5 min</option></select></div></div>
-<div class="champ"><svg class="ico" aria-hidden="true"><use href="#i-train"/></svg><div><label for="gare">Gare de départ</label><select id="gare"><option value="">Toutes les gares</option></select></div></div>
-<label class="case" for="corr"><input id="corr" type="checkbox">Trains directs seulement</label>
-<fieldset class="equip"><legend>Il me faut</legend><label class="case"><input type="checkbox" name="eq" value="0">École</label><label class="case"><input type="checkbox" name="eq" value="1">Collège</label><label class="case"><input type="checkbox" name="eq" value="2">Supermarché</label><label class="case"><input type="checkbox" name="eq" value="3">Épicerie</label><label class="case"><input type="checkbox" name="eq" value="4">Boulangerie</label><label class="case"><input type="checkbox" name="eq" value="5">Médecin</label><label class="case"><input type="checkbox" name="eq" value="6">Pharmacie</label><label class="case"><input type="checkbox" name="eq" value="7">Crèche</label></fieldset>
-<div class="champ"><svg class="ico" aria-hidden="true"><use href="#i-sac"/></svg><div><label for="loin">Ces équipements sont</label><select id="loin"><option value="0">Dans la commune</option><option value="3">À 3 km ou moins</option><option value="5">À 5 km ou moins</option><option value="10">À 10 km ou moins</option></select></div></div>
-</div></details>
-<button type="button" class="btn second" id="sans" hidden><svg class="ico" aria-hidden="true"><use href="#i-croix"/></svg>Enlever tous les critères</button></div>
+<div class="champ regle"><div><div class="ligne2"><label for="tot">Voiture et train</label><output id="v-t" class="valeur" aria-hidden="true">60 min</output></div><input id="tot" type="range" data-k="t" min="20" max="80" step="5" value="60"></div></div>
 </form>
 <p id="dit" class="sr" role="status"></p>
 <noscript><p class="texte">La carte a besoin de JavaScript. Sans lui, les listes restent disponibles, ville par ville, en tableaux CSV : par exemple <a href="villes/lyon/communes.csv" download>les communes autour de Lyon (CSV)</a>.</p></noscript>
 
+<div class="barre">
+<button type="button" class="btn" id="ouvrirfiltres"><svg class="ico" aria-hidden="true"><use href="#i-filtre"/></svg>Filtres <b class="nbcriteres" hidden></b></button>
+<p id="compte" aria-hidden="true"></p>
+</div>
+
 <div class="vue">
-<section class="carte" aria-labelledby="tcarte">
-<h2 id="tcarte" class="sr">Carte</h2>
-<ul class="legende" aria-label="Légende : voiture et train">
-<li><i class="c1"></i>30 min ou moins</li><li><i class="c2"></i>31 à 45 min</li><li><i class="c3"></i>46 à 60 min</li><li id="lc4" hidden><i class="c4"></i>Plus de 60 min</li><li><i class="z"></i>Hors de vos réglages</li><li><i class="g"></i>Gare</li><li><i class="a"></i>Votre arrivée</li>
-</ul>
-<p id="aidecarte" class="sr">Au clavier : flèches pour se déplacer, plus et moins pour zoomer. La liste, juste après, donne les mêmes informations que la carte.</p>
-<div id="map" role="region" aria-label="Carte interactive des villes, des villages et des gares" aria-describedby="aidecarte"></div>
+<section id="filtres" tabindex="-1" aria-labelledby="tfiltres">
+<div class="tetefiltres"><h2 id="tfiltres">Filtres</h2><button type="button" class="btn texte sans" hidden>Tout effacer</button><button type="button" class="btn rond" id="fermerfiltres"><svg class="ico" aria-hidden="true"><use href="#i-croix"/></svg><span class="sr">Fermer les filtres</span></button></div>
+<details class="bloc" data-g="bien" open><summary><h3><svg class="ico" aria-hidden="true"><use href="#i-prix"/></svg><span>Le bien et le budget<span class="sr"> : </span><small>Prix, surface, pièces, prêt</small></span></h3><b class="compte" hidden></b><svg class="ico" aria-hidden="true"><use href="#i-retour"/></svg></summary>
+<div class="dedans">
+<fieldset class="groupe "><legend>Type de bien</legend><div class="segments"><label><input type="radio" name="bien" data-k="bien" value="m" checked><span>Maison</span></label><label><input type="radio" name="bien" data-k="bien" value="a"><span>Appartement</span></label></div></fieldset>
+<fieldset class="groupe serre"><legend>Nombre de pièces</legend><div class="segments"><label><input type="radio" name="pi" data-k="pi" value="0" checked><span></span></label><label><input type="radio" name="pi" data-k="pi" value="1"><span></span></label><label><input type="radio" name="pi" data-k="pi" value="2"><span></span></label><label><input type="radio" name="pi" data-k="pi" value="3"><span></span></label><label><input type="radio" name="pi" data-k="pi" value="4"><span></span></label></div></fieldset>
+<div data-plage="bud"></div>
+<details class="pret"><summary><svg class="ico" aria-hidden="true"><use href="#i-calcul"/></svg>Calculer mon budget avec un prêt</summary>
+<div class="calcul">
+<label>Revenus nets du foyer, par mois (€)<input id="p-rev" type="text" inputmode="numeric" autocomplete="off"></label>
+<label>Crédits en cours, par mois (€)<input id="p-cre" type="text" inputmode="numeric" autocomplete="off"></label>
+<label>Apport (€)<input id="p-app" type="text" inputmode="numeric" autocomplete="off"></label>
+<label>Durée du prêt<select id="p-dur"><option value="10">10 ans</option><option value="15">15 ans</option><option value="20">20 ans</option><option value="25" selected>25 ans</option></select></label>
+<label>Taux, assurance comprise (%)<input id="p-taux" type="text" inputmode="decimal" autocomplete="off" value="4,2" aria-describedby="p-note"></label>
+<div id="p-dit" class="encart" role="status"></div>
+<button type="button" class="btn second" id="p-ok" hidden>Utiliser ce budget</button>
+<p id="p-note" class="petit doux">Estimation, ni offre ni conseil. Elle retient 35 % des revenus au plus pour tous vos crédits, et 8 % de frais de notaire dans l'ancien. Début janvier 2027, les taux moyens tournent autour de 3,8 % sur 20 ans et 3,9 % sur 25 ans, avant assurance. Vos revenus ne quittent pas cet appareil.</p>
+</div></details>
+<div data-plage="m2"></div>
+<div data-plage="surf"></div>
+<div data-plage="ter"></div>
+<p id="noteprix" class="petit doux"></p>
+</div></details>
+<details class="bloc" data-g="nature"><summary><h3><svg class="ico" aria-hidden="true"><use href="#i-arbre"/></svg><span>Nature<span class="sr"> : </span><small>Forêt, lac, sentiers, mer</small></span></h3><b class="compte" hidden></b><svg class="ico" aria-hidden="true"><use href="#i-retour"/></svg></summary>
+<div class="dedans">
+<div class="champ"><svg class="ico" aria-hidden="true"><use href="#i-arbre"/></svg><div><label for="foret">Forêt publique</label><select id="foret" data-k="foret"><option value="">Peu importe</option><option value="1">1 km ou moins</option><option value="2">2 km ou moins</option><option value="5">5 km ou moins</option><option value="10">10 km ou moins</option></select></div></div>
+<div class="regle"><div class="ligne2"><label for="bois"><svg class="ico" aria-hidden="true"><use href="#i-arbre"/></svg>Part boisée de la commune</label><output id="v-bois" class="valeur" aria-hidden="true"></output></div><input id="bois" type="range" data-k="bois" min="0" max="60" step="10" value="0"></div>
+<div class="champ"><svg class="ico" aria-hidden="true"><use href="#i-eau"/></svg><div><label for="lac">Lac, étang ou plan d'eau</label><select id="lac" data-k="lac"><option value="">Peu importe</option><option value="2">2 km ou moins</option><option value="5">5 km ou moins</option><option value="10">10 km ou moins</option><option value="20">20 km ou moins</option></select></div></div>
+<div class="regle"><div class="ligne2"><label for="sen"><svg class="ico" aria-hidden="true"><use href="#i-sentier"/></svg>Sentiers balisés à 5 km ou moins</label><output id="v-sen" class="valeur" aria-hidden="true"></output></div><input id="sen" type="range" data-k="sen" min="0" max="100" step="10" value="0"></div>
+<div class="champ"><svg class="ico" aria-hidden="true"><use href="#i-eau"/></svg><div><label for="mer">Mer</label><select id="mer" data-k="mer"><option value="">Peu importe</option><option value="5">5 km ou moins</option><option value="10">10 km ou moins</option><option value="20">20 km ou moins</option><option value="30">30 km ou moins</option></select></div></div>
+<p class="petit doux">Distances à vol d'oiseau depuis la mairie. Certaines rives et certains bois sont privés ou fermés au public.</p>
+</div></details>
+<details class="bloc" data-g="acces"><summary><h3><svg class="ico" aria-hidden="true"><use href="#i-avion"/></svg><span>Aéroport et ski<span class="sr"> : </span><small>Temps de route</small></span></h3><b class="compte" hidden></b><svg class="ico" aria-hidden="true"><use href="#i-retour"/></svg></summary>
+<div class="dedans">
+<div class="champ"><svg class="ico" aria-hidden="true"><use href="#i-avion"/></svg><div><label for="aero">Aéroport en voiture</label><select id="aero" data-k="aero"><option value="">Peu importe</option><option value="20">20 min ou moins</option><option value="30">30 min ou moins</option><option value="45">45 min ou moins</option><option value="60">1 h ou moins</option><option value="90">1 h 30 ou moins</option></select></div></div>
+<label class="case"><input type="checkbox" data-k="grand">Grands aéroports seulement</label>
+<div class="champ"><svg class="ico" aria-hidden="true"><use href="#i-ski"/></svg><div><label for="ski">Station de ski en voiture</label><select id="ski" data-k="ski"><option value="">Peu importe</option><option value="30">30 min ou moins</option><option value="45">45 min ou moins</option><option value="60">1 h ou moins</option><option value="90">1 h 30 ou moins</option><option value="120">2 h ou moins</option></select></div></div>
+<p id="sansski" class="encart petit" hidden>Aucune station de ski à 2 h de route ou moins ici.</p>
+<p class="petit doux">Temps de route sans bouchons ni neige. Un grand aéroport accueille au moins un million de passagers par an. Stations françaises d'au moins 10 km de pistes.</p>
+</div></details>
+<details class="bloc" data-g="commune"><summary><h3><svg class="ico" aria-hidden="true"><use href="#i-commune"/></svg><span>La commune<span class="sr"> : </span><small>Habitants, écoles, commerces</small></span></h3><b class="compte" hidden></b><svg class="ico" aria-hidden="true"><use href="#i-retour"/></svg></summary>
+<div class="dedans">
+<fieldset class="groupe"><legend>Habitants</legend><label class="case"><input type="checkbox" data-k="pop" value="0">Moins de 2 000</label><label class="case"><input type="checkbox" data-k="pop" value="1">De 2 000 à 10 000</label><label class="case"><input type="checkbox" data-k="pop" value="2">Plus de 10 000</label></fieldset>
+<div class="champ"><svg class="ico" aria-hidden="true"><use href="#i-commune"/></svg><div><label for="dpt">Département</label><select id="dpt" data-k="dpt"><option value="">Tous</option></select></div></div>
+<fieldset class="groupe equip"><legend>Il me faut</legend><label class="case"><input type="checkbox" data-k="eq" value="0">École</label><label class="case"><input type="checkbox" data-k="eq" value="1">Collège</label><label class="case"><input type="checkbox" data-k="eq" value="2">Supermarché</label><label class="case"><input type="checkbox" data-k="eq" value="3">Épicerie</label><label class="case"><input type="checkbox" data-k="eq" value="4">Boulangerie</label><label class="case"><input type="checkbox" data-k="eq" value="5">Médecin</label><label class="case"><input type="checkbox" data-k="eq" value="6">Pharmacie</label><label class="case"><input type="checkbox" data-k="eq" value="7">Crèche</label></fieldset>
+<div class="champ"><svg class="ico" aria-hidden="true"><use href="#i-sac"/></svg><div><label for="loin">Ces équipements sont</label><select id="loin" data-k="loin"><option value="0">Dans la commune</option><option value="3">À 3 km ou moins</option><option value="5">À 5 km ou moins</option><option value="10">À 10 km ou moins</option></select></div></div>
+</div></details>
+<details class="bloc" data-g="trajet"><summary><h3><svg class="ico" aria-hidden="true"><use href="#i-train"/></svg><span>Gare et trains<span class="sr"> : </span><small>Voiture, directs, départs</small></span></h3><b class="compte" hidden></b><svg class="ico" aria-hidden="true"><use href="#i-retour"/></svg></summary>
+<div class="dedans">
+<fieldset class="groupe serre"><legend>Voiture jusqu'à la gare, au plus</legend><div class="segments"><label><input type="radio" name="car" data-k="car" value="5"><span>5 min</span></label><label><input type="radio" name="car" data-k="car" value="10"><span>10 min</span></label><label><input type="radio" name="car" data-k="car" value="15"><span>15 min</span></label><label><input type="radio" name="car" data-k="car" value="20" checked><span>20 min</span></label></div></fieldset>
+<div class="champ"><svg class="ico" aria-hidden="true"><use href="#i-train"/></svg><div><label for="gare">Gare de départ</label><select id="gare" data-k="gare"><option value="">Toutes les gares</option></select></div></div>
+<div class="champ"><svg class="ico" aria-hidden="true"><use href="#i-horloge"/></svg><div><label for="dep">Trains le matin</label><select id="dep" data-k="dep"><option value="0">Peu importe</option><option value="4">4 départs ou plus</option><option value="8">8 départs ou plus</option><option value="12">12 départs ou plus</option><option value="20">20 départs ou plus</option></select></div></div>
+<label class="case"><input type="checkbox" data-k="dir">Trains directs seulement</label>
+</div></details>
+<div class="piedfiltres"><button type="button" class="btn texte sans" hidden>Tout effacer</button><button type="button" class="btn" id="voir">Voir la liste</button></div>
 </section>
+<div id="voile"></div>
 
 <section id="resultats" tabindex="-1" aria-labelledby="res">
 <div id="liste">
 <h2 id="res" tabindex="-1">Chargement…</h2>
-<p class="doux petit" id="source"></p>
+<ul id="criteres" class="puces" aria-label="Critères choisis" hidden></ul>
 <div id="info" class="encart" hidden></div>
 <div class="outils">
 <div class="champ"><svg class="ico" aria-hidden="true"><use href="#i-recherche"/></svg><div><label for="q">Nom ou code postal</label><input id="q" type="search" autocomplete="off"></div></div>
-<div class="champ"><div><label for="tri">Trier par</label><select id="tri"><option value="t">Temps total</option><option value="d">Temps de voiture</option><option value="prix">Prix au m²</option><option value="pop">Nombre d'habitants</option><option value="nom">Nom</option></select></div></div>
+<div class="champ"><div><label for="tri">Trier par</label><select id="tri"></select></div></div>
 </div>
 <ol id="ligne" class="ligne" role="list"></ol>
 <div id="vide" class="encart" hidden><p id="pourquoi"></p><button type="button" class="btn second" id="elargir"></button></div>
-<div class="actions"><button type="button" class="btn second" id="more" hidden>Afficher la suite</button><button type="button" class="btn texte" id="copy">Copier la liste</button><button type="button" class="btn texte" id="raz" hidden>Effacer les réglages</button></div>
+<div class="actions"><button type="button" class="btn second" id="more" hidden>Afficher la suite</button><button type="button" class="btn texte" id="partager"><svg class="ico" aria-hidden="true"><use href="#i-lien"/></svg>Copier le lien de cette recherche</button><button type="button" class="btn texte" id="exporter"><svg class="ico" aria-hidden="true"><use href="#i-fichier"/></svg>Télécharger cette liste (CSV)</button></div>
+<p class="doux petit" id="source">Horaires du mardi 12 janvier 2027, d'après les fichiers des transporteurs, publiés entre le 30 décembre 2026 et le 2 janvier 2027.</p>
 </div>
 <div id="fiche" hidden></div>
 </section>
+
+<section class="carte" aria-labelledby="tcarte">
+<h2 id="tcarte" class="sr">Carte</h2>
+<div class="tetecarte">
+<div class="couleurs"><label for="mode">Couleurs de la carte</label><select id="mode"></select></div>
+<ul class="legende" id="legende" aria-label="Légende de la carte"></ul>
 </div>
+<p id="aidecarte" class="sr">Au clavier : flèches pour se déplacer, plus et moins pour zoomer. La liste, juste avant, donne les mêmes informations que la carte.</p>
+<div id="map" role="region" aria-label="Carte interactive des villes, des villages et des gares" aria-describedby="aidecarte"></div>
+<div id="apercu" hidden></div>
+</section>
+</div>
+
+<section id="selection" tabindex="-1" aria-labelledby="tselection" hidden></section>
 
 <section class="texte" id="methode" tabindex="-1" aria-labelledby="tmethode">
 <h2 id="tmethode">Mode d'emploi</h2>
 <dl>
-<div><dt>Que valent les minutes de voiture ?</dt><dd>C'est une durée maximale, par palier de 5 min, de la mairie à la gare et sans bouchons. Un second calcul donne parfois 2 à 4 min de plus, et jusqu'à 9 min dans l'arrière-pays niçois. Un hameau éloigné du bourg peut dépasser 20 min.</dd></div>
+<div><dt>Que valent les minutes de voiture ?</dt><dd>C'est une durée maximale, par palier de 5 min, de la mairie à la gare et sans bouchons. Un second calcul donne parfois 2 à 4 min de plus, et jusqu'à 9 min dans l'arrière-pays niçois. Un hameau éloigné du bourg peut dépasser 20 min.</dd></div>
 <div><dt>Et les minutes de train ?</dt><dd id="mtrain"></dd></div>
 <div><dt>Que faut-il ajouter ?</dt><dd>Le stationnement, l'attente sur le quai et la marche jusqu'à votre travail.</dd></div>
 <div><dt>Pourquoi cette gare et pas une autre ?</dt><dd>C'est le meilleur compromis, avec la voiture comptée une fois et demie. Chaque fiche donne aussi les autres gares.</dd></div>
-<div><dt>Quelles gares sont retenues ?</dt><dd>Celles à 60 min de train ou moins de votre arrivée, avec au moins deux départs utiles le matin. <span id="mexcl"></span></dd></div>
-<div><dt>D'où viennent les prix ?</dt><dd>Des ventes enregistrées par l'État de juillet 2021 à juin 2026. Nous affichons le prix médian : la moitié des biens s'est vendue moins cher, l'autre moitié plus cher. Il faut au moins 5 ventes. L'Alsace et la Moselle ne publient pas ces prix.</dd></div>
+<div><dt>Quelles gares sont retenues ?</dt><dd>Celles à 60 min de train ou moins de votre arrivée, avec au moins deux départs utiles le matin. <span id="mexcl"></span></dd></div>
+<div><dt>D'où viennent les prix ?</dt><dd>Des ventes enregistrées par l'État. Le prix habituel est le prix médian des maisons ou des appartements vendus de 2021 à 2025 : la moitié s'est vendue moins cher, l'autre moitié plus cher. Le prix au m² va de juillet 2021 à juin 2026. Il faut au moins 5 ventes. L'Alsace et la Moselle ne publient pas ces prix.</dd></div>
+<div><dt>Que fait le filtre de budget ?</dt><dd>Il garde les communes où le prix habituel entre dans votre budget. Avec un maximum de 300 000 €, au moins la moitié des biens vendus y ont donc coûté 300 000 € ou moins. Ailleurs, des biens moins chers existent aussi, mais ils sont plus rares. La surface et le terrain suivent la même règle.</dd></div>
+<div><dt>D'où viennent les forêts, les lacs et les sentiers ?</dt><dd>Des cartes de l'IGN et d'OpenStreetMap. Nous comptons les forêts publiques de 25 hectares ou plus, les plans d'eau nommés de 10 hectares ou plus, et les kilomètres de sentiers balisés à 5 km ou moins de la mairie. Les distances sont à vol d'oiseau. Certaines rives et certains bois sont privés ou fermés au public.</dd></div>
+<div><dt>Et la route vers l'aéroport ou le ski ?</dt><dd>Ce sont des durées maximales en voiture, depuis la mairie, sans bouchons ni neige. Nous comptons les aéroports français d'au moins 90 000 passagers par an, plus Genève, et les stations françaises d'au moins 10 km de pistes. Le ski est mesuré jusqu'au pied de la remontée la plus basse : vérifiez l'enneigement et l'ouverture.</dd></div>
 <div><dt>D'où viennent les écoles et les commerces ?</dt><dd>De l'Insee, qui compte les équipements de chaque commune. Les nombres datent du 1er janvier 2025 : un commerce a pu ouvrir ou fermer depuis. Quand une commune n'a pas un équipement, nous indiquons la commune la plus proche qui en a un, avec la distance à vol d'oiseau entre les deux mairies. Par la route, c'est plus long.</dd></div>
-<div><dt>Puis-je garder la liste ?</dt><dd>Oui : <a id="csv" href="villes/lyon/communes.csv" download>télécharger la liste</a>. Elle contient toutes les communes, sans vos réglages.</dd></div>
+<div><dt>Puis-je garder la liste ?</dt><dd>Oui : <a id="csv" href="villes/lyon/communes.csv" download>télécharger la liste</a>. Elle contient toutes les communes, sans vos critères. Pour n'avoir que vos résultats, utilisez le bouton sous la liste.</dd></div>
+<div><dt>Où va ma sélection ?</dt><dd>Nulle part : elle reste dans ce navigateur, sur cet appareil. Elle n'est transmise que si vous envoyez son lien. Vos revenus, eux, ne sont ni enregistrés ni mis dans le lien.</dd></div>
 </dl>
 </section>
 
@@ -111,12 +169,14 @@
 <footer>
 <img class="frise" src="paysages/nuit.svg" alt="" width="400" height="206">
 <div>
-<p>Sources : <a href="https://data.sncf.com/">SNCF Open Data</a> (ODbL), horaires via <a href="https://transitous.org/sources/">Transitous</a>, routes et zones <a href="https://geoservices.ign.fr/">IGN Géoplateforme</a>, communes <a href="https://geo.api.gouv.fr/">geo.api.gouv.fr</a>, prix <a href="https://www.data.gouv.fr/datasets/statistiques-dvf">Statistiques DVF</a> (data.gouv.fr et DGFiP), équipements <a href="https://www.insee.fr/fr/metadonnees/source/serie/s1161">Insee</a> (1er janvier 2025), © <a href="https://www.openstreetmap.org/copyright">contributeurs OpenStreetMap</a>, carte affichée avec <a href="https://leafletjs.com/">Leaflet</a>. Données relevées entre le 31 décembre 2026 et le 1er janvier 2027.</p>
-<p>Pied-à-TER est un projet libre de <a href="https://github.com/SooMzt">SooMzt</a>. Vous pouvez le réutiliser : code, textes et dessins sous <a href="https://github.com/SooMzt/pied-a-ter/blob/main/LICENSE">licence MIT</a>, données sous <a href="https://github.com/SooMzt/pied-a-ter/blob/main/DONNEES.md">licence ODbL</a>.</p>
+<p>Sources : gares, voies et horaires <a href="https://data.sncf.com/">SNCF Open Data</a> (ODbL), horaires <a href="https://transport.data.gouv.fr/datasets/zou">Transdev Rail Sud Intermétropole</a>, routes et zones <a href="https://geoservices.ign.fr/">IGN Géoplateforme</a>, communes <a href="https://geo.api.gouv.fr/">geo.api.gouv.fr</a>, prix <a href="https://www.data.gouv.fr/datasets/statistiques-dvf">Statistiques DVF</a> et <a href="https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres-geolocalisees">ventes géolocalisées</a> (data.gouv.fr et DGFiP), forêts et plans d'eau IGN, stations de ski <a href="https://openskimap.org/">OpenSkiMap</a>, trafic des aéroports DGAC, équipements <a href="https://www.insee.fr/fr/metadonnees/source/serie/s1161">Insee</a> (1er janvier 2025), © <a href="https://www.openstreetmap.org/copyright">contributeurs OpenStreetMap</a>, carte affichée avec <a href="https://leafletjs.com/">Leaflet</a>. Données relevées entre le 31 décembre 2026 et le 2 janvier 2027.</p>
+<p>Contient des informations des <a href="https://transport.data.gouv.fr/datasets/reseau-urbain-et-interurbain-dile-de-france-mobilites">Réseaux urbains et interurbains d'Île-de-France Mobilités</a> et du <a href="https://transport.data.gouv.fr/datasets/horaires-theoriques-du-reseau-transports-en-commun-lyonnais">Réseau urbain TCL</a> (SYTRAL Mobilités), mises à disposition aux conditions de la <a href="https://data.grandlyon.com/portail/fr/assets/licences/Licence_mobilit%C3%A9s_V_02_2021.pdf">Licence Mobilités</a>.</p>
+<p>Pied-à-TER est un projet libre de <a href="https://github.com/SooMzt">SooMzt</a>. Vous pouvez le réutiliser : code, textes et dessins sous <a href="https://github.com/SooMzt/pied-a-ter/blob/main/LICENSE">licence MIT</a>, données sous <a href="https://github.com/SooMzt/pied-a-ter/blob/main/DONNEES.md">licence ODbL</a>.</p>
 <p>Projet personnel, sans lien avec la SNCF, les réseaux de transport ou l'IGN. Vérifiez les horaires avant de décider. <a href="https://github.com/SooMzt/pied-a-ter">Code et données sur GitHub</a>.</p>
 </div>
 </footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" integrity="sha384-NElt3Op+9NBMCYaef5HxeJmU4Xeard/Lku8ek6hoPTvYkQPh3zLIrJP7KiRocsxO" crossorigin="anonymous"></script>
-<script src="app.js?v=18"></script>
+<nav class="onglets" aria-label="Vues"><button type="button" data-vue="liste" aria-current="true"><svg class="ico" aria-hidden="true"><use href="#i-liste"/></svg>Liste</button><button type="button" data-vue="carte"><svg class="ico" aria-hidden="true"><use href="#i-carte"/></svg>Carte</button><button type="button" data-vue="selection"><svg class="ico" aria-hidden="true"><use href="#i-marque"/></svg>Sélection <b class="nbsel"></b></button></nav>
+<script type="module" src="js/app.js?v=20"></script>
 </body>
 </html>

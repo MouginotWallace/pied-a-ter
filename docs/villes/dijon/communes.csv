@@ -1,622 +1,622 @@
-﻿Commune;Code postal;Département;Habitants;Gare conseillée;Voiture (min max);Gare vers Dijon (min);Voiture + train (min max);Trajet;Départs utiles le matin;Autres gares à 20 min ou moins;Prix médian maison (€/m²);Ventes de maisons;Prix médian appartement (€/m²);Ventes d'appartements;Écoles;Collèges;Supermarchés;Épiceries et supérettes;Boulangeries;Médecins généralistes;Pharmacies;Crèches
-Ouges;21600;21;1402;Ouges;5;8;13;direct;3;Saulon (10 min), Gevrey-Chambertin (20 min), Longecourt-en-Plaine (20 min);2847;34;2908;9;2;0;0;1;1;0;0;0
-Genlis;21110;21;5093;Genlis;5;12;17;direct;4;Collonges-lès-Premières (10 min), Saulon (20 min), Longecourt-en-Plaine (20 min), Aiserey (20 min);2181;209;1631;92;4;1;3;1;5;12;3;1
-Bretenière;21110;21;959;Saulon;5;13;18;direct;3;Ouges (10 min), Longecourt-en-Plaine (15 min), Genlis (20 min), Aiserey (20 min);2708;50;;0;2;0;1;0;0;0;0;0
-Brochon;21220;21;664;Gevrey-Chambertin;10;8;18;direct;4;Vougeot - Gilly-lès-Cîteaux (15 min), Ouges (20 min);3013;15;;1;2;1;2;0;0;0;0;1
-Chambolle-Musigny;21220;21;264;Vougeot - Gilly-lès-Cîteaux;5;13;18;direct;4;Gevrey-Chambertin (15 min), Nuits-Saint-Georges (15 min);1689;24;;1;0;0;0;0;0;0;0;1
-Fixin;21220;21;701;Gevrey-Chambertin;10;8;18;direct;4;Vougeot - Gilly-lès-Cîteaux (15 min), Ouges (20 min);2905;34;;0;1;0;0;0;0;0;0;0
-Fénay;21600;21;1708;Ouges;10;8;18;direct;3;Gevrey-Chambertin (15 min), Saulon (15 min), Vougeot - Gilly-lès-Cîteaux (20 min), Longecourt-en-Plaine (20 min), Nuits-Saint-Georges (20 min);2634;102;;3;2;0;0;1;0;1;0;0
-Gevrey-Chambertin;21220;21;2917;Gevrey-Chambertin;10;8;18;direct;4;Vougeot - Gilly-lès-Cîteaux (10 min), Ouges (20 min), Nuits-Saint-Georges (20 min);2650;93;2405;112;2;0;1;2;2;5;2;2
-Gilly-lès-Cîteaux;21640;21;727;Vougeot - Gilly-lès-Cîteaux;5;13;18;direct;4;Gevrey-Chambertin (15 min), Nuits-Saint-Georges (15 min), Longecourt-en-Plaine (20 min);2657;32;;1;1;0;0;0;1;1;0;0
-Longvic;21600;21;8896;Ouges;10;8;18;direct;3;Saulon (15 min), Gevrey-Chambertin (20 min);2669;204;2236;345;6;1;1;0;9;9;3;6
-Morey-Saint-Denis;21220;21;597;Gevrey-Chambertin;10;8;18;direct;4;Vougeot - Gilly-lès-Cîteaux (10 min), Nuits-Saint-Georges (20 min);2000;29;;2;2;0;0;0;1;0;0;0
-Ruffey-lès-Echirey;21490;21;1385;Ruffey-lès-Echirey;5;13;18;direct;2;Bretigny - Norges (10 min), Saint-Julien - Clénay (15 min);2920;53;3018;6;2;0;0;0;0;1;0;1
-Saint-Philibert;21220;21;544;Gevrey-Chambertin;10;8;18;direct;4;Vougeot - Gilly-lès-Cîteaux (10 min), Saulon (15 min), Ouges (20 min), Longecourt-en-Plaine (20 min), Nuits-Saint-Georges (20 min);2602;22;;0;1;0;0;0;0;0;0;0
-Saulon-la-Chapelle;21910;21;1031;Saulon;5;13;18;direct;3;Gevrey-Chambertin (15 min), Ouges (15 min), Longecourt-en-Plaine (15 min), Aiserey (20 min);2683;47;;4;2;0;0;0;1;1;1;0
-Saulon-la-Rue;21910;21;701;Ouges;10;8;18;direct;3;Saulon (10 min), Gevrey-Chambertin (15 min), Longecourt-en-Plaine (15 min), Vougeot - Gilly-lès-Cîteaux (20 min), Aiserey (20 min);2745;29;;1;1;0;0;0;0;0;0;1
-Thorey-en-Plaine;21110;21;1176;Ouges;10;8;18;direct;3;Saulon (10 min), Longecourt-en-Plaine (10 min), Genlis (20 min), Aiserey (15 min);2577;55;2114;7;2;0;0;0;2;3;1;1
-Vougeot;21640;21;150;Vougeot - Gilly-lès-Cîteaux;5;13;18;direct;4;Gevrey-Chambertin (15 min), Nuits-Saint-Georges (15 min);2449;10;;1;0;0;0;0;0;1;0;0
-Bretigny;21490;21;922;Bretigny - Norges;5;17;22;direct;2;Ruffey-lès-Echirey (10 min), Saint-Julien - Clénay (10 min), Gemeaux (20 min);2753;45;2175;5;1;0;0;0;1;0;0;0
-Clénay;21490;21;891;Bretigny - Norges;5;17;22;direct;2;Saint-Julien - Clénay (5 min), Ruffey-lès-Echirey (10 min), Gemeaux (20 min);2867;35;;0;1;0;0;0;0;0;0;0
-Fauverney;21110;21;651;Genlis;10;12;22;direct;4;Saulon (15 min), Ouges (20 min), Longecourt-en-Plaine (20 min), Aiserey (20 min), Collonges-lès-Premières (20 min);2441;27;;1;1;0;0;0;0;1;0;0
-Izier;21110;21;783;Genlis;10;12;22;direct;4;Saulon (20 min), Collonges-lès-Premières (20 min);2443;19;;0;1;0;0;0;0;0;0;0
-Labergement-Foigney;21110;21;375;Genlis;10;12;22;direct;4;Collonges-lès-Premières (15 min);2114;17;;0;1;0;0;0;0;0;0;0
-Longeault-Pluvault;21110;21;1174;Genlis;10;12;22;direct;4;Collonges-lès-Premières (5 min), Auxonne (15 min);2250;73;;3;4;0;0;0;2;1;1;0
-Longecourt-en-Plaine;21110;21;1177;Longecourt-en-Plaine;5;17;22;direct;3;Genlis (15 min), Saulon (15 min), Aiserey (10 min), Ouges (20 min), Collonges-lès-Premières (20 min), Brazey-en-Plaine (20 min);2554;68;;3;1;0;0;0;1;0;0;0
-Nuits-Saint-Georges;21700;21;5235;Nuits-Saint-Georges;5;17;22;direct;4;Vougeot - Gilly-lès-Cîteaux (10 min), Gevrey-Chambertin (20 min), Corgoloin (15 min);2393;204;1952;172;5;1;3;4;7;8;3;1
-Saint-Julien;21490;21;1864;Bretigny - Norges;5;17;22;direct;2;Saint-Julien - Clénay (5 min), Ruffey-lès-Echirey (10 min), Gemeaux (20 min);2708;102;1715;5;2;0;0;1;1;5;1;1
-Varanges;21110;21;678;Genlis;10;12;22;direct;4;Saulon (15 min), Ouges (20 min), Longecourt-en-Plaine (15 min), Aiserey (15 min), Collonges-lès-Premières (15 min);2166;32;;1;1;0;0;0;0;0;0;0
-Ahuy;21121;21;1718;Ruffey-lès-Echirey;10;13;23;direct;2;Bretigny - Norges (15 min), Saint-Julien - Clénay (20 min);3131;62;3046;33;1;0;1;2;4;3;0;2
-Asnières-lès-Dijon;21380;21;1310;Ruffey-lès-Echirey;10;13;23;direct;2;Bretigny - Norges (15 min), Saint-Julien - Clénay (20 min), Gemeaux (20 min);3337;48;1500;11;2;0;0;0;1;2;0;1
-Barges;21910;21;652;Saulon;10;13;23;direct;3;Gevrey-Chambertin (15 min), Ouges (15 min), Longecourt-en-Plaine (15 min), Vougeot - Gilly-lès-Cîteaux (20 min), Aiserey (20 min);2875;28;;0;1;0;0;0;0;0;0;0
-Bellefond;21490;21;918;Ruffey-lès-Echirey;10;13;23;direct;2;Bretigny - Norges (10 min), Saint-Julien - Clénay (15 min), Gemeaux (20 min);3031;35;;3;2;0;0;0;0;2;0;0
-Broindon;21220;21;203;Gevrey-Chambertin;15;8;23;direct;4;Saulon (15 min), Vougeot - Gilly-lès-Cîteaux (15 min), Ouges (20 min), Longecourt-en-Plaine (15 min), Aiserey (20 min);2223;6;;0;0;0;0;0;0;0;0;0
-Chambœuf;21220;21;374;Gevrey-Chambertin;15;8;23;direct;4;Vougeot - Gilly-lès-Cîteaux (15 min);2144;22;;0;1;0;0;0;0;0;0;0
-Couchey;21160;21;1103;Gevrey-Chambertin;15;8;23;direct;4;Ouges (20 min), Vougeot - Gilly-lès-Cîteaux (20 min);2638;75;1735;10;1;0;0;0;0;2;1;0
-Flagey-Echézeaux;21640;21;485;Vougeot - Gilly-lès-Cîteaux;10;13;23;direct;4;Gevrey-Chambertin (20 min), Nuits-Saint-Georges (15 min);2574;19;;0;0;0;0;0;0;0;0;0
-Marsannay-la-Côte;21160;21;5433;Gevrey-Chambertin;15;8;23;direct;4;Ouges (15 min), Vougeot - Gilly-lès-Cîteaux (20 min);2530;304;2362;26;4;1;2;2;3;6;2;2
-Noiron-sous-Gevrey;21910;21;1134;Saulon;10;13;23;direct;3;Ouges (15 min), Longecourt-en-Plaine (10 min), Gevrey-Chambertin (20 min), Vougeot - Gilly-lès-Cîteaux (20 min), Aiserey (20 min);2632;49;;0;1;0;1;2;2;1;0;0
-Perrigny-lès-Dijon;21160;21;2385;Gevrey-Chambertin;15;8;23;direct;4;Ouges (15 min), Saulon (20 min), Vougeot - Gilly-lès-Cîteaux (20 min), Nuits-Saint-Georges (20 min);2891;76;3023;53;2;0;1;0;3;3;0;0
-Rouvres-en-Plaine;21110;21;1303;Saulon;10;13;23;direct;3;Ouges (15 min), Genlis (15 min), Longecourt-en-Plaine (15 min), Aiserey (20 min), Collonges-lès-Premières (20 min);2494;48;;0;2;0;0;0;1;6;0;0
-Saint-Apollinaire;21850;21;7544;Ruffey-lès-Echirey;10;13;23;direct;2;Ouges (20 min), Bretigny - Norges (15 min), Saint-Julien - Clénay (20 min);2993;266;2963;258;5;0;3;2;7;9;2;4
-Saint-Bernard;21700;21;464;Vougeot - Gilly-lès-Cîteaux;10;13;23;direct;4;Gevrey-Chambertin (20 min), Nuits-Saint-Georges (15 min), Longecourt-en-Plaine (20 min);2320;16;;0;0;0;0;0;0;0;0;0
-Sennecey-lès-Dijon;21800;21;2151;Ouges;15;8;23;direct;3;Gevrey-Chambertin (20 min), Genlis (20 min), Ruffey-lès-Echirey (20 min), Saulon (20 min), Bretigny - Norges (20 min);2661;94;3316;46;2;0;1;1;1;3;1;0
-Varois-et-Chaignot;21490;21;2094;Ruffey-lès-Echirey;10;13;23;direct;2;Bretigny - Norges (15 min), Saint-Julien - Clénay (20 min);2977;115;2909;9;2;0;1;1;1;2;1;0
-Vosne-Romanée;21700;21;328;Vougeot - Gilly-lès-Cîteaux;10;13;23;direct;4;Gevrey-Chambertin (15 min), Nuits-Saint-Georges (10 min), Corgoloin (20 min);1922;20;;2;1;0;0;0;0;0;0;0
-Épernay-sous-Gevrey;21220;21;151;Vougeot - Gilly-lès-Cîteaux;10;13;23;direct;4;Gevrey-Chambertin (15 min), Saulon (15 min), Longecourt-en-Plaine (15 min), Nuits-Saint-Georges (20 min), Aiserey (20 min);2685;11;;0;0;0;0;0;0;0;0;0
-Beaune;21200;21;20352;Beaune;5;19;24;direct;8;Corgoloin (20 min), Meursault (15 min);2674;652;2500;1072;15;3;8;8;33;27;10;5
-Aiserey;21110;21;1500;Aiserey;5;21;26;direct;3;Longecourt-en-Plaine (10 min), Saulon (15 min), Ouges (20 min), Genlis (20 min), Brazey-en-Plaine (15 min), Collonges-lès-Premières (20 min), Saint-Jean-de-Losne (20 min);2268;86;2289;14;2;0;1;0;2;3;1;1
-Agencourt;21700;21;416;Nuits-Saint-Georges;10;17;27;direct;4;Vougeot - Gilly-lès-Cîteaux (15 min), Corgoloin (20 min);2573;22;;0;1;1;0;0;0;0;0;0
-Boncourt-le-Bois;21700;21;270;Nuits-Saint-Georges;10;17;27;direct;4;Vougeot - Gilly-lès-Cîteaux (15 min), Gevrey-Chambertin (20 min), Corgoloin (20 min);2811;8;;0;0;0;0;0;0;1;0;0
-Bressey-sur-Tille;21560;21;1096;Genlis;15;12;27;direct;4;;2581;43;;0;1;0;0;0;0;1;0;0
-Brognon;21490;21;317;Bretigny - Norges;10;17;27;direct;2;Saint-Julien - Clénay (10 min), Ruffey-lès-Echirey (15 min), Gemeaux (20 min);2606;16;;0;1;1;0;0;0;0;0;0
-Cessey-sur-Tille;21110;21;637;Genlis;15;12;27;direct;4;Collonges-lès-Premières (20 min);2293;28;;2;2;0;0;0;1;0;0;0
-Chambeire;21110;21;420;Genlis;15;12;27;direct;4;Collonges-lès-Premières (15 min);2370;17;;0;1;0;0;0;0;0;0;0
-Chaux;21700;21;483;Nuits-Saint-Georges;10;17;27;direct;4;Vougeot - Gilly-lès-Cîteaux (15 min), Corgoloin (15 min);2254;26;;0;0;0;0;0;0;0;0;0
-Corcelles-lès-Cîteaux;21910;21;839;Longecourt-en-Plaine;10;17;27;direct;3;Saulon (15 min), Vougeot - Gilly-lès-Cîteaux (15 min), Gevrey-Chambertin (20 min), Ouges (20 min), Aiserey (15 min);2414;50;;1;2;0;0;0;1;0;0;0
-Flacey;21490;21;219;Bretigny - Norges;10;17;27;direct;2;Saint-Julien - Clénay (10 min), Ruffey-lès-Echirey (15 min), Gemeaux (15 min), Is-sur-Tille (20 min);2432;7;;0;0;0;0;0;0;0;0;0
-Izeure;21110;21;907;Longecourt-en-Plaine;10;17;27;direct;3;Aiserey (10 min), Genlis (20 min), Saulon (20 min), Brazey-en-Plaine (20 min);2427;32;;4;2;0;0;0;0;0;0;0
-Longchamp;21110;21;1171;Genlis;15;12;27;direct;4;Collonges-lès-Premières (15 min);2137;59;;2;2;0;0;0;0;0;0;0
-Magny-sur-Tille;21110;21;874;Genlis;15;12;27;direct;4;Saulon (20 min);2516;42;2911;18;1;0;0;0;1;0;0;0
-Marliens;21110;21;607;Longecourt-en-Plaine;10;17;27;direct;3;Genlis (15 min), Saulon (15 min), Ouges (20 min), Aiserey (15 min), Collonges-lès-Premières (20 min), Brazey-en-Plaine (20 min);2192;22;958;5;1;0;0;0;0;0;0;0
-Norges-la-Ville;21490;21;961;Bretigny - Norges;10;17;27;direct;2;Ruffey-lès-Echirey (15 min), Saint-Julien - Clénay (15 min), Gemeaux (20 min);3153;41;;4;2;0;0;0;0;0;0;0
-Orgeux;21490;21;466;Bretigny - Norges;10;17;27;direct;2;Ruffey-lès-Echirey (15 min), Saint-Julien - Clénay (15 min);2275;20;;0;0;0;0;0;0;0;0;0
-Premeaux-Prissey;21700;21;377;Nuits-Saint-Georges;10;17;27;direct;4;Vougeot - Gilly-lès-Cîteaux (15 min), Corgoloin (10 min);2110;30;;4;0;0;0;0;0;0;0;0
-Quincey;21700;21;495;Nuits-Saint-Georges;10;17;27;direct;4;Vougeot - Gilly-lès-Cîteaux (20 min), Corgoloin (15 min);2547;20;1959;7;0;0;0;0;0;0;0;0
-Tart;21110;21;1517;Genlis;15;12;27;direct;4;Longecourt-en-Plaine (15 min), Saulon (20 min), Aiserey (15 min), Collonges-lès-Premières (15 min), Brazey-en-Plaine (20 min);2385;63;;0;2;0;0;0;0;0;0;0
-Tart-le-Bas;21110;21;241;Genlis;15;12;27;direct;4;Collonges-lès-Premières (10 min), Saulon (20 min), Aiserey (15 min), Longecourt-en-Plaine (20 min), Auxonne (20 min), Brazey-en-Plaine (20 min);2143;11;;0;0;0;0;0;0;0;0;0
-Tellecey;21270;21;143;Genlis;15;12;27;direct;4;Collonges-lès-Premières (20 min);2478;5;;0;0;0;0;0;0;0;0;0
-Chenôve;21300;21;14244;Gevrey-Chambertin;20;8;28;direct;4;Ouges (20 min);2652;236;1315;659;13;2;9;4;9;52;5;5
-Comblanchien;21700;21;608;Corgoloin;5;23;28;direct;6;Nuits-Saint-Georges (10 min), Vougeot - Gilly-lès-Cîteaux (20 min);2016;42;1562;7;2;0;0;0;1;0;0;0
-Corcelles-les-Monts;21160;21;684;Gevrey-Chambertin;20;8;28;direct;4;;2955;53;;3;0;0;0;0;0;0;0;0
-Corgoloin;21700;21;982;Corgoloin;5;23;28;direct;6;Nuits-Saint-Georges (15 min), Beaune (20 min);2038;56;;4;2;0;0;0;0;3;0;2
-Couternon;21560;21;1883;Ruffey-lès-Echirey;15;13;28;direct;2;Bretigny - Norges (20 min), Saint-Julien - Clénay (20 min);2827;61;2689;5;2;0;0;0;0;1;0;1
-Curley;21220;21;142;Vougeot - Gilly-lès-Cîteaux;15;13;28;direct;4;Gevrey-Chambertin (20 min);2492;8;;0;0;0;0;0;0;0;0;0
-Hauteville-lès-Dijon;21121;21;1195;Ruffey-lès-Echirey;15;13;28;direct;2;Bretigny - Norges (20 min);3332;44;;1;2;0;0;0;0;2;0;0
-Messigny-et-Vantoux;21380;21;1720;Ruffey-lès-Echirey;15;13;28;direct;2;Bretigny - Norges (15 min), Saint-Julien - Clénay (20 min), Gemeaux (20 min);3018;79;2827;16;1;0;0;1;1;2;1;0
-Meuilley;21700;21;411;Vougeot - Gilly-lès-Cîteaux;15;13;28;direct;4;Nuits-Saint-Georges (15 min), Corgoloin (20 min);2023;29;;1;0;0;0;0;0;0;0;0
-Neuilly-Crimolois;21800;21;3588;Ouges;20;8;28;direct;3;Genlis (20 min), Ruffey-lès-Echirey (20 min), Saulon (20 min);2717;122;2761;40;3;0;1;0;1;3;1;0
-Reulle-Vergy;21220;21;163;Vougeot - Gilly-lès-Cîteaux;15;13;28;direct;4;Gevrey-Chambertin (20 min), Nuits-Saint-Georges (20 min);1786;9;;0;0;0;0;0;0;0;0;0
-Savigny-le-Sec;21380;21;901;Ruffey-lès-Echirey;15;13;28;direct;2;Bretigny - Norges (15 min), Gemeaux (15 min), Saint-Julien - Clénay (20 min), Is-sur-Tille (20 min);2830;57;;2;2;0;0;0;0;1;0;0
-Savouges;21910;21;370;Saulon;15;13;28;direct;3;Vougeot - Gilly-lès-Cîteaux (15 min), Gevrey-Chambertin (20 min), Ouges (20 min), Longecourt-en-Plaine (15 min), Aiserey (20 min);2253;23;;1;0;0;0;0;0;0;0;0
-Semezanges;21220;21;100;Gevrey-Chambertin;20;8;28;direct;4;Vougeot - Gilly-lès-Cîteaux (20 min);2123;10;;0;0;0;0;0;0;0;0;0
-Valforêt;21220;21;331;Gevrey-Chambertin;20;8;28;direct;4;Vougeot - Gilly-lès-Cîteaux (20 min);2393;18;;0;0;0;0;0;0;0;0;0
-Villars-Fontaine;21700;21;116;Vougeot - Gilly-lès-Cîteaux;15;13;28;direct;4;Nuits-Saint-Georges (15 min), Corgoloin (20 min);2486;8;;0;0;0;0;0;0;0;0;0
-Villebichot;21700;21;403;Vougeot - Gilly-lès-Cîteaux;15;13;28;direct;4;Nuits-Saint-Georges (15 min), Saulon (20 min), Longecourt-en-Plaine (20 min), Aiserey (20 min);2220;16;;0;0;0;0;0;0;0;0;0
-Beire-le-Fort;21110;21;339;Collonges-lès-Premières;5;24;29;direct;2;Genlis (15 min), Auxonne (20 min);2244;18;;0;0;0;0;0;0;0;0;0
-Collonges-et-Premières;21110;21;1067;Collonges-lès-Premières;5;24;29;direct;2;Genlis (15 min), Auxonne (20 min);2333;57;;0;2;0;0;0;0;0;0;0
-Levernois;21200;21;363;Beaune;10;19;29;direct;8;Meursault (20 min);2768;19;;2;1;0;0;0;0;0;0;0
-Pluvet;21110;21;432;Collonges-lès-Premières;5;24;29;direct;2;Genlis (15 min), Auxonne (15 min), Brazey-en-Plaine (20 min);1926;18;;0;1;0;0;0;0;0;0;0
-Ruffey-lès-Beaune;21200;21;740;Beaune;10;19;29;direct;8;Corgoloin (15 min);2782;43;;0;0;0;0;0;1;0;0;1
-Soirans;21110;21;494;Collonges-lès-Premières;5;24;29;direct;2;Genlis (15 min), Auxonne (15 min);1976;23;;0;2;0;0;0;0;0;0;0
-Vignoles;21200;21;907;Beaune;10;19;29;direct;8;Corgoloin (15 min);2609;21;;0;1;0;0;0;0;2;0;0
-Athée;21130;21;815;Auxonne;10;20;30;direct;4;Collonges-lès-Premières (20 min);1742;47;;0;1;0;0;0;0;0;0;0
-Auxonne;21130;21;7581;Auxonne;10;20;30;direct;4;Collonges-lès-Premières (15 min);1810;231;1236;201;6;1;5;3;6;21;5;1
-Marsannay-le-Bois;21380;21;843;Saint-Julien - Clénay;10;20;30;direct;2;Bretigny - Norges (15 min), Ruffey-lès-Echirey (20 min), Gemeaux (15 min), Is-sur-Tille (20 min);2770;44;;0;1;0;0;0;0;1;0;1
-Spoy;21120;21;386;Saint-Julien - Clénay;10;20;30;direct;2;Bretigny - Norges (15 min), Ruffey-lès-Echirey (20 min), Gemeaux (15 min), Is-sur-Tille (20 min);1846;18;;0;2;0;0;0;0;0;0;0
-Tillenay;21130;21;743;Auxonne;10;20;30;direct;4;Collonges-lès-Premières (15 min);2005;30;;0;1;0;0;0;0;0;0;0
-Villers-les-Pots;21130;21;1220;Auxonne;10;20;30;direct;4;Collonges-lès-Premières (15 min);1850;71;;3;1;0;0;0;0;1;0;0
-Aubigny-en-Plaine;21170;21;541;Aiserey;10;21;31;direct;3;Brazey-en-Plaine (10 min), Longecourt-en-Plaine (20 min), Saint-Jean-de-Losne (15 min), Chaugey (20 min), Pagny-le-Château (20 min);1850;28;;0;1;0;0;0;0;0;0;0
-Bessey-lès-Cîteaux;21110;21;679;Aiserey;10;21;31;direct;3;Longecourt-en-Plaine (15 min), Saulon (20 min), Brazey-en-Plaine (15 min), Saint-Jean-de-Losne (20 min);2225;47;;0;2;0;0;0;0;0;0;0
-Brazey-en-Plaine;21470;21;2425;Brazey-en-Plaine;5;26;31;direct;3;Aiserey (15 min), Longecourt-en-Plaine (20 min), Saint-Jean-de-Losne (15 min), Collonges-lès-Premières (20 min), Chaugey (20 min);1933;139;;0;2;1;1;0;2;5;1;1
-Gemeaux;21120;21;974;Gemeaux;5;26;31;direct;2;Saint-Julien - Clénay (15 min), Is-sur-Tille (10 min), Bretigny - Norges (20 min);1875;63;1458;7;2;0;0;0;1;0;0;1
-Échigey;21110;21;316;Aiserey;10;21;31;direct;3;Longecourt-en-Plaine (15 min), Genlis (20 min), Saulon (20 min), Brazey-en-Plaine (15 min), Collonges-lès-Premières (20 min), Saint-Jean-de-Losne (20 min);2245;13;;2;0;0;0;0;0;0;0;0
-Arceau;21310;21;980;Bretigny - Norges;15;17;32;direct;2;Saint-Julien - Clénay (15 min), Ruffey-lès-Echirey (20 min);2785;41;;1;1;0;0;1;0;0;0;0
-Beire-le-Châtel;21310;21;921;Bretigny - Norges;15;17;32;direct;2;Saint-Julien - Clénay (15 min), Ruffey-lès-Echirey (20 min);2441;42;1656;9;2;0;0;0;1;0;0;0
-Binges;21270;21;880;Genlis;20;12;32;direct;4;;2210;46;;1;2;0;0;0;1;0;0;0
-Cirey-lès-Pontailler;21270;21;181;Genlis;20;12;32;direct;4;Collonges-lès-Premières (20 min);2055;17;;0;0;0;0;0;0;0;0;0
-Gerland;21700;21;443;Nuits-Saint-Georges;15;17;32;direct;4;Corgoloin (15 min);2621;24;;0;0;0;0;0;0;0;0;0
-Magny-Montarlot;21130;21;262;Genlis;20;12;32;direct;4;Auxonne (20 min), Collonges-lès-Premières (20 min);2134;19;;0;1;0;0;0;0;0;0;0
-Marey-lès-Fussey;21700;21;87;Nuits-Saint-Georges;15;17;32;direct;4;Vougeot - Gilly-lès-Cîteaux (20 min), Corgoloin (15 min);;;;;0;0;0;0;0;0;0;0
-Pichanges;21120;21;285;Bretigny - Norges;15;17;32;direct;2;Gemeaux (10 min), Saint-Julien - Clénay (15 min), Ruffey-lès-Echirey (20 min), Is-sur-Tille (15 min);1974;21;;0;1;0;0;0;0;0;0;0
-Remilly-sur-Tille;21560;21;1015;Genlis;20;12;32;direct;4;;2754;47;;0;1;0;0;0;0;0;0;0
-Saint-Nicolas-lès-Cîteaux;21700;21;385;Nuits-Saint-Georges;15;17;32;direct;4;Vougeot - Gilly-lès-Cîteaux (20 min), Longecourt-en-Plaine (20 min), Aiserey (20 min), Brazey-en-Plaine (20 min);1665;13;;0;1;1;0;0;1;0;0;0
-Étevaux;21270;21;305;Genlis;20;12;32;direct;4;;1650;19;;0;0;0;0;0;0;0;0;0
-Arc-sur-Tille;21560;21;2584;Ruffey-lès-Echirey;20;13;33;direct;2;Bretigny - Norges (20 min), Saint-Julien - Clénay (20 min);2638;109;2796;95;2;0;1;0;1;4;1;1
-Arcenant;21700;21;518;Vougeot - Gilly-lès-Cîteaux;20;13;33;direct;4;Nuits-Saint-Georges (20 min), Corgoloin (20 min);1914;31;;0;0;0;0;0;0;0;0;0
-Bévy;21220;21;133;Vougeot - Gilly-lès-Cîteaux;20;13;33;direct;4;Nuits-Saint-Georges (20 min);1571;9;;0;0;0;0;0;0;0;0;0
-Chevannes;21220;21;170;Vougeot - Gilly-lès-Cîteaux;20;13;33;direct;4;Nuits-Saint-Georges (20 min), Corgoloin (20 min);1742;16;;0;0;0;0;0;0;0;0;0
-Chevigny-Saint-Sauveur;21800;21;11108;Ruffey-lès-Echirey;20;13;33;direct;2;;2893;250;2798;816;8;1;4;2;5;25;4;2
-Collonges-lès-Bévy;21220;21;93;Vougeot - Gilly-lès-Cîteaux;20;13;33;direct;4;Nuits-Saint-Georges (20 min);1568;9;;0;0;0;0;0;0;0;0;0
-Curtil-Vergy;21220;21;163;Vougeot - Gilly-lès-Cîteaux;20;13;33;direct;4;Nuits-Saint-Georges (20 min);2331;9;;0;0;0;0;0;0;0;0;0
-Daix;21121;21;1515;Ruffey-lès-Echirey;20;13;33;direct;2;Bretigny - Norges (20 min);3406;64;3420;19;1;0;1;0;1;1;0;0
-Fontaine-lès-Dijon;21121;21;9252;Ruffey-lès-Echirey;20;13;33;direct;2;Bretigny - Norges (20 min);3439;344;2684;503;6;0;4;1;4;18;4;5
-L'Étang-Vergy;21220;21;200;Vougeot - Gilly-lès-Cîteaux;20;13;33;direct;4;Nuits-Saint-Georges (20 min);1942;13;;0;1;0;0;0;1;1;0;0
-Ladoix-Serrigny;21550;21;1770;Corgoloin;10;23;33;direct;6;Beaune (15 min), Nuits-Saint-Georges (20 min);2258;77;2164;6;2;0;0;1;1;2;1;1
-Magny-lès-Villers;21700;21;229;Corgoloin;10;23;33;direct;6;Nuits-Saint-Georges (20 min), Beaune (20 min);2529;13;;0;0;0;0;0;0;0;0;0
-Messanges;21220;21;250;Vougeot - Gilly-lès-Cîteaux;20;13;33;direct;4;Nuits-Saint-Georges (20 min), Corgoloin (20 min);2343;18;;0;0;0;0;0;0;1;0;0
-Plombières-lès-Dijon;21370;21;2497;Ruffey-lès-Echirey;20;13;33;direct;2;;2569;117;2664;70;2;0;1;1;0;3;1;1
-Quetigny;21800;21;8971;Ruffey-lès-Echirey;20;13;33;direct;2;;2659;171;2593;487;8;1;5;5;6;7;3;2
-Segrois;21220;21;55;Vougeot - Gilly-lès-Cîteaux;20;13;33;direct;4;Nuits-Saint-Georges (20 min), Corgoloin (20 min);2933;7;;0;0;0;0;0;0;0;0;0
-Talant;21240;21;11896;Ruffey-lès-Echirey;20;13;33;direct;2;;3059;248;2339;499;7;1;3;1;1;11;4;4
-Villers-la-Faye;21700;21;405;Corgoloin;10;23;33;direct;6;Nuits-Saint-Georges (15 min), Vougeot - Gilly-lès-Cîteaux (20 min), Beaune (20 min);2104;22;;0;2;0;0;0;0;0;0;0
-Épagny;21380;21;328;Ruffey-lès-Echirey;20;13;33;direct;2;Bretigny - Norges (20 min), Gemeaux (15 min), Saint-Julien - Clénay (20 min), Is-sur-Tille (20 min);2434;18;;3;1;0;0;0;0;0;0;0
-Étaules;21121;21;339;Ruffey-lès-Echirey;20;13;33;direct;2;;2740;8;;0;0;0;0;1;0;0;0;0
-Aloxe-Corton;21420;21;125;Beaune;15;19;34;direct;8;Corgoloin (15 min), Nuits-Saint-Georges (20 min);2440;12;;0;1;0;0;0;0;0;0;0
-Bligny-lès-Beaune;21200;21;1288;Beaune;15;19;34;direct;8;Meursault (10 min);2544;66;;3;1;0;0;0;1;0;0;0
-Bouze-lès-Beaune;21200;21;312;Beaune;15;19;34;direct;8;Meursault (20 min);2262;21;;0;0;0;0;0;0;0;0;0
-Chagny;71150;71;5350;Chagny;5;29;34;direct;6;Santenay les Bains (10 min), Meursault (20 min), Rully (15 min), Cheilly-lès-Maranges (15 min), Fontaines - Mercurey (20 min);1808;200;1433;73;4;1;3;1;8;6;2;2
-Champdôtre;21130;21;600;Collonges-lès-Premières;10;24;34;direct;2;Genlis (20 min), Auxonne (15 min), Brazey-en-Plaine (20 min), Saint-Jean-de-Losne (20 min);1644;40;;0;1;0;0;0;0;0;0;0
-Chorey-les-Beaune;21200;21;592;Beaune;15;19;34;direct;8;Corgoloin (15 min), Nuits-Saint-Georges (20 min);2603;20;;0;1;0;0;0;0;0;0;0
-Combertault;21200;21;527;Beaune;15;19;34;direct;8;;2439;20;;0;1;0;0;0;1;0;0;0
-Corberon;21250;21;425;Beaune;15;19;34;direct;8;Corgoloin (20 min), Seurre (20 min);1949;21;;0;1;0;0;0;0;0;0;0
-Dole;39100;39;23840;Dole;5;29;34;direct;4;;1972;750;1568;1090;16;4;8;15;25;18;9;6
-Marigny-lès-Reullée;21200;21;211;Beaune;15;19;34;direct;8;Corgoloin (20 min);1960;16;;0;0;0;0;0;0;0;0;0
-Meursanges;21200;21;591;Beaune;15;19;34;direct;8;;2274;31;;0;1;0;0;0;0;1;0;0
-Montagny-lès-Beaune;21200;21;777;Beaune;15;19;34;direct;8;Nuits-Saint-Georges (20 min), Meursault (15 min);2600;31;;0;1;0;0;0;1;3;0;0
-Monthelie;21190;21;144;Beaune;15;19;34;direct;8;Meursault (10 min), Chagny (20 min), Santenay les Bains (20 min), Cheilly-lès-Maranges (20 min);2475;7;;0;1;0;0;0;1;0;0;0
-Pernand-Vergelesses;21420;21;237;Beaune;15;19;34;direct;8;Corgoloin (15 min);2478;14;;0;0;0;0;0;0;0;0;0
-Pommard;21630;21;430;Beaune;15;19;34;direct;8;Meursault (10 min), Chagny (20 min), Santenay les Bains (20 min);2388;31;;2;1;0;0;0;1;1;0;0
-Sainte-Marie-la-Blanche;21200;21;927;Beaune;15;19;34;direct;8;Meursault (20 min);2600;48;2520;6;1;0;0;0;2;0;0;0
-Savigny-lès-Beaune;21420;21;1268;Beaune;15;19;34;direct;8;Corgoloin (20 min);2500;72;;2;1;0;0;1;3;4;1;0
-Tréclun;21130;21;423;Collonges-lès-Premières;10;24;34;direct;2;Genlis (20 min), Auxonne (15 min), Brazey-en-Plaine (20 min);2161;20;;0;1;0;0;0;0;0;0;0
-Volnay;21190;21;224;Beaune;15;19;34;direct;8;Meursault (10 min), Chagny (20 min), Santenay les Bains (20 min), Cheilly-lès-Maranges (20 min);2438;25;;0;1;0;0;0;0;0;0;0
-Flagey-lès-Auxonne;21130;21;214;Auxonne;15;20;35;direct;4;Dole (20 min);1997;14;;0;1;0;0;0;0;0;0;0
-Is-sur-Tille;21120;21;4302;Is-sur-Tille;5;30;35;direct;3;Gemeaux (15 min);2105;206;1686;31;3;1;5;1;7;7;2;2
-Labergement-lès-Auxonne;21130;21;350;Auxonne;15;20;35;direct;4;;1648;15;;0;1;0;0;0;0;0;0;0
-Les Maillys;21130;21;803;Auxonne;15;20;35;direct;4;Collonges-lès-Premières (20 min), Brazey-en-Plaine (20 min), Saint-Jean-de-Losne (20 min), Chaugey (20 min);1539;31;;0;1;0;0;0;1;0;0;0
-Losne;21170;21;1720;Saint-Jean-de-Losne;5;30;35;direct;3;Chaugey (5 min), Brazey-en-Plaine (20 min), Pagny-le-Château (15 min);1779;84;1484;6;2;0;1;1;2;0;0;0
-Marcilly-sur-Tille;21120;21;1744;Is-sur-Tille;5;30;35;direct;3;Gemeaux (15 min);2216;105;2786;50;2;0;0;1;3;4;1;0
-Poncey-lès-Athée;21130;21;577;Auxonne;15;20;35;direct;4;Collonges-lès-Premières (20 min);1896;35;;1;1;0;0;0;0;0;0;0
-Pont;21130;21;157;Auxonne;15;20;35;direct;4;Collonges-lès-Premières (15 min), Brazey-en-Plaine (20 min);1833;11;;0;0;0;0;0;0;0;0;0
-Saint-Jean-de-Losne;21170;21;990;Saint-Jean-de-Losne;5;30;35;direct;3;Chaugey (10 min), Brazey-en-Plaine (15 min), Pagny-le-Château (20 min);1222;35;851;76;2;0;1;1;2;4;1;0
-Villers-Rotin;21130;21;124;Auxonne;15;20;35;direct;4;Dole (20 min);1900;9;;0;0;0;0;0;0;0;0;0
-Chaignay;21120;21;493;Gemeaux;10;26;36;direct;2;Ruffey-lès-Echirey (20 min), Bretigny - Norges (20 min), Saint-Julien - Clénay (20 min), Is-sur-Tille (15 min);1959;17;;0;1;0;0;0;0;0;0;0
-Magny-lès-Aubigny;21170;21;219;Brazey-en-Plaine;10;26;36;direct;3;Aiserey (15 min), Longecourt-en-Plaine (20 min), Saint-Jean-de-Losne (15 min), Chaugey (20 min), Pagny-le-Château (20 min);1700;11;;0;0;0;0;0;0;0;0;0
-Montot;21170;21;206;Brazey-en-Plaine;10;26;36;direct;3;Aiserey (15 min), Longecourt-en-Plaine (20 min), Saint-Jean-de-Losne (15 min), Collonges-lès-Premières (20 min), Chaugey (15 min);2087;9;;0;0;0;0;0;0;0;0;0
-Bagnot;21700;21;154;Nuits-Saint-Georges;20;17;37;direct;4;Corgoloin (20 min), Seurre (20 min);2163;9;;0;1;0;0;0;1;0;0;0
-Broin;21250;21;414;Longecourt-en-Plaine;20;17;37;direct;3;Aiserey (20 min), Brazey-en-Plaine (20 min), Saint-Jean-de-Losne (20 min), Pagny-le-Château (20 min), Seurre (20 min);2115;23;;0;2;0;0;0;0;0;0;0
-Lux;21120;21;517;Bretigny - Norges;20;17;37;direct;2;Gemeaux (15 min), Saint-Julien - Clénay (20 min), Is-sur-Tille (15 min);1557;24;;0;2;0;0;0;1;0;0;0
-Magny-Saint-Médard;21310;21;346;Bretigny - Norges;20;17;37;direct;2;Saint-Julien - Clénay (20 min);2225;13;;0;0;0;0;0;0;0;0;0
-Tanay;21310;21;227;Bretigny - Norges;20;17;37;direct;2;Saint-Julien - Clénay (20 min);1907;15;;0;0;0;0;0;0;0;0;0
-Viévigne;21310;21;243;Bretigny - Norges;20;17;37;direct;2;Saint-Julien - Clénay (20 min);1843;20;;0;0;0;0;0;0;0;0;0
-Argilly;21700;21;542;Corgoloin;15;23;38;direct;6;Nuits-Saint-Georges (20 min);1909;21;;0;1;0;0;0;1;0;0;0
-Fussey;21700;21;125;Corgoloin;15;23;38;direct;6;Nuits-Saint-Georges (20 min);2058;14;;0;0;0;0;0;0;0;0;0
-Villy-le-Moutier;21250;21;337;Corgoloin;15;23;38;direct;6;Nuits-Saint-Georges (20 min), Beaune (20 min);2653;17;;0;0;0;0;0;0;0;0;0
-Échevronne;21420;21;316;Corgoloin;15;23;38;direct;6;Nuits-Saint-Georges (20 min), Beaune (20 min);2159;16;;0;0;0;0;0;0;0;0;0
-Alise-Sainte-Reine;21150;21;564;Les Laumes Alésia;10;29;39;direct;3;;1300;23;;0;0;0;0;0;0;0;0;0
-Authume;39100;39;906;Dole;10;29;39;direct;4;;2031;34;;4;1;0;0;0;0;3;1;0
-Auxey-Duresses;21190;21;290;Beaune;20;19;39;direct;8;Meursault (15 min), Chagny (20 min), Santenay les Bains (20 min), Cheilly-lès-Maranges (20 min);2028;28;;0;0;0;0;0;0;0;0;0
-Bessey-en-Chaume;21360;21;119;Beaune;20;19;39;direct;8;;;;;;0;0;0;0;0;0;0;0
-Bouzeron;71150;71;143;Chagny;10;29;39;direct;6;Santenay les Bains (10 min), Rully (15 min), Cheilly-lès-Maranges (15 min), Fontaines - Mercurey (20 min), Saint-Léger-sur-Dheune (20 min);1738;14;;0;0;0;0;0;0;0;0;0
-Brevans;39100;39;668;Dole;10;29;39;direct;4;;2241;35;1343;11;1;0;0;0;1;0;0;0
-Chassey-le-Camp;71150;71;366;Chagny;10;29;39;direct;6;Santenay les Bains (10 min), Meursault (20 min), Cheilly-lès-Maranges (10 min), Saint-Léger-sur-Dheune (15 min);1817;18;;0;0;0;0;0;0;0;0;0
-Chaudenay;71150;71;1116;Chagny;10;29;39;direct;6;Meursault (20 min), Rully (20 min), Santenay les Bains (20 min), Cheilly-lès-Maranges (20 min);2147;43;;1;1;0;0;0;0;0;0;0
-Chevigny-en-Valière;21200;21;417;Beaune;20;19;39;direct;8;;2061;40;;0;1;0;0;0;0;0;0;0
-Corgengoux;21250;21;389;Beaune;20;19;39;direct;8;;2267;12;;0;1;0;0;0;0;0;0;0
-Corpeau;21190;21;943;Chagny;10;29;39;direct;6;Beaune (20 min), Meursault (15 min), Santenay les Bains (10 min), Cheilly-lès-Maranges (10 min), Rully (20 min), Fontaines - Mercurey (20 min);2171;38;;0;1;0;2;0;0;0;0;0
-Grésigny-Sainte-Reine;21150;21;147;Les Laumes Alésia;10;29;39;direct;3;;1427;6;;0;0;0;0;0;1;0;0;0
-Mavilly-Mandelot;21190;21;166;Beaune;20;19;39;direct;8;Meursault (20 min);2036;8;;0;1;0;0;0;0;0;0;0
-Meloisey;21190;21;321;Beaune;20;19;39;direct;8;Meursault (20 min);1879;28;;0;1;0;0;0;0;0;0;0
-Monnières;39100;39;387;Dole;10;29;39;direct;4;;2230;18;;0;0;0;0;0;1;0;0;0
-Ménétreux-le-Pitois;21150;21;389;Les Laumes Alésia;10;29;39;direct;3;;1690;20;;0;0;0;0;0;0;0;0;0
-Nantoux;21190;21;168;Beaune;20;19;39;direct;8;Meursault (15 min);1846;5;;0;0;0;0;0;1;0;0;0
-Pouillenay;21150;21;605;Les Laumes Alésia;10;29;39;direct;3;;1299;36;;0;1;0;0;0;0;0;0;0
-Remigny;71150;71;404;Chagny;10;29;39;direct;6;Santenay les Bains (5 min), Meursault (20 min), Cheilly-lès-Maranges (10 min), Rully (20 min), Saint-Léger-sur-Dheune (20 min);1984;19;;2;0;0;0;0;0;0;0;0
-Rully;71150;71;1609;Chagny;10;29;39;direct;6;Rully (10 min), Fontaines - Mercurey (15 min), Santenay les Bains (20 min), Cheilly-lès-Maranges (20 min), Saint-Léger-sur-Dheune (20 min);2089;85;1827;5;1;0;0;1;1;1;0;0
-Saint-Loup-Géanges;71350;71;1633;Beaune;20;19;39;direct;8;Meursault (20 min);2113;78;;1;1;0;1;0;1;2;1;1
-Saint-Romain;21190;21;197;Beaune;20;19;39;direct;8;Meursault (20 min);1325;22;;0;1;0;0;1;0;0;0;0
-Seigny;21150;21;151;Les Laumes Alésia;10;29;39;direct;3;Montbard (20 min);1287;13;;0;0;0;0;0;0;0;0;0
-Trouhans;21170;21;621;Collonges-lès-Premières;15;24;39;direct;2;Brazey-en-Plaine (15 min), Auxonne (20 min), Aiserey (20 min), Saint-Jean-de-Losne (15 min), Chaugey (15 min);1504;49;;2;1;0;0;0;0;0;0;0
-Venarey-les-Laumes;21150;21;2747;Les Laumes Alésia;10;29;39;direct;3;;1527;87;1050;9;6;1;2;2;3;2;2;1
-Ébaty;21190;21;256;Chagny;10;29;39;direct;6;Meursault (15 min), Santenay les Bains (15 min), Cheilly-lès-Maranges (15 min), Rully (20 min);2167;11;;0;1;0;0;0;0;0;0;0
-Biarne;39290;39;433;Auxonne;20;20;40;direct;4;Dole (15 min);1873;17;;0;1;0;0;0;0;0;0;0
-Billey;21130;21;245;Auxonne;20;20;40;direct;4;Dole (20 min);1804;17;;0;0;0;0;0;0;0;0;0
-Chevigny;39290;39;255;Auxonne;20;20;40;direct;4;Dole (20 min);1605;9;;0;1;0;0;1;0;0;0;0
-Crécey-sur-Tille;21120;21;127;Is-sur-Tille;10;30;40;direct;3;;;;;;0;0;0;0;0;0;0;0
-Esbarres;21170;21;689;Saint-Jean-de-Losne;10;30;40;direct;3;Brazey-en-Plaine (15 min), Aiserey (20 min), Chaugey (15 min), Pagny-le-Château (20 min);1585;59;;0;2;0;0;0;1;0;0;0
-Flammerans;21130;21;458;Auxonne;20;20;40;direct;4;;1500;25;;1;1;0;0;0;0;0;0;0
-Lamarche-sur-Saône;21760;21;1382;Auxonne;20;20;40;direct;4;;1700;115;;3;2;0;0;0;1;1;1;0
-Laperrière-sur-Saône;21170;21;432;Auxonne;20;20;40;direct;4;Chaugey (15 min), Saint-Jean-de-Losne (20 min);1777;14;;0;0;0;0;0;0;0;0;0
-Peintre;39290;39;135;Auxonne;20;20;40;direct;4;Dole (20 min);815;6;;0;0;0;0;0;0;0;0;0
-Pointre;39290;39;127;Auxonne;20;20;40;direct;4;;1008;6;;0;0;0;0;0;0;0;0;0
-Rainans;39290;39;263;Auxonne;20;20;40;direct;4;Dole (15 min);1952;13;;0;0;0;0;0;0;0;0;0
-Saint-Seine-en-Bâche;21130;21;407;Auxonne;20;20;40;direct;4;Dole (20 min), Saint-Jean-de-Losne (20 min), Chaugey (20 min);1775;20;;0;1;0;0;0;1;0;0;0
-Saint-Usage;21170;21;1353;Saint-Jean-de-Losne;10;30;40;direct;3;Chaugey (10 min), Brazey-en-Plaine (15 min), Aiserey (20 min), Collonges-lès-Premières (20 min), Pagny-le-Château (20 min);1871;87;;1;1;0;2;0;1;0;0;1
-Sampans;39100;39;1106;Auxonne;20;20;40;direct;4;Dole (15 min);1922;58;1387;9;1;0;0;0;2;0;0;0
-Til-Châtel;21120;21;1113;Is-sur-Tille;10;30;40;direct;3;Bretigny - Norges (20 min), Gemeaux (15 min), Saint-Julien - Clénay (20 min);1696;52;1167;7;2;0;0;0;3;1;0;1
-Villey-sur-Tille;21120;21;264;Is-sur-Tille;10;30;40;direct;3;;1636;17;;0;1;0;0;0;0;0;0;0
-Échevannes;21120;21;281;Is-sur-Tille;10;30;40;direct;3;Gemeaux (15 min);1974;11;;1;0;0;0;0;0;0;0;0
-Auvillars-sur-Saône;21250;21;343;Aiserey;20;21;41;direct;3;Seurre (20 min);1844;20;;0;0;0;0;0;0;0;0;0
-Bonnencontre;21250;21;432;Aiserey;20;21;41;direct;3;Saint-Jean-de-Losne (15 min), Brazey-en-Plaine (20 min), Pagny-le-Château (15 min);1664;28;;0;1;0;0;0;0;0;0;0
-Charrey-sur-Saône;21170;21;331;Brazey-en-Plaine;15;26;41;direct;3;Aiserey (20 min), Saint-Jean-de-Losne (15 min), Pagny-le-Château (15 min), Chaugey (20 min);1621;28;;0;0;0;0;0;0;0;0;0
-Diénay;21120;21;385;Gemeaux;15;26;41;direct;2;Is-sur-Tille (15 min);1922;13;;0;0;0;0;0;0;0;0;0
-Échenon;21170;21;763;Brazey-en-Plaine;15;26;41;direct;3;Auxonne (20 min), Saint-Jean-de-Losne (15 min), Chaugey (15 min);1890;38;;0;1;1;0;0;1;0;0;0
-Montbard;21500;21;4639;Montbard;5;37;42;direct;2;;1250;229;958;90;5;1;4;3;4;8;4;1
-Franxault;21170;21;504;Chaugey;10;33;43;direct;3;Saint-Jean-de-Losne (15 min), Pagny-le-Château (15 min);1390;26;;0;1;0;0;0;0;0;0;0
-Montmain;21250;21;137;Corgoloin;20;23;43;direct;6;Seurre (20 min);1808;8;;0;0;0;0;0;0;0;0;0
-Pagny-le-Château;21250;21;477;Pagny-le-Château;5;38;43;direct;3;Chaugey (10 min), Saint-Jean-de-Losne (20 min), Seurre (15 min);1556;43;;0;1;0;0;1;0;0;0;0
-Saint-Symphorien-sur-Saône;21170;21;322;Chaugey;10;33;43;direct;3;Saint-Jean-de-Losne (15 min), Pagny-le-Château (20 min);1572;15;;4;0;0;0;0;0;0;0;0
-Archelange;39290;39;219;Dole;15;29;44;direct;4;;1932;7;;4;1;0;0;0;0;0;0;0
-Arnay-sous-Vitteaux;21350;21;113;Les Laumes Alésia;15;29;44;direct;3;;1052;8;;0;0;0;0;0;0;0;0;0
-Baverans;39100;39;498;Dole;15;29;44;direct;4;;2312;23;;2;1;0;0;0;0;3;0;0
-Benoisey;21500;21;95;Les Laumes Alésia;15;29;44;direct;3;Montbard (15 min);1004;6;;0;0;0;0;0;0;0;0;0
-Brain;21350;21;36;Les Laumes Alésia;15;29;44;direct;3;;1286;5;;0;0;0;0;0;0;0;0;0
-Bussy-le-Grand;21150;21;308;Les Laumes Alésia;15;29;44;direct;3;;1228;14;;0;0;0;0;0;0;0;0;0
-Chalon-sur-Saône;71100;71;45102;Chalon-sur-Saône;5;39;44;direct;6;;1948;495;1341;3341;29;5;13;22;38;29;18;15
-Chamilly;71510;71;146;Chagny;15;29;44;direct;6;Santenay les Bains (10 min), Cheilly-lès-Maranges (10 min), Saint-Léger-sur-Dheune (10 min);;;;;0;0;0;0;0;0;0;0
-Champ-d'Oiseau;21500;21;113;Les Laumes Alésia;15;29;44;direct;3;Montbard (15 min);1162;5;;0;0;0;0;0;0;0;0;0
-Champvans;39100;39;1460;Dole;15;29;44;direct;4;;1863;76;1601;8;1;0;0;1;1;3;1;0
-Chassagne-Montrachet;21190;21;261;Chagny;15;29;44;direct;6;Meursault (15 min), Santenay les Bains (10 min), Cheilly-lès-Maranges (10 min), Rully (20 min);1977;17;;1;1;0;0;0;1;0;0;0
-Chassey;21150;21;95;Les Laumes Alésia;15;29;44;direct;3;;1382;6;;0;0;0;0;0;0;0;0;0
-Cheilly-lès-Maranges;71150;71;515;Chagny;15;29;44;direct;6;Cheilly-lès-Maranges (5 min), Santenay les Bains (10 min), Meursault (20 min), Saint-Léger-sur-Dheune (15 min);1490;37;;0;1;0;0;0;0;0;0;0
-Choisey;39100;39;1021;Dole;15;29;44;direct;4;;1724;68;1165;8;1;0;1;2;1;1;0;0
-Corcelles-les-Arts;21190;21;425;Meursault;10;34;44;direct;4;Beaune (20 min), Chagny (15 min), Santenay les Bains (15 min), Cheilly-lès-Maranges (20 min);2128;17;;0;1;0;0;0;0;0;0;0
-Courcelles-lès-Montbard;21500;21;85;Les Laumes Alésia;15;29;44;direct;3;Montbard (15 min);1071;10;;0;0;0;0;0;0;0;0;0
-Crissey;39100;39;687;Dole;15;29;44;direct;4;;1968;16;;1;0;0;0;0;0;0;0;0
-Darcey;21150;21;330;Les Laumes Alésia;15;29;44;direct;3;;1166;12;;0;1;0;0;0;0;0;0;0
-Demigny;71150;71;1756;Meursault;10;34;44;direct;4;Chagny (20 min);1897;75;1849;10;1;0;0;1;1;1;1;1
-Dennevy;71510;71;296;Chagny;15;29;44;direct;6;Cheilly-lès-Maranges (10 min), Santenay les Bains (15 min), Saint-Léger-sur-Dheune (10 min);1126;14;;3;1;0;0;0;1;0;0;0
-Dezize-lès-Maranges;71150;71;162;Chagny;15;29;44;direct;6;Santenay les Bains (10 min), Cheilly-lès-Maranges (10 min), Saint-Léger-sur-Dheune (15 min);1325;19;;0;0;0;0;0;0;0;0;0
-Fain-lès-Montbard;21500;21;269;Les Laumes Alésia;15;29;44;direct;3;Montbard (15 min);1439;16;;0;0;0;0;0;0;0;0;0
-Falletans;39700;39;392;Dole;15;29;44;direct;4;;1584;18;;0;0;0;0;0;1;0;0;0
-Flavigny-sur-Ozerain;21150;21;274;Les Laumes Alésia;15;29;44;direct;3;;1824;28;;0;0;0;0;1;0;0;0;0
-Fontaines;71150;71;1841;Chagny;15;29;44;direct;6;Fontaines - Mercurey (5 min), Rully (15 min), Chalon-sur-Saône (20 min);2166;86;1636;9;1;0;0;0;2;2;1;1
-Foucherans;39100;39;2284;Dole;15;29;44;direct;4;;2034;104;1634;31;1;0;1;0;1;2;1;0
-Gissey-sous-Flavigny;21150;21;98;Les Laumes Alésia;15;29;44;direct;3;;986;6;;0;0;0;0;0;0;0;0;0
-Grignon;21150;21;186;Les Laumes Alésia;15;29;44;direct;3;Montbard (20 min);1450;11;;0;0;0;0;0;0;0;0;0
-Hauteroche;21150;21;76;Les Laumes Alésia;15;29;44;direct;3;;;;;;0;0;0;0;0;0;0;0
-Jouhe;39100;39;531;Dole;15;29;44;direct;4;;1543;39;;0;1;0;0;0;0;0;0;0
-Juilly;21140;21;41;Les Laumes Alésia;15;29;44;direct;3;;;;;;0;0;0;0;0;0;0;0
-La Roche-Vanneau;21150;21;135;Les Laumes Alésia;15;29;44;direct;3;;1178;7;;0;0;0;0;0;0;0;0;0
-La Villeneuve-les-Convers;21450;21;56;Les Laumes Alésia;15;29;44;direct;3;;;;;;0;0;0;0;0;0;0;0
-Lantilly;21140;21;97;Les Laumes Alésia;15;29;44;direct;3;Montbard (20 min);896;5;;0;0;0;0;0;0;0;0;0
-Magny-la-Ville;21140;21;72;Les Laumes Alésia;15;29;44;direct;3;;1012;7;;0;0;0;0;0;0;0;0;0
-Marigny-le-Cahouët;21150;21;305;Les Laumes Alésia;15;29;44;direct;3;;733;15;;0;0;0;0;0;0;0;0;0
-Massingy-lès-Semur;21140;21;151;Les Laumes Alésia;15;29;44;direct;3;;1549;8;;0;0;0;0;0;0;0;0;0
-Merceuil;21190;21;815;Meursault;10;34;44;direct;4;Beaune (20 min), Chagny (20 min);2360;33;;2;1;0;0;1;1;0;0;0
-Meursault;21190;21;1363;Meursault;10;34;44;direct;4;Beaune (20 min), Chagny (20 min), Santenay les Bains (15 min), Cheilly-lès-Maranges (20 min);2810;69;1877;5;2;0;0;2;1;5;1;0
-Mussy-la-Fosse;21150;21;96;Les Laumes Alésia;15;29;44;direct;3;;1250;5;;0;0;0;0;0;0;0;0;0
-Posanges;21350;21;51;Les Laumes Alésia;15;29;44;direct;3;;;;;;0;0;0;0;0;0;0;0
-Puligny-Montrachet;21190;21;340;Meursault;10;34;44;direct;4;Beaune (20 min), Chagny (15 min), Santenay les Bains (10 min), Cheilly-lès-Maranges (15 min), Rully (20 min);2500;27;;1;1;0;0;0;1;0;0;0
-Rochefort-sur-Nenon;39700;39;700;Dole;15;29;44;direct;4;;1649;38;;0;1;0;0;0;1;2;0;1
-Saint-Aubin;21190;21;195;Chagny;15;29;44;direct;6;Meursault (15 min), Santenay les Bains (10 min), Cheilly-lès-Maranges (15 min);1911;20;;0;1;0;0;1;0;0;0;0
-Saint-Gilles;71510;71;286;Chagny;15;29;44;direct;6;Cheilly-lès-Maranges (5 min), Santenay les Bains (10 min), Meursault (20 min), Saint-Léger-sur-Dheune (15 min);1301;16;;1;1;0;0;0;2;0;0;0
-Santenay;21590;21;820;Chagny;15;29;44;direct;6;Santenay les Bains (5 min), Meursault (20 min), Cheilly-lès-Maranges (10 min), Saint-Léger-sur-Dheune (20 min);1795;44;;0;1;0;0;1;1;1;1;0
-Souhey;21140;21;82;Les Laumes Alésia;15;29;44;direct;3;;;;;;0;0;0;0;0;0;0;0
-Tailly;21190;21;201;Meursault;10;34;44;direct;4;Beaune (20 min), Chagny (20 min), Santenay les Bains (20 min);;;;;0;0;0;0;0;0;0;0
-Villars-et-Villenotte;21140;21;166;Les Laumes Alésia;15;29;44;direct;3;;1419;6;;0;0;0;0;0;0;0;0;0
-Villeferry;21350;21;22;Les Laumes Alésia;15;29;44;direct;3;;;;;;0;0;0;0;0;0;0;0
-Éringes;21500;21;56;Les Laumes Alésia;15;29;44;direct;3;Montbard (20 min);;;;;0;0;0;0;0;0;0;0
-Marey-sur-Tille;21120;21;330;Is-sur-Tille;15;30;45;direct;3;;1357;26;;0;1;0;0;0;0;0;0;0
-Selongey;21260;21;2395;Is-sur-Tille;15;30;45;direct;3;;1575;169;1782;14;2;1;1;2;1;3;1;0
-Villecomte;21120;21;247;Is-sur-Tille;15;30;45;direct;3;Gemeaux (20 min);1752;20;;0;0;0;0;0;0;0;0;0
-Bèze;21310;21;739;Gemeaux;20;26;46;direct;2;Is-sur-Tille (20 min);2000;49;;3;1;0;0;0;1;1;0;0
-Courtivron;21120;21;167;Gemeaux;20;26;46;direct;2;Is-sur-Tille (20 min);2106;9;;0;0;0;0;0;1;0;0;0
-Orville;21260;21;184;Gemeaux;20;26;46;direct;2;Is-sur-Tille (20 min);977;11;;0;1;0;0;0;0;0;0;0
-Saulx-le-Duc;21120;21;246;Gemeaux;20;26;46;direct;2;Is-sur-Tille (20 min);1679;23;;0;1;0;0;0;0;0;0;0
-Tarsul;21120;21;166;Gemeaux;20;26;46;direct;2;Is-sur-Tille (20 min);1540;14;;0;0;0;0;0;0;0;0;0
-Véronnes;21260;21;386;Gemeaux;20;26;46;direct;2;Is-sur-Tille (20 min);1671;14;;0;1;0;0;0;0;0;0;0
-Crépand;21500;21;315;Montbard;10;37;47;direct;2;;1231;13;;0;0;0;0;0;0;0;0;0
-Marmagne;21500;21;195;Montbard;10;37;47;direct;2;Les Laumes Alésia (20 min);1156;9;;0;0;0;0;0;0;0;0;0
-Nogent-lès-Montbard;21500;21;153;Montbard;10;37;47;direct;2;Les Laumes Alésia (20 min);1474;10;;0;0;0;0;0;0;0;0;0
-Saint-Rémy;21500;21;673;Montbard;10;37;47;direct;2;Nuits sous Ravières (15 min);1156;44;;0;1;0;0;0;1;0;0;0
-Aumur;39410;39;393;Chaugey;15;33;48;direct;3;Saint-Jean-de-Losne (20 min);1654;14;;0;0;0;0;0;0;0;0;0
-Chamblanc;21250;21;456;Pagny-le-Château;10;38;48;direct;3;Chaugey (20 min), Seurre (15 min);1396;29;;0;0;0;0;0;0;0;0;0
-Labruyère;21250;21;239;Pagny-le-Château;10;38;48;direct;3;Chaugey (20 min), Seurre (15 min);1607;25;;0;0;0;0;0;0;0;0;0
-Montagny-lès-Seurre;21250;21;117;Pagny-le-Château;10;38;48;direct;3;Chaugey (15 min), Saint-Jean-de-Losne (20 min), Seurre (20 min);1939;8;;0;0;0;0;0;0;0;0;0
-Pagny-la-Ville;21250;21;414;Pagny-le-Château;10;38;48;direct;3;Chaugey (15 min), Brazey-en-Plaine (20 min), Saint-Jean-de-Losne (20 min), Seurre (20 min);1459;39;;0;0;0;0;0;0;0;0;0
-Saint-Aubin;39410;39;1871;Chaugey;15;33;48;direct;3;Saint-Jean-de-Losne (20 min), Pagny-le-Château (20 min);1689;101;;1;2;1;1;0;2;4;1;0
-Samerey;21170;21;141;Chaugey;15;33;48;direct;3;Saint-Jean-de-Losne (20 min);1106;9;;0;0;0;0;0;0;0;0;0
-Aluze;71510;71;255;Chagny;20;29;49;direct;6;Santenay les Bains (15 min), Cheilly-lès-Maranges (15 min), Rully (20 min), Fontaines - Mercurey (20 min), Saint-Léger-sur-Dheune (15 min);1852;15;;1;0;0;0;0;0;0;0;0
-Amange;39700;39;428;Dole;20;29;49;direct;4;;1700;23;;1;1;0;0;0;1;0;0;0
-Audelange;39700;39;256;Dole;20;29;49;direct;4;;833;15;1309;8;0;0;0;0;0;0;0;0
-Baigneux-les-Juifs;21450;21;198;Les Laumes Alésia;20;29;49;direct;3;;666;16;;0;1;0;0;0;1;0;1;1
-Champforgeuil;71530;71;2637;Chagny;20;29;49;direct;6;Chalon-sur-Saône (15 min), Fontaines - Mercurey (15 min), Rully (20 min);1836;111;1034;34;4;0;0;1;1;3;1;0
-Charrecey;71510;71;324;Chagny;20;29;49;direct;6;Saint-Léger-sur-Dheune (10 min), Cheilly-lès-Maranges (15 min), Rully (20 min), Santenay les Bains (20 min), Fontaines - Mercurey (20 min);1473;18;;0;1;0;0;0;0;0;0;0
-Châtenois;39700;39;411;Dole;20;29;49;direct;4;;1757;18;;1;1;0;0;0;0;0;0;0
-Corpoyer-la-Chapelle;21150;21;38;Les Laumes Alésia;20;29;49;direct;3;;;;;;0;0;0;0;0;0;0;0
-Damparis;39500;39;2587;Dole;20;29;49;direct;4;;1689;139;1479;20;2;1;1;0;1;9;1;0
-Dampierre-en-Montagne;21350;21;64;Les Laumes Alésia;20;29;49;direct;3;;;;;;0;0;0;0;0;0;0;0
-Dracy-le-Fort;71640;71;1472;Chagny;20;29;49;direct;6;Chalon-sur-Saône (20 min), Fontaines - Mercurey (15 min), Rully (20 min);2421;58;;1;1;0;0;0;1;3;0;2
-Farges-lès-Chalon;71150;71;829;Chagny;20;29;49;direct;6;Chalon-sur-Saône (15 min), Fontaines - Mercurey (10 min), Rully (20 min);2074;33;;0;1;0;0;0;0;0;0;0
-Ferrières-les-Bois;25410;25;328;Saint-Vit;5;44;49;direct;3;;2166;14;;3;0;0;0;0;0;0;0;0
-Fragnes-La Loyère;71530;71;1411;Chagny;20;29;49;direct;6;Chalon-sur-Saône (20 min), Fontaines - Mercurey (15 min), Rully (20 min);2012;53;;0;1;0;0;0;5;0;0;0
-Fresnes;21500;21;153;Les Laumes Alésia;20;29;49;direct;3;Montbard (15 min);500;11;;0;0;0;0;0;0;0;0;0
-Gevry;39100;39;721;Dole;20;29;49;direct;4;;1658;35;;1;0;0;0;0;0;0;0;0
-Givry;71640;71;3598;Chagny;20;29;49;direct;6;Rully (20 min), Fontaines - Mercurey (20 min);2330;195;1444;17;3;2;1;0;4;6;1;1
-Gredisans;39290;39;136;Dole;20;29;49;direct;4;;2094;13;;0;1;0;0;0;0;0;0;0
-Jailly-les-Moulins;21150;21;76;Les Laumes Alésia;20;29;49;direct;3;;1033;5;;0;0;0;0;0;1;0;0;0
-La Loye;39380;39;518;Dole;20;29;49;direct;4;;1576;26;;0;1;0;0;0;1;1;0;1
-La Rochepot;21340;21;284;Chagny;20;29;49;direct;6;Meursault (20 min), Cheilly-lès-Maranges (15 min), Santenay les Bains (20 min);1778;26;;1;1;0;0;0;0;0;0;0
-Lavangeot;39700;39;135;Dole;20;29;49;direct;4;;1458;10;;0;0;0;0;0;0;0;0;0
-Lessard-le-National;71530;71;662;Chagny;20;29;49;direct;6;Meursault (20 min), Rully (20 min), Fontaines - Mercurey (20 min);1770;27;;0;1;0;0;0;0;0;0;0
-Lucenay-le-Duc;21150;21;196;Les Laumes Alésia;20;29;49;direct;3;;873;13;;0;0;0;0;0;1;0;0;0
-Marcilly-et-Dracy;21350;21;84;Les Laumes Alésia;20;29;49;direct;3;;528;9;;0;0;0;0;0;0;0;0;0
-Mellecey;71640;71;1348;Chagny;20;29;49;direct;6;Fontaines - Mercurey (15 min), Rully (20 min), Saint-Léger-sur-Dheune (20 min);2031;57;;0;1;0;0;0;1;4;0;0
-Menotey;39290;39;293;Dole;20;29;49;direct;4;;1272;20;;1;1;0;0;0;0;0;0;0
-Mercurey;71640;71;1211;Chagny;20;29;49;direct;6;Fontaines - Mercurey (15 min), Rully (20 min), Santenay les Bains (20 min), Saint-Léger-sur-Dheune (15 min), Cheilly-lès-Maranges (20 min);2049;65;;4;1;0;1;0;1;1;1;0
-Millery;21140;21;410;Les Laumes Alésia;20;29;49;direct;3;Montbard (20 min);1731;19;;0;0;0;0;0;0;0;0;0
-Moissey;39290;39;567;Dole;20;29;49;direct;4;;1376;20;;0;1;0;0;0;1;2;1;1
-Montigny-Montfort;21500;21;268;Les Laumes Alésia;20;29;49;direct;3;Montbard (15 min);1372;15;;0;0;0;0;0;0;0;0;0
-Paris-l'Hôpital;71150;71;285;Chagny;20;29;49;direct;6;Santenay les Bains (10 min), Cheilly-lès-Maranges (10 min), Saint-Léger-sur-Dheune (20 min);1321;31;;0;1;0;0;0;0;0;0;0
-Romange;39700;39;204;Dole;20;29;49;direct;4;;1606;6;;0;1;0;0;0;1;0;0;0
-Saint-Euphrône;21140;21;225;Les Laumes Alésia;20;29;49;direct;3;;1214;11;;0;0;0;0;0;0;0;0;0
-Saint-Léger-sur-Dheune;71510;71;1533;Chagny;20;29;49;direct;6;Saint-Léger-sur-Dheune (5 min), Santenay les Bains (15 min), Cheilly-lès-Maranges (15 min);1512;82;;1;1;0;1;0;4;2;1;1
-Saint-Marcel;71380;71;6211;Chalon-sur-Saône;10;39;49;direct;6;;1949;250;1463;68;2;1;2;0;5;2;2;1
-Saint-Martin-sous-Montaigu;71640;71;319;Chagny;20;29;49;direct;6;Fontaines - Mercurey (15 min), Rully (20 min), Saint-Léger-sur-Dheune (20 min);2506;12;;1;0;0;0;0;0;0;0;0
-Saint-Rémy;71100;71;6410;Chalon-sur-Saône;10;39;49;direct;6;;1946;263;1747;71;4;1;1;3;4;6;2;4
-Saint-Sernin-du-Plain;71510;71;613;Chagny;20;29;49;direct;6;Cheilly-lès-Maranges (10 min), Santenay les Bains (15 min), Saint-Léger-sur-Dheune (15 min);1033;54;;0;1;0;0;0;0;0;0;0
-Saint-Vit;25410;25;5133;Saint-Vit;5;44;49;direct;3;;2222;158;1833;86;3;1;3;2;5;10;2;2
-Sampigny-lès-Maranges;71150;71;131;Chagny;20;29;49;direct;6;Santenay les Bains (10 min), Cheilly-lès-Maranges (10 min), Saint-Léger-sur-Dheune (15 min);1729;12;;0;0;0;0;0;0;0;0;0
-Thenissey;21150;21;93;Les Laumes Alésia;20;29;49;direct;3;;;;;;0;0;0;0;0;0;0;0
-Villaines-les-Prévôtes;21500;21;140;Les Laumes Alésia;20;29;49;direct;3;Montbard (20 min);1178;6;;0;0;0;0;0;0;0;0;0
-Villette-lès-Dole;39100;39;806;Dole;20;29;49;direct;4;;2028;21;1513;18;1;0;0;1;0;1;0;0
-Virey-le-Grand;71530;71;1429;Chagny;20;29;49;direct;6;Chalon-sur-Saône (20 min), Fontaines - Mercurey (15 min), Rully (20 min);2121;50;1326;9;2;0;0;0;1;0;0;1
-Vitteaux;21350;21;1054;Les Laumes Alésia;20;29;49;direct;3;;953;69;;2;2;1;1;0;2;3;1;1
-Éclans-Nenon;39700;39;371;Dole;20;29;49;direct;4;;1683;19;;0;0;0;0;0;0;0;0;0
-Étormay;21450;21;66;Les Laumes Alésia;20;29;49;direct;3;;;;;;0;0;0;0;0;0;0;0
-Foncegrive;21260;21;126;Is-sur-Tille;20;30;50;direct;3;;1683;13;;0;0;0;0;0;0;0;0;0
-Vernot;21120;21;97;Is-sur-Tille;20;30;50;direct;3;;;;;;0;0;0;0;0;0;0;0
-Buffon;21500;21;152;Montbard;15;37;52;direct;2;Nuits sous Ravières (15 min);1101;11;;0;0;0;0;0;0;0;0;0
-Quincerot;21500;21;77;Montbard;15;37;52;direct;2;;;;;;0;0;0;0;0;0;0;0
-Quincy-le-Vicomte;21500;21;207;Montbard;15;37;52;direct;2;;1000;8;;0;0;0;0;0;0;0;0;0
-Saint-Germain-lès-Senailly;21500;21;111;Montbard;15;37;52;direct;2;;1458;12;;0;0;0;0;0;0;0;0;0
-Étais;21500;21;75;Montbard;15;37;52;direct;2;;926;9;;0;0;0;0;0;0;0;0;0
-Abergement-la-Ronce;39500;39;827;Chaugey;20;33;53;direct;3;;1938;40;;4;1;0;0;0;0;0;0;0
-Champdivers;39500;39;445;Chaugey;20;33;53;direct;3;;1542;8;;0;0;0;0;0;0;0;0;0
-Grosbois-lès-Tichey;21250;21;67;Pagny-le-Château;15;38;53;direct;3;Chaugey (20 min), Seurre (15 min);1364;5;;0;0;0;0;0;0;0;0;0
-Jallanges;21250;21;310;Seurre;10;43;53;direct;3;Pagny-le-Château (15 min);1374;21;;0;0;0;0;0;0;0;0;0
-Lanthes;21250;21;256;Seurre;10;43;53;direct;3;Pagny-le-Château (15 min);1484;17;;0;0;0;0;0;0;0;0;0
-Lechâtelet;21250;21;228;Pagny-le-Château;15;38;53;direct;3;Chaugey (20 min), Seurre (20 min);1491;20;;0;0;0;0;0;0;0;0;0
-Nuits;89390;89;362;Nuits sous Ravières;5;48;53;direct;2;;597;27;;2;1;0;0;0;1;0;0;0
-Peseux;39120;39;293;Chaugey;20;33;53;direct;3;;1504;18;;0;0;0;0;0;0;0;0;0
-Pouilly-sur-Saône;21250;21;619;Seurre;10;43;53;direct;3;Pagny-le-Château (20 min);1385;49;;0;1;0;0;0;1;0;0;0
-Saint-Loup;39120;39;248;Chaugey;20;33;53;direct;3;Pagny-le-Château (20 min);1658;12;;0;0;0;0;0;0;0;0;0
-Seurre;21250;21;2352;Seurre;10;43;53;direct;3;Pagny-le-Château (15 min), Chaugey (20 min);1439;160;1142;38;4;1;3;1;4;9;3;1
-Tichey;21250;21;208;Pagny-le-Château;15;38;53;direct;3;Chaugey (20 min), Seurre (20 min);1180;10;;0;0;0;0;0;0;0;0;0
-Trugny;21250;21;124;Seurre;10;43;53;direct;3;Pagny-le-Château (15 min);983;9;;0;0;0;0;0;0;0;0;0
-Baubigny;21340;21;210;Meursault;20;34;54;direct;4;Santenay les Bains (20 min), Cheilly-lès-Maranges (20 min);1699;27;;0;1;0;0;0;0;0;0;0
-Berthelange;25410;25;354;Saint-Vit;10;44;54;direct;3;;2079;17;;0;0;0;0;0;0;0;0;0
-Châtenoy-en-Bresse;71380;71;1144;Chalon-sur-Saône;15;39;54;direct;6;;2038;68;;2;1;0;1;0;1;1;0;0
-Châtenoy-le-Royal;71880;71;6267;Chalon-sur-Saône;15;39;54;direct;6;Fontaines - Mercurey (20 min);1978;309;1396;122;5;1;2;2;5;5;2;3
-Corcelles-Ferrières;25410;25;214;Saint-Vit;10;44;54;direct;3;;1974;10;;0;0;0;0;0;0;0;0;0
-Dampierre;39350;39;1314;Saint-Vit;10;44;54;direct;3;;1836;48;;2;1;0;0;0;1;2;1;0
-Lux;71100;71;1885;Chalon-sur-Saône;15;39;54;direct;6;;1840;85;1714;92;1;0;1;2;2;0;1;1
-Oslon;71380;71;1220;Chalon-sur-Saône;15;39;54;direct;6;;1817;61;;0;1;0;0;0;1;0;0;1
-Pouilley-Français;25410;25;816;Saint-Vit;10;44;54;direct;3;;2398;29;;1;1;0;0;0;0;0;0;0
-Roset-Fluans;25410;25;599;Saint-Vit;10;44;54;direct;3;;2246;18;;0;1;0;0;0;0;0;0;0
-Salans;39700;39;658;Saint-Vit;10;44;54;direct;3;;1987;34;;0;0;0;0;0;0;0;0;1
-Épervans;71380;71;1667;Chalon-sur-Saône;15;39;54;direct;6;;1812;67;1565;6;2;0;0;0;1;1;0;1
-Évans;39700;39;651;Saint-Vit;10;44;54;direct;3;;1863;27;1795;11;0;0;0;0;0;0;0;0
-Montchanin;71210;71;4976;Montchanin;5;50;55;direct;4;Le Creusot (20 min);1438;177;1344;23;4;1;2;0;5;5;1;1
-Arrans;21500;21;65;Montbard;20;37;57;direct;2;Nuits sous Ravières (20 min);482;7;;0;0;0;0;0;0;0;0;0
-Genay;21140;21;370;Montbard;20;37;57;direct;2;;1500;19;;0;1;0;0;0;0;0;0;0
-Puits;21400;21;137;Montbard;20;37;57;direct;2;;;;;;0;0;0;0;0;0;0;0
-Savoisy;21500;21;194;Montbard;20;37;57;direct;2;;633;11;;0;1;0;0;0;1;0;0;0
-Senailly;21500;21;132;Montbard;20;37;57;direct;2;;900;8;;0;1;0;0;0;0;0;0;0
-Touillon;21500;21;461;Montbard;20;37;57;direct;2;;1006;29;;0;0;0;0;0;0;0;0;0
-Tournus;71700;71;5701;Tournus;5;52;57;direct;2;Sennecey-le-Grand (20 min);1582;273;1222;161;3;1;3;6;9;9;3;3
-Aisy-sur-Armançon;89390;89;232;Nuits sous Ravières;10;48;58;direct;2;Montbard (20 min);806;22;;1;0;0;0;0;0;0;0;0
-Bousselange;21250;21;58;Pagny-le-Château;20;38;58;direct;3;Seurre (20 min);;;;;0;0;0;1;0;0;0;0
-Chivres;21820;21;273;Seurre;15;43;58;direct;3;Pagny-le-Château (20 min);1218;17;;0;0;0;0;0;0;0;0;0
-Clux-Villeneuve;71270;71;303;Seurre;15;43;58;direct;3;;1151;30;;0;1;0;0;0;0;0;0;1
-Cry;89390;89;157;Nuits sous Ravières;10;48;58;direct;2;;986;12;;0;0;0;0;0;0;0;0;0
-Culmont;52600;52;538;Culmont - Chalindrey;5;53;58;direct;2;;992;20;;0;0;0;0;0;0;0;0;0
-Fulvy;89160;89;128;Nuits sous Ravières;10;48;58;direct;2;;746;6;;0;0;0;0;0;0;0;0;0
-Labergement-lès-Seurre;21820;21;1006;Seurre;15;43;58;direct;3;Pagny-le-Château (20 min);1429;53;;0;1;0;0;0;0;0;0;0
-Perrigny-sur-Armançon;89390;89;123;Nuits sous Ravières;10;48;58;direct;2;Montbard (20 min);1167;11;;0;0;0;0;0;0;0;0;0
-Ravières;89390;89;735;Nuits sous Ravières;10;48;58;direct;2;;596;65;;1;2;0;0;1;0;0;0;0
-Rougemont;21500;21;143;Nuits sous Ravières;10;48;58;direct;2;Montbard (20 min);1286;15;;0;0;0;0;0;0;0;0;0
-Torcenay;52600;52;546;Culmont - Chalindrey;5;53;58;direct;2;;1039;32;;0;1;0;0;0;1;0;0;0
-Villiers-les-Hauts;89160;89;124;Nuits sous Ravières;10;48;58;direct;2;;550;11;;0;0;0;0;0;0;0;0;0
-Étivey;89310;89;181;Nuits sous Ravières;10;48;58;direct;2;;1176;9;;0;0;0;0;0;0;0;0;0
-Allériot;71380;71;1165;Chalon-sur-Saône;20;39;59;direct;6;;2040;54;;0;1;0;0;0;0;0;0;1
-Bey;71620;71;870;Chalon-sur-Saône;20;39;59;direct;6;;1739;42;;0;1;0;0;0;1;0;0;0
-Corcondray;25410;25;148;Saint-Vit;15;44;59;direct;3;;;;;;0;0;0;0;1;0;0;0
-Courtefontaine;39700;39;258;Saint-Vit;15;44;59;direct;3;;2055;20;;0;0;0;0;1;0;0;0;0
-Crissey;71530;71;2485;Chalon-sur-Saône;20;39;59;direct;6;;1924;115;;4;2;0;0;1;2;1;1;2
-Dannemarie-sur-Crète;25410;25;1486;Saint-Vit;15;44;59;direct;3;;2356;53;1667;5;1;0;0;0;0;2;0;0
-Fraisans;39700;39;1160;Saint-Vit;15;44;59;direct;3;;1763;47;1098;15;1;1;1;0;0;3;1;1
-Grandfontaine;25320;25;1827;Saint-Vit;15;44;59;direct;3;;2332;58;2679;27;2;0;0;1;1;2;0;1
-La Charmée;71100;71;681;Chalon-sur-Saône;20;39;59;direct;6;;1947;24;;0;1;0;0;0;1;0;0;0
-Lans;71380;71;952;Chalon-sur-Saône;20;39;59;direct;6;;2143;41;;0;1;0;0;0;0;1;0;0
-Lantenne-Vertière;25170;25;562;Saint-Vit;15;44;59;direct;3;;1986;20;;1;1;0;0;0;1;0;0;0
-Lavernay;25170;25;589;Saint-Vit;15;44;59;direct;3;;2202;23;1528;11;1;0;0;1;0;0;0;0
-Montcoy;71620;71;234;Chalon-sur-Saône;20;39;59;direct;6;;1648;9;;0;0;0;0;0;0;0;0;0
-Osselle-Routelle;25320;25;961;Saint-Vit;15;44;59;direct;3;;2222;43;1437;6;1;0;0;0;0;0;0;0
-Ranchot;39700;39;517;Saint-Vit;15;44;59;direct;3;;1822;32;;2;1;0;0;0;2;0;0;0
-Rosey;71390;71;156;Chalon-sur-Saône;20;39;59;direct;6;Montchanin (20 min);2833;10;;0;0;0;0;0;0;0;0;0
-Saint-Désert;71390;71;896;Chalon-sur-Saône;20;39;59;direct;6;Montchanin (20 min);1667;55;1557;5;1;0;0;1;1;5;0;0
-Saint-Loup-de-Varennes;71240;71;1271;Chalon-sur-Saône;20;39;59;direct;6;Sennecey-le-Grand (15 min);1763;56;1275;5;1;0;0;1;1;0;0;1
-Sennecey-le-Grand;71240;71;2895;Sennecey-le-Grand;5;54;59;1 correspondance;2;Tournus (15 min);1524;146;1189;18;2;1;2;2;4;4;1;2
-Sevrey;71100;71;1201;Chalon-sur-Saône;20;39;59;direct;6;Sennecey-le-Grand (20 min);1748;36;;0;1;0;0;0;1;0;0;2
-Torpes;25320;25;995;Saint-Vit;15;44;59;direct;3;;2114;34;1600;6;1;0;0;0;1;0;0;0
-Velesmes-Essarts;25410;25;369;Saint-Vit;15;44;59;direct;3;;2189;9;;0;0;0;0;0;0;0;0;0
-Villars-Saint-Georges;25410;25;283;Saint-Vit;15;44;59;direct;3;;1649;10;;1;0;0;0;0;0;0;0;0
-Villers-Buzon;25170;25;312;Saint-Vit;15;44;59;direct;3;;2315;7;;0;0;0;0;0;0;0;0;0
-Le Breuil;71670;71;3538;Montchanin;10;50;60;direct;4;Le Creusot (15 min), Saint-Léger-sur-Dheune (20 min);1463;169;;4;2;0;1;0;1;2;2;1
-Saint-Eusèbe;71210;71;1147;Montchanin;10;50;60;direct;4;;1527;61;;2;1;0;0;0;2;0;0;1
-Saint-Laurent-d'Andenay;71210;71;961;Montchanin;10;50;60;direct;4;;1668;20;741;7;1;0;0;0;0;0;0;1
-Écuisses;71210;71;1652;Montchanin;10;50;60;direct;4;Saint-Léger-sur-Dheune (20 min);1354;85;1077;12;1;0;0;1;1;0;0;0
-Boyer;71700;71;725;Tournus;10;52;62;direct;2;Sennecey-le-Grand (15 min);1380;37;;0;2;0;0;0;0;0;0;0
-Change;21340;71;217;Santenay les Bains;15;47;62;1 correspondance;3;Cheilly-lès-Maranges (15 min), Saint-Léger-sur-Dheune (20 min);1250;17;;0;0;0;0;0;0;0;0;0
-Créot;71490;71;79;Santenay les Bains;15;47;62;1 correspondance;3;Cheilly-lès-Maranges (15 min), Saint-Léger-sur-Dheune (15 min);706;7;;0;0;0;0;0;0;0;0;0
-L'Abergement-de-Cuisery;71290;71;810;Tournus;10;52;62;direct;2;;1580;49;;0;2;0;0;0;0;0;0;0
-Lacrost;71700;71;690;Tournus;10;52;62;direct;2;;1600;49;;0;1;0;0;0;0;0;0;0
-Le Villars;71700;71;274;Tournus;10;52;62;direct;2;;1150;24;;0;0;0;0;0;0;0;0;0
-Préty;71290;71;582;Tournus;10;52;62;direct;2;;1562;45;;0;1;0;0;0;0;0;0;0
-Ancy-le-Franc;89160;89;834;Nuits sous Ravières;15;48;63;direct;2;;615;76;;4;1;1;1;1;2;4;1;0
-Argenteuil-sur-Armançon;89160;89;219;Nuits sous Ravières;15;48;63;direct;2;;972;11;;0;0;0;0;0;0;0;0;0
-Asnières-en-Montagne;21500;21;160;Nuits sous Ravières;15;48;63;direct;2;;1220;9;;0;0;0;0;0;0;0;0;0
-Censy;89310;89;51;Nuits sous Ravières;15;48;63;direct;2;;823;5;;0;0;0;0;0;0;0;0;0
-Chalindrey;52600;52;2353;Culmont - Chalindrey;10;53;63;direct;2;;1020;109;659;6;1;1;2;0;3;2;1;1
-Charnay-lès-Chalon;71350;71;197;Seurre;20;43;63;direct;3;;1661;12;;0;0;0;0;0;0;0;0;0
-Chassignelles;89160;89;289;Nuits sous Ravières;15;48;63;direct;2;;1072;26;;0;0;0;0;0;2;0;0;0
-Chaudenay;52600;52;338;Culmont - Chalindrey;10;53;63;direct;2;;906;19;;2;1;0;0;0;0;0;0;0
-Frontenard;71270;71;212;Seurre;20;43;63;direct;3;;1028;23;;0;1;0;0;0;0;0;0;0
-Glanon;21250;21;272;Seurre;20;43;63;direct;3;;1639;25;;1;0;0;0;0;0;0;0;0
-Le Pailly;52600;52;270;Culmont - Chalindrey;10;53;63;direct;2;;1241;12;;0;1;0;0;0;0;0;0;0
-Longepierre;71270;71;161;Seurre;20;43;63;direct;3;;1245;13;;0;0;0;0;0;0;0;0;0
-Mont-lès-Seurre;71270;71;189;Seurre;20;43;63;direct;3;;1567;6;;0;0;0;0;0;0;0;0;0
-Navilly;71270;71;424;Seurre;20;43;63;direct;3;;1146;38;;2;1;0;0;0;0;0;0;0
-Pasilly;89310;89;54;Nuits sous Ravières;15;48;63;direct;2;;;;;;0;0;0;0;0;0;0;0
-Pourlans;71270;71;220;Seurre;20;43;63;direct;3;;1129;13;;0;1;0;0;0;0;0;0;0
-Sarry;89310;89;133;Nuits sous Ravières;15;48;63;direct;2;;772;8;;0;0;0;0;0;0;0;0;0
-Stigny;89160;89;89;Nuits sous Ravières;15;48;63;direct;2;;538;11;;0;0;0;0;0;0;0;0;0
-Écuelles;71350;71;252;Seurre;20;43;63;direct;3;;1303;14;;0;0;0;0;0;0;0;0;0
-Abbans-Dessous;25320;25;250;Saint-Vit;20;44;64;direct;3;;;;;;0;0;0;0;0;0;0;0
-Abbans-Dessus;25440;25;282;Saint-Vit;20;44;64;direct;3;;1994;14;;1;0;0;0;0;0;0;0;0
-Beaumont-sur-Grosne;71240;71;334;Sennecey-le-Grand;10;54;64;1 correspondance;2;;1645;16;;0;1;0;0;0;0;0;0;0
-Besançon;25000;25;118489;Besançon Viotte;10;54;64;direct;3;;2756;1030;2177;8731;70;13;20;64;86;155;40;44
-Boussières;25320;25;1208;Saint-Vit;20;44;64;direct;3;;2296;44;2189;10;1;0;0;0;1;2;0;0
-Byans-sur-Doubs;25320;25;613;Saint-Vit;20;44;64;direct;3;;1844;25;1986;8;1;0;0;0;0;1;0;1
-Chemaudin et Vaux;25320;25;2113;Saint-Vit;20;44;64;direct;3;;2411;68;2584;24;1;0;0;0;1;1;1;1
-Fourg;25440;25;370;Saint-Vit;20;44;64;direct;3;;1884;19;;0;1;0;0;0;0;0;0;0
-Franey;25170;25;263;Saint-Vit;20;44;64;direct;3;;2327;12;;0;0;0;0;0;0;0;0;0
-Franois;25770;25;2257;Saint-Vit;20;44;64;direct;3;;2471;71;2154;35;2;0;1;0;2;1;1;2
-Jugy;71240;71;332;Sennecey-le-Grand;10;54;64;1 correspondance;2;Tournus (15 min);1446;17;;0;1;0;0;0;0;0;0;0
-La Barre;39700;39;236;Saint-Vit;20;44;64;direct;3;;2062;11;;3;0;0;0;0;0;0;0;0
-Laives;71240;71;986;Sennecey-le-Grand;10;54;64;1 correspondance;2;;1791;61;;1;1;0;0;0;2;1;0;0
-Le Creusot;71200;71;20509;Le Creusot;5;59;64;direct;2;Montchanin (20 min);1258;580;1018;503;11;2;7;7;16;6;9;3
-Louvatange;39350;39;120;Saint-Vit;20;44;64;direct;3;;1636;7;;0;0;0;0;0;0;0;0;0
-Mazerolles-le-Salin;25170;25;218;Saint-Vit;20;44;64;direct;3;;2570;7;;1;0;0;0;0;0;0;0;0
-Mercey-le-Grand;25410;25;520;Saint-Vit;20;44;64;direct;3;;1908;27;;0;0;0;0;0;0;0;0;0
-Montceaux-Ragny;71240;71;35;Sennecey-le-Grand;10;54;64;1 correspondance;2;Tournus (20 min);;;;;0;0;0;0;0;0;0;0
-Monteplain;39700;39;146;Saint-Vit;20;44;64;direct;3;;2284;8;;0;0;0;0;0;0;0;0;0
-Montferrand-le-Château;25320;25;2180;Saint-Vit;20;44;64;direct;3;;2448;79;2275;42;1;0;1;0;2;3;1;2
-Placey;25170;25;197;Saint-Vit;20;44;64;direct;3;;;;;;0;0;0;0;0;0;0;0
-Plumont;39700;39;105;Saint-Vit;20;44;64;direct;3;;1356;10;;0;0;0;0;0;0;0;0;0
-Rans;39700;39;540;Saint-Vit;20;44;64;direct;3;;1765;38;1492;8;0;0;0;0;0;0;0;0
-Recologne;25170;25;730;Saint-Vit;20;44;64;direct;3;;1805;29;;4;1;0;0;1;1;3;1;1
-Romain;39350;39;249;Saint-Vit;20;44;64;direct;3;;1829;12;;0;0;0;0;0;0;1;0;0
-Rouffange;39350;39;120;Saint-Vit;20;44;64;direct;3;;;;;;0;0;0;0;0;0;0;0
-Saint-Ambreuil;71240;71;523;Sennecey-le-Grand;10;54;64;1 correspondance;2;;2142;14;;0;1;0;0;0;0;0;0;1
-Saint-Cyr;71240;71;770;Sennecey-le-Grand;10;54;64;1 correspondance;2;;1629;47;;0;1;0;0;0;0;0;0;0
-Serre-les-Sapins;25770;25;2004;Saint-Vit;20;44;64;direct;3;;2461;97;2841;35;1;0;1;1;0;2;0;1
-Thoraise;25320;25;336;Saint-Vit;20;44;64;direct;3;;2229;9;;3;0;0;0;0;0;0;0;0
-Étrabonne;25170;25;182;Saint-Vit;20;44;64;direct;3;;1474;6;;0;0;0;0;0;0;0;0;0
-Étrepigney;39700;39;431;Saint-Vit;20;44;64;direct;3;;1757;13;;2;1;0;0;0;0;0;0;0
-Blanzy;71450;71;5955;Montchanin;15;50;65;direct;4;;1250;260;714;7;4;0;2;0;2;3;2;2
-Les Bizots;71710;71;471;Montchanin;15;50;65;direct;4;Le Creusot (20 min);1585;27;;0;1;0;0;0;0;0;0;0
-Marcilly-lès-Buxy;71390;71;704;Montchanin;15;50;65;direct;4;;1437;33;;0;1;0;0;1;1;0;0;0
-Montcenis;71710;71;1923;Montchanin;15;50;65;direct;4;Le Creusot (15 min);1286;109;1204;8;1;1;0;2;1;0;1;1
-Moroges;71390;71;599;Montchanin;15;50;65;direct;4;;1733;29;;0;2;0;0;0;0;0;0;0
-Saint-Julien-sur-Dheune;71210;71;226;Montchanin;15;50;65;direct;4;Saint-Léger-sur-Dheune (15 min);1206;14;;2;1;0;0;0;0;0;0;0
-Saint-Martin-d'Auxy;71390;71;149;Montchanin;15;50;65;direct;4;;1554;11;;0;0;0;0;0;0;0;0;0
-Sainte-Hélène;71390;71;511;Montchanin;15;50;65;direct;4;;1813;26;;0;1;0;0;0;0;0;0;0
-Torcy;71210;71;2678;Montchanin;15;50;65;direct;4;Le Creusot (10 min);1276;75;;4;2;0;2;1;2;0;1;1
-Villeneuve-en-Montagne;71390;71;177;Montchanin;15;50;65;direct;4;Saint-Léger-sur-Dheune (20 min);1104;14;;0;1;0;0;0;0;0;0;0
-Couches;71490;71;1213;Saint-Léger-sur-Dheune;10;56;66;1 correspondance;4;Cheilly-lès-Maranges (15 min), Santenay les Bains (20 min), Le Creusot (20 min);1062;105;;1;1;1;2;1;1;3;1;1
-Perreuil;71510;71;550;Saint-Léger-sur-Dheune;10;56;66;1 correspondance;4;Montchanin (20 min), Cheilly-lès-Maranges (20 min), Le Creusot (20 min);1038;23;;0;1;0;0;0;1;0;0;0
-Saint-Bérain-sur-Dheune;71510;71;538;Saint-Léger-sur-Dheune;10;56;66;1 correspondance;4;Santenay les Bains (20 min), Montchanin (20 min), Cheilly-lès-Maranges (20 min);1250;37;;0;1;0;0;1;0;0;0;0
-Saint-Jean-de-Trézy;71490;71;372;Saint-Léger-sur-Dheune;10;56;66;1 correspondance;4;Cheilly-lès-Maranges (15 min), Santenay les Bains (20 min);1428;22;;0;0;0;0;0;0;0;0;0
-Saint-Maurice-lès-Couches;71490;71;176;Saint-Léger-sur-Dheune;10;56;66;1 correspondance;4;Cheilly-lès-Maranges (15 min), Santenay les Bains (20 min);1125;15;;0;1;0;0;0;1;0;0;0
-Chardonnay;71700;71;207;Tournus;15;52;67;direct;2;;1333;13;;0;0;0;0;0;0;1;0;0
-Cormot-Vauchignon;21340;21;210;Santenay les Bains;20;47;67;1 correspondance;3;Cheilly-lès-Maranges (20 min);1113;12;;0;0;0;0;0;0;0;0;0
-Cuisery;71290;71;1576;Tournus;15;52;67;direct;2;;1524;78;990;13;2;1;2;0;2;1;1;1
-Dracy-lès-Couches;71490;71;152;Santenay les Bains;20;47;67;1 correspondance;3;Saint-Léger-sur-Dheune (15 min), Cheilly-lès-Maranges (20 min);1115;19;;0;0;0;0;0;0;0;0;0
-Farges-lès-Mâcon;71700;71;223;Tournus;15;52;67;direct;2;;1543;16;;0;0;0;0;0;0;0;0;0
-La Truchère;71290;71;200;Tournus;15;52;67;direct;2;;1366;20;;0;0;0;0;0;0;0;0;0
-Mancey;71240;71;392;Tournus;15;52;67;direct;2;Sennecey-le-Grand (20 min);1512;33;;0;1;0;0;0;0;0;0;0
-Nolay;21340;21;1409;Santenay les Bains;20;47;67;1 correspondance;3;Cheilly-lès-Maranges (20 min), Saint-Léger-sur-Dheune (20 min);1186;129;556;5;2;1;1;1;2;4;1;1
-Ozenay;71700;71;237;Tournus;15;52;67;direct;2;Sennecey-le-Grand (20 min);1132;12;;0;1;0;0;0;0;0;0;0
-Plottes;71700;71;558;Tournus;15;52;67;direct;2;;1613;18;;0;1;0;0;1;0;0;0;1
-Ratenelle;71290;71;363;Tournus;15;52;67;direct;2;;1623;32;;0;1;0;0;0;0;0;0;0
-Royer;71700;71;138;Tournus;15;52;67;direct;2;Sennecey-le-Grand (20 min);1523;10;;0;0;0;0;1;0;0;0;0
-Saint-Gervais-sur-Couches;71490;71;209;Santenay les Bains;20;47;67;1 correspondance;3;Cheilly-lès-Maranges (20 min), Saint-Léger-sur-Dheune (20 min);1133;17;;0;1;0;0;0;0;0;0;0
-Saint-Mard-de-Vaux;71640;71;264;Santenay les Bains;20;47;67;1 correspondance;3;Fontaines - Mercurey (20 min), Saint-Léger-sur-Dheune (15 min), Cheilly-lès-Maranges (20 min);1746;18;;0;1;0;0;0;0;0;0;0
-Uchizy;71700;71;831;Tournus;15;52;67;direct;2;;1373;82;;2;1;0;0;0;1;0;0;0
-Vers;71240;71;234;Tournus;15;52;67;direct;2;Sennecey-le-Grand (15 min);1704;7;;0;0;0;0;0;0;0;0;0
-Épertully;71360;71;66;Santenay les Bains;20;47;67;1 correspondance;3;Cheilly-lès-Maranges (20 min), Saint-Léger-sur-Dheune (20 min);1032;10;;0;0;0;0;0;0;0;0;0
-Annoux;89440;89;85;Nuits sous Ravières;20;48;68;direct;2;;;;;;0;0;0;0;0;0;0;0
-Barizey;71640;71;139;Fontaines - Mercurey;20;48;68;direct;4;Saint-Léger-sur-Dheune (20 min);1951;11;;0;0;0;0;0;0;0;0;0
-Bierry-les-Belles-Fontaines;89420;89;163;Nuits sous Ravières;20;48;68;direct;2;;731;14;;0;0;0;0;0;0;0;0;0
-Celsoy;52600;52;87;Culmont - Chalindrey;15;53;68;direct;2;;700;7;;0;0;0;0;0;0;0;0;0
-Chatenay-Mâcheron;52200;52;97;Culmont - Chalindrey;15;53;68;direct;2;;;;;;0;0;0;0;0;0;0;0
-Chatenay-Vaudin;52360;52;46;Culmont - Chalindrey;15;53;68;direct;2;;;;;;0;0;0;0;0;0;0;0
-Châtel-Gérard;89310;89;199;Nuits sous Ravières;20;48;68;direct;2;;1168;10;;0;0;0;0;2;0;0;0;0
-Fontaines-les-Sèches;21330;21;26;Nuits sous Ravières;20;48;68;direct;2;;;;;;0;0;0;0;0;0;0;0
-Gigny;89160;89;83;Nuits sous Ravières;20;48;68;direct;2;;542;9;;0;0;0;0;1;0;0;0;0
-Jouancy;89310;89;29;Nuits sous Ravières;20;48;68;direct;2;;810;5;;0;0;0;0;0;0;0;0;0
-Jully;89160;89;127;Nuits sous Ravières;20;48;68;direct;2;;600;15;;0;0;0;0;0;0;0;0;0
-Lecey;52360;52;196;Culmont - Chalindrey;15;53;68;direct;2;;1071;19;;0;0;0;0;0;0;0;0;0
-Les Loges;52500;52;124;Culmont - Chalindrey;15;53;68;direct;2;;441;9;;0;0;0;0;0;0;0;0;0
-Moulins-en-Tonnerrois;89310;89;111;Nuits sous Ravières;20;48;68;direct;2;;958;10;;0;0;0;0;0;0;0;0;0
-Noidant-Chatenoy;52600;52;79;Culmont - Chalindrey;15;53;68;direct;2;;552;6;;0;0;0;0;0;0;0;0;0
-Noyers;89310;89;587;Nuits sous Ravières;20;48;68;direct;2;;1591;52;;1;1;1;0;2;1;1;1;0
-Pacy-sur-Armançon;89160;89;178;Nuits sous Ravières;20;48;68;direct;2;;763;12;;0;0;0;0;0;0;0;0;0
-Palaiseul;52600;52;52;Culmont - Chalindrey;15;53;68;direct;2;;895;7;;0;0;0;0;0;0;0;0;0
-Rougeux;52500;52;116;Culmont - Chalindrey;15;53;68;direct;2;;643;12;;0;0;0;0;0;0;0;0;0
-Saint-Denis-de-Vaux;71640;71;275;Fontaines - Mercurey;20;48;68;direct;4;Saint-Léger-sur-Dheune (20 min);1821;14;;0;0;0;0;0;0;0;0;0
-Saint-Jean-de-Vaux;71640;71;387;Fontaines - Mercurey;20;48;68;direct;4;Cheilly-lès-Maranges (20 min), Saint-Léger-sur-Dheune (20 min);1837;26;;0;1;0;0;0;1;0;0;0
-Saint-Maurice;52200;52;125;Culmont - Chalindrey;15;53;68;direct;2;;1677;7;;0;0;0;0;0;0;0;0;0
-Saint-Vallier-sur-Marne;52200;52;173;Culmont - Chalindrey;15;53;68;direct;2;;1150;5;;0;0;0;0;0;0;0;0;0
-Sennevoy-le-Bas;89160;89;75;Nuits sous Ravières;20;48;68;direct;2;;832;11;;0;0;0;0;0;0;0;0;0
-Sennevoy-le-Haut;89160;89;121;Nuits sous Ravières;20;48;68;direct;2;;500;11;;0;0;0;0;0;0;0;0;0
-Verdonnet;21330;21;62;Nuits sous Ravières;20;48;68;direct;2;;725;7;;0;0;0;0;0;0;0;0;0
-Violot;52600;52;63;Culmont - Chalindrey;15;53;68;direct;2;;549;8;;0;0;0;0;0;0;0;0;0
-Chalezeule;25220;25;1335;Besançon Viotte;15;54;69;direct;3;;2563;29;2208;61;1;0;3;1;4;3;0;1
-Gigny-sur-Saône;71240;71;580;Sennecey-le-Grand;15;54;69;1 correspondance;2;Tournus (20 min);1448;28;;0;1;0;0;0;1;0;0;0
-Lalheue;71240;71;363;Sennecey-le-Grand;15;54;69;1 correspondance;2;;1838;23;;0;1;0;0;0;0;1;0;0
-Morre;25660;25;1303;Besançon Viotte;15;54;69;direct;3;;2467;66;1541;18;1;0;0;0;1;1;1;0
-Nanton;71240;71;666;Sennecey-le-Grand;15;54;69;1 correspondance;2;;1512;43;;0;1;0;0;0;1;0;0;0
-Saint-Firmin;71670;71;773;Le Creusot;10;59;69;direct;2;Montchanin (20 min), Saint-Léger-sur-Dheune (20 min);1215;30;;0;1;0;0;0;0;0;0;1
-Varennes-le-Grand;71240;71;2293;Sennecey-le-Grand;15;54;69;1 correspondance;2;;1877;69;;0;2;1;0;0;2;2;1;1
-École-Valentin;25480;25;2579;Besançon Viotte;15;54;69;direct;3;;2582;116;2298;37;2;0;5;3;2;3;1;3
-Bissey-sous-Cruchaud;71390;71;333;Montchanin;20;50;70;direct;4;;1571;15;;1;1;0;0;0;0;0;0;0
-Cersot;71390;71;142;Montchanin;20;50;70;direct;4;;;;;;0;0;0;0;0;0;0;0
-Jambles;71640;71;471;Montchanin;20;50;70;direct;4;;1696;21;;0;0;0;0;0;0;0;0;1
-Le Puley;71460;71;79;Montchanin;20;50;70;direct;4;;892;10;;0;0;0;0;0;0;0;0;0
-Marigny;71300;71;166;Montchanin;20;50;70;direct;4;;;;;;0;0;0;0;0;0;0;0
-Montagny-lès-Buxy;71390;71;197;Montchanin;20;50;70;direct;4;;1855;20;;0;1;0;0;0;0;0;0;0
-Montceau-les-Mines;71300;71;17064;Montchanin;20;50;70;direct;4;;956;721;952;231;10;3;6;7;17;8;8;2
-Saint-Micaud;71460;71;269;Montchanin;20;50;70;direct;4;;1044;13;;0;1;0;0;0;1;0;0;0
-Saint-Privé;71390;71;100;Montchanin;20;50;70;direct;4;;1500;5;;0;0;0;0;0;0;0;0;0
-Sassangy;71390;71;141;Montchanin;20;50;70;direct;4;;1942;14;;0;0;0;0;0;0;0;0;0
-Savianges;71460;71;80;Montchanin;20;50;70;direct;4;;1885;6;;0;0;0;0;0;0;0;0;0
-Châtel-Moron;71510;71;83;Saint-Léger-sur-Dheune;15;56;71;1 correspondance;4;Cheilly-lès-Maranges (20 min);;;;;0;0;0;0;0;0;0;0
-Essertenne;71510;71;483;Saint-Léger-sur-Dheune;15;56;71;1 correspondance;4;Montchanin (20 min), Le Creusot (20 min);1295;22;;0;1;0;0;0;0;0;0;0
-Morey;71510;71;190;Saint-Léger-sur-Dheune;15;56;71;1 correspondance;4;Montchanin (20 min);1393;9;;0;0;0;0;0;0;0;0;0
-Saint-Pierre-de-Varennes;71670;71;836;Saint-Léger-sur-Dheune;15;56;71;1 correspondance;4;Montchanin (20 min), Le Creusot (15 min);1390;50;;0;1;0;0;1;0;0;0;1
-Brienne;71290;71;488;Tournus;20;52;72;direct;2;;1400;39;;0;1;0;0;0;0;0;0;0
-Fleurville;71260;71;492;Tournus;20;52;72;direct;2;;1563;26;;1;0;0;0;0;0;0;1;0
-Grevilly;71700;71;27;Tournus;20;52;72;direct;2;;;;;;0;0;0;0;0;0;0;0
-La Chapelle-sous-Brancion;71700;71;145;Tournus;20;52;72;direct;2;Sennecey-le-Grand (20 min);1672;12;;0;0;0;0;0;0;0;0;0
-Loisy;71290;71;693;Tournus;20;52;72;direct;2;;1667;47;;0;1;0;0;0;0;0;0;0
-Martailly-lès-Brancion;71700;71;123;Tournus;20;52;72;direct;2;;1418;12;;0;0;0;0;0;0;0;0;0
-Montbellet;71260;71;870;Tournus;20;52;72;direct;2;;1528;45;;3;1;0;0;0;1;0;0;0
-Ormes;71290;71;507;Tournus;20;52;72;direct;2;;1641;28;;0;1;0;0;0;0;0;0;0
-Saint-Albain;71260;71;550;Tournus;20;52;72;direct;2;;1529;27;;1;1;0;0;0;1;0;0;0
-Simandre;71290;71;1750;Tournus;20;52;72;direct;2;;1550;108;;0;1;0;0;0;3;0;1;1
-Champsevraine;52500;52;719;Culmont - Chalindrey;20;53;73;direct;2;;661;68;;0;2;0;0;2;0;0;0;0
-Cohons;52600;52;207;Culmont - Chalindrey;20;53;73;direct;2;;824;18;;0;0;0;0;0;0;0;0;0
-Fayl-Billot;52500;52;1296;Culmont - Chalindrey;20;53;73;direct;2;;608;87;;2;2;1;1;0;2;4;2;1
-Grandchamp;52600;52;64;Culmont - Chalindrey;20;53;73;direct;2;;400;10;;2;0;0;0;0;0;0;0;0
-Grenant;52500;52;148;Culmont - Chalindrey;20;53;73;direct;2;;413;15;;0;0;0;0;0;0;0;0;0
-Haute-Amance;52600;52;952;Culmont - Chalindrey;20;53;73;direct;2;;720;83;;0;2;0;0;1;0;0;0;0
-Heuilley-le-Grand;52600;52;188;Culmont - Chalindrey;20;53;73;direct;2;;642;10;;0;0;0;0;0;0;0;0;0
-Orbigny-au-Mont;52360;52;138;Culmont - Chalindrey;20;53;73;direct;2;;522;5;;0;0;0;0;0;0;0;0;0
-Orbigny-au-Val;52360;52;95;Culmont - Chalindrey;20;53;73;direct;2;;;;;;0;0;0;0;0;0;0;0
-Peigney;52200;52;381;Culmont - Chalindrey;20;53;73;direct;2;;1524;13;;1;0;0;0;0;1;0;0;0
-Plesnoy;52360;52;106;Culmont - Chalindrey;20;53;73;direct;2;;690;11;;0;0;0;0;0;0;0;0;0
-Rivières-le-Bois;52600;52;64;Culmont - Chalindrey;20;53;73;direct;2;;375;12;;0;0;0;0;0;0;0;0;0
-Saint-Broingt-le-Bois;52190;52;72;Culmont - Chalindrey;20;53;73;direct;2;;533;7;;0;0;0;0;0;0;0;0;0
-Baudrières;71370;71;1044;Sennecey-le-Grand;20;54;74;1 correspondance;2;;1800;63;;1;1;0;0;0;1;0;0;0
-Beure;25720;25;1305;Besançon Viotte;20;54;74;direct;3;;2086;44;1600;57;1;0;0;0;2;4;1;0
-Braillans;25640;25;203;Besançon Viotte;20;54;74;direct;3;;2542;7;;2;0;0;0;0;0;0;0;0
-Chalèze;25220;25;366;Besançon Viotte;20;54;74;direct;3;;2458;14;1375;14;0;0;0;0;0;0;0;0
-Devecey;25870;25;1296;Besançon Viotte;20;54;74;direct;3;;2542;53;2760;28;1;0;1;1;1;3;1;1
-Geneuille;25870;25;1280;Besançon Viotte;20;54;74;direct;3;;2396;46;2500;43;1;0;0;0;1;1;0;0
-La Chapelle-de-Bragny;71240;71;241;Sennecey-le-Grand;20;54;74;1 correspondance;2;;2003;22;;0;0;0;0;0;0;0;0;0
-La Vèze;25660;25;493;Besançon Viotte;20;54;74;direct;3;;2552;17;;3;0;0;0;0;0;0;0;0
-Les Auxons;25870;25;2533;Besançon Viotte;20;54;74;direct;3;;2589;108;2517;37;1;0;0;0;1;1;1;0
-Marmagne;71710;71;1283;Le Creusot;15;59;74;direct;2;;1206;60;;4;1;0;0;0;1;1;1;1
-Marnay;71240;71;533;Sennecey-le-Grand;20;54;74;1 correspondance;2;;1737;29;;1;1;0;0;0;1;0;0;0
-Messey-sur-Grosne;71390;71;742;Sennecey-le-Grand;20;54;74;1 correspondance;2;;1763;52;;0;1;0;0;0;1;0;0;0
-Miserey-Salines;25480;25;2661;Besançon Viotte;20;54;74;direct;3;;2569;120;2690;40;2;0;1;0;5;4;1;2
-Montfaucon;25660;25;1622;Besançon Viotte;20;54;74;direct;3;;2871;52;3183;24;1;0;0;0;2;1;0;0
-Ouroux-sur-Saône;71370;71;3214;Sennecey-le-Grand;20;54;74;1 correspondance;2;;1729;143;;3;2;0;2;0;3;3;1;2
-Pirey;25480;25;2156;Besançon Viotte;20;54;74;direct;3;;2510;61;2843;39;3;1;1;1;1;4;1;4
-Pouilley-les-Vignes;25115;25;2195;Besançon Viotte;20;54;74;direct;3;;2475;72;1973;23;1;1;1;0;2;4;1;1
-Roche-lez-Beaupré;25220;25;2158;Besançon Viotte;20;54;74;direct;3;;2063;87;1802;36;2;0;1;2;1;6;1;0
-Saint-Germain-lès-Buxy;71390;71;260;Sennecey-le-Grand;20;54;74;1 correspondance;2;;1110;9;;0;1;0;0;0;0;0;0;0
-Saint-Sernin-du-Bois;71200;71;1734;Le Creusot;15;59;74;direct;2;;1441;83;380;6;2;0;0;1;1;2;1;0
-Thise;25220;25;2994;Besançon Viotte;20;54;74;direct;3;;2302;144;2063;28;2;0;0;1;2;4;1;0
-Étrigny;71240;71;482;Sennecey-le-Grand;20;54;74;1 correspondance;2;;1759;49;;0;1;0;0;0;1;0;0;0
-Collonge-la-Madeleine;71360;71;38;Saint-Léger-sur-Dheune;20;56;76;1 correspondance;4;;;;;;0;0;0;0;0;0;0;0
-Saint-Martin-de-Commune;71490;71;101;Saint-Léger-sur-Dheune;20;56;76;1 correspondance;4;;994;11;;0;0;0;0;0;0;0;0;0
-Saint-Émiland;71490;71;317;Saint-Léger-sur-Dheune;20;56;76;1 correspondance;4;Le Creusot (20 min);783;25;;0;0;0;0;0;1;0;0;0
-Tintry;71490;71;80;Saint-Léger-sur-Dheune;20;56;76;1 correspondance;4;;1130;8;;0;0;0;0;0;0;0;0;0
-Charmoy;71710;71;276;Le Creusot;20;59;79;direct;2;;1016;12;;0;0;0;0;0;0;0;0;0
-Saint-Symphorien-de-Marmagne;71710;71;827;Le Creusot;20;59;79;direct;2;;1306;44;;0;1;0;0;0;2;0;0;0
+﻿Commune;Code postal;Département;Habitants;Gare conseillée;Voiture (min max);Gare vers Dijon (min);Voiture + train (min max);Trajet;Départs utiles le matin;Autres gares à 20 min ou moins;Prix médian maison (€/m²);Ventes de maisons;Prix médian appartement (€/m²);Ventes d'appartements;Écoles;Collèges;Supermarchés;Épiceries et supérettes;Boulangeries;Médecins généralistes;Pharmacies;Crèches;Prix médian d'une maison (k€);Surface médiane d'une maison (m²);Terrain médian (m²);Prix médian d'un appartement (k€);Forêt publique (km);Part boisée (%);Lac ou étang (km);Sentiers balisés à 5 km ou moins (km);Mer (km);Aéroport (min max);Station de ski (min max)
+Ouges;21600;21;1402;Ouges;5;8;13;direct;3;Saulon (10 min), Gevrey-Chambertin (20 min), Longecourt-en-Plaine (20 min);2847;34;2908;9;2;0;0;1;1;0;0;0;237;90;798;;2;4;5;14;;40;
+Genlis;21110;21;5093;Genlis;5;12;17;direct;4;Collonges-lès-Premières (10 min), Saulon (20 min), Longecourt-en-Plaine (20 min), Aiserey (20 min);2181;209;1631;92;4;1;3;1;5;12;3;1;196;90;574;102;2;2;7;0;;35;
+Bretenière;21110;21;959;Saulon;5;13;18;direct;3;Ouges (10 min), Longecourt-en-Plaine (15 min), Genlis (20 min), Aiserey (20 min);2708;50;;0;2;0;1;0;0;0;0;0;267;93;804;;2;16;6;7;;45;
+Brochon;21220;21;664;Gevrey-Chambertin;10;8;18;direct;4;Vougeot - Gilly-lès-Cîteaux (15 min), Ouges (20 min);3013;15;;1;2;1;2;0;0;0;0;1;266;96;622;;0;55;4;86;;55;
+Chambolle-Musigny;21220;21;264;Vougeot - Gilly-lès-Cîteaux;5;13;18;direct;4;Gevrey-Chambertin (15 min), Nuits-Saint-Georges (15 min);1689;24;;1;0;0;0;0;0;0;0;1;200;100;303;;0;60;6;69;;60;
+Fixin;21220;21;701;Gevrey-Chambertin;10;8;18;direct;4;Vougeot - Gilly-lès-Cîteaux (15 min), Ouges (20 min);2905;34;;0;1;0;0;0;0;0;0;0;314;104;615;;0;53;4;91;;50;
+Fénay;21600;21;1708;Ouges;10;8;18;direct;3;Gevrey-Chambertin (15 min), Saulon (15 min), Vougeot - Gilly-lès-Cîteaux (20 min), Longecourt-en-Plaine (20 min), Nuits-Saint-Georges (20 min);2634;102;;3;2;0;0;1;0;1;0;0;259;94;653;;0;14;3;17;;45;
+Gevrey-Chambertin;21220;21;2917;Gevrey-Chambertin;10;8;18;direct;4;Vougeot - Gilly-lès-Cîteaux (10 min), Ouges (20 min), Nuits-Saint-Georges (20 min);2650;93;2405;112;2;0;1;2;2;5;2;2;236;92;464;148;0;40;4;70;;55;
+Gilly-lès-Cîteaux;21640;21;727;Vougeot - Gilly-lès-Cîteaux;5;13;18;direct;4;Gevrey-Chambertin (15 min), Nuits-Saint-Georges (15 min), Longecourt-en-Plaine (20 min);2657;32;;1;1;0;0;0;1;1;0;0;279;105;992;;1;25;5;43;;55;
+Longvic;21600;21;8896;Ouges;10;8;18;direct;3;Saulon (15 min), Gevrey-Chambertin (20 min);2669;204;2236;345;6;1;1;0;9;9;3;6;259;92;496;125;3;4;6;27;;40;
+Morey-Saint-Denis;21220;21;597;Gevrey-Chambertin;10;8;18;direct;4;Vougeot - Gilly-lès-Cîteaux (10 min), Nuits-Saint-Georges (20 min);2000;29;;2;2;0;0;0;1;0;0;0;200;92;463;;0;41;5;62;;55;
+Ruffey-lès-Echirey;21490;21;1385;Ruffey-lès-Echirey;5;13;18;direct;2;Bretigny - Norges (10 min), Saint-Julien - Clénay (15 min);2920;53;3018;6;2;0;0;0;0;1;0;1;292;105;594;209;2;1;7;35;;45;
+Saint-Philibert;21220;21;544;Gevrey-Chambertin;10;8;18;direct;4;Vougeot - Gilly-lès-Cîteaux (10 min), Saulon (15 min), Ouges (20 min), Longecourt-en-Plaine (20 min), Nuits-Saint-Georges (20 min);2602;22;;0;1;0;0;0;0;0;0;0;262;97;772;;0;22;2;35;;45;
+Saulon-la-Chapelle;21910;21;1031;Saulon;5;13;18;direct;3;Gevrey-Chambertin (15 min), Ouges (15 min), Longecourt-en-Plaine (15 min), Aiserey (20 min);2683;47;;4;2;0;0;0;1;1;1;0;241;84;672;;1;18;4;11;;45;
+Saulon-la-Rue;21910;21;701;Ouges;10;8;18;direct;3;Saulon (10 min), Gevrey-Chambertin (15 min), Longecourt-en-Plaine (15 min), Vougeot - Gilly-lès-Cîteaux (20 min), Aiserey (20 min);2745;29;;1;1;0;0;0;0;0;0;1;263;95;566;;0;21;2;15;;45;
+Thorey-en-Plaine;21110;21;1176;Ouges;10;8;18;direct;3;Saulon (10 min), Longecourt-en-Plaine (10 min), Genlis (20 min), Aiserey (15 min);2577;55;2114;7;2;0;0;0;2;3;1;1;280;111;703;122;0;32;7;5;;45;
+Vougeot;21640;21;150;Vougeot - Gilly-lès-Cîteaux;5;13;18;direct;4;Gevrey-Chambertin (15 min), Nuits-Saint-Georges (15 min);2449;10;;1;0;0;0;0;0;1;0;0;245;82;586;;1;3;6;57;;55;
+Bretigny;21490;21;922;Bretigny - Norges;5;17;22;direct;2;Ruffey-lès-Echirey (10 min), Saint-Julien - Clénay (10 min), Gemeaux (20 min);2753;45;2175;5;1;0;0;0;1;0;0;0;335;128;1134;157;2;15;11;35;;50;
+Clénay;21490;21;891;Bretigny - Norges;5;17;22;direct;2;Saint-Julien - Clénay (5 min), Ruffey-lès-Echirey (10 min), Gemeaux (20 min);2867;35;;0;1;0;0;0;0;0;0;0;371;120;825;;0;39;12;28;;55;
+Fauverney;21110;21;651;Genlis;10;12;22;direct;4;Saulon (15 min), Ouges (20 min), Longecourt-en-Plaine (20 min), Aiserey (20 min), Collonges-lès-Premières (20 min);2441;27;;1;1;0;0;0;0;1;0;0;282;114;814;;0;26;8;5;;35;
+Izier;21110;21;783;Genlis;10;12;22;direct;4;Saulon (20 min), Collonges-lès-Premières (20 min);2443;19;;0;1;0;0;0;0;0;0;0;254;104;826;;2;5;4;7;;45;
+Labergement-Foigney;21110;21;375;Genlis;10;12;22;direct;4;Collonges-lès-Premières (15 min);2114;17;;0;1;0;0;0;0;0;0;0;216;102;980;;0;25;4;0;;40;
+Longeault-Pluvault;21110;21;1174;Genlis;10;12;22;direct;4;Collonges-lès-Premières (5 min), Auxonne (15 min);2250;73;;3;4;0;0;0;2;1;1;0;230;102;789;;2;5;9;0;;30;
+Longecourt-en-Plaine;21110;21;1177;Longecourt-en-Plaine;5;17;22;direct;3;Genlis (15 min), Saulon (15 min), Aiserey (10 min), Ouges (20 min), Collonges-lès-Premières (20 min), Brazey-en-Plaine (20 min);2554;68;;3;1;0;0;0;1;0;0;0;250;99;788;;1;23;9;3;;45;
+Nuits-Saint-Georges;21700;21;5235;Nuits-Saint-Georges;5;17;22;direct;4;Vougeot - Gilly-lès-Cîteaux (10 min), Gevrey-Chambertin (20 min), Corgoloin (15 min);2393;204;1952;172;5;1;3;4;7;8;3;1;210;90;549;110;0;30;4;51;;50;
+Saint-Julien;21490;21;1864;Bretigny - Norges;5;17;22;direct;2;Saint-Julien - Clénay (5 min), Ruffey-lès-Echirey (10 min), Gemeaux (20 min);2708;102;1715;5;2;0;0;1;1;5;1;1;316;120;340;;0;22;11;20;;50;
+Varanges;21110;21;678;Genlis;10;12;22;direct;4;Saulon (15 min), Ouges (20 min), Longecourt-en-Plaine (15 min), Aiserey (15 min), Collonges-lès-Premières (15 min);2166;32;;1;1;0;0;0;0;0;0;0;235;93;737;;3;2;8;1;;40;
+Ahuy;21121;21;1718;Ruffey-lès-Echirey;10;13;23;direct;2;Bretigny - Norges (15 min), Saint-Julien - Clénay (20 min);3131;62;3046;33;1;0;1;2;4;3;0;2;322;103;468;166;0;34;5;85;;50;
+Asnières-lès-Dijon;21380;21;1310;Ruffey-lès-Echirey;10;13;23;direct;2;Bretigny - Norges (15 min), Saint-Julien - Clénay (20 min), Gemeaux (20 min);3337;48;1500;11;2;0;0;0;1;2;0;1;438;130;711;126;1;13;7;61;;50;
+Barges;21910;21;652;Saulon;10;13;23;direct;3;Gevrey-Chambertin (15 min), Ouges (15 min), Longecourt-en-Plaine (15 min), Vougeot - Gilly-lès-Cîteaux (20 min), Aiserey (20 min);2875;28;;0;1;0;0;0;0;0;0;0;294;102;776;;1;2;2;14;;45;
+Bellefond;21490;21;918;Ruffey-lès-Echirey;10;13;23;direct;2;Bretigny - Norges (10 min), Saint-Julien - Clénay (15 min), Gemeaux (20 min);3031;35;;3;2;0;0;0;0;2;0;0;324;105;766;;2;2;8;40;;50;
+Broindon;21220;21;203;Gevrey-Chambertin;15;8;23;direct;4;Saulon (15 min), Vougeot - Gilly-lès-Cîteaux (15 min), Ouges (20 min), Longecourt-en-Plaine (15 min), Aiserey (20 min);2223;6;;0;0;0;0;0;0;0;0;0;299;128;750;;0;34;2;19;;45;
+Chambœuf;21220;21;374;Gevrey-Chambertin;15;8;23;direct;4;Vougeot - Gilly-lès-Cîteaux (15 min);2144;22;;0;1;0;0;0;0;0;0;0;261;112;863;;0;44;9;78;;60;
+Couchey;21160;21;1103;Gevrey-Chambertin;15;8;23;direct;4;Ouges (20 min), Vougeot - Gilly-lès-Cîteaux (20 min);2638;75;1735;10;1;0;0;0;0;2;1;0;253;94;447;120;0;53;5;97;;50;
+Flagey-Echézeaux;21640;21;485;Vougeot - Gilly-lès-Cîteaux;10;13;23;direct;4;Gevrey-Chambertin (20 min), Nuits-Saint-Georges (15 min);2574;19;;0;0;0;0;0;0;0;0;0;260;100;783;;1;20;5;45;;55;
+Marsannay-la-Côte;21160;21;5433;Gevrey-Chambertin;15;8;23;direct;4;Ouges (15 min), Vougeot - Gilly-lès-Cîteaux (20 min);2530;304;2362;26;4;1;2;2;3;6;2;2;217;82;199;165;0;50;6;93;;50;
+Noiron-sous-Gevrey;21910;21;1134;Saulon;10;13;23;direct;3;Ouges (15 min), Longecourt-en-Plaine (10 min), Gevrey-Chambertin (20 min), Vougeot - Gilly-lès-Cîteaux (20 min), Aiserey (20 min);2632;49;;0;1;0;1;2;2;1;0;0;279;102;760;;0;29;4;14;;45;
+Perrigny-lès-Dijon;21160;21;2385;Gevrey-Chambertin;15;8;23;direct;4;Ouges (15 min), Saulon (20 min), Vougeot - Gilly-lès-Cîteaux (20 min), Nuits-Saint-Georges (20 min);2891;76;3023;53;2;0;1;0;3;3;0;0;315;114;534;157;2;4;5;73;;45;
+Rouvres-en-Plaine;21110;21;1303;Saulon;10;13;23;direct;3;Ouges (15 min), Genlis (15 min), Longecourt-en-Plaine (15 min), Aiserey (20 min), Collonges-lès-Premières (20 min);2494;48;;0;2;0;0;0;1;6;0;0;278;110;828;;2;4;8;1;;40;
+Saint-Apollinaire;21850;21;7544;Ruffey-lès-Echirey;10;13;23;direct;2;Ouges (20 min), Bretigny - Norges (15 min), Saint-Julien - Clénay (20 min);2993;266;2963;258;5;0;3;2;7;9;2;4;258;88;439;157;4;1;6;28;;40;
+Saint-Bernard;21700;21;464;Vougeot - Gilly-lès-Cîteaux;10;13;23;direct;4;Gevrey-Chambertin (20 min), Nuits-Saint-Georges (15 min), Longecourt-en-Plaine (20 min);2320;16;;0;0;0;0;0;0;0;0;0;240;98;843;;0;13;2;18;;45;
+Sennecey-lès-Dijon;21800;21;2151;Ouges;15;8;23;direct;3;Gevrey-Chambertin (20 min), Genlis (20 min), Ruffey-lès-Echirey (20 min), Saulon (20 min), Bretigny - Norges (20 min);2661;94;3316;46;2;0;1;1;1;3;1;0;259;98;512;224;2;3;8;2;;40;
+Varois-et-Chaignot;21490;21;2094;Ruffey-lès-Echirey;10;13;23;direct;2;Bretigny - Norges (15 min), Saint-Julien - Clénay (20 min);2977;115;2909;9;2;0;1;1;1;2;1;0;349;114;710;226;2;3;9;8;;40;
+Vosne-Romanée;21700;21;328;Vougeot - Gilly-lès-Cîteaux;10;13;23;direct;4;Gevrey-Chambertin (15 min), Nuits-Saint-Georges (10 min), Corgoloin (20 min);1922;20;;2;1;0;0;0;0;0;0;0;250;101;684;;0;14;6;60;;55;
+Épernay-sous-Gevrey;21220;21;151;Vougeot - Gilly-lès-Cîteaux;10;13;23;direct;4;Gevrey-Chambertin (15 min), Saulon (15 min), Longecourt-en-Plaine (15 min), Nuits-Saint-Georges (20 min), Aiserey (20 min);2685;11;;0;0;0;0;0;0;0;0;0;304;99;1212;;0;41;3;19;;45;
+Beaune;21200;21;20352;Beaune;5;19;24;direct;8;Corgoloin (20 min), Meursault (15 min);2674;652;2500;1072;15;3;8;8;33;27;10;5;245;95;616;134;2;19;3;58;;50;
+Aiserey;21110;21;1500;Aiserey;5;21;26;direct;3;Longecourt-en-Plaine (10 min), Saulon (15 min), Ouges (20 min), Genlis (20 min), Brazey-en-Plaine (15 min), Collonges-lès-Premières (20 min), Saint-Jean-de-Losne (20 min);2268;86;2289;14;2;0;1;0;2;3;1;1;223;98;704;210;3;4;6;1;;45;
+Agencourt;21700;21;416;Nuits-Saint-Georges;10;17;27;direct;4;Vougeot - Gilly-lès-Cîteaux (15 min), Corgoloin (20 min);2573;22;;0;1;1;0;0;0;0;0;0;265;98;977;;1;12;3;22;;45;
+Boncourt-le-Bois;21700;21;270;Nuits-Saint-Georges;10;17;27;direct;4;Vougeot - Gilly-lès-Cîteaux (15 min), Gevrey-Chambertin (20 min), Corgoloin (20 min);2811;8;;0;0;0;0;0;0;1;0;0;225;80;1060;;0;48;4;27;;45;
+Bressey-sur-Tille;21560;21;1096;Genlis;15;12;27;direct;4;;2581;43;;0;1;0;0;0;0;1;0;0;274;110;513;;1;36;4;6;;50;
+Brognon;21490;21;317;Bretigny - Norges;10;17;27;direct;2;Saint-Julien - Clénay (10 min), Ruffey-lès-Echirey (15 min), Gemeaux (20 min);2606;16;;0;1;1;0;0;0;0;0;0;392;170;1186;;1;18;9;14;;55;
+Cessey-sur-Tille;21110;21;637;Genlis;15;12;27;direct;4;Collonges-lès-Premières (20 min);2293;28;;2;2;0;0;0;1;0;0;0;260;107;924;;0;29;2;6;;45;
+Chambeire;21110;21;420;Genlis;15;12;27;direct;4;Collonges-lès-Premières (15 min);2370;17;;0;1;0;0;0;0;0;0;0;212;88;675;;0;39;2;0;;40;
+Chaux;21700;21;483;Nuits-Saint-Georges;10;17;27;direct;4;Vougeot - Gilly-lès-Cîteaux (15 min), Corgoloin (15 min);2254;26;;0;0;0;0;0;0;0;0;0;199;91;732;;0;35;4;73;;55;
+Corcelles-lès-Cîteaux;21910;21;839;Longecourt-en-Plaine;10;17;27;direct;3;Saulon (15 min), Vougeot - Gilly-lès-Cîteaux (15 min), Gevrey-Chambertin (20 min), Ouges (20 min), Aiserey (15 min);2414;50;;1;2;0;0;0;1;0;0;0;260;112;860;;0;49;3;22;;45;
+Flacey;21490;21;219;Bretigny - Norges;10;17;27;direct;2;Saint-Julien - Clénay (10 min), Ruffey-lès-Echirey (15 min), Gemeaux (15 min), Is-sur-Tille (20 min);2432;7;;0;0;0;0;0;0;0;0;0;282;128;527;;0;20;10;23;;55;
+Izeure;21110;21;907;Longecourt-en-Plaine;10;17;27;direct;3;Aiserey (10 min), Genlis (20 min), Saulon (20 min), Brazey-en-Plaine (20 min);2427;32;;4;2;0;0;0;0;0;0;0;238;94;813;;0;52;5;8;;45;
+Longchamp;21110;21;1171;Genlis;15;12;27;direct;4;Collonges-lès-Premières (15 min);2137;59;;2;2;0;0;0;0;0;0;0;212;101;674;;0;64;5;0;;40;
+Magny-sur-Tille;21110;21;874;Genlis;15;12;27;direct;4;Saulon (20 min);2516;42;2911;18;1;0;0;0;1;0;0;0;270;109;800;208;1;8;5;7;;40;
+Marliens;21110;21;607;Longecourt-en-Plaine;10;17;27;direct;3;Genlis (15 min), Saulon (15 min), Ouges (20 min), Aiserey (15 min), Collonges-lès-Premières (20 min), Brazey-en-Plaine (20 min);2192;22;958;5;1;0;0;0;0;0;0;0;254;106;810;110;2;1;10;0;;45;
+Norges-la-Ville;21490;21;961;Bretigny - Norges;10;17;27;direct;2;Ruffey-lès-Echirey (15 min), Saint-Julien - Clénay (15 min), Gemeaux (20 min);3153;41;;4;2;0;0;0;0;0;0;0;403;125;782;130;2;25;10;38;;55;
+Orgeux;21490;21;466;Bretigny - Norges;10;17;27;direct;2;Ruffey-lès-Echirey (15 min), Saint-Julien - Clénay (15 min);2275;20;;0;0;0;0;0;0;0;0;0;226;102;453;;1;8;9;10;;45;
+Premeaux-Prissey;21700;21;377;Nuits-Saint-Georges;10;17;27;direct;4;Vougeot - Gilly-lès-Cîteaux (15 min), Corgoloin (10 min);2110;30;;4;0;0;0;0;0;0;0;0;162;81;295;;0;24;1;41;;50;
+Quincey;21700;21;495;Nuits-Saint-Georges;10;17;27;direct;4;Vougeot - Gilly-lès-Cîteaux (20 min), Corgoloin (15 min);2547;20;1959;7;0;0;0;0;0;0;0;0;270;106;874;136;1;5;1;16;;45;
+Tart;21110;21;1517;Genlis;15;12;27;direct;4;Longecourt-en-Plaine (15 min), Saulon (20 min), Aiserey (15 min), Collonges-lès-Premières (15 min), Brazey-en-Plaine (20 min);2385;63;;0;2;0;0;0;0;0;0;0;242;94;846;;0;22;11;0;;40;
+Tart-le-Bas;21110;21;241;Genlis;15;12;27;direct;4;Collonges-lès-Premières (10 min), Saulon (20 min), Aiserey (15 min), Longecourt-en-Plaine (20 min), Auxonne (20 min), Brazey-en-Plaine (20 min);2143;11;;0;0;0;0;0;0;0;0;0;216;97;1175;;1;4;10;0;;35;
+Tellecey;21270;21;143;Genlis;15;12;27;direct;4;Collonges-lès-Premières (20 min);2478;5;;0;0;0;0;0;0;0;0;0;;;;;0;68;3;0;;45;
+Chenôve;21300;21;14244;Gevrey-Chambertin;20;8;28;direct;4;Ouges (20 min);2652;236;1315;659;13;2;9;4;9;52;5;5;234;86;386;80;0;26;3;110;;50;
+Comblanchien;21700;21;608;Corgoloin;5;23;28;direct;6;Nuits-Saint-Georges (10 min), Vougeot - Gilly-lès-Cîteaux (20 min);2016;42;1562;7;2;0;0;0;1;0;0;0;164;82;385;168;0;22;2;42;;55;
+Corcelles-les-Monts;21160;21;684;Gevrey-Chambertin;20;8;28;direct;4;;2955;53;;3;0;0;0;0;0;0;0;0;318;110;682;;0;52;5;130;;55;
+Corgoloin;21700;21;982;Corgoloin;5;23;28;direct;6;Nuits-Saint-Georges (15 min), Beaune (20 min);2038;56;;4;2;0;0;0;0;3;0;2;198;91;551;;0;13;3;35;;55;
+Couternon;21560;21;1883;Ruffey-lès-Echirey;15;13;28;direct;2;Bretigny - Norges (20 min), Saint-Julien - Clénay (20 min);2827;61;2689;5;2;0;0;0;0;1;0;1;314;110;664;179;3;8;7;3;;40;
+Curley;21220;21;142;Vougeot - Gilly-lès-Cîteaux;15;13;28;direct;4;Gevrey-Chambertin (20 min);2492;8;;0;0;0;0;0;0;0;0;0;250;84;1083;;0;66;9;70;;65;
+Hauteville-lès-Dijon;21121;21;1195;Ruffey-lès-Echirey;15;13;28;direct;2;Bretigny - Norges (20 min);3332;44;;1;2;0;0;0;0;2;0;0;428;145;751;;2;39;4;114;;55;
+Messigny-et-Vantoux;21380;21;1720;Ruffey-lès-Echirey;15;13;28;direct;2;Bretigny - Norges (15 min), Saint-Julien - Clénay (20 min), Gemeaux (20 min);3018;79;2827;16;1;0;0;1;1;2;1;0;358;117;816;160;0;63;9;63;;50;
+Meuilley;21700;21;411;Vougeot - Gilly-lès-Cîteaux;15;13;28;direct;4;Nuits-Saint-Georges (15 min), Corgoloin (20 min);2023;29;;1;0;0;0;0;0;0;0;0;200;87;656;;0;48;7;81;;60;
+Neuilly-Crimolois;21800;21;3588;Ouges;20;8;28;direct;3;Genlis (20 min), Ruffey-lès-Echirey (20 min), Saulon (20 min);2717;122;2761;40;3;0;1;0;1;3;1;0;271;98;412;187;1;17;8;3;;40;
+Reulle-Vergy;21220;21;163;Vougeot - Gilly-lès-Cîteaux;15;13;28;direct;4;Gevrey-Chambertin (20 min), Nuits-Saint-Georges (20 min);1786;9;;0;0;0;0;0;0;0;0;0;146;108;412;;0;64;10;63;;65;
+Savigny-le-Sec;21380;21;901;Ruffey-lès-Echirey;15;13;28;direct;2;Bretigny - Norges (15 min), Gemeaux (15 min), Saint-Julien - Clénay (20 min), Is-sur-Tille (20 min);2830;57;;2;2;0;0;0;0;1;0;0;306;110;753;;1;39;12;27;;55;
+Savouges;21910;21;370;Saulon;15;13;28;direct;3;Vougeot - Gilly-lès-Cîteaux (15 min), Gevrey-Chambertin (20 min), Ouges (20 min), Longecourt-en-Plaine (15 min), Aiserey (20 min);2253;23;;1;0;0;0;0;0;0;0;0;295;121;1039;;0;11;4;24;;45;
+Semezanges;21220;21;100;Gevrey-Chambertin;20;8;28;direct;4;Vougeot - Gilly-lès-Cîteaux (20 min);2123;10;;0;0;0;0;0;0;0;0;0;203;74;544;;0;68;12;22;;65;
+Valforêt;21220;21;331;Gevrey-Chambertin;20;8;28;direct;4;Vougeot - Gilly-lès-Cîteaux (20 min);2393;18;;0;0;0;0;0;0;0;0;0;239;85;966;;0;60;11;53;;65;
+Villars-Fontaine;21700;21;116;Vougeot - Gilly-lès-Cîteaux;15;13;28;direct;4;Nuits-Saint-Georges (15 min), Corgoloin (20 min);2486;8;;0;0;0;0;0;0;0;0;0;369;173;1954;;0;48;7;83;;60;
+Villebichot;21700;21;403;Vougeot - Gilly-lès-Cîteaux;15;13;28;direct;4;Nuits-Saint-Georges (15 min), Saulon (20 min), Longecourt-en-Plaine (20 min), Aiserey (20 min);2220;16;;0;0;0;0;0;0;0;0;0;190;100;1341;;0;28;1;20;;45;
+Beire-le-Fort;21110;21;339;Collonges-lès-Premières;5;24;29;direct;2;Genlis (15 min), Auxonne (20 min);2244;18;;0;0;0;0;0;0;0;0;0;231;98;975;;0;36;8;0;;35;
+Collonges-et-Premières;21110;21;1067;Collonges-lès-Premières;5;24;29;direct;2;Genlis (15 min), Auxonne (20 min);2333;57;;0;2;0;0;0;0;0;0;0;236;101;760;;2;59;8;0;;30;
+Levernois;21200;21;363;Beaune;10;19;29;direct;8;Meursault (20 min);2768;19;;2;1;0;0;0;0;0;0;0;305;97;800;;3;3;2;14;;50;
+Pluvet;21110;21;432;Collonges-lès-Premières;5;24;29;direct;2;Genlis (15 min), Auxonne (15 min), Brazey-en-Plaine (20 min);1926;18;;0;1;0;0;0;0;0;0;0;227;108;1150;;2;2;9;0;;30;
+Ruffey-lès-Beaune;21200;21;740;Beaune;10;19;29;direct;8;Corgoloin (15 min);2782;43;;0;0;0;0;0;1;0;0;1;288;106;1565;;0;37;5;13;;55;
+Soirans;21110;21;494;Collonges-lès-Premières;5;24;29;direct;2;Genlis (15 min), Auxonne (15 min);1976;23;;0;2;0;0;0;0;0;0;0;215;102;812;;0;51;7;0;;25;120
+Vignoles;21200;21;907;Beaune;10;19;29;direct;8;Corgoloin (15 min);2609;21;;0;1;0;0;0;0;2;0;0;299;140;720;;2;5;5;23;;50;
+Athée;21130;21;815;Auxonne;10;20;30;direct;4;Collonges-lès-Premières (20 min);1742;47;;0;1;0;0;0;0;0;0;0;178;92;999;;0;45;1;0;;35;
+Auxonne;21130;21;7581;Auxonne;10;20;30;direct;4;Collonges-lès-Premières (15 min);1810;231;1236;201;6;1;5;3;6;21;5;1;178;96;770;78;1;44;3;0;;35;
+Marsannay-le-Bois;21380;21;843;Saint-Julien - Clénay;10;20;30;direct;2;Bretigny - Norges (15 min), Ruffey-lès-Echirey (20 min), Gemeaux (15 min), Is-sur-Tille (20 min);2770;44;;0;1;0;0;0;0;1;0;1;321;125;803;;1;8;9;30;;55;
+Spoy;21120;21;386;Saint-Julien - Clénay;10;20;30;direct;2;Bretigny - Norges (15 min), Ruffey-lès-Echirey (20 min), Gemeaux (15 min), Is-sur-Tille (20 min);1846;18;;0;2;0;0;0;0;0;0;0;252;103;965;;2;15;7;8;;60;
+Tillenay;21130;21;743;Auxonne;10;20;30;direct;4;Collonges-lès-Premières (15 min);2005;30;;0;1;0;0;0;0;0;0;0;188;100;1274;;0;34;4;0;;35;
+Villers-les-Pots;21130;21;1220;Auxonne;10;20;30;direct;4;Collonges-lès-Premières (15 min);1850;71;;3;1;0;0;0;0;1;0;0;188;100;854;;0;62;4;0;;30;
+Aubigny-en-Plaine;21170;21;541;Aiserey;10;21;31;direct;3;Brazey-en-Plaine (10 min), Longecourt-en-Plaine (20 min), Saint-Jean-de-Losne (15 min), Chaugey (20 min), Pagny-le-Château (20 min);1850;28;;0;1;0;0;0;0;0;0;0;215;102;1157;;1;40;4;12;;45;
+Bessey-lès-Cîteaux;21110;21;679;Aiserey;10;21;31;direct;3;Longecourt-en-Plaine (15 min), Saulon (20 min), Brazey-en-Plaine (15 min), Saint-Jean-de-Losne (20 min);2225;47;;0;2;0;0;0;0;0;0;0;226;107;992;;1;52;5;11;;45;
+Brazey-en-Plaine;21470;21;2425;Brazey-en-Plaine;5;26;31;direct;3;Aiserey (15 min), Longecourt-en-Plaine (20 min), Saint-Jean-de-Losne (15 min), Collonges-lès-Premières (20 min), Chaugey (20 min);1933;139;;0;2;1;1;0;2;5;1;1;180;93;809;;3;16;7;10;;45;
+Gemeaux;21120;21;974;Gemeaux;5;26;31;direct;2;Saint-Julien - Clénay (15 min), Is-sur-Tille (10 min), Bretigny - Norges (20 min);1875;63;1458;7;2;0;0;0;1;0;0;1;211;100;600;140;3;7;4;22;;60;
+Échigey;21110;21;316;Aiserey;10;21;31;direct;3;Longecourt-en-Plaine (15 min), Genlis (20 min), Saulon (20 min), Brazey-en-Plaine (15 min), Collonges-lès-Premières (20 min), Saint-Jean-de-Losne (20 min);2245;13;;2;0;0;0;0;0;0;0;0;187;90;1166;;1;30;9;0;;45;
+Arceau;21310;21;980;Bretigny - Norges;15;17;32;direct;2;Saint-Julien - Clénay (15 min), Ruffey-lès-Echirey (20 min);2785;41;;1;1;0;0;1;0;0;0;0;315;123;994;;0;28;9;7;;50;
+Beire-le-Châtel;21310;21;921;Bretigny - Norges;15;17;32;direct;2;Saint-Julien - Clénay (15 min), Ruffey-lès-Echirey (20 min);2441;42;1656;9;2;0;0;0;1;0;0;0;260;116;810;159;2;25;6;8;;55;
+Binges;21270;21;880;Genlis;20;12;32;direct;4;;2210;46;;1;2;0;0;0;1;0;0;0;229;96;678;;0;21;4;0;;50;
+Cirey-lès-Pontailler;21270;21;181;Genlis;20;12;32;direct;4;Collonges-lès-Premières (20 min);2055;17;;0;0;0;0;0;0;0;0;0;242;111;831;;0;64;4;0;;45;
+Gerland;21700;21;443;Nuits-Saint-Georges;15;17;32;direct;4;Corgoloin (15 min);2621;24;;0;0;0;0;0;0;0;0;0;273;103;980;;0;62;4;9;;45;
+Magny-Montarlot;21130;21;262;Genlis;20;12;32;direct;4;Auxonne (20 min), Collonges-lès-Premières (20 min);2134;19;;0;1;0;0;0;0;0;0;0;186;80;1314;;0;59;1;0;;40;
+Marey-lès-Fussey;21700;21;87;Nuits-Saint-Georges;15;17;32;direct;4;Vougeot - Gilly-lès-Cîteaux (20 min), Corgoloin (15 min);;;;;0;0;0;0;0;0;0;0;;;;;0;25;7;72;;55;
+Pichanges;21120;21;285;Bretigny - Norges;15;17;32;direct;2;Gemeaux (10 min), Saint-Julien - Clénay (15 min), Ruffey-lès-Echirey (20 min), Is-sur-Tille (15 min);1974;21;;0;1;0;0;0;0;0;0;0;265;136;788;;2;16;6;17;;60;
+Remilly-sur-Tille;21560;21;1015;Genlis;20;12;32;direct;4;;2754;47;;0;1;0;0;0;0;0;0;0;299;116;778;;0;22;3;5;;50;
+Saint-Nicolas-lès-Cîteaux;21700;21;385;Nuits-Saint-Georges;15;17;32;direct;4;Vougeot - Gilly-lès-Cîteaux (20 min), Longecourt-en-Plaine (20 min), Aiserey (20 min), Brazey-en-Plaine (20 min);1665;13;;0;1;1;0;0;1;0;0;0;183;100;1019;;0;44;2;21;;45;
+Étevaux;21270;21;305;Genlis;20;12;32;direct;4;;1650;19;;0;0;0;0;0;0;0;0;0;206;130;1014;;0;37;3;0;;50;
+Arc-sur-Tille;21560;21;2584;Ruffey-lès-Echirey;20;13;33;direct;2;Bretigny - Norges (20 min), Saint-Julien - Clénay (20 min);2638;109;2796;95;2;0;1;0;1;4;1;1;288;112;612;148;1;9;5;1;;45;
+Arcenant;21700;21;518;Vougeot - Gilly-lès-Cîteaux;20;13;33;direct;4;Nuits-Saint-Georges (20 min), Corgoloin (20 min);1914;31;;0;0;0;0;0;0;0;0;0;215;98;729;;0;69;9;65;;60;
+Bévy;21220;21;133;Vougeot - Gilly-lès-Cîteaux;20;13;33;direct;4;Nuits-Saint-Georges (20 min);1571;9;;0;0;0;0;0;0;0;0;0;125;80;1050;;0;72;11;38;;65;
+Chevannes;21220;21;170;Vougeot - Gilly-lès-Cîteaux;20;13;33;direct;4;Nuits-Saint-Georges (20 min), Corgoloin (20 min);1742;16;;0;0;0;0;0;0;0;0;0;165;92;757;;0;72;10;49;;65;
+Chevigny-Saint-Sauveur;21800;21;11108;Ruffey-lès-Echirey;20;13;33;direct;2;;2893;250;2798;816;8;1;4;2;5;25;4;2;286;100;555;139;0;27;8;7;;40;
+Collonges-lès-Bévy;21220;21;93;Vougeot - Gilly-lès-Cîteaux;20;13;33;direct;4;Nuits-Saint-Georges (20 min);1568;9;;0;0;0;0;0;0;0;0;0;150;84;442;;0;72;10;50;;65;
+Curtil-Vergy;21220;21;163;Vougeot - Gilly-lès-Cîteaux;20;13;33;direct;4;Nuits-Saint-Georges (20 min);2331;9;;0;0;0;0;0;0;0;0;0;339;114;1140;;0;54;9;59;;60;
+Daix;21121;21;1515;Ruffey-lès-Echirey;20;13;33;direct;2;Bretigny - Norges (20 min);3406;64;3420;19;1;0;1;0;1;1;0;0;450;140;798;175;3;40;3;117;;50;
+Fontaine-lès-Dijon;21121;21;9252;Ruffey-lès-Echirey;20;13;33;direct;2;Bretigny - Norges (20 min);3439;344;2684;503;6;0;4;1;4;18;4;5;380;113;566;162;3;3;2;103;;50;
+L'Étang-Vergy;21220;21;200;Vougeot - Gilly-lès-Cîteaux;20;13;33;direct;4;Nuits-Saint-Georges (20 min);1942;13;;0;1;0;0;0;1;1;0;0;189;82;756;;0;41;10;46;;60;
+Ladoix-Serrigny;21550;21;1770;Corgoloin;10;23;33;direct;6;Beaune (15 min), Nuits-Saint-Georges (20 min);2258;77;2164;6;2;0;0;1;1;2;1;1;228;100;665;;2;52;6;42;;50;
+Magny-lès-Villers;21700;21;229;Corgoloin;10;23;33;direct;6;Nuits-Saint-Georges (20 min), Beaune (20 min);2529;13;;0;0;0;0;0;0;0;0;0;241;89;922;;0;37;5;64;;55;
+Messanges;21220;21;250;Vougeot - Gilly-lès-Cîteaux;20;13;33;direct;4;Nuits-Saint-Georges (20 min), Corgoloin (20 min);2343;18;;0;0;0;0;0;0;1;0;0;232;99;752;;0;55;9;60;;60;
+Plombières-lès-Dijon;21370;21;2497;Ruffey-lès-Echirey;20;13;33;direct;2;;2569;117;2664;70;2;0;1;1;0;3;1;1;234;89;410;134;0;56;2;140;;55;
+Quetigny;21800;21;8971;Ruffey-lès-Echirey;20;13;33;direct;2;;2659;171;2593;487;8;1;5;5;6;7;3;2;252;97;354;126;0;1;8;5;;40;
+Segrois;21220;21;55;Vougeot - Gilly-lès-Cîteaux;20;13;33;direct;4;Nuits-Saint-Georges (20 min), Corgoloin (20 min);2933;7;;0;0;0;0;0;0;0;0;0;281;113;884;;0;50;7;72;;60;
+Talant;21240;21;11896;Ruffey-lès-Echirey;20;13;33;direct;2;;3059;248;2339;499;7;1;3;1;1;11;4;4;308;104;492;138;2;18;0;121;;55;
+Villers-la-Faye;21700;21;405;Corgoloin;10;23;33;direct;6;Nuits-Saint-Georges (15 min), Vougeot - Gilly-lès-Cîteaux (20 min), Beaune (20 min);2104;22;;0;2;0;0;0;0;0;0;0;216;96;769;;0;38;5;72;;55;
+Épagny;21380;21;328;Ruffey-lès-Echirey;20;13;33;direct;2;Bretigny - Norges (20 min), Gemeaux (15 min), Saint-Julien - Clénay (20 min), Is-sur-Tille (20 min);2434;18;;3;1;0;0;0;0;0;0;0;291;135;841;;0;43;10;20;;55;
+Étaules;21121;21;339;Ruffey-lès-Echirey;20;13;33;direct;2;;2740;8;;0;0;0;0;1;0;0;0;0;339;126;2511;;0;68;9;79;;60;
+Aloxe-Corton;21420;21;125;Beaune;15;19;34;direct;8;Corgoloin (15 min), Nuits-Saint-Georges (20 min);2440;12;;0;1;0;0;0;0;0;0;0;263;92;666;;1;0;7;67;;45;
+Bligny-lès-Beaune;21200;21;1288;Beaune;15;19;34;direct;8;Meursault (10 min);2544;66;;3;1;0;0;0;1;0;0;0;258;107;896;;2;14;1;41;;50;
+Bouze-lès-Beaune;21200;21;312;Beaune;15;19;34;direct;8;Meursault (20 min);2262;21;;0;0;0;0;0;0;0;0;0;219;100;432;;0;44;7;101;;55;
+Chagny;71150;71;5350;Chagny;5;29;34;direct;6;Santenay les Bains (10 min), Meursault (20 min), Rully (15 min), Cheilly-lès-Maranges (15 min), Fontaines - Mercurey (20 min);1808;200;1433;73;4;1;3;1;8;6;2;2;155;89;701;85;1;42;6;50;;65;
+Champdôtre;21130;21;600;Collonges-lès-Premières;10;24;34;direct;2;Genlis (20 min), Auxonne (15 min), Brazey-en-Plaine (20 min), Saint-Jean-de-Losne (20 min);1644;40;;0;1;0;0;0;0;0;0;0;159;100;631;;2;13;8;0;;30;
+Chorey-les-Beaune;21200;21;592;Beaune;15;19;34;direct;8;Corgoloin (15 min), Nuits-Saint-Georges (20 min);2603;20;;0;1;0;0;0;0;0;0;0;229;100;790;;3;13;6;59;;45;
+Combertault;21200;21;527;Beaune;15;19;34;direct;8;;2439;20;;0;1;0;0;0;1;0;0;0;272;110;900;;2;4;4;10;;55;
+Corberon;21250;21;425;Beaune;15;19;34;direct;8;Corgoloin (20 min), Seurre (20 min);1949;21;;0;1;0;0;0;0;0;0;0;200;100;1227;;0;35;1;12;;50;
+Dole;39100;39;23840;Dole;5;29;34;direct;4;;1972;750;1568;1090;16;4;8;15;25;18;9;6;174;92;670;95;2;36;10;76;;25;120
+Marigny-lès-Reullée;21200;21;211;Beaune;15;19;34;direct;8;Corgoloin (20 min);1960;16;;0;0;0;0;0;0;0;0;0;226;90;1046;;1;37;4;12;;55;
+Meursanges;21200;21;591;Beaune;15;19;34;direct;8;;2274;31;;0;1;0;0;0;0;1;0;0;255;118;1317;;1;5;6;8;;55;
+Montagny-lès-Beaune;21200;21;777;Beaune;15;19;34;direct;8;Nuits-Saint-Georges (20 min), Meursault (15 min);2600;31;;0;1;0;0;0;1;3;0;0;250;92;995;;2;7;0;20;;45;
+Monthelie;21190;21;144;Beaune;15;19;34;direct;8;Meursault (10 min), Chagny (20 min), Santenay les Bains (20 min), Cheilly-lès-Maranges (20 min);2475;7;;0;1;0;0;0;1;0;0;0;283;114;426;;0;33;5;68;;55;
+Pernand-Vergelesses;21420;21;237;Beaune;15;19;34;direct;8;Corgoloin (15 min);2478;14;;0;0;0;0;0;0;0;0;0;215;88;161;;0;48;7;73;;50;
+Pommard;21630;21;430;Beaune;15;19;34;direct;8;Meursault (10 min), Chagny (20 min), Santenay les Bains (20 min);2388;31;;2;1;0;0;0;1;1;0;0;197;92;173;;0;27;3;69;;50;
+Sainte-Marie-la-Blanche;21200;21;927;Beaune;15;19;34;direct;8;Meursault (20 min);2600;48;2520;6;1;0;0;0;2;0;0;0;258;109;874;125;3;19;4;7;;50;
+Savigny-lès-Beaune;21420;21;1268;Beaune;15;19;34;direct;8;Corgoloin (20 min);2500;72;;2;1;0;0;1;3;4;1;0;210;90;700;;0;66;7;91;;50;
+Tréclun;21130;21;423;Collonges-lès-Premières;10;24;34;direct;2;Genlis (20 min), Auxonne (15 min), Brazey-en-Plaine (20 min);2161;20;;0;1;0;0;0;0;0;0;0;229;100;710;;1;12;8;0;;30;
+Volnay;21190;21;224;Beaune;15;19;34;direct;8;Meursault (10 min), Chagny (20 min), Santenay les Bains (20 min), Cheilly-lès-Maranges (20 min);2438;25;;0;1;0;0;0;0;0;0;0;220;100;226;;0;24;4;65;;50;
+Flagey-lès-Auxonne;21130;21;214;Auxonne;15;20;35;direct;4;Dole (20 min);1997;14;;0;1;0;0;0;0;0;0;0;220;105;1094;;0;45;2;10;;35;
+Is-sur-Tille;21120;21;4302;Is-sur-Tille;5;30;35;direct;3;Gemeaux (15 min);2105;206;1686;31;3;1;5;1;7;7;2;2;215;102;625;100;1;42;2;33;;65;
+Labergement-lès-Auxonne;21130;21;350;Auxonne;15;20;35;direct;4;;1648;15;;0;1;0;0;0;0;0;0;0;150;89;1386;;0;27;2;9;;35;
+Les Maillys;21130;21;803;Auxonne;15;20;35;direct;4;Collonges-lès-Premières (20 min), Brazey-en-Plaine (20 min), Saint-Jean-de-Losne (20 min), Chaugey (20 min);1539;31;;0;1;0;0;0;1;0;0;0;150;90;1016;;0;16;4;10;;35;
+Losne;21170;21;1720;Saint-Jean-de-Losne;5;30;35;direct;3;Chaugey (5 min), Brazey-en-Plaine (20 min), Pagny-le-Château (15 min);1779;84;1484;6;2;0;1;1;2;0;0;0;148;90;813;91;2;34;5;9;;35;
+Marcilly-sur-Tille;21120;21;1744;Is-sur-Tille;5;30;35;direct;3;Gemeaux (15 min);2216;105;2786;50;2;0;0;1;3;4;1;0;201;93;615;128;1;11;0;33;;60;
+Poncey-lès-Athée;21130;21;577;Auxonne;15;20;35;direct;4;Collonges-lès-Premières (20 min);1896;35;;1;1;0;0;0;0;0;0;0;166;88;880;;0;21;0;0;;40;
+Pont;21130;21;157;Auxonne;15;20;35;direct;4;Collonges-lès-Premières (15 min), Brazey-en-Plaine (20 min);1833;11;;0;0;0;0;0;0;0;0;0;159;96;1470;;1;17;7;0;;30;
+Saint-Jean-de-Losne;21170;21;990;Saint-Jean-de-Losne;5;30;35;direct;3;Chaugey (10 min), Brazey-en-Plaine (15 min), Pagny-le-Château (20 min);1222;35;851;76;2;0;1;1;2;4;1;0;93;84;160;60;2;1;5;11;;35;
+Villers-Rotin;21130;21;124;Auxonne;15;20;35;direct;4;Dole (20 min);1900;9;;0;0;0;0;0;0;0;0;0;190;100;2070;;0;22;0;8;;35;
+Chaignay;21120;21;493;Gemeaux;10;26;36;direct;2;Ruffey-lès-Echirey (20 min), Bretigny - Norges (20 min), Saint-Julien - Clénay (20 min), Is-sur-Tille (15 min);1959;17;;0;1;0;0;0;0;0;0;0;210;120;503;;1;34;7;31;;60;
+Magny-lès-Aubigny;21170;21;219;Brazey-en-Plaine;10;26;36;direct;3;Aiserey (15 min), Longecourt-en-Plaine (20 min), Saint-Jean-de-Losne (15 min), Chaugey (20 min), Pagny-le-Château (20 min);1700;11;;0;0;0;0;0;0;0;0;0;206;122;1972;;0;34;4;12;;45;
+Montot;21170;21;206;Brazey-en-Plaine;10;26;36;direct;3;Aiserey (15 min), Longecourt-en-Plaine (20 min), Saint-Jean-de-Losne (15 min), Collonges-lès-Premières (20 min), Chaugey (15 min);2087;9;;0;0;0;0;0;0;0;0;0;200;100;1790;;1;43;9;9;;40;
+Bagnot;21700;21;154;Nuits-Saint-Georges;20;17;37;direct;4;Corgoloin (20 min), Seurre (20 min);2163;9;;0;1;0;0;0;1;0;0;0;240;106;1049;;0;55;6;9;;45;
+Broin;21250;21;414;Longecourt-en-Plaine;20;17;37;direct;3;Aiserey (20 min), Brazey-en-Plaine (20 min), Saint-Jean-de-Losne (20 min), Pagny-le-Château (20 min), Seurre (20 min);2115;23;;0;2;0;0;0;0;0;0;0;194;95;1198;;0;61;4;8;;45;
+Lux;21120;21;517;Bretigny - Norges;20;17;37;direct;2;Gemeaux (15 min), Saint-Julien - Clénay (20 min), Is-sur-Tille (15 min);1557;24;;0;2;0;0;0;1;0;0;0;205;120;876;;0;28;5;10;;60;
+Magny-Saint-Médard;21310;21;346;Bretigny - Norges;20;17;37;direct;2;Saint-Julien - Clénay (20 min);2225;13;;0;0;0;0;0;0;0;0;0;235;107;1178;;0;28;6;0;;50;
+Tanay;21310;21;227;Bretigny - Norges;20;17;37;direct;2;Saint-Julien - Clénay (20 min);1907;15;;0;0;0;0;0;0;0;0;0;195;120;874;;1;14;3;0;;55;
+Viévigne;21310;21;243;Bretigny - Norges;20;17;37;direct;2;Saint-Julien - Clénay (20 min);1843;20;;0;0;0;0;0;0;0;0;0;212;116;312;;0;20;4;0;;60;
+Argilly;21700;21;542;Corgoloin;15;23;38;direct;6;Nuits-Saint-Georges (20 min);1909;21;;0;1;0;0;0;1;0;0;0;187;106;1100;;0;56;4;15;;45;
+Fussey;21700;21;125;Corgoloin;15;23;38;direct;6;Nuits-Saint-Georges (20 min);2058;14;;0;0;0;0;0;0;0;0;0;188;98;537;;0;49;9;75;;55;
+Villy-le-Moutier;21250;21;337;Corgoloin;15;23;38;direct;6;Nuits-Saint-Georges (20 min), Beaune (20 min);2653;17;;0;0;0;0;0;0;0;0;0;312;110;2483;;0;50;2;15;;55;
+Échevronne;21420;21;316;Corgoloin;15;23;38;direct;6;Nuits-Saint-Georges (20 min), Beaune (20 min);2159;16;;0;0;0;0;0;0;0;0;0;250;121;918;;0;53;7;80;;55;
+Alise-Sainte-Reine;21150;21;564;Les Laumes Alésia;10;29;39;direct;3;;1300;23;;0;0;0;0;0;0;0;0;0;117;81;676;;2;11;12;31;;100;
+Authume;39100;39;906;Dole;10;29;39;direct;4;;2031;34;;4;1;0;0;0;0;3;1;0;186;89;1056;;0;27;8;79;;25;
+Auxey-Duresses;21190;21;290;Beaune;20;19;39;direct;8;Meursault (15 min), Chagny (20 min), Santenay les Bains (20 min), Cheilly-lès-Maranges (20 min);2028;28;;0;0;0;0;0;0;0;0;0;220;96;482;;0;63;7;78;;55;
+Bessey-en-Chaume;21360;21;119;Beaune;20;19;39;direct;8;;;;;;0;0;0;0;0;0;0;0;;;;;0;36;11;66;;60;
+Bouzeron;71150;71;143;Chagny;10;29;39;direct;6;Santenay les Bains (10 min), Rully (15 min), Cheilly-lès-Maranges (15 min), Fontaines - Mercurey (20 min), Saint-Léger-sur-Dheune (20 min);1738;14;;0;0;0;0;0;0;0;0;0;103;89;760;;1;42;8;53;;70;
+Brevans;39100;39;668;Dole;10;29;39;direct;4;;2241;35;1343;11;1;0;0;0;1;0;0;0;194;89;836;129;1;11;12;70;;30;
+Chassey-le-Camp;71150;71;366;Chagny;10;29;39;direct;6;Santenay les Bains (10 min), Meursault (20 min), Cheilly-lès-Maranges (10 min), Saint-Léger-sur-Dheune (15 min);1817;18;;0;0;0;0;0;0;0;0;0;190;104;1378;;2;47;10;65;;65;
+Chaudenay;71150;71;1116;Chagny;10;29;39;direct;6;Meursault (20 min), Rully (20 min), Santenay les Bains (20 min), Cheilly-lès-Maranges (20 min);2147;43;;1;1;0;0;0;0;0;0;0;210;113;1334;;2;7;3;34;;65;
+Chevigny-en-Valière;21200;21;417;Beaune;20;19;39;direct;8;;2061;40;;0;1;0;0;0;0;0;0;0;220;105;1203;;2;16;5;12;;55;
+Corgengoux;21250;21;389;Beaune;20;19;39;direct;8;;2267;12;;0;1;0;0;0;0;0;0;0;247;117;1255;;2;20;3;11;;55;
+Corpeau;21190;21;943;Chagny;10;29;39;direct;6;Beaune (20 min), Meursault (15 min), Santenay les Bains (10 min), Cheilly-lès-Maranges (10 min), Rully (20 min), Fontaines - Mercurey (20 min);2171;38;;0;1;0;2;0;0;0;0;0;190;94;1100;;2;8;7;61;;60;
+Grésigny-Sainte-Reine;21150;21;147;Les Laumes Alésia;10;29;39;direct;3;;1427;6;;0;0;0;0;0;1;0;0;0;187;139;1832;;2;18;14;19;;100;
+Mavilly-Mandelot;21190;21;166;Beaune;20;19;39;direct;8;Meursault (20 min);2036;8;;0;1;0;0;0;0;0;0;0;254;120;890;;0;41;9;71;;60;
+Meloisey;21190;21;321;Beaune;20;19;39;direct;8;Meursault (20 min);1879;28;;0;1;0;0;0;0;0;0;0;169;84;580;;2;61;8;82;;55;
+Monnières;39100;39;387;Dole;10;29;39;direct;4;;2230;18;;0;0;0;0;0;1;0;0;0;202;104;1336;;0;22;7;61;;25;120
+Ménétreux-le-Pitois;21150;21;389;Les Laumes Alésia;10;29;39;direct;3;;1690;20;;0;0;0;0;0;0;0;0;0;125;80;1064;;4;14;13;13;;110;
+Nantoux;21190;21;168;Beaune;20;19;39;direct;8;Meursault (15 min);1846;5;;0;0;0;0;0;1;0;0;0;240;125;1042;;1;57;7;105;;55;
+Pouillenay;21150;21;605;Les Laumes Alésia;10;29;39;direct;3;;1299;36;;0;1;0;0;0;0;0;0;0;136;90;872;;0;21;9;36;;100;
+Remigny;71150;71;404;Chagny;10;29;39;direct;6;Santenay les Bains (5 min), Meursault (20 min), Cheilly-lès-Maranges (10 min), Rully (20 min), Saint-Léger-sur-Dheune (20 min);1984;19;;2;0;0;0;0;0;0;0;0;144;79;282;;2;29;8;64;;65;
+Rully;71150;71;1609;Chagny;10;29;39;direct;6;Rully (10 min), Fontaines - Mercurey (15 min), Santenay les Bains (20 min), Cheilly-lès-Maranges (20 min), Saint-Léger-sur-Dheune (20 min);2089;85;1827;5;1;0;0;1;1;1;0;0;213;95;1000;105;0;38;7;35;;70;
+Saint-Loup-Géanges;71350;71;1633;Beaune;20;19;39;direct;8;Meursault (20 min);2113;78;;1;1;0;1;0;1;2;1;1;220;108;1190;;2;33;3;15;;60;
+Saint-Romain;21190;21;197;Beaune;20;19;39;direct;8;Meursault (20 min);1325;22;;0;1;0;0;1;0;0;0;0;140;96;426;;1;55;9;82;;55;
+Seigny;21150;21;151;Les Laumes Alésia;10;29;39;direct;3;Montbard (20 min);1287;13;;0;0;0;0;0;0;0;0;0;141;104;1270;;3;14;13;0;;110;
+Trouhans;21170;21;621;Collonges-lès-Premières;15;24;39;direct;2;Brazey-en-Plaine (15 min), Auxonne (20 min), Aiserey (20 min), Saint-Jean-de-Losne (15 min), Chaugey (15 min);1504;49;;2;1;0;0;0;0;0;0;0;160;101;825;;2;18;7;5;;35;
+Venarey-les-Laumes;21150;21;2747;Les Laumes Alésia;10;29;39;direct;3;;1527;87;1050;9;6;1;2;2;3;2;2;1;141;88;676;66;2;19;11;17;;100;
+Ébaty;21190;21;256;Chagny;10;29;39;direct;6;Meursault (15 min), Santenay les Bains (15 min), Cheilly-lès-Maranges (15 min), Rully (20 min);2167;11;;0;1;0;0;0;0;0;0;0;220;90;1138;;3;2;5;45;;60;
+Biarne;39290;39;433;Auxonne;20;20;40;direct;4;Dole (15 min);1873;17;;0;1;0;0;0;0;0;0;0;192;99;1070;;0;40;4;44;;30;
+Billey;21130;21;245;Auxonne;20;20;40;direct;4;Dole (20 min);1804;17;;0;0;0;0;0;0;0;0;0;180;92;994;;0;23;3;31;;30;
+Chevigny;39290;39;255;Auxonne;20;20;40;direct;4;Dole (20 min);1605;9;;0;1;0;0;1;0;0;0;0;179;115;480;;0;35;5;48;;35;
+Crécey-sur-Tille;21120;21;127;Is-sur-Tille;10;30;40;direct;3;;;;;;0;0;0;0;0;0;0;0;;;;;0;68;5;33;;60;
+Esbarres;21170;21;689;Saint-Jean-de-Losne;10;30;40;direct;3;Brazey-en-Plaine (15 min), Aiserey (20 min), Chaugey (15 min), Pagny-le-Château (20 min);1585;59;;0;2;0;0;0;1;0;0;0;172;100;1521;;3;16;4;12;;40;
+Flammerans;21130;21;458;Auxonne;20;20;40;direct;4;;1500;25;;1;1;0;0;0;0;0;0;0;148;90;954;;0;34;5;1;;40;
+Lamarche-sur-Saône;21760;21;1382;Auxonne;20;20;40;direct;4;;1700;115;;3;2;0;0;0;1;1;1;0;139;87;745;;1;59;0;0;;45;
+Laperrière-sur-Saône;21170;21;432;Auxonne;20;20;40;direct;4;Chaugey (15 min), Saint-Jean-de-Losne (20 min);1777;14;;0;0;0;0;0;0;0;0;0;158;110;1004;;1;32;0;12;;30;
+Peintre;39290;39;135;Auxonne;20;20;40;direct;4;Dole (20 min);815;6;;0;0;0;0;0;0;0;0;0;110;111;840;;0;40;6;36;;35;
+Pointre;39290;39;127;Auxonne;20;20;40;direct;4;;1008;6;;0;0;0;0;0;0;0;0;0;134;115;1816;;0;48;9;17;;40;
+Rainans;39290;39;263;Auxonne;20;20;40;direct;4;Dole (15 min);1952;13;;0;0;0;0;0;0;0;0;0;154;110;926;;0;34;6;65;;30;
+Saint-Seine-en-Bâche;21130;21;407;Auxonne;20;20;40;direct;4;Dole (20 min), Saint-Jean-de-Losne (20 min), Chaugey (20 min);1775;20;;0;1;0;0;0;1;0;0;0;186;99;1234;;0;24;2;12;;30;
+Saint-Usage;21170;21;1353;Saint-Jean-de-Losne;10;30;40;direct;3;Chaugey (10 min), Brazey-en-Plaine (15 min), Aiserey (20 min), Collonges-lès-Premières (20 min), Pagny-le-Château (20 min);1871;87;;1;1;0;2;0;1;0;0;1;197;103;770;;3;13;6;12;;40;
+Sampans;39100;39;1106;Auxonne;20;20;40;direct;4;Dole (15 min);1922;58;1387;9;1;0;0;0;2;0;0;0;191;107;853;129;0;44;5;44;;25;120
+Til-Châtel;21120;21;1113;Is-sur-Tille;10;30;40;direct;3;Bretigny - Norges (20 min), Gemeaux (15 min), Saint-Julien - Clénay (20 min);1696;52;1167;7;2;0;0;0;3;1;0;1;210;118;635;123;2;17;2;25;;55;
+Villey-sur-Tille;21120;21;264;Is-sur-Tille;10;30;40;direct;3;;1636;17;;0;1;0;0;0;0;0;0;0;196;128;811;;0;78;5;31;;60;
+Échevannes;21120;21;281;Is-sur-Tille;10;30;40;direct;3;Gemeaux (15 min);1974;11;;1;0;0;0;0;0;0;0;0;193;103;876;;0;46;1;27;;50;
+Auvillars-sur-Saône;21250;21;343;Aiserey;20;21;41;direct;3;Seurre (20 min);1844;20;;0;0;0;0;0;0;0;0;0;142;76;1472;;0;14;5;6;;45;
+Bonnencontre;21250;21;432;Aiserey;20;21;41;direct;3;Saint-Jean-de-Losne (15 min), Brazey-en-Plaine (20 min), Pagny-le-Château (15 min);1664;28;;0;1;0;0;0;0;0;0;0;207;124;1230;;1;30;4;8;;45;
+Charrey-sur-Saône;21170;21;331;Brazey-en-Plaine;15;26;41;direct;3;Aiserey (20 min), Saint-Jean-de-Losne (15 min), Pagny-le-Château (15 min), Chaugey (20 min);1621;28;;0;0;0;0;0;0;0;0;0;195;108;1540;;2;49;4;6;;40;
+Diénay;21120;21;385;Gemeaux;15;26;41;direct;2;Is-sur-Tille (15 min);1922;13;;0;0;0;0;0;0;0;0;0;257;139;1404;;0;58;6;30;;65;
+Échenon;21170;21;763;Brazey-en-Plaine;15;26;41;direct;3;Auxonne (20 min), Saint-Jean-de-Losne (15 min), Chaugey (15 min);1890;38;;0;1;1;0;0;1;0;0;0;180;98;1013;;0;15;4;11;;40;
+Montbard;21500;21;4639;Montbard;5;37;42;direct;2;;1250;229;958;90;5;1;4;3;4;8;4;1;110;84;504;49;1;76;17;26;;110;
+Franxault;21170;21;504;Chaugey;10;33;43;direct;3;Saint-Jean-de-Losne (15 min), Pagny-le-Château (15 min);1390;26;;0;1;0;0;0;0;0;0;0;158;111;1422;;0;18;3;0;;35;
+Montmain;21250;21;137;Corgoloin;20;23;43;direct;6;Seurre (20 min);1808;8;;0;0;0;0;0;0;0;0;0;181;104;1790;;0;77;4;3;;45;
+Pagny-le-Château;21250;21;477;Pagny-le-Château;5;38;43;direct;3;Chaugey (10 min), Saint-Jean-de-Losne (20 min), Seurre (15 min);1556;43;;0;1;0;0;1;0;0;0;0;175;100;871;;1;47;2;0;;30;
+Saint-Symphorien-sur-Saône;21170;21;322;Chaugey;10;33;43;direct;3;Saint-Jean-de-Losne (15 min), Pagny-le-Château (20 min);1572;15;;4;0;0;0;0;0;0;0;0;160;111;878;;0;22;3;10;;35;
+Archelange;39290;39;219;Dole;15;29;44;direct;4;;1932;7;;4;1;0;0;0;0;0;0;0;211;131;881;;0;39;8;74;;30;
+Arnay-sous-Vitteaux;21350;21;113;Les Laumes Alésia;15;29;44;direct;3;;1052;8;;0;0;0;0;0;0;0;0;0;124;100;1612;;2;26;10;23;;100;
+Baverans;39100;39;498;Dole;15;29;44;direct;4;;2312;23;;2;1;0;0;0;0;3;0;0;224;107;1214;;1;20;12;66;;30;
+Benoisey;21500;21;95;Les Laumes Alésia;15;29;44;direct;3;Montbard (15 min);1004;6;;0;0;0;0;0;0;0;0;0;78;98;2078;;3;10;13;4;;100;
+Brain;21350;21;36;Les Laumes Alésia;15;29;44;direct;3;;1286;5;;0;0;0;0;0;0;0;0;0;124;86;972;;1;20;11;28;;100;
+Bussy-le-Grand;21150;21;308;Les Laumes Alésia;15;29;44;direct;3;;1228;14;;0;0;0;0;0;0;0;0;0;132;92;1308;;0;17;17;6;;100;
+Chalon-sur-Saône;71100;71;45102;Chalon-sur-Saône;5;39;44;direct;6;;1948;495;1341;3341;29;5;13;22;38;29;18;15;162;84;447;78;4;4;2;4;;65;
+Chamilly;71510;71;146;Chagny;15;29;44;direct;6;Santenay les Bains (10 min), Cheilly-lès-Maranges (10 min), Saint-Léger-sur-Dheune (10 min);;;;;0;0;0;0;0;0;0;0;98;77;1188;;2;26;12;33;;70;
+Champ-d'Oiseau;21500;21;113;Les Laumes Alésia;15;29;44;direct;3;Montbard (15 min);1162;5;;0;0;0;0;0;0;0;0;0;169;150;1668;;2;16;10;0;;90;
+Champvans;39100;39;1460;Dole;15;29;44;direct;4;;1863;76;1601;8;1;0;0;1;1;3;1;0;154;98;843;84;0;57;7;55;;25;120
+Chassagne-Montrachet;21190;21;261;Chagny;15;29;44;direct;6;Meursault (15 min), Santenay les Bains (10 min), Cheilly-lès-Maranges (10 min), Rully (20 min);1977;17;;1;1;0;0;0;1;0;0;0;177;89;785;;0;25;9;79;;60;
+Chassey;21150;21;95;Les Laumes Alésia;15;29;44;direct;3;;1382;6;;0;0;0;0;0;0;0;0;0;112;83;2578;;2;25;7;18;;100;
+Cheilly-lès-Maranges;71150;71;515;Chagny;15;29;44;direct;6;Cheilly-lès-Maranges (5 min), Santenay les Bains (10 min), Meursault (20 min), Saint-Léger-sur-Dheune (15 min);1490;37;;0;1;0;0;0;0;0;0;0;127;91;366;;3;14;12;62;;70;
+Choisey;39100;39;1021;Dole;15;29;44;direct;4;;1724;68;1165;8;1;0;1;2;1;1;0;0;156;95;723;80;0;27;9;51;;15;120
+Corcelles-les-Arts;21190;21;425;Meursault;10;34;44;direct;4;Beaune (20 min), Chagny (15 min), Santenay les Bains (15 min), Cheilly-lès-Maranges (20 min);2128;17;;0;1;0;0;0;0;0;0;0;262;148;1426;;4;3;6;39;;55;
+Courcelles-lès-Montbard;21500;21;85;Les Laumes Alésia;15;29;44;direct;3;Montbard (15 min);1071;10;;0;0;0;0;0;0;0;0;0;77;86;701;;3;15;14;9;;110;
+Crissey;39100;39;687;Dole;15;29;44;direct;4;;1968;16;;1;0;0;0;0;0;0;0;0;203;113;857;;1;4;10;66;;20;120
+Darcey;21150;21;330;Les Laumes Alésia;15;29;44;direct;3;;1166;12;;0;1;0;0;0;0;0;0;0;135;116;1491;;2;28;18;15;;100;
+Demigny;71150;71;1756;Meursault;10;34;44;direct;4;Chagny (20 min);1897;75;1849;10;1;0;0;1;1;1;1;1;220;102;1091;;2;49;3;29;;60;
+Dennevy;71510;71;296;Chagny;15;29;44;direct;6;Cheilly-lès-Maranges (10 min), Santenay les Bains (15 min), Saint-Léger-sur-Dheune (10 min);1126;14;;3;1;0;0;0;1;0;0;0;77;74;250;;4;8;12;30;;70;
+Dezize-lès-Maranges;71150;71;162;Chagny;15;29;44;direct;6;Santenay les Bains (10 min), Cheilly-lès-Maranges (10 min), Saint-Léger-sur-Dheune (15 min);1325;19;;0;0;0;0;0;0;0;0;0;108;105;529;;2;22;13;73;;70;
+Fain-lès-Montbard;21500;21;269;Les Laumes Alésia;15;29;44;direct;3;Montbard (15 min);1439;16;;0;0;0;0;0;0;0;0;0;145;95;1025;;1;44;16;21;;110;
+Falletans;39700;39;392;Dole;15;29;44;direct;4;;1584;18;;0;0;0;0;0;1;0;0;0;128;95;1620;;0;83;13;55;;35;
+Flavigny-sur-Ozerain;21150;21;274;Les Laumes Alésia;15;29;44;direct;3;;1824;28;;0;0;0;0;1;0;0;0;0;148;92;422;;0;31;14;46;;100;
+Fontaines;71150;71;1841;Chagny;15;29;44;direct;6;Fontaines - Mercurey (5 min), Rully (15 min), Chalon-sur-Saône (20 min);2166;86;1636;9;1;0;0;0;2;2;1;1;195;94;1181;113;2;32;7;15;;65;
+Foucherans;39100;39;2284;Dole;15;29;44;direct;4;;2034;104;1634;31;1;0;1;0;1;2;1;0;204;100;828;105;0;38;8;62;;20;120
+Gissey-sous-Flavigny;21150;21;98;Les Laumes Alésia;15;29;44;direct;3;;986;6;;0;0;0;0;0;0;0;0;0;52;64;1087;;2;26;18;24;;90;
+Grignon;21150;21;186;Les Laumes Alésia;15;29;44;direct;3;Montbard (20 min);1450;11;;0;0;0;0;0;0;0;0;0;145;86;1045;;2;13;11;2;;100;
+Hauteroche;21150;21;76;Les Laumes Alésia;15;29;44;direct;3;;;;;;0;0;0;0;0;0;0;0;;;;;0;30;17;36;;100;
+Jouhe;39100;39;531;Dole;15;29;44;direct;4;;1543;39;;0;1;0;0;0;0;0;0;0;169;108;712;;0;34;7;69;;30;120
+Juilly;21140;21;41;Les Laumes Alésia;15;29;44;direct;3;;;;;;0;0;0;0;0;0;0;0;;;;;3;5;4;20;;90;
+La Roche-Vanneau;21150;21;135;Les Laumes Alésia;15;29;44;direct;3;;1178;7;;0;0;0;0;0;0;0;0;0;106;67;817;;0;34;12;34;;100;
+La Villeneuve-les-Convers;21450;21;56;Les Laumes Alésia;15;29;44;direct;3;;;;;;0;0;0;0;0;0;0;0;;;;;0;12;20;0;;100;
+Lantilly;21140;21;97;Les Laumes Alésia;15;29;44;direct;3;Montbard (20 min);896;5;;0;0;0;0;0;0;0;0;0;95;109;1394;;3;29;9;4;;100;
+Magny-la-Ville;21140;21;72;Les Laumes Alésia;15;29;44;direct;3;;1012;7;;0;0;0;0;0;0;0;0;0;101;87;781;;3;9;5;15;;90;
+Marigny-le-Cahouët;21150;21;305;Les Laumes Alésia;15;29;44;direct;3;;733;15;;0;0;0;0;0;0;0;0;0;84;104;1643;;3;20;7;19;;100;
+Massingy-lès-Semur;21140;21;151;Les Laumes Alésia;15;29;44;direct;3;;1549;8;;0;0;0;0;0;0;0;0;0;125;100;745;;2;26;6;16;;90;
+Merceuil;21190;21;815;Meursault;10;34;44;direct;4;Beaune (20 min), Chagny (20 min);2360;33;;2;1;0;0;1;1;0;0;0;294;132;1136;;2;15;5;22;;55;
+Meursault;21190;21;1363;Meursault;10;34;44;direct;4;Beaune (20 min), Chagny (20 min), Santenay les Bains (15 min), Cheilly-lès-Maranges (20 min);2810;69;1877;5;2;0;0;2;1;5;1;0;255;102;572;152;1;14;5;59;;55;
+Mussy-la-Fosse;21150;21;96;Les Laumes Alésia;15;29;44;direct;3;;1250;5;;0;0;0;0;0;0;0;0;0;86;101;885;;0;21;8;19;;100;
+Posanges;21350;21;51;Les Laumes Alésia;15;29;44;direct;3;;;;;;0;0;0;0;0;0;0;0;;;;;2;14;12;16;;90;
+Puligny-Montrachet;21190;21;340;Meursault;10;34;44;direct;4;Beaune (20 min), Chagny (15 min), Santenay les Bains (10 min), Cheilly-lès-Maranges (15 min), Rully (20 min);2500;27;;1;1;0;0;0;1;0;0;0;197;81;525;;2;8;8;64;;55;
+Rochefort-sur-Nenon;39700;39;700;Dole;15;29;44;direct;4;;1649;38;;0;1;0;0;0;1;2;0;1;168;102;1166;;2;13;12;50;;30;
+Saint-Aubin;21190;21;195;Chagny;15;29;44;direct;6;Meursault (15 min), Santenay les Bains (10 min), Cheilly-lès-Maranges (15 min);1911;20;;0;1;0;0;1;0;0;0;0;205;92;626;;0;50;10;92;;60;
+Saint-Gilles;71510;71;286;Chagny;15;29;44;direct;6;Cheilly-lès-Maranges (5 min), Santenay les Bains (10 min), Meursault (20 min), Saint-Léger-sur-Dheune (15 min);1301;16;;1;1;0;0;0;2;0;0;0;127;100;1054;;4;3;12;41;;70;
+Santenay;21590;21;820;Chagny;15;29;44;direct;6;Santenay les Bains (5 min), Meursault (20 min), Cheilly-lès-Maranges (10 min), Saint-Léger-sur-Dheune (20 min);1795;44;;0;1;0;0;1;1;1;1;0;157;88;508;;0;39;10;83;;65;
+Souhey;21140;21;82;Les Laumes Alésia;15;29;44;direct;3;;;;;;0;0;0;0;0;0;0;0;;;;;2;7;5;17;;90;
+Tailly;21190;21;201;Meursault;10;34;44;direct;4;Beaune (20 min), Chagny (20 min), Santenay les Bains (20 min);;;;;0;0;0;0;0;0;0;0;310;110;1771;;2;17;3;25;;55;
+Villars-et-Villenotte;21140;21;166;Les Laumes Alésia;15;29;44;direct;3;;1419;6;;0;0;0;0;0;0;0;0;0;240;115;2021;;3;8;5;15;;90;
+Villeferry;21350;21;22;Les Laumes Alésia;15;29;44;direct;3;;;;;;0;0;0;0;0;0;0;0;;;;;0;30;11;26;;100;
+Éringes;21500;21;56;Les Laumes Alésia;15;29;44;direct;3;Montbard (20 min);;;;;0;0;0;0;0;0;0;0;;;;;2;17;16;0;;110;
+Marey-sur-Tille;21120;21;330;Is-sur-Tille;15;30;45;direct;3;;1357;26;;0;1;0;0;0;0;0;0;0;136;104;972;;0;69;10;24;;65;
+Selongey;21260;21;2395;Is-sur-Tille;15;30;45;direct;3;;1575;169;1782;14;2;1;1;2;1;3;1;0;154;95;580;93;0;53;8;0;;60;
+Villecomte;21120;21;247;Is-sur-Tille;15;30;45;direct;3;Gemeaux (20 min);1752;20;;0;0;0;0;0;0;0;0;0;267;143;1790;;0;62;8;28;;65;
+Bèze;21310;21;739;Gemeaux;20;26;46;direct;2;Is-sur-Tille (20 min);2000;49;;3;1;0;0;0;1;1;0;0;187;97;536;;0;29;3;4;;65;
+Courtivron;21120;21;167;Gemeaux;20;26;46;direct;2;Is-sur-Tille (20 min);2106;9;;0;0;0;0;0;1;0;0;0;265;105;1500;;0;76;14;21;;70;
+Orville;21260;21;184;Gemeaux;20;26;46;direct;2;Is-sur-Tille (20 min);977;11;;0;1;0;0;0;0;0;0;0;125;140;1413;;2;26;7;2;;50;
+Saulx-le-Duc;21120;21;246;Gemeaux;20;26;46;direct;2;Is-sur-Tille (20 min);1679;23;;0;1;0;0;0;0;0;0;0;188;110;899;;0;61;10;26;;70;
+Tarsul;21120;21;166;Gemeaux;20;26;46;direct;2;Is-sur-Tille (20 min);1540;14;;0;0;0;0;0;0;0;0;0;152;100;1174;;0;71;12;25;;70;
+Véronnes;21260;21;386;Gemeaux;20;26;46;direct;2;Is-sur-Tille (20 min);1671;14;;0;1;0;0;0;0;0;0;0;188;105;1358;;1;23;6;10;;55;
+Crépand;21500;21;315;Montbard;10;37;47;direct;2;;1231;13;;0;0;0;0;0;0;0;0;0;103;78;988;;0;25;16;26;;100;
+Marmagne;21500;21;195;Montbard;10;37;47;direct;2;Les Laumes Alésia (20 min);1156;9;;0;0;0;0;0;0;0;0;0;112;87;775;;0;66;17;27;;110;
+Nogent-lès-Montbard;21500;21;153;Montbard;10;37;47;direct;2;Les Laumes Alésia (20 min);1474;10;;0;0;0;0;0;0;0;0;0;127;88;1390;;2;33;16;23;;110;
+Saint-Rémy;21500;21;673;Montbard;10;37;47;direct;2;Nuits sous Ravières (15 min);1156;44;;0;1;0;0;0;1;0;0;0;95;84;564;;0;55;18;29;;110;
+Aumur;39410;39;393;Chaugey;15;33;48;direct;3;Saint-Jean-de-Losne (20 min);1654;14;;0;0;0;0;0;0;0;0;0;167;96;898;;0;12;2;0;;25;
+Chamblanc;21250;21;456;Pagny-le-Château;10;38;48;direct;3;Chaugey (20 min), Seurre (15 min);1396;29;;0;0;0;0;0;0;0;0;0;134;109;919;;2;25;4;0;;30;
+Labruyère;21250;21;239;Pagny-le-Château;10;38;48;direct;3;Chaugey (20 min), Seurre (15 min);1607;25;;0;0;0;0;0;0;0;0;0;145;88;1192;;3;7;4;0;;35;
+Montagny-lès-Seurre;21250;21;117;Pagny-le-Château;10;38;48;direct;3;Chaugey (15 min), Saint-Jean-de-Losne (20 min), Seurre (20 min);1939;8;;0;0;0;0;0;0;0;0;0;171;102;2698;;1;23;3;0;;30;
+Pagny-la-Ville;21250;21;414;Pagny-le-Château;10;38;48;direct;3;Chaugey (15 min), Brazey-en-Plaine (20 min), Saint-Jean-de-Losne (20 min), Seurre (20 min);1459;39;;0;0;0;0;0;0;0;0;0;140;90;787;;3;6;4;0;;35;
+Saint-Aubin;39410;39;1871;Chaugey;15;33;48;direct;3;Saint-Jean-de-Losne (20 min), Pagny-le-Château (20 min);1689;101;;1;2;1;1;0;2;4;1;0;152;90;986;;2;19;5;0;;20;
+Samerey;21170;21;141;Chaugey;15;33;48;direct;3;Saint-Jean-de-Losne (20 min);1106;9;;0;0;0;0;0;0;0;0;0;120;98;1336;;0;60;1;19;;25;
+Aluze;71510;71;255;Chagny;20;29;49;direct;6;Santenay les Bains (15 min), Cheilly-lès-Maranges (15 min), Rully (20 min), Fontaines - Mercurey (20 min), Saint-Léger-sur-Dheune (15 min);1852;15;;1;0;0;0;0;0;0;0;0;200;113;1374;;1;24;12;21;;75;
+Amange;39700;39;428;Dole;20;29;49;direct;4;;1700;23;;1;1;0;0;0;1;0;0;0;178;112;950;;0;38;12;69;;35;
+Audelange;39700;39;256;Dole;20;29;49;direct;4;;833;15;1309;8;0;0;0;0;0;0;0;0;114;102;1198;75;1;19;14;34;;35;
+Baigneux-les-Juifs;21450;21;198;Les Laumes Alésia;20;29;49;direct;3;;666;16;;0;1;0;0;0;1;0;1;1;75;105;519;;1;5;26;9;;90;
+Champforgeuil;71530;71;2637;Chagny;20;29;49;direct;6;Chalon-sur-Saône (15 min), Fontaines - Mercurey (15 min), Rully (20 min);1836;111;1034;34;4;0;0;1;1;3;1;0;181;96;716;62;3;23;3;3;;55;
+Charrecey;71510;71;324;Chagny;20;29;49;direct;6;Saint-Léger-sur-Dheune (10 min), Cheilly-lès-Maranges (15 min), Rully (20 min), Santenay les Bains (20 min), Fontaines - Mercurey (20 min);1473;18;;0;1;0;0;0;0;0;0;0;145;92;576;;0;33;11;19;;75;
+Châtenois;39700;39;411;Dole;20;29;49;direct;4;;1757;18;;1;1;0;0;0;0;0;0;0;168;100;848;;0;35;11;64;;35;
+Corpoyer-la-Chapelle;21150;21;38;Les Laumes Alésia;20;29;49;direct;3;;;;;;0;0;0;0;0;0;0;0;;;;;0;18;21;11;;90;
+Damparis;39500;39;2587;Dole;20;29;49;direct;4;;1689;139;1479;20;2;1;1;0;1;9;1;0;146;88;660;90;0;36;6;30;;20;120
+Dampierre-en-Montagne;21350;21;64;Les Laumes Alésia;20;29;49;direct;3;;;;;;0;0;0;0;0;0;0;0;;;;;1;28;14;12;;90;
+Dracy-le-Fort;71640;71;1472;Chagny;20;29;49;direct;6;Chalon-sur-Saône (20 min), Fontaines - Mercurey (15 min), Rully (20 min);2421;58;;1;1;0;0;0;1;3;0;2;368;143;1451;;1;14;8;29;;70;
+Farges-lès-Chalon;71150;71;829;Chagny;20;29;49;direct;6;Chalon-sur-Saône (15 min), Fontaines - Mercurey (10 min), Rully (20 min);2074;33;;0;1;0;0;0;0;0;0;0;222;109;1101;;0;5;6;1;;60;
+Ferrières-les-Bois;25410;25;328;Saint-Vit;5;44;49;direct;3;;2166;14;;3;0;0;0;0;0;0;0;0;245;122;1406;;0;42;30;14;;50;
+Fragnes-La Loyère;71530;71;1411;Chagny;20;29;49;direct;6;Chalon-sur-Saône (20 min), Fontaines - Mercurey (15 min), Rully (20 min);2012;53;;0;1;0;0;0;5;0;0;0;223;103;869;;1;8;4;1;;55;
+Fresnes;21500;21;153;Les Laumes Alésia;20;29;49;direct;3;Montbard (15 min);500;11;;0;0;0;0;0;0;0;0;0;70;100;1350;;0;31;17;5;;110;
+Gevry;39100;39;721;Dole;20;29;49;direct;4;;1658;35;;1;0;0;0;0;0;0;0;0;178;110;955;;3;13;6;36;;5;120
+Givry;71640;71;3598;Chagny;20;29;49;direct;6;Rully (20 min), Fontaines - Mercurey (20 min);2330;195;1444;17;3;2;1;0;4;6;1;1;235;100;758;119;1;48;9;39;;70;
+Gredisans;39290;39;136;Dole;20;29;49;direct;4;;2094;13;;0;1;0;0;0;0;0;0;0;184;101;1542;;0;49;8;69;;30;
+Jailly-les-Moulins;21150;21;76;Les Laumes Alésia;20;29;49;direct;3;;1033;5;;0;0;0;0;0;1;0;0;0;75;58;1269;;2;24;16;10;;90;
+La Loye;39380;39;518;Dole;20;29;49;direct;4;;1576;26;;0;1;0;0;0;1;1;0;1;160;104;1653;;1;40;10;39;;25;120
+La Rochepot;21340;21;284;Chagny;20;29;49;direct;6;Meursault (20 min), Cheilly-lès-Maranges (15 min), Santenay les Bains (20 min);1778;26;;1;1;0;0;0;0;0;0;0;133;74;752;;0;44;13;106;;65;
+Lavangeot;39700;39;135;Dole;20;29;49;direct;4;;1458;10;;0;0;0;0;0;0;0;0;0;168;112;1208;;0;38;15;27;;35;120
+Lessard-le-National;71530;71;662;Chagny;20;29;49;direct;6;Meursault (20 min), Rully (20 min), Fontaines - Mercurey (20 min);1770;27;;0;1;0;0;0;0;0;0;0;210;110;1377;;1;64;3;6;;60;
+Lucenay-le-Duc;21150;21;196;Les Laumes Alésia;20;29;49;direct;3;;873;13;;0;0;0;0;0;1;0;0;0;80;106;1951;;3;22;20;5;;100;
+Marcilly-et-Dracy;21350;21;84;Les Laumes Alésia;20;29;49;direct;3;;528;9;;0;0;0;0;0;0;0;0;0;117;125;1096;;4;14;10;17;;85;
+Mellecey;71640;71;1348;Chagny;20;29;49;direct;6;Fontaines - Mercurey (15 min), Rully (20 min), Saint-Léger-sur-Dheune (20 min);2031;57;;0;1;0;0;0;1;4;0;0;235;108;1026;;1;60;11;37;;75;
+Menotey;39290;39;293;Dole;20;29;49;direct;4;;1272;20;;1;1;0;0;0;0;0;0;0;100;88;342;;1;34;6;68;;30;
+Mercurey;71640;71;1211;Chagny;20;29;49;direct;6;Fontaines - Mercurey (15 min), Rully (20 min), Santenay les Bains (20 min), Saint-Léger-sur-Dheune (15 min), Cheilly-lès-Maranges (20 min);2049;65;;4;1;0;1;0;1;1;1;0;186;91;794;90;0;27;11;22;;75;
+Millery;21140;21;410;Les Laumes Alésia;20;29;49;direct;3;Montbard (20 min);1731;19;;0;0;0;0;0;0;0;0;0;144;94;1475;;1;15;7;5;;90;
+Moissey;39290;39;567;Dole;20;29;49;direct;4;;1376;20;;0;1;0;0;0;1;2;1;1;159;96;858;;0;66;9;60;;35;
+Montigny-Montfort;21500;21;268;Les Laumes Alésia;20;29;49;direct;3;Montbard (15 min);1372;15;;0;0;0;0;0;0;0;0;0;140;104;2245;;4;29;12;9;;100;
+Paris-l'Hôpital;71150;71;285;Chagny;20;29;49;direct;6;Santenay les Bains (10 min), Cheilly-lès-Maranges (10 min), Saint-Léger-sur-Dheune (20 min);1321;31;;0;1;0;0;0;0;0;0;0;160;96;920;;3;19;12;78;;70;
+Romange;39700;39;204;Dole;20;29;49;direct;4;;1606;6;;0;1;0;0;0;1;0;0;0;222;142;2226;;0;52;14;36;;40;
+Saint-Euphrône;21140;21;225;Les Laumes Alésia;20;29;49;direct;3;;1214;11;;0;0;0;0;0;0;0;0;0;138;117;1113;;2;15;2;32;;85;
+Saint-Léger-sur-Dheune;71510;71;1533;Chagny;20;29;49;direct;6;Saint-Léger-sur-Dheune (5 min), Santenay les Bains (15 min), Cheilly-lès-Maranges (15 min);1512;82;;1;1;0;1;0;4;2;1;1;147;96;1062;;2;24;10;19;;75;
+Saint-Marcel;71380;71;6211;Chalon-sur-Saône;10;39;49;direct;6;;1949;250;1463;68;2;1;2;0;5;2;2;1;183;97;732;89;2;5;2;3;;65;
+Saint-Martin-sous-Montaigu;71640;71;319;Chagny;20;29;49;direct;6;Fontaines - Mercurey (15 min), Rully (20 min), Saint-Léger-sur-Dheune (20 min);2506;12;;1;0;0;0;0;0;0;0;0;210;91;1010;;0;24;12;37;;75;
+Saint-Rémy;71100;71;6410;Chalon-sur-Saône;10;39;49;direct;6;;1946;263;1747;71;4;1;1;3;4;6;2;4;180;95;665;112;2;9;4;3;;65;
+Saint-Sernin-du-Plain;71510;71;613;Chagny;20;29;49;direct;6;Cheilly-lès-Maranges (10 min), Santenay les Bains (15 min), Saint-Léger-sur-Dheune (15 min);1033;54;;0;1;0;0;0;0;0;0;0;90;90;883;;5;20;10;60;;75;
+Saint-Vit;25410;25;5133;Saint-Vit;5;44;49;direct;3;;2222;158;1833;86;3;1;3;2;5;10;2;2;221;97;822;135;0;30;30;11;;50;120
+Sampigny-lès-Maranges;71150;71;131;Chagny;20;29;49;direct;6;Santenay les Bains (10 min), Cheilly-lès-Maranges (10 min), Saint-Léger-sur-Dheune (15 min);1729;12;;0;0;0;0;0;0;0;0;0;198;118;882;;2;29;13;68;;70;
+Thenissey;21150;21;93;Les Laumes Alésia;20;29;49;direct;3;;;;;;0;0;0;0;0;0;0;0;;;;;1;41;20;17;;85;
+Villaines-les-Prévôtes;21500;21;140;Les Laumes Alésia;20;29;49;direct;3;Montbard (20 min);1178;6;;0;0;0;0;0;0;0;0;0;100;84;802;;1;25;10;8;;100;
+Villette-lès-Dole;39100;39;806;Dole;20;29;49;direct;4;;2028;21;1513;18;1;0;0;1;0;1;0;0;174;94;1004;92;0;16;8;50;;15;120
+Virey-le-Grand;71530;71;1429;Chagny;20;29;49;direct;6;Chalon-sur-Saône (20 min), Fontaines - Mercurey (15 min), Rully (20 min);2121;50;1326;9;2;0;0;0;1;0;0;1;248;115;917;75;1;17;3;1;;60;
+Vitteaux;21350;21;1054;Les Laumes Alésia;20;29;49;direct;3;;953;69;;2;2;1;1;0;2;3;1;1;84;91;449;;2;20;11;20;;85;
+Éclans-Nenon;39700;39;371;Dole;20;29;49;direct;4;;1683;19;;0;0;0;0;0;0;0;0;0;190;100;1366;;0;84;15;28;;35;
+Étormay;21450;21;66;Les Laumes Alésia;20;29;49;direct;3;;;;;;0;0;0;0;0;0;0;0;;;;;0;20;22;6;;100;
+Foncegrive;21260;21;126;Is-sur-Tille;20;30;50;direct;3;;1683;13;;0;0;0;0;0;0;0;0;0;158;115;1703;;0;78;10;0;;65;
+Vernot;21120;21;97;Is-sur-Tille;20;30;50;direct;3;;;;;;0;0;0;0;0;0;0;0;;;;;0;78;13;25;;70;
+Buffon;21500;21;152;Montbard;15;37;52;direct;2;Nuits sous Ravières (15 min);1101;11;;0;0;0;0;0;0;0;0;0;111;75;611;;0;43;18;28;;110;
+Quincerot;21500;21;77;Montbard;15;37;52;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;1;42;14;23;;100;
+Quincy-le-Vicomte;21500;21;207;Montbard;15;37;52;direct;2;;1000;8;;0;0;0;0;0;0;0;0;0;120;87;1460;;2;41;13;22;;100;
+Saint-Germain-lès-Senailly;21500;21;111;Montbard;15;37;52;direct;2;;1458;12;;0;0;0;0;0;0;0;0;0;120;100;1034;;2;14;13;23;;100;
+Étais;21500;21;75;Montbard;15;37;52;direct;2;;926;9;;0;0;0;0;0;0;0;0;0;59;92;1488;;1;33;18;12;;120;
+Abergement-la-Ronce;39500;39;827;Chaugey;20;33;53;direct;3;;1938;40;;4;1;0;0;0;0;0;0;0;172;99;1076;;0;27;2;14;;20;
+Champdivers;39500;39;445;Chaugey;20;33;53;direct;3;;1542;8;;0;0;0;0;0;0;0;0;0;162;104;1926;;3;12;3;0;;15;
+Grosbois-lès-Tichey;21250;21;67;Pagny-le-Château;15;38;53;direct;3;Chaugey (20 min), Seurre (15 min);1364;5;;0;0;0;0;0;0;0;0;0;;;;;0;50;3;0;;35;
+Jallanges;21250;21;310;Seurre;10;43;53;direct;3;Pagny-le-Château (15 min);1374;21;;0;0;0;0;0;0;0;0;0;130;94;1121;;2;32;2;5;;35;
+Lanthes;21250;21;256;Seurre;10;43;53;direct;3;Pagny-le-Château (15 min);1484;17;;0;0;0;0;0;0;0;0;0;146;104;1197;;0;62;3;0;;35;
+Lechâtelet;21250;21;228;Pagny-le-Château;15;38;53;direct;3;Chaugey (20 min), Seurre (20 min);1491;20;;0;0;0;0;0;0;0;0;0;125;90;934;;3;15;5;0;;40;
+Nuits;89390;89;362;Nuits sous Ravières;5;48;53;direct;2;;597;27;;2;1;0;0;0;1;0;0;0;60;84;513;;1;41;21;0;;120;
+Peseux;39120;39;293;Chaugey;20;33;53;direct;3;;1504;18;;0;0;0;0;0;0;0;0;0;149;99;1356;;5;9;2;0;;20;
+Pouilly-sur-Saône;21250;21;619;Seurre;10;43;53;direct;3;Pagny-le-Château (20 min);1385;49;;0;1;0;0;0;1;0;0;0;142;95;929;;1;4;6;0;;40;
+Saint-Loup;39120;39;248;Chaugey;20;33;53;direct;3;Pagny-le-Château (20 min);1658;12;;0;0;0;0;0;0;0;0;0;118;97;2280;;4;1;6;0;;25;
+Seurre;21250;21;2352;Seurre;10;43;53;direct;3;Pagny-le-Château (15 min), Chaugey (20 min);1439;160;1142;38;4;1;3;1;4;9;3;1;124;88;480;69;3;6;3;3;;35;
+Tichey;21250;21;208;Pagny-le-Château;15;38;53;direct;3;Chaugey (20 min), Seurre (20 min);1180;10;;0;0;0;0;0;0;0;0;0;153;108;2025;;2;2;6;0;;30;
+Trugny;21250;21;124;Seurre;10;43;53;direct;3;Pagny-le-Château (15 min);983;9;;0;0;0;0;0;0;0;0;0;;;;;2;7;2;8;;40;
+Baubigny;21340;21;210;Meursault;20;34;54;direct;4;Santenay les Bains (20 min), Cheilly-lès-Maranges (20 min);1699;27;;0;1;0;0;0;0;0;0;0;170;105;577;;0;20;11;85;;60;
+Berthelange;25410;25;354;Saint-Vit;10;44;54;direct;3;;2079;17;;0;0;0;0;0;0;0;0;0;226;114;1180;;0;20;28;13;;50;
+Châtenoy-en-Bresse;71380;71;1144;Chalon-sur-Saône;15;39;54;direct;6;;2038;68;;2;1;0;1;0;1;1;0;0;220;112;1112;169;2;11;3;10;;70;
+Châtenoy-le-Royal;71880;71;6267;Chalon-sur-Saône;15;39;54;direct;6;Fontaines - Mercurey (20 min);1978;309;1396;122;5;1;2;2;5;5;2;3;170;84;658;84;2;16;4;4;;65;
+Corcelles-Ferrières;25410;25;214;Saint-Vit;10;44;54;direct;3;;1974;10;;0;0;0;0;0;0;0;0;0;221;101;1012;;0;26;28;27;;50;
+Dampierre;39350;39;1314;Saint-Vit;10;44;54;direct;3;;1836;48;;2;1;0;0;0;1;2;1;0;219;122;1178;;0;33;25;18;;40;
+Lux;71100;71;1885;Chalon-sur-Saône;15;39;54;direct;6;;1840;85;1714;92;1;0;1;2;2;0;1;1;171;99;588;86;3;1;3;3;;65;
+Oslon;71380;71;1220;Chalon-sur-Saône;15;39;54;direct;6;;1817;61;;0;1;0;0;0;1;0;0;1;194;105;914;;1;60;4;7;;70;
+Pouilley-Français;25410;25;816;Saint-Vit;10;44;54;direct;3;;2398;29;;1;1;0;0;0;0;0;0;0;240;108;996;;0;25;27;13;;50;120
+Roset-Fluans;25410;25;599;Saint-Vit;10;44;54;direct;3;;2246;18;;0;1;0;0;0;0;0;0;0;212;108;1176;;0;40;31;20;;55;
+Salans;39700;39;658;Saint-Vit;10;44;54;direct;3;;1987;34;;0;0;0;0;0;0;0;0;1;188;102;968;;1;20;29;20;;50;
+Épervans;71380;71;1667;Chalon-sur-Saône;15;39;54;direct;6;;1812;67;1565;6;2;0;0;0;1;1;0;1;189;102;884;108;2;20;0;3;;70;
+Évans;39700;39;651;Saint-Vit;10;44;54;direct;3;;1863;27;1795;11;0;0;0;0;0;0;0;0;220;118;1481;127;1;27;27;17;;45;
+Montchanin;71210;71;4976;Montchanin;5;50;55;direct;4;Le Creusot (20 min);1438;177;1344;23;4;1;2;0;5;5;1;1;127;87;642;70;3;25;1;25;;80;
+Arrans;21500;21;65;Montbard;20;37;57;direct;2;Nuits sous Ravières (20 min);482;7;;0;0;0;0;0;0;0;0;0;37;75;231;;0;66;20;8;;120;
+Genay;21140;21;370;Montbard;20;37;57;direct;2;;1500;19;;0;1;0;0;0;0;0;0;0;128;89;898;;2;25;8;5;;90;
+Puits;21400;21;137;Montbard;20;37;57;direct;2;;;;;;0;0;0;0;0;0;0;0;107;93;1320;;2;34;16;12;;120;
+Savoisy;21500;21;194;Montbard;20;37;57;direct;2;;633;11;;0;1;0;0;0;1;0;0;0;100;106;729;;1;27;16;3;;120;
+Senailly;21500;21;132;Montbard;20;37;57;direct;2;;900;8;;0;1;0;0;0;0;0;0;0;150;130;823;;3;19;12;17;;100;
+Touillon;21500;21;461;Montbard;20;37;57;direct;2;;1006;29;;0;0;0;0;0;0;0;0;0;104;100;942;;0;56;21;22;;120;
+Tournus;71700;71;5701;Tournus;5;52;57;direct;2;Sennecey-le-Grand (20 min);1582;273;1222;161;3;1;3;6;9;9;3;3;150;90;877;76;2;7;7;16;;75;120
+Aisy-sur-Armançon;89390;89;232;Nuits sous Ravières;10;48;58;direct;2;Montbard (20 min);806;22;;1;0;0;0;0;0;0;0;0;85;91;906;;0;65;18;15;;120;
+Bousselange;21250;21;58;Pagny-le-Château;20;38;58;direct;3;Seurre (20 min);;;;;0;0;0;1;0;0;0;0;;;;;0;35;6;0;;30;
+Chivres;21820;21;273;Seurre;15;43;58;direct;3;Pagny-le-Château (20 min);1218;17;;0;0;0;0;0;0;0;0;0;164;110;1251;;1;16;5;18;;40;
+Clux-Villeneuve;71270;71;303;Seurre;15;43;58;direct;3;;1151;30;;0;1;0;0;0;0;0;0;1;110;96;3100;;0;33;2;8;;35;
+Cry;89390;89;157;Nuits sous Ravières;10;48;58;direct;2;;986;12;;0;0;0;0;0;0;0;0;0;97;112;1000;;0;55;22;8;;120;
+Culmont;52600;52;538;Culmont - Chalindrey;5;53;58;direct;2;;992;20;;0;0;0;0;0;0;0;0;0;90;93;878;;0;36;4;35;;85;
+Fulvy;89160;89;128;Nuits sous Ravières;10;48;58;direct;2;;746;6;;0;0;0;0;0;0;0;0;0;40;82;810;;2;15;23;7;;;
+Labergement-lès-Seurre;21820;21;1006;Seurre;15;43;58;direct;3;Pagny-le-Château (20 min);1429;53;;0;1;0;0;0;0;0;0;0;150;100;1538;;2;28;5;6;;45;
+Perrigny-sur-Armançon;89390;89;123;Nuits sous Ravières;10;48;58;direct;2;Montbard (20 min);1167;11;;0;0;0;0;0;0;0;0;0;118;85;2864;;1;60;21;11;;120;
+Ravières;89390;89;735;Nuits sous Ravières;10;48;58;direct;2;;596;65;;1;2;0;0;1;0;0;0;0;60;77;754;;2;51;20;0;;120;
+Rougemont;21500;21;143;Nuits sous Ravières;10;48;58;direct;2;Montbard (20 min);1286;15;;0;0;0;0;0;0;0;0;0;102;82;545;;0;61;18;22;;110;
+Torcenay;52600;52;546;Culmont - Chalindrey;5;53;58;direct;2;;1039;32;;0;1;0;0;0;1;0;0;0;115;102;1012;;0;38;6;30;;90;
+Villiers-les-Hauts;89160;89;124;Nuits sous Ravières;10;48;58;direct;2;;550;11;;0;0;0;0;0;0;0;0;0;65;91;928;;0;34;24;4;;;
+Étivey;89310;89;181;Nuits sous Ravières;10;48;58;direct;2;;1176;9;;0;0;0;0;0;0;0;0;0;107;101;660;;0;44;18;0;;120;
+Allériot;71380;71;1165;Chalon-sur-Saône;20;39;59;direct;6;;2040;54;;0;1;0;0;0;0;0;0;1;240;116;1231;;1;29;6;18;;70;
+Bey;71620;71;870;Chalon-sur-Saône;20;39;59;direct;6;;1739;42;;0;1;0;0;0;1;0;0;0;195;113;1223;;0;27;7;20;;65;
+Corcondray;25410;25;148;Saint-Vit;15;44;59;direct;3;;;;;;0;0;0;0;1;0;0;0;;;;;0;24;27;29;;50;120
+Courtefontaine;39700;39;258;Saint-Vit;15;44;59;direct;3;;2055;20;;0;0;0;0;1;0;0;0;0;204;102;1300;;0;89;30;20;;50;
+Crissey;71530;71;2485;Chalon-sur-Saône;20;39;59;direct;6;;1924;115;;4;2;0;0;1;2;1;1;2;199;100;756;;4;3;2;5;;65;
+Dannemarie-sur-Crète;25410;25;1486;Saint-Vit;15;44;59;direct;3;;2356;53;1667;5;1;0;0;0;0;2;0;0;270;108;880;106;0;18;26;22;;50;110
+Fraisans;39700;39;1160;Saint-Vit;15;44;59;direct;3;;1763;47;1098;15;1;1;1;0;0;3;1;1;174;100;708;86;0;85;26;18;;45;
+Grandfontaine;25320;25;1827;Saint-Vit;15;44;59;direct;3;;2332;58;2679;27;2;0;0;1;1;2;0;1;268;110;1010;193;0;43;25;51;;50;110
+La Charmée;71100;71;681;Chalon-sur-Saône;20;39;59;direct;6;;1947;24;;0;1;0;0;0;1;0;0;0;222;120;1391;;0;47;6;2;;70;
+Lans;71380;71;952;Chalon-sur-Saône;20;39;59;direct;6;;2143;41;;0;1;0;0;0;0;1;0;0;213;100;1006;;0;52;3;2;;70;
+Lantenne-Vertière;25170;25;562;Saint-Vit;15;44;59;direct;3;;1986;20;;1;1;0;0;0;1;0;0;0;228;118;1144;;0;23;29;35;;50;
+Lavernay;25170;25;589;Saint-Vit;15;44;59;direct;3;;2202;23;1528;11;1;0;0;1;0;0;0;0;211;105;956;136;0;30;26;44;;55;120
+Montcoy;71620;71;234;Chalon-sur-Saône;20;39;59;direct;6;;1648;9;;0;0;0;0;0;0;0;0;0;149;91;2235;;1;74;9;30;;70;
+Osselle-Routelle;25320;25;961;Saint-Vit;15;44;59;direct;3;;2222;43;1437;6;1;0;0;0;0;0;0;0;241;109;1079;155;0;46;32;40;;60;
+Ranchot;39700;39;517;Saint-Vit;15;44;59;direct;3;;1822;32;;2;1;0;0;0;2;0;0;0;182;88;885;;0;50;24;19;;40;
+Rosey;71390;71;156;Chalon-sur-Saône;20;39;59;direct;6;Montchanin (20 min);2833;10;;0;0;0;0;0;0;0;0;0;175;90;1796;;3;28;12;66;;70;
+Saint-Désert;71390;71;896;Chalon-sur-Saône;20;39;59;direct;6;Montchanin (20 min);1667;55;1557;5;1;0;0;1;1;5;0;0;172;93;794;123;3;8;13;65;;65;
+Saint-Loup-de-Varennes;71240;71;1271;Chalon-sur-Saône;20;39;59;direct;6;Sennecey-le-Grand (15 min);1763;56;1275;5;1;0;0;1;1;0;0;1;180;98;973;130;2;16;4;0;;70;
+Sennecey-le-Grand;71240;71;2895;Sennecey-le-Grand;5;54;59;1 correspondance;2;Tournus (15 min);1524;146;1189;18;2;1;2;2;4;4;1;2;150;90;774;88;2;33;4;12;;80;
+Sevrey;71100;71;1201;Chalon-sur-Saône;20;39;59;direct;6;Sennecey-le-Grand (20 min);1748;36;;0;1;0;0;0;1;0;0;2;168;92;710;;2;8;4;2;;65;
+Torpes;25320;25;995;Saint-Vit;15;44;59;direct;3;;2114;34;1600;6;1;0;0;0;1;0;0;0;227;108;912;104;0;50;28;59;;55;120
+Velesmes-Essarts;25410;25;369;Saint-Vit;15;44;59;direct;3;;2189;9;;0;0;0;0;0;0;0;0;0;189;88;1102;;0;28;27;36;;50;120
+Villars-Saint-Georges;25410;25;283;Saint-Vit;15;44;59;direct;3;;1649;10;;1;0;0;0;0;0;0;0;0;236;127;1206;;0;27;32;28;;55;120
+Villers-Buzon;25170;25;312;Saint-Vit;15;44;59;direct;3;;2315;7;;0;0;0;0;0;0;0;0;0;224;108;735;;0;19;25;18;;50;120
+Le Breuil;71670;71;3538;Montchanin;10;50;60;direct;4;Le Creusot (15 min), Saint-Léger-sur-Dheune (20 min);1463;169;;4;2;0;1;0;1;2;2;1;136;90;809;;0;17;0;55;;90;
+Saint-Eusèbe;71210;71;1147;Montchanin;10;50;60;direct;4;;1527;61;;2;1;0;0;0;2;0;0;1;140;89;1500;;4;12;0;20;;80;
+Saint-Laurent-d'Andenay;71210;71;961;Montchanin;10;50;60;direct;4;;1668;20;741;7;1;0;0;0;0;0;0;1;146;90;1045;60;1;9;1;32;;80;
+Écuisses;71210;71;1652;Montchanin;10;50;60;direct;4;Saint-Léger-sur-Dheune (20 min);1354;85;1077;12;1;0;0;1;1;0;0;0;120;87;1069;86;2;18;1;42;;80;
+Boyer;71700;71;725;Tournus;10;52;62;direct;2;Sennecey-le-Grand (15 min);1380;37;;0;2;0;0;0;0;0;0;0;125;104;1133;;0;18;10;14;;75;120
+Change;21340;71;217;Santenay les Bains;15;47;62;1 correspondance;3;Cheilly-lès-Maranges (15 min), Saint-Léger-sur-Dheune (20 min);1250;17;;0;0;0;0;0;0;0;0;0;120;97;690;;3;18;11;88;;75;
+Créot;71490;71;79;Santenay les Bains;15;47;62;1 correspondance;3;Cheilly-lès-Maranges (15 min), Saint-Léger-sur-Dheune (15 min);706;7;;0;0;0;0;0;0;0;0;0;43;65;535;;3;15;10;79;;75;
+L'Abergement-de-Cuisery;71290;71;810;Tournus;10;52;62;direct;2;;1580;49;;0;2;0;0;0;0;0;0;0;150;101;2012;;2;30;6;17;;80;
+Lacrost;71700;71;690;Tournus;10;52;62;direct;2;;1600;49;;0;1;0;0;0;0;0;0;0;140;90;867;;3;24;5;20;;80;
+Le Villars;71700;71;274;Tournus;10;52;62;direct;2;;1150;24;;0;0;0;0;0;0;0;0;0;142;104;1260;;0;19;4;32;;80;
+Préty;71290;71;582;Tournus;10;52;62;direct;2;;1562;45;;0;1;0;0;0;0;0;0;0;165;101;1028;;0;50;4;32;;80;
+Ancy-le-Franc;89160;89;834;Nuits sous Ravières;15;48;63;direct;2;;615;76;;4;1;1;1;1;2;4;1;0;49;70;302;;0;53;21;7;;;
+Argenteuil-sur-Armançon;89160;89;219;Nuits sous Ravières;15;48;63;direct;2;;972;11;;0;0;0;0;0;0;0;0;0;70;82;519;;2;42;26;8;;;
+Asnières-en-Montagne;21500;21;160;Nuits sous Ravières;15;48;63;direct;2;;1220;9;;0;0;0;0;0;0;0;0;0;127;79;1404;;1;59;20;8;;120;
+Censy;89310;89;51;Nuits sous Ravières;15;48;63;direct;2;;823;5;;0;0;0;0;0;0;0;0;0;110;90;1218;;0;23;22;1;;120;
+Chalindrey;52600;52;2353;Culmont - Chalindrey;10;53;63;direct;2;;1020;109;659;6;1;1;2;0;3;2;1;1;97;90;719;46;2;34;6;29;;80;
+Charnay-lès-Chalon;71350;71;197;Seurre;20;43;63;direct;3;;1661;12;;0;0;0;0;0;0;0;0;0;119;94;1503;;0;8;3;43;;50;
+Chassignelles;89160;89;289;Nuits sous Ravières;15;48;63;direct;2;;1072;26;;0;0;0;0;0;2;0;0;0;87;90;580;;1;41;21;7;;;
+Chaudenay;52600;52;338;Culmont - Chalindrey;10;53;63;direct;2;;906;19;;2;1;0;0;0;0;0;0;0;134;108;1293;;0;25;7;19;;90;
+Frontenard;71270;71;212;Seurre;20;43;63;direct;3;;1028;23;;0;1;0;0;0;0;0;0;0;90;78;2446;;1;23;2;22;;45;
+Glanon;21250;21;272;Seurre;20;43;63;direct;3;;1639;25;;1;0;0;0;0;0;0;0;0;188;104;1646;;2;25;7;0;;45;
+Le Pailly;52600;52;270;Culmont - Chalindrey;10;53;63;direct;2;;1241;12;;0;1;0;0;0;0;0;0;0;115;101;874;;2;17;8;28;;80;
+Longepierre;71270;71;161;Seurre;20;43;63;direct;3;;1245;13;;0;0;0;0;0;0;0;0;0;95;84;1902;;3;9;4;5;;40;
+Mont-lès-Seurre;71270;71;189;Seurre;20;43;63;direct;3;;1567;6;;0;0;0;0;0;0;0;0;0;135;90;2127;;0;2;2;30;;45;
+Navilly;71270;71;424;Seurre;20;43;63;direct;3;;1146;38;;2;1;0;0;0;0;0;0;0;105;92;1227;;0;9;2;28;;40;
+Pasilly;89310;89;54;Nuits sous Ravières;15;48;63;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;1;28;21;0;;120;
+Pourlans;71270;71;220;Seurre;20;43;63;direct;3;;1129;13;;0;1;0;0;0;0;0;0;0;95;78;4155;;1;46;5;3;;35;
+Sarry;89310;89;133;Nuits sous Ravières;15;48;63;direct;2;;772;8;;0;0;0;0;0;0;0;0;0;99;84;962;;3;22;18;0;;120;
+Stigny;89160;89;89;Nuits sous Ravières;15;48;63;direct;2;;538;11;;0;0;0;0;0;0;0;0;0;70;74;582;;1;57;17;0;;;
+Écuelles;71350;71;252;Seurre;20;43;63;direct;3;;1303;14;;0;0;0;0;0;0;0;0;0;86;79;878;;0;32;5;40;;50;
+Abbans-Dessous;25320;25;250;Saint-Vit;20;44;64;direct;3;;;;;;0;0;0;0;0;0;0;0;;;;;0;34;32;43;;60;
+Abbans-Dessus;25440;25;282;Saint-Vit;20;44;64;direct;3;;1994;14;;1;0;0;0;0;0;0;0;0;202;111;1004;;0;36;33;35;;60;120
+Beaumont-sur-Grosne;71240;71;334;Sennecey-le-Grand;10;54;64;1 correspondance;2;;1645;16;;0;1;0;0;0;0;0;0;0;158;96;1018;;0;11;2;11;;75;
+Besançon;25000;25;118489;Besançon Viotte;10;54;64;direct;3;;2756;1030;2177;8731;70;13;20;64;86;155;40;44;273;102;657;117;0;40;16;113;;60;110
+Boussières;25320;25;1208;Saint-Vit;20;44;64;direct;3;;2296;44;2189;10;1;0;0;0;1;2;0;0;231;100;974;132;0;48;28;62;;60;120
+Byans-sur-Doubs;25320;25;613;Saint-Vit;20;44;64;direct;3;;1844;25;1986;8;1;0;0;0;0;1;0;1;182;104;982;152;0;46;34;31;;60;120
+Chemaudin et Vaux;25320;25;2113;Saint-Vit;20;44;64;direct;3;;2411;68;2584;24;1;0;0;0;1;1;1;1;258;105;759;188;0;37;23;31;;45;120
+Fourg;25440;25;370;Saint-Vit;20;44;64;direct;3;;1884;19;;0;1;0;0;0;0;0;0;0;215;94;1362;;0;54;30;21;;55;120
+Franey;25170;25;263;Saint-Vit;20;44;64;direct;3;;2327;12;;0;0;0;0;0;0;0;0;0;249;103;1173;;0;21;25;57;;50;120
+Franois;25770;25;2257;Saint-Vit;20;44;64;direct;3;;2471;71;2154;35;2;0;1;0;2;1;1;2;257;104;991;147;0;44;21;34;;45;120
+Jugy;71240;71;332;Sennecey-le-Grand;10;54;64;1 correspondance;2;Tournus (15 min);1446;17;;0;1;0;0;0;0;0;0;0;124;96;1110;;0;42;7;14;;80;
+La Barre;39700;39;236;Saint-Vit;20;44;64;direct;3;;2062;11;;3;0;0;0;0;0;0;0;0;220;112;1382;;0;40;21;15;;40;
+Laives;71240;71;986;Sennecey-le-Grand;10;54;64;1 correspondance;2;;1791;61;;1;1;0;0;0;2;1;0;0;180;100;1003;;1;19;3;15;;80;
+Le Creusot;71200;71;20509;Le Creusot;5;59;64;direct;2;Montchanin (20 min);1258;580;1018;503;11;2;7;7;16;6;9;3;109;84;616;58;2;25;2;63;;100;
+Louvatange;39350;39;120;Saint-Vit;20;44;64;direct;3;;1636;7;;0;0;0;0;0;0;0;0;0;150;110;1232;;0;36;23;24;;35;
+Mazerolles-le-Salin;25170;25;218;Saint-Vit;20;44;64;direct;3;;2570;7;;1;0;0;0;0;0;0;0;0;226;102;1631;;0;30;23;23;;45;120
+Mercey-le-Grand;25410;25;520;Saint-Vit;20;44;64;direct;3;;1908;27;;0;0;0;0;0;0;0;0;0;177;108;910;;0;29;25;35;;40;
+Montceaux-Ragny;71240;71;35;Sennecey-le-Grand;10;54;64;1 correspondance;2;Tournus (20 min);;;;;0;0;0;0;0;0;0;0;;;;;0;70;5;15;;85;
+Monteplain;39700;39;146;Saint-Vit;20;44;64;direct;3;;2284;8;;0;0;0;0;0;0;0;0;0;217;90;1573;;0;11;22;20;;35;
+Montferrand-le-Château;25320;25;2180;Saint-Vit;20;44;64;direct;3;;2448;79;2275;42;1;0;1;0;2;3;1;2;222;96;863;168;0;40;26;59;;55;120
+Placey;25170;25;197;Saint-Vit;20;44;64;direct;3;;;;;;0;0;0;0;0;0;0;0;235;122;875;;0;29;23;45;;50;120
+Plumont;39700;39;105;Saint-Vit;20;44;64;direct;3;;1356;10;;0;0;0;0;0;0;0;0;0;126;120;1533;;0;85;23;17;;45;
+Rans;39700;39;540;Saint-Vit;20;44;64;direct;3;;1765;38;1492;8;0;0;0;0;0;0;0;0;200;120;1000;113;0;21;24;19;;40;
+Recologne;25170;25;730;Saint-Vit;20;44;64;direct;3;;1805;29;;4;1;0;0;1;1;3;1;1;228;128;804;102;0;25;24;64;;50;120
+Romain;39350;39;249;Saint-Vit;20;44;64;direct;3;;1829;12;;0;0;0;0;0;0;1;0;0;211;103;1932;;0;18;24;40;;40;
+Rouffange;39350;39;120;Saint-Vit;20;44;64;direct;3;;;;;;0;0;0;0;0;0;0;0;;;;;0;31;23;47;;40;
+Saint-Ambreuil;71240;71;523;Sennecey-le-Grand;10;54;64;1 correspondance;2;;2142;14;;0;1;0;0;0;0;0;0;1;180;110;1431;;0;59;3;5;;75;
+Saint-Cyr;71240;71;770;Sennecey-le-Grand;10;54;64;1 correspondance;2;;1629;47;;0;1;0;0;0;0;0;0;0;173;102;1105;;1;17;4;5;;80;
+Serre-les-Sapins;25770;25;2004;Saint-Vit;20;44;64;direct;3;;2461;97;2841;35;1;0;1;1;0;2;0;1;262;105;702;159;0;39;20;32;;50;120
+Thoraise;25320;25;336;Saint-Vit;20;44;64;direct;3;;2229;9;;3;0;0;0;0;0;0;0;0;212;117;988;;0;48;27;62;;55;120
+Étrabonne;25170;25;182;Saint-Vit;20;44;64;direct;3;;1474;6;;0;0;0;0;0;0;0;0;0;135;100;1086;;0;29;26;41;;45;
+Étrepigney;39700;39;431;Saint-Vit;20;44;64;direct;3;;1757;13;;2;1;0;0;0;0;0;0;0;169;100;657;;0;82;21;16;;45;
+Blanzy;71450;71;5955;Montchanin;15;50;65;direct;4;;1250;260;714;7;4;0;2;0;2;3;2;2;114;90;870;55;1;17;2;16;;85;
+Les Bizots;71710;71;471;Montchanin;15;50;65;direct;4;Le Creusot (20 min);1585;27;;0;1;0;0;0;0;0;0;0;161;103;1542;;6;7;2;21;;90;
+Marcilly-lès-Buxy;71390;71;704;Montchanin;15;50;65;direct;4;;1437;33;;0;1;0;0;1;1;0;0;0;183;118;1660;;2;12;8;43;;80;
+Montcenis;71710;71;1923;Montchanin;15;50;65;direct;4;Le Creusot (15 min);1286;109;1204;8;1;1;0;2;1;0;1;1;119;84;923;122;5;19;2;42;;90;
+Moroges;71390;71;599;Montchanin;15;50;65;direct;4;;1733;29;;0;2;0;0;0;0;0;0;0;199;105;770;;3;7;11;71;;70;
+Saint-Julien-sur-Dheune;71210;71;226;Montchanin;15;50;65;direct;4;Saint-Léger-sur-Dheune (15 min);1206;14;;2;1;0;0;0;0;0;0;0;146;98;1107;;0;17;1;59;;80;
+Saint-Martin-d'Auxy;71390;71;149;Montchanin;15;50;65;direct;4;;1554;11;;0;0;0;0;0;0;0;0;0;172;110;2480;;2;33;5;37;;75;
+Sainte-Hélène;71390;71;511;Montchanin;15;50;65;direct;4;;1813;26;;0;1;0;0;0;0;0;0;0;191;112;1536;;2;23;8;67;;70;
+Torcy;71210;71;2678;Montchanin;15;50;65;direct;4;Le Creusot (10 min);1276;75;;4;2;0;2;1;2;0;1;1;125;97;606;;2;20;0;45;;90;
+Villeneuve-en-Montagne;71390;71;177;Montchanin;15;50;65;direct;4;Saint-Léger-sur-Dheune (20 min);1104;14;;0;1;0;0;0;0;0;0;0;140;105;2366;;2;19;5;61;;80;
+Couches;71490;71;1213;Saint-Léger-sur-Dheune;10;56;66;1 correspondance;4;Cheilly-lès-Maranges (15 min), Santenay les Bains (20 min), Le Creusot (20 min);1062;105;;1;1;1;2;1;1;3;1;1;110;86;928;;5;18;6;41;;80;
+Perreuil;71510;71;550;Saint-Léger-sur-Dheune;10;56;66;1 correspondance;4;Montchanin (20 min), Cheilly-lès-Maranges (20 min), Le Creusot (20 min);1038;23;;0;1;0;0;0;1;0;0;0;84;87;1684;;0;23;4;53;;85;
+Saint-Bérain-sur-Dheune;71510;71;538;Saint-Léger-sur-Dheune;10;56;66;1 correspondance;4;Santenay les Bains (20 min), Montchanin (20 min), Cheilly-lès-Maranges (20 min);1250;37;;0;1;0;0;1;0;0;0;0;82;74;405;;1;35;6;43;;80;
+Saint-Jean-de-Trézy;71490;71;372;Saint-Léger-sur-Dheune;10;56;66;1 correspondance;4;Cheilly-lès-Maranges (15 min), Santenay les Bains (20 min);1428;22;;0;0;0;0;0;0;0;0;0;161;100;1510;;3;17;6;39;;80;
+Saint-Maurice-lès-Couches;71490;71;176;Saint-Léger-sur-Dheune;10;56;66;1 correspondance;4;Cheilly-lès-Maranges (15 min), Santenay les Bains (20 min);1125;15;;0;1;0;0;0;1;0;0;0;95;88;1018;;7;17;8;48;;75;
+Chardonnay;71700;71;207;Tournus;15;52;67;direct;2;;1333;13;;0;0;0;0;0;0;1;0;0;140;93;586;;0;31;6;8;;85;
+Cormot-Vauchignon;21340;21;210;Santenay les Bains;20;47;67;1 correspondance;3;Cheilly-lès-Maranges (20 min);1113;12;;0;0;0;0;0;0;0;0;0;160;110;1127;;0;38;13;79;;70;
+Cuisery;71290;71;1576;Tournus;15;52;67;direct;2;;1524;78;990;13;2;1;2;0;2;1;1;1;141;90;1030;58;2;27;4;21;;85;120
+Dracy-lès-Couches;71490;71;152;Santenay les Bains;20;47;67;1 correspondance;3;Saint-Léger-sur-Dheune (15 min), Cheilly-lès-Maranges (20 min);1115;19;;0;0;0;0;0;0;0;0;0;80;66;491;;5;31;7;41;;80;
+Farges-lès-Mâcon;71700;71;223;Tournus;15;52;67;direct;2;;1543;16;;0;0;0;0;0;0;0;0;0;154;114;1567;;0;29;6;16;;85;
+La Truchère;71290;71;200;Tournus;15;52;67;direct;2;;1366;20;;0;0;0;0;0;0;0;0;0;117;70;688;;0;33;2;42;;85;
+Mancey;71240;71;392;Tournus;15;52;67;direct;2;Sennecey-le-Grand (20 min);1512;33;;0;1;0;0;0;0;0;0;0;135;91;1271;;0;44;10;27;;80;
+Nolay;21340;21;1409;Santenay les Bains;20;47;67;1 correspondance;3;Cheilly-lès-Maranges (20 min), Saint-Léger-sur-Dheune (20 min);1186;129;556;5;2;1;1;1;2;4;1;1;100;82;442;;2;28;12;89;;70;
+Ozenay;71700;71;237;Tournus;15;52;67;direct;2;Sennecey-le-Grand (20 min);1132;12;;0;1;0;0;0;0;0;0;0;110;100;945;;0;41;10;27;;85;
+Plottes;71700;71;558;Tournus;15;52;67;direct;2;;1613;18;;0;1;0;0;1;0;0;0;1;119;96;714;;0;39;8;16;;85;
+Ratenelle;71290;71;363;Tournus;15;52;67;direct;2;;1623;32;;0;1;0;0;0;0;0;0;0;165;105;1076;;2;21;2;47;;80;120
+Royer;71700;71;138;Tournus;15;52;67;direct;2;Sennecey-le-Grand (20 min);1523;10;;0;0;0;0;1;0;0;0;0;136;77;281;;0;52;12;29;;85;
+Saint-Gervais-sur-Couches;71490;71;209;Santenay les Bains;20;47;67;1 correspondance;3;Cheilly-lès-Maranges (20 min), Saint-Léger-sur-Dheune (20 min);1133;17;;0;1;0;0;0;0;0;0;0;102;76;1770;;3;16;8;62;;80;
+Saint-Mard-de-Vaux;71640;71;264;Santenay les Bains;20;47;67;1 correspondance;3;Fontaines - Mercurey (20 min), Saint-Léger-sur-Dheune (15 min), Cheilly-lès-Maranges (20 min);1746;18;;0;1;0;0;0;0;0;0;0;215;106;945;;0;75;11;41;;80;
+Uchizy;71700;71;831;Tournus;15;52;67;direct;2;;1373;82;;2;1;0;0;0;1;0;0;0;138;100;971;;0;17;5;6;;85;120
+Vers;71240;71;234;Tournus;15;52;67;direct;2;Sennecey-le-Grand (15 min);1704;7;;0;0;0;0;0;0;0;0;0;154;92;1375;;0;38;10;22;;80;
+Épertully;71360;71;66;Santenay les Bains;20;47;67;1 correspondance;3;Cheilly-lès-Maranges (20 min), Saint-Léger-sur-Dheune (20 min);1032;10;;0;0;0;0;0;0;0;0;0;75;96;1989;;0;22;10;69;;75;
+Annoux;89440;89;85;Nuits sous Ravières;20;48;68;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;0;44;14;6;;110;
+Barizey;71640;71;139;Fontaines - Mercurey;20;48;68;direct;4;Saint-Léger-sur-Dheune (20 min);1951;11;;0;0;0;0;0;0;0;0;0;146;70;2123;;0;54;10;62;;75;
+Bierry-les-Belles-Fontaines;89420;89;163;Nuits sous Ravières;20;48;68;direct;2;;731;14;;0;0;0;0;0;0;0;0;0;94;82;1116;;0;52;10;6;;110;
+Celsoy;52600;52;87;Culmont - Chalindrey;15;53;68;direct;2;;700;7;;0;0;0;0;0;0;0;0;0;71;100;1938;;0;24;4;32;;90;
+Chatenay-Mâcheron;52200;52;97;Culmont - Chalindrey;15;53;68;direct;2;;;;;;0;0;0;0;0;0;0;0;118;120;1851;;1;17;2;43;;85;
+Chatenay-Vaudin;52360;52;46;Culmont - Chalindrey;15;53;68;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;1;12;1;37;;85;
+Châtel-Gérard;89310;89;199;Nuits sous Ravières;20;48;68;direct;2;;1168;10;;0;0;0;0;2;0;0;0;0;106;72;1063;;0;62;14;0;;120;
+Fontaines-les-Sèches;21330;21;26;Nuits sous Ravières;20;48;68;direct;2;;;;;;0;0;0;0;0;0;0;0;45;104;610;;0;60;11;0;;;
+Gigny;89160;89;83;Nuits sous Ravières;20;48;68;direct;2;;542;9;;0;0;0;0;1;0;0;0;0;55;100;1578;;1;29;10;0;;;
+Jouancy;89310;89;29;Nuits sous Ravières;20;48;68;direct;2;;810;5;;0;0;0;0;0;0;0;0;0;;;;;2;39;20;1;;120;
+Jully;89160;89;127;Nuits sous Ravières;20;48;68;direct;2;;600;15;;0;0;0;0;0;0;0;0;0;82;115;1254;;0;20;13;0;;;
+Lecey;52360;52;196;Culmont - Chalindrey;15;53;68;direct;2;;1071;19;;0;0;0;0;0;0;0;0;0;110;110;1086;;1;21;0;37;;90;
+Les Loges;52500;52;124;Culmont - Chalindrey;15;53;68;direct;2;;441;9;;0;0;0;0;0;0;0;0;0;80;93;641;;0;55;9;26;;100;
+Moulins-en-Tonnerrois;89310;89;111;Nuits sous Ravières;20;48;68;direct;2;;958;10;;0;0;0;0;0;0;0;0;0;86;102;898;;1;34;24;1;;120;
+Noidant-Chatenoy;52600;52;79;Culmont - Chalindrey;15;53;68;direct;2;;552;6;;0;0;0;0;0;0;0;0;0;;;;;0;28;6;23;;75;
+Noyers;89310;89;587;Nuits sous Ravières;20;48;68;direct;2;;1591;52;;1;1;1;0;2;1;1;1;0;138;95;396;;3;14;23;1;;110;
+Pacy-sur-Armançon;89160;89;178;Nuits sous Ravières;20;48;68;direct;2;;763;12;;0;0;0;0;0;0;0;0;0;60;66;460;;3;20;25;13;;;
+Palaiseul;52600;52;52;Culmont - Chalindrey;15;53;68;direct;2;;895;7;;0;0;0;0;0;0;0;0;0;110;119;3469;;2;16;7;28;;85;
+Rougeux;52500;52;116;Culmont - Chalindrey;15;53;68;direct;2;;643;12;;0;0;0;0;0;0;0;0;0;58;85;3053;;0;43;13;29;;100;
+Saint-Denis-de-Vaux;71640;71;275;Fontaines - Mercurey;20;48;68;direct;4;Saint-Léger-sur-Dheune (20 min);1821;14;;0;0;0;0;0;0;0;0;0;158;90;734;;1;46;12;54;;75;
+Saint-Jean-de-Vaux;71640;71;387;Fontaines - Mercurey;20;48;68;direct;4;Cheilly-lès-Maranges (20 min), Saint-Léger-sur-Dheune (20 min);1837;26;;0;1;0;0;0;1;0;0;0;150;83;470;;1;12;12;46;;75;
+Saint-Maurice;52200;52;125;Culmont - Chalindrey;15;53;68;direct;2;;1677;7;;0;0;0;0;0;0;0;0;0;141;90;1212;;1;2;2;46;;85;
+Saint-Vallier-sur-Marne;52200;52;173;Culmont - Chalindrey;15;53;68;direct;2;;1150;5;;0;0;0;0;0;0;0;0;0;160;95;1050;;3;8;3;40;;80;
+Sennevoy-le-Bas;89160;89;75;Nuits sous Ravières;20;48;68;direct;2;;832;11;;0;0;0;0;0;0;0;0;0;73;80;748;;2;22;11;0;;;
+Sennevoy-le-Haut;89160;89;121;Nuits sous Ravières;20;48;68;direct;2;;500;11;;0;0;0;0;0;0;0;0;0;38;92;488;;1;31;12;0;;;
+Verdonnet;21330;21;62;Nuits sous Ravières;20;48;68;direct;2;;725;7;;0;0;0;0;0;0;0;0;0;70;98;1383;;0;32;16;0;;120;
+Violot;52600;52;63;Culmont - Chalindrey;15;53;68;direct;2;;549;8;;0;0;0;0;0;0;0;0;0;59;117;770;;0;43;9;27;;85;
+Chalezeule;25220;25;1335;Besançon Viotte;15;54;69;direct;3;;2563;29;2208;61;1;0;3;1;4;3;0;1;273;109;1056;117;0;29;12;119;;70;120
+Gigny-sur-Saône;71240;71;580;Sennecey-le-Grand;15;54;69;1 correspondance;2;Tournus (20 min);1448;28;;0;1;0;0;0;1;0;0;0;155;90;1287;;0;22;8;0;;85;
+Lalheue;71240;71;363;Sennecey-le-Grand;15;54;69;1 correspondance;2;;1838;23;;0;1;0;0;0;0;1;0;0;215;126;1111;;0;26;3;14;;80;
+Morre;25660;25;1303;Besançon Viotte;15;54;69;direct;3;;2467;66;1541;18;1;0;0;0;1;1;1;0;239;102;876;195;0;45;16;116;;65;100
+Nanton;71240;71;666;Sennecey-le-Grand;15;54;69;1 correspondance;2;;1512;43;;0;1;0;0;0;1;0;0;0;138;103;635;;0;28;5;16;;85;
+Saint-Firmin;71670;71;773;Le Creusot;10;59;69;direct;2;Montchanin (20 min), Saint-Léger-sur-Dheune (20 min);1215;30;;0;1;0;0;0;0;0;0;1;114;81;1418;;2;32;3;76;;90;
+Varennes-le-Grand;71240;71;2293;Sennecey-le-Grand;15;54;69;1 correspondance;2;;1877;69;;0;2;1;0;0;2;2;1;1;190;101;948;;2;13;4;0;;75;
+École-Valentin;25480;25;2579;Besançon Viotte;15;54;69;direct;3;;2582;116;2298;37;2;0;5;3;2;3;1;3;252;100;666;163;0;17;15;53;;50;110
+Bissey-sous-Cruchaud;71390;71;333;Montchanin;20;50;70;direct;4;;1571;15;;1;1;0;0;0;0;0;0;0;148;90;878;;1;33;12;57;;75;
+Cersot;71390;71;142;Montchanin;20;50;70;direct;4;;;;;;0;0;0;0;0;0;0;0;;;;;2;26;11;58;;75;
+Jambles;71640;71;471;Montchanin;20;50;70;direct;4;;1696;21;;0;0;0;0;0;0;0;0;1;210;106;615;;2;31;12;67;;70;
+Le Puley;71460;71;79;Montchanin;20;50;70;direct;4;;892;10;;0;0;0;0;0;0;0;0;0;85;84;610;;0;28;8;30;;85;
+Marigny;71300;71;166;Montchanin;20;50;70;direct;4;;;;;;0;0;0;0;0;0;0;0;;;;;5;17;4;12;;85;
+Montagny-lès-Buxy;71390;71;197;Montchanin;20;50;70;direct;4;;1855;20;;0;1;0;0;0;0;0;0;0;170;93;533;;0;13;12;48;;75;
+Montceau-les-Mines;71300;71;17064;Montchanin;20;50;70;direct;4;;956;721;952;231;10;3;6;7;17;8;8;2;78;82;562;64;2;7;0;7;;90;
+Saint-Micaud;71460;71;269;Montchanin;20;50;70;direct;4;;1044;13;;0;1;0;0;0;1;0;0;0;105;105;1899;;2;18;6;23;;80;
+Saint-Privé;71390;71;100;Montchanin;20;50;70;direct;4;;1500;5;;0;0;0;0;0;0;0;0;0;165;78;3242;;0;9;8;36;;85;
+Sassangy;71390;71;141;Montchanin;20;50;70;direct;4;;1942;14;;0;0;0;0;0;0;0;0;0;115;78;924;;3;19;10;58;;75;
+Savianges;71460;71;80;Montchanin;20;50;70;direct;4;;1885;6;;0;0;0;0;0;0;0;0;0;144;93;1400;;3;32;10;51;;80;
+Châtel-Moron;71510;71;83;Saint-Léger-sur-Dheune;15;56;71;1 correspondance;4;Cheilly-lès-Maranges (20 min);;;;;0;0;0;0;0;0;0;0;154;108;3450;;0;26;8;42;;80;
+Essertenne;71510;71;483;Saint-Léger-sur-Dheune;15;56;71;1 correspondance;4;Montchanin (20 min), Le Creusot (20 min);1295;22;;0;1;0;0;0;0;0;0;0;132;101;1634;;0;14;2;55;;90;
+Morey;71510;71;190;Saint-Léger-sur-Dheune;15;56;71;1 correspondance;4;Montchanin (20 min);1393;9;;0;0;0;0;0;0;0;0;0;100;93;1774;;2;17;5;50;;85;
+Saint-Pierre-de-Varennes;71670;71;836;Saint-Léger-sur-Dheune;15;56;71;1 correspondance;4;Montchanin (20 min), Le Creusot (15 min);1390;50;;0;1;0;0;1;0;0;0;1;152;108;1424;;3;22;1;54;;85;
+Brienne;71290;71;488;Tournus;20;52;72;direct;2;;1400;39;;0;1;0;0;0;0;0;0;0;149;100;2371;;3;5;5;20;;85;120
+Fleurville;71260;71;492;Tournus;20;52;72;direct;2;;1563;26;;1;0;0;0;0;0;0;1;0;162;96;1212;;0;4;1;42;;85;120
+Grevilly;71700;71;27;Tournus;20;52;72;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;0;31;8;21;;90;
+La Chapelle-sous-Brancion;71700;71;145;Tournus;20;52;72;direct;2;Sennecey-le-Grand (20 min);1672;12;;0;0;0;0;0;0;0;0;0;147;110;1103;;0;24;12;29;;90;
+Loisy;71290;71;693;Tournus;20;52;72;direct;2;;1667;47;;0;1;0;0;0;0;0;0;0;140;95;2663;;4;32;7;12;;85;
+Martailly-lès-Brancion;71700;71;123;Tournus;20;52;72;direct;2;;1418;12;;0;0;0;0;0;0;0;0;0;115;67;676;;0;54;11;26;;90;
+Montbellet;71260;71;870;Tournus;20;52;72;direct;2;;1528;45;;3;1;0;0;0;1;0;0;0;188;100;1232;;2;14;3;19;;90;120
+Ormes;71290;71;507;Tournus;20;52;72;direct;2;;1641;28;;0;1;0;0;0;0;0;0;0;136;92;2041;;0;11;11;0;;85;
+Saint-Albain;71260;71;550;Tournus;20;52;72;direct;2;;1529;27;;1;1;0;0;0;1;0;0;0;151;90;794;;2;15;3;51;;85;110
+Simandre;71290;71;1750;Tournus;20;52;72;direct;2;;1550;108;;0;1;0;0;0;3;0;1;1;148;100;2210;;1;18;11;0;;85;
+Champsevraine;52500;52;719;Culmont - Chalindrey;20;53;73;direct;2;;661;68;;0;2;0;0;2;0;0;0;0;75;90;900;;1;50;16;17;;100;
+Cohons;52600;52;207;Culmont - Chalindrey;20;53;73;direct;2;;824;18;;0;0;0;0;0;0;0;0;0;77;90;1209;;1;31;4;21;;75;
+Fayl-Billot;52500;52;1296;Culmont - Chalindrey;20;53;73;direct;2;;608;87;;2;2;1;1;0;2;4;2;1;75;106;702;;0;35;16;29;;100;
+Grandchamp;52600;52;64;Culmont - Chalindrey;20;53;73;direct;2;;400;10;;2;0;0;0;0;0;0;0;0;86;104;3366;;0;31;10;22;;85;
+Grenant;52500;52;148;Culmont - Chalindrey;20;53;73;direct;2;;413;15;;0;0;0;0;0;0;0;0;0;57;105;1266;;1;52;14;18;;85;
+Haute-Amance;52600;52;952;Culmont - Chalindrey;20;53;73;direct;2;;720;83;;0;2;0;0;1;0;0;0;0;78;100;956;;2;40;9;20;;100;
+Heuilley-le-Grand;52600;52;188;Culmont - Chalindrey;20;53;73;direct;2;;642;10;;0;0;0;0;0;0;0;0;0;130;160;1263;;2;17;5;10;;85;
+Orbigny-au-Mont;52360;52;138;Culmont - Chalindrey;20;53;73;direct;2;;522;5;;0;0;0;0;0;0;0;0;0;48;100;1799;;0;26;2;31;;100;
+Orbigny-au-Val;52360;52;95;Culmont - Chalindrey;20;53;73;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;0;25;1;31;;100;
+Peigney;52200;52;381;Culmont - Chalindrey;20;53;73;direct;2;;1524;13;;1;0;0;0;0;1;0;0;0;130;114;763;;2;13;2;45;;90;
+Plesnoy;52360;52;106;Culmont - Chalindrey;20;53;73;direct;2;;690;11;;0;0;0;0;0;0;0;0;0;128;142;1318;;0;24;6;19;;100;
+Rivières-le-Bois;52600;52;64;Culmont - Chalindrey;20;53;73;direct;2;;375;12;;0;0;0;0;0;0;0;0;0;65;65;960;;1;49;9;23;;90;
+Saint-Broingt-le-Bois;52190;52;72;Culmont - Chalindrey;20;53;73;direct;2;;533;7;;0;0;0;0;0;0;0;0;0;70;105;1350;;1;30;7;20;;85;
+Baudrières;71370;71;1044;Sennecey-le-Grand;20;54;74;1 correspondance;2;;1800;63;;1;1;0;0;0;1;0;0;0;179;101;3161;;0;26;11;0;;85;
+Beure;25720;25;1305;Besançon Viotte;20;54;74;direct;3;;2086;44;1600;57;1;0;0;0;2;4;1;0;202;94;763;75;0;60;20;101;;55;100
+Braillans;25640;25;203;Besançon Viotte;20;54;74;direct;3;;2542;7;;2;0;0;0;0;0;0;0;0;260;103;1298;;0;55;7;69;;60;120
+Chalèze;25220;25;366;Besançon Viotte;20;54;74;direct;3;;2458;14;1375;14;0;0;0;0;0;0;0;0;270;115;1167;96;0;58;11;111;;65;110
+Devecey;25870;25;1296;Besançon Viotte;20;54;74;direct;3;;2542;53;2760;28;1;0;1;1;1;3;1;1;314;120;912;108;0;32;9;72;;55;120
+Geneuille;25870;25;1280;Besançon Viotte;20;54;74;direct;3;;2396;46;2500;43;1;0;0;0;1;1;0;0;281;119;943;172;0;34;12;52;;55;120
+La Chapelle-de-Bragny;71240;71;241;Sennecey-le-Grand;20;54;74;1 correspondance;2;;2003;22;;0;0;0;0;0;0;0;0;0;190;102;2943;;0;62;6;5;;85;
+La Vèze;25660;25;493;Besançon Viotte;20;54;74;direct;3;;2552;17;;3;0;0;0;0;0;0;0;0;265;117;1260;;0;49;17;102;;60;100
+Les Auxons;25870;25;2533;Besançon Viotte;20;54;74;direct;3;;2589;108;2517;37;1;0;0;0;1;1;1;0;272;110;1009;155;0;44;13;50;;55;120
+Marmagne;71710;71;1283;Le Creusot;15;59;74;direct;2;;1206;60;;4;1;0;0;0;1;1;1;1;125;90;1237;;2;38;5;69;;100;
+Marnay;71240;71;533;Sennecey-le-Grand;20;54;74;1 correspondance;2;;1737;29;;1;1;0;0;0;1;0;0;0;177;91;1454;;2;1;5;0;;80;
+Messey-sur-Grosne;71390;71;742;Sennecey-le-Grand;20;54;74;1 correspondance;2;;1763;52;;0;1;0;0;0;1;0;0;0;185;108;1817;;1;12;6;10;;80;
+Miserey-Salines;25480;25;2661;Besançon Viotte;20;54;74;direct;3;;2569;120;2690;40;2;0;1;0;5;4;1;2;300;114;958;153;0;38;14;46;;55;120
+Montfaucon;25660;25;1622;Besançon Viotte;20;54;74;direct;3;;2871;52;3183;24;1;0;0;0;2;1;0;0;318;113;1035;191;0;60;15;116;;65;100
+Ouroux-sur-Saône;71370;71;3214;Sennecey-le-Grand;20;54;74;1 correspondance;2;;1729;143;;3;2;0;2;0;3;3;1;2;169;99;1200;;0;20;4;0;;80;
+Pirey;25480;25;2156;Besançon Viotte;20;54;74;direct;3;;2510;61;2843;39;3;1;1;1;1;4;1;4;269;112;906;168;0;40;16;45;;50;110
+Pouilley-les-Vignes;25115;25;2195;Besançon Viotte;20;54;74;direct;3;;2475;72;1973;23;1;1;1;0;2;4;1;1;245;95;812;129;0;33;18;36;;50;120
+Roche-lez-Beaupré;25220;25;2158;Besançon Viotte;20;54;74;direct;3;;2063;87;1802;36;2;0;1;2;1;6;1;0;221;107;775;115;0;48;10;100;;70;110
+Saint-Germain-lès-Buxy;71390;71;260;Sennecey-le-Grand;20;54;74;1 correspondance;2;;1110;9;;0;1;0;0;0;0;0;0;0;220;139;1560;;0;71;6;8;;70;
+Saint-Sernin-du-Bois;71200;71;1734;Le Creusot;15;59;74;direct;2;;1441;83;380;6;2;0;0;1;1;2;1;0;140;98;1300;;0;52;0;70;;100;
+Thise;25220;25;2994;Besançon Viotte;20;54;74;direct;3;;2302;144;2063;28;2;0;0;1;2;4;1;0;240;103;763;176;0;50;10;90;;65;120
+Étrigny;71240;71;482;Sennecey-le-Grand;20;54;74;1 correspondance;2;;1759;49;;0;1;0;0;0;1;0;0;0;147;92;1266;;0;36;8;13;;90;
+Collonge-la-Madeleine;71360;71;38;Saint-Léger-sur-Dheune;20;56;76;1 correspondance;4;;;;;;0;0;0;0;0;0;0;0;66;104;1131;;1;25;4;48;;85;
+Saint-Martin-de-Commune;71490;71;101;Saint-Léger-sur-Dheune;20;56;76;1 correspondance;4;;994;11;;0;0;0;0;0;0;0;0;0;50;81;3153;;0;28;1;36;;90;
+Saint-Émiland;71490;71;317;Saint-Léger-sur-Dheune;20;56;76;1 correspondance;4;Le Creusot (20 min);783;25;;0;0;0;0;0;1;0;0;0;93;90;1868;;0;43;0;33;;90;
+Tintry;71490;71;80;Saint-Léger-sur-Dheune;20;56;76;1 correspondance;4;;1130;8;;0;0;0;0;0;0;0;0;0;144;118;4730;;0;45;2;43;;90;
+Charmoy;71710;71;276;Le Creusot;20;59;79;direct;2;;1016;12;;0;0;0;0;0;0;0;0;0;112;105;9309;;9;23;0;16;;90;
+Saint-Symphorien-de-Marmagne;71710;71;827;Le Creusot;20;59;79;direct;2;;1306;44;;0;1;0;0;0;2;0;0;0;145;94;1482;;4;36;6;72;;110;

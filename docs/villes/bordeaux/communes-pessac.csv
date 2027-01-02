@@ -1,276 +1,276 @@
-﻿Commune;Code postal;Département;Habitants;Gare conseillée;Voiture (min max);Gare vers Pessac (min);Voiture + train (min max);Trajet;Départs utiles le matin;Autres gares à 20 min ou moins;Prix médian maison (€/m²);Ventes de maisons;Prix médian appartement (€/m²);Ventes d'appartements;Écoles;Collèges;Supermarchés;Épiceries et supérettes;Boulangeries;Médecins généralistes;Pharmacies;Crèches
-Pessac;33600;33;67339;Talence Médoquine;10;2;12;direct;4;Pessac Alouette (15 min), Mérignac Arlac (10 min), Le Bouscat - Saint-Germaine (20 min), Bruges (20 min);4096;2048;3569;1525;31;5;8;12;36;66;17;22
-Talence;33400;33;46338;Talence Médoquine;10;2;12;direct;4;Pessac Alouette (20 min), Bègles (15 min), Mérignac Arlac (20 min);4621;1174;3924;2036;18;3;7;8;16;31;9;17
-Cestas;33610;33;16666;Gazinet Cestas;10;6;16;direct;6;Pessac Alouette (15 min), Talence Médoquine (20 min);3881;615;3917;43;10;1;5;2;7;17;5;5
-Canéjan;33610;33;5756;Pessac Alouette;15;2;17;direct;6;Gazinet Cestas (15 min), Talence Médoquine (20 min);3463;188;3954;30;5;1;0;1;3;9;2;1
-Villenave-d'Ornon;33140;33;42545;Pessac Alouette;15;2;17;direct;6;Talence Médoquine (15 min), Bègles (10 min), Gazinet Cestas (20 min), Mérignac Arlac (20 min), Cadaujac (15 min), Villenave-d'Ornon (15 min), Saint-Médard-d'Eyrans (15 min), Beautiran (20 min);3690;1460;3381;1066;20;2;10;9;22;37;10;13
-Marcheprime;33380;33;5696;Marcheprime;5;15;20;direct;6;Biganos Facture (20 min);3505;216;3217;80;3;1;1;1;6;3;1;3
-Biganos;33380;33;11431;Biganos Facture;5;16;21;direct;9;Marcheprime (20 min), Le Teich (15 min), Gujan-Mestras (20 min);3633;601;3669;165;3;1;3;3;11;70;3;5
-Cenon;33150;33;26834;Cenon;5;16;21;direct;5;Bègles (20 min), Bassens (20 min), Sainte-Eulalie - Carbon-Blanc (15 min), Bruges (20 min), La Grave d'Ambarès (20 min);3600;639;3110;1129;18;2;8;9;11;64;8;8
-Bruges;33520;33;20020;Pessac Alouette;20;2;22;direct;6;Le Bouscat - Saint-Germaine (5 min), Bruges (5 min), Cenon (20 min), Bassens (20 min), Mérignac Arlac (20 min), Blanquefort (15 min), Sainte-Eulalie - Carbon-Blanc (20 min), La Grave d'Ambarès (20 min);4330;557;3552;1068;8;1;4;3;8;15;5;7
-Bègles;33130;33;31831;Pessac Alouette;20;2;22;direct;6;Talence Médoquine (20 min), Bègles (10 min), Cenon (20 min), Sainte-Eulalie - Carbon-Blanc (20 min), Villenave-d'Ornon (20 min), Saint-Médard-d'Eyrans (20 min);4254;1098;3396;1224;16;2;6;9;26;36;10;12
-Eysines;33320;33;24825;Pessac Alouette;20;2;22;direct;6;Le Bouscat - Saint-Germaine (15 min), Bruges (15 min), Blanquefort (15 min);3815;852;3519;902;12;2;5;5;14;78;7;11
-Gradignan;33170;33;26952;Pessac Alouette;20;2;22;direct;6;Talence Médoquine (20 min), Bègles (20 min), Villenave-d'Ornon (20 min);3958;654;3523;958;12;3;5;5;16;34;9;8
-Le Bouscat;33110;33;25081;Talence Médoquine;20;2;22;direct;4;Le Bouscat - Saint-Germaine (10 min), Bruges (10 min), Sainte-Eulalie - Carbon-Blanc (20 min), Blanquefort (20 min);5349;1013;3846;1158;11;4;10;3;19;38;9;11
-Le Haillan;33185;33;11392;Pessac Alouette;20;2;22;direct;6;Mérignac Arlac (20 min), Le Bouscat - Saint-Germaine (15 min), Bruges (20 min);3842;428;3591;447;5;3;2;2;11;8;3;6
-Mérignac;33700;33;78090;Pessac Alouette;20;2;22;direct;6;Mérignac Arlac (15 min), Le Bouscat - Saint-Germaine (15 min), Bruges (15 min);4248;1918;3524;3679;30;4;18;17;37;109;22;31
-Bassens;33530;33;8435;Bassens;5;20;25;direct;4;Sainte-Eulalie - Carbon-Blanc (10 min), Cenon (20 min), La Gorp (15 min), Bruges (15 min), Le Bouscat - Saint-Germaine (20 min), La Grave d'Ambarès (20 min), Blanquefort (20 min);3043;217;2923;157;4;1;2;0;3;4;3;3
-Floirac;33270;33;18300;Cenon;10;16;26;direct;5;Bègles (15 min), Bassens (20 min), Sainte-Eulalie - Carbon-Blanc (20 min), Villenave-d'Ornon (20 min);3437;470;3212;459;15;3;2;3;3;23;6;5
-Saint-Jean-d'Illac;33127;33;9616;Gazinet Cestas;20;6;26;direct;6;;3800;331;3784;168;4;1;3;0;12;60;2;1
-Ambarès-et-Lagrave;33440;33;17644;La Gorp;5;25;30;direct;4;Bassens (15 min), Sainte-Eulalie - Carbon-Blanc (10 min), Cenon (20 min), La Grave d'Ambarès (10 min), Saint-Loubès (15 min), Bruges (20 min), Cubzac-les-Ponts (20 min), Saint-André-de-Cubzac (20 min), Aubie - Saint-Antoine (20 min);2811;694;2757;162;12;2;2;2;9;13;3;5
-Carbon-Blanc;33560;33;8331;Bassens;10;20;30;direct;4;Sainte-Eulalie - Carbon-Blanc (5 min), Cenon (15 min), La Gorp (15 min), Le Bouscat - Saint-Germaine (20 min), La Grave d'Ambarès (15 min), Saint-Loubès (20 min), Bruges (20 min), Cubzac-les-Ponts (20 min), Saint-André-de-Cubzac (20 min), Aubie - Saint-Antoine (20 min);3034;334;2599;139;4;1;2;1;6;8;2;5
-Artigues-près-Bordeaux;33370;33;8687;Cenon;15;16;31;direct;5;Bègles (20 min), Bassens (20 min), Sainte-Eulalie - Carbon-Blanc (15 min), Saint-Loubès (20 min), Bruges (20 min), La Grave d'Ambarès (20 min);3315;323;3094;170;4;0;3;1;5;6;2;2
-Lormont;33310;33;25769;Cenon;15;16;31;direct;5;Bassens (15 min), Sainte-Eulalie - Carbon-Blanc (10 min), Bruges (10 min), Bègles (20 min), Le Bouscat - Saint-Germaine (15 min), La Gorp (20 min), La Grave d'Ambarès (15 min), Saint-Loubès (20 min), Blanquefort (20 min), Cubzac-les-Ponts (20 min), Saint-André-de-Cubzac (20 min), Aubie - Saint-Antoine (20 min), Gauriaguet (20 min);3104;382;2512;715;16;2;3;10;13;45;8;7
-Mios;33380;33;12043;Biganos Facture;15;16;31;direct;9;Marcheprime (20 min), Le Teich (20 min);3805;596;3718;60;7;2;1;1;5;7;2;3
-Montussan;33450;33;3628;Cenon;15;16;31;direct;5;Bassens (20 min), Saint-Loubès (15 min), Saint-Sulpice - Izon (15 min), Vayres (15 min), Sainte-Eulalie - Carbon-Blanc (20 min), Bruges (20 min);2977;175;3034;65;3;0;1;0;2;6;1;2
-Yvrac;33370;33;2899;Cenon;15;16;31;direct;5;Bègles (20 min), Bassens (20 min), Saint-Loubès (15 min), Sainte-Eulalie - Carbon-Blanc (15 min), La Gorp (20 min), Bruges (20 min), Saint-Sulpice - Izon (20 min), La Grave d'Ambarès (20 min), Vayres (20 min);3092;131;3023;31;2;0;1;0;2;3;1;2
-Le Teich;33470;33;9180;Le Teich;5;28;33;direct;6;Biganos Facture (15 min), Gujan-Mestras (15 min), La Hume (20 min);4242;412;3938;205;2;1;2;1;2;9;2;4
-Saint-Loubès;33450;33;10027;Saint-Loubès;5;29;34;direct;4;Saint-Sulpice - Izon (10 min), Sainte-Eulalie - Carbon-Blanc (15 min), La Gorp (20 min), La Grave d'Ambarès (15 min), Cubzac-les-Ponts (20 min), Saint-André-de-Cubzac (20 min);2982;375;2879;37;4;1;1;0;4;7;2;1
-Bouliac;33270;33;3804;Bègles;15;20;35;1 correspondance;2;Cenon (20 min), Sainte-Eulalie - Carbon-Blanc (20 min), Villenave-d'Ornon (20 min);4213;142;3364;20;2;0;2;1;6;2;1;1
-Cadaujac;33140;33;6909;Cadaujac;5;30;35;1 correspondance;2;Bègles (20 min), Villenave-d'Ornon (10 min), Saint-Médard-d'Eyrans (15 min), Beautiran (20 min);3415;304;3226;99;2;1;2;1;3;6;2;1
-Le Barp;33114;33;5806;Marcheprime;20;15;35;direct;6;;3453;263;3382;49;4;1;3;0;3;5;1;2
-Audenge;33980;33;9596;Biganos Facture;20;16;36;direct;9;;3958;455;3605;287;2;1;3;0;5;8;2;3
-Beychac-et-Caillau;33750;33;2625;Cenon;20;16;36;direct;5;Vayres (10 min), Saint-Loubès (20 min), Saint-Sulpice - Izon (20 min);2961;126;;0;1;0;0;1;3;29;0;3
-Carignan-de-Bordeaux;33360;33;4388;Cenon;20;16;36;direct;5;Bègles (20 min);3615;185;3368;10;2;1;0;1;2;3;1;1
-Fargues-Saint-Hilaire;33370;33;3543;Cenon;20;16;36;direct;5;Bègles (20 min), Sainte-Eulalie - Carbon-Blanc (20 min);3323;141;3282;107;4;1;1;1;3;9;1;2
-Latresne;33360;33;3714;Cenon;20;16;36;direct;5;Bègles (20 min), Sainte-Eulalie - Carbon-Blanc (20 min);3750;177;3354;31;2;1;2;2;3;6;2;3
-Pompignac;33370;33;3577;Cenon;20;16;36;direct;5;Saint-Sulpice - Izon (20 min), Vayres (20 min);3313;170;3111;23;2;0;0;2;1;1;1;1
-Sallebœuf;33370;33;2767;Cenon;20;16;36;direct;5;Vayres (15 min), Saint-Sulpice - Izon (20 min);3161;137;3809;5;1;0;1;0;1;7;1;2
-Tresses;33370;33;5290;Cenon;20;16;36;direct;5;Bègles (20 min), Saint-Loubès (20 min), Sainte-Eulalie - Carbon-Blanc (20 min), Vayres (20 min);3362;173;3286;7;3;1;1;0;1;8;1;3
-Gujan-Mestras;33470;33;22153;Gujan-Mestras;5;32;37;direct;6;Biganos Facture (20 min), Le Teich (15 min), La Hume (15 min), La Teste-de-Buch (20 min);4883;1484;4167;431;11;1;5;6;11;24;6;5
-Saint-Sulpice-et-Cameyrac;33450;33;4881;Saint-Sulpice - Izon;5;33;38;direct;4;Saint-Loubès (10 min), Vayres (20 min);2789;183;2702;13;2;0;1;1;1;6;1;2
-Sainte-Eulalie;33560;33;4915;Saint-Loubès;10;29;39;direct;4;Sainte-Eulalie - Carbon-Blanc (10 min), Cenon (20 min), La Gorp (15 min), Bassens (20 min), La Grave d'Ambarès (15 min), Bruges (20 min), Saint-Sulpice - Izon (20 min), Cubzac-les-Ponts (20 min), Saint-André-de-Cubzac (20 min), Aubie - Saint-Antoine (20 min);3008;194;2629;11;4;1;3;2;6;3;2;1
-Ychoux;40160;40;2338;Ychoux;5;34;39;direct;3;;2754;129;;0;2;0;1;0;2;3;1;0
-Camblanes-et-Meynac;33360;33;3181;Bègles;20;20;40;1 correspondance;2;;3603;158;4913;18;3;0;1;1;3;3;1;2
-Cubzac-les-Ponts;33240;33;2693;La Gorp;15;25;40;direct;4;Cubzac-les-Ponts (5 min), Bassens (20 min), La Grave d'Ambarès (10 min), Saint-Loubès (15 min), Sainte-Eulalie - Carbon-Blanc (15 min), Saint-André-de-Cubzac (10 min), Aubie - Saint-Antoine (20 min), Gauriaguet (20 min);2366;157;2234;12;1;0;0;2;1;2;1;0
-Cénac;33360;33;2195;Bègles;20;20;40;1 correspondance;2;;3321;108;;0;1;0;0;1;2;2;1;1
-Martillac;33650;33;3659;Bègles;20;20;40;1 correspondance;2;Cadaujac (15 min), Saint-Médard-d'Eyrans (10 min), Villenave-d'Ornon (20 min), Beautiran (15 min), Portets (20 min);3674;148;3099;12;2;0;1;0;5;5;1;2
-Quinsac;33360;33;2217;Bègles;20;20;40;1 correspondance;2;;3398;106;;2;1;0;0;0;2;2;1;0
-Saint-Louis-de-Montferrand;33440;33;2051;La Gorp;15;25;40;direct;4;Bassens (20 min), Sainte-Eulalie - Carbon-Blanc (20 min), La Grave d'Ambarès (20 min), Cubzac-les-Ponts (20 min), Saint-André-de-Cubzac (20 min);2500;105;2554;35;2;0;0;1;2;2;1;0
-Saint-Vincent-de-Paul;33440;33;1067;Sainte-Eulalie - Carbon-Blanc;10;31;41;1 correspondance;3;Cenon (20 min), La Gorp (15 min), Bassens (20 min), La Grave d'Ambarès (10 min), Saint-Loubès (15 min), Cubzac-les-Ponts (10 min), Saint-André-de-Cubzac (10 min), Bruges (20 min), Aubie - Saint-Antoine (15 min), Gauriaguet (15 min);2514;50;;1;1;0;0;1;1;0;0;1
-Blanquefort;33290;33;17215;Blanquefort;5;37;42;direct;2;Bruges (10 min), Le Bouscat - Saint-Germaine (15 min), Parempuyre (15 min);3611;540;3229;272;10;2;3;3;8;9;5;8
-Izon;33450;33;6374;Saint-Sulpice - Izon;10;33;43;direct;4;Saint-Loubès (15 min), Vayres (15 min);2803;311;2000;7;2;0;2;1;1;6;2;1
-Vayres;33870;33;4615;Vayres;5;38;43;direct;4;Saint-Sulpice - Izon (20 min), Libourne (20 min), Saint-Émilion (20 min);2522;245;2403;28;2;0;0;0;4;6;1;0
-Liposthey;40410;40;603;Ychoux;10;34;44;direct;3;Labouheyre (20 min);2500;31;;1;1;0;0;0;0;0;0;0
-Ambès;33810;33;3313;La Gorp;20;25;45;direct;4;Sainte-Eulalie - Carbon-Blanc (20 min), La Grave d'Ambarès (20 min), Cubzac-les-Ponts (20 min), Saint-André-de-Cubzac (20 min);2138;120;1884;95;2;0;0;2;2;4;1;1
-Ayguemorte-les-Graves;33640;33;1425;Saint-Médard-d'Eyrans;5;40;45;1 correspondance;2;Cadaujac (20 min), Beautiran (10 min), Villenave-d'Ornon (20 min), Portets (15 min), Podensac (20 min);3131;66;;0;1;0;0;1;1;48;0;1
-La Teste-de-Buch;33115;33;27566;La Teste-de-Buch;5;40;45;direct;6;La Hume (10 min), Le Teich (20 min), Arcachon (10 min);5537;1711;4810;771;9;2;10;11;24;39;9;7
-Léognan;33850;33;10670;Cadaujac;15;30;45;1 correspondance;2;Villenave-d'Ornon (20 min), Saint-Médard-d'Eyrans (20 min);3645;475;3177;22;5;1;2;0;7;11;3;3
-Saint-Médard-d'Eyrans;33650;33;3409;Saint-Médard-d'Eyrans;5;40;45;1 correspondance;2;Bègles (20 min), Cadaujac (15 min), Villenave-d'Ornon (20 min), Beautiran (15 min), Portets (20 min);3349;138;;4;2;0;1;1;2;3;1;2
-Parempuyre;33290;33;10672;Parempuyre;5;41;46;direct;2;Blanquefort (10 min), Ludon-Médoc (10 min), Bruges (20 min), Macau (15 min);3436;426;3396;188;5;1;1;1;4;6;2;3
-Arveyres;33500;33;2056;Vayres;10;38;48;direct;4;Saint-Sulpice - Izon (20 min), Libourne (15 min), Saint-Émilion (20 min);2445;94;4226;9;2;1;1;1;1;1;1;2
-Cadarsac;33750;33;342;Vayres;10;38;48;direct;4;Libourne (15 min), Saint-Émilion (20 min);2430;10;;0;0;0;0;0;0;0;0;0
-Le Taillan-Médoc;33320;33;11073;Le Bouscat - Saint-Germaine;20;28;48;direct;2;Blanquefort (15 min), Bruges (20 min), Parempuyre (20 min);3663;501;3493;110;8;0;1;1;7;10;3;6
-Saint-Germain-du-Puch;33750;33;2304;Vayres;10;38;48;direct;4;Saint-Sulpice - Izon (20 min), Libourne (20 min), Saint-Émilion (20 min);2618;108;;2;2;0;1;1;3;5;1;1
-Arcachon;33120;33;11092;Arcachon;5;44;49;direct;6;La Teste-de-Buch (15 min), La Hume (20 min);8397;654;7734;1732;6;2;5;14;24;23;9;2
-Libourne;33500;33;25036;Libourne;5;44;49;direct;5;Vayres (15 min), Saint-Émilion (15 min);2632;1165;2304;816;14;4;8;9;26;44;9;8
-Isle-Saint-Georges;33640;33;502;Saint-Médard-d'Eyrans;10;40;50;1 correspondance;2;Cadaujac (20 min), Beautiran (10 min), Portets (20 min);2551;41;;1;1;0;0;1;0;0;0;0
-La Brède;33650;33;4386;Cadaujac;20;30;50;1 correspondance;2;Saint-Médard-d'Eyrans (15 min), Beautiran (15 min), Portets (20 min);3628;167;3068;47;4;2;2;2;6;6;1;2
-Labouheyre;40210;40;2906;Labouheyre;5;45;50;direct;3;;2140;184;2029;5;2;1;1;0;1;4;1;0
-Ludon-Médoc;33290;33;5578;Ludon-Médoc;5;45;50;direct;2;Parempuyre (15 min), Macau (10 min), Blanquefort (20 min);3239;218;2813;44;2;0;1;1;2;5;1;3
-Saint-André-de-Cubzac;33240;33;12626;Saint-André-de-Cubzac;5;45;50;1 correspondance;4;Sainte-Eulalie - Carbon-Blanc (15 min), La Gorp (20 min), Cubzac-les-Ponts (10 min), La Grave d'Ambarès (15 min), Saint-Loubès (20 min), Aubie - Saint-Antoine (15 min), Gauriaguet (15 min), Cavignac (20 min);2624;575;2416;250;6;2;6;4;4;45;3;2
-Beautiran;33640;33;2488;Beautiran;5;46;51;1 correspondance;4;Cadaujac (20 min), Saint-Médard-d'Eyrans (15 min), Portets (10 min);3055;121;;3;2;0;1;1;1;1;1;0
-Cadillac-en-Fronsadais;33240;33;1336;Sainte-Eulalie - Carbon-Blanc;20;31;51;1 correspondance;3;La Grave d'Ambarès (20 min), Saint-André-de-Cubzac (15 min), Cubzac-les-Ponts (20 min), Aubie - Saint-Antoine (20 min), Gauriaguet (20 min);2391;70;;0;1;0;0;0;0;0;0;0
-Castres-Gironde;33640;33;2695;Beautiran;5;46;51;1 correspondance;4;Portets (5 min), Cadaujac (20 min), Saint-Médard-d'Eyrans (15 min), Podensac (20 min);2954;142;;2;1;0;0;0;2;4;1;1
-La Lande-de-Fronsac;33240;33;2729;Sainte-Eulalie - Carbon-Blanc;20;31;51;1 correspondance;3;Cubzac-les-Ponts (15 min), La Grave d'Ambarès (20 min), Saint-André-de-Cubzac (15 min), Aubie - Saint-Antoine (15 min), Gauriaguet (20 min);2454;117;2590;21;2;0;1;0;1;1;1;1
-Marsas;33620;33;1247;Sainte-Eulalie - Carbon-Blanc;20;31;51;1 correspondance;3;Gauriaguet (10 min), Aubie - Saint-Antoine (15 min), Cavignac (10 min), Saint-André-de-Cubzac (20 min);2190;49;;0;1;1;0;0;0;2;0;0
-Peujard;33240;33;2195;Sainte-Eulalie - Carbon-Blanc;20;31;51;1 correspondance;3;Aubie - Saint-Antoine (10 min), La Grave d'Ambarès (20 min), Saint-André-de-Cubzac (15 min), Gauriaguet (10 min), Cubzac-les-Ponts (20 min), Cavignac (15 min);2452;87;;0;1;1;0;1;1;4;0;1
-Saint-Laurent-d'Arce;33240;33;1580;Sainte-Eulalie - Carbon-Blanc;20;31;51;1 correspondance;3;Cubzac-les-Ponts (15 min), La Grave d'Ambarès (20 min), Saint-André-de-Cubzac (15 min), Gauriaguet (10 min), Aubie - Saint-Antoine (15 min), Cavignac (20 min);2493;86;;4;1;0;0;1;0;0;0;0
-Val de Virvée;33240;33;3793;Sainte-Eulalie - Carbon-Blanc;20;31;51;1 correspondance;3;Aubie - Saint-Antoine (10 min), La Grave d'Ambarès (20 min), Saint-André-de-Cubzac (15 min), Gauriaguet (10 min), Cubzac-les-Ponts (20 min), Cavignac (15 min);2448;176;2277;18;3;0;0;1;2;3;1;1
-Virsac;33240;33;1304;Sainte-Eulalie - Carbon-Blanc;20;31;51;1 correspondance;3;Aubie - Saint-Antoine (10 min), La Grave d'Ambarès (20 min), Saint-André-de-Cubzac (15 min), Gauriaguet (10 min), Cubzac-les-Ponts (20 min), Cavignac (20 min);2545;56;;0;1;0;0;0;1;0;0;0
-Génissac;33420;33;2041;Vayres;15;38;53;direct;4;Libourne (20 min), Saint-Émilion (15 min);2520;96;2352;24;1;0;1;1;0;1;0;1
-Les Billaux;33500;33;1174;Vayres;15;38;53;direct;4;Libourne (15 min), Saint-Émilion (20 min);2188;57;2216;23;1;0;0;0;1;1;0;0
-Nérigean;33750;33;839;Vayres;15;38;53;direct;4;Libourne (20 min);1804;37;;0;1;0;0;1;0;0;0;0
-Portets;33640;33;2618;Portets;5;48;53;1 correspondance;2;Beautiran (10 min), Saint-Médard-d'Eyrans (20 min), Podensac (20 min);2545;149;2699;14;2;0;1;0;2;5;1;1
-Fronsac;33126;33;1130;Libourne;10;44;54;direct;5;Vayres (20 min);1648;56;;1;1;0;0;0;0;1;1;0
-Macau;33460;33;4576;Macau;5;49;54;direct;2;Ludon-Médoc (10 min), Parempuyre (20 min);2932;220;2203;9;2;0;1;0;2;2;1;1
-Parentis-en-Born;40160;40;7586;Ychoux;20;34;54;direct;3;;3241;504;2839;104;2;1;2;2;3;11;2;3
-Pissos;40410;40;1505;Ychoux;20;34;54;direct;3;;2126;72;;2;1;0;0;1;3;2;1;0
-Pomerol;33500;33;608;Libourne;10;44;54;direct;5;Saint-Émilion (15 min), Coutras (20 min);1932;29;;0;1;0;0;0;0;0;0;0
-Saillans;33141;33;369;Libourne;10;44;54;direct;5;;1990;22;;0;1;0;0;0;0;0;0;0
-Saint-Michel-de-Fronsac;33126;33;509;Libourne;10;44;54;direct;5;;1786;27;;1;1;0;0;0;1;0;0;0
-Saugnac-et-Muret;40410;40;1382;Ychoux;20;34;54;direct;3;;2200;89;;0;1;0;0;0;1;0;0;1
-Asques;33240;33;440;Saint-André-de-Cubzac;10;45;55;1 correspondance;4;Sainte-Eulalie - Carbon-Blanc (20 min), Cubzac-les-Ponts (15 min), La Grave d'Ambarès (20 min), Aubie - Saint-Antoine (20 min);2405;23;;0;1;0;0;1;0;0;0;0
-Lüe;40210;40;621;Labouheyre;10;45;55;direct;3;Ychoux (20 min);2592;40;;1;1;0;0;0;0;0;0;0
-Saint-Gervais;33240;33;1983;Saint-André-de-Cubzac;10;45;55;1 correspondance;4;Sainte-Eulalie - Carbon-Blanc (20 min), Cubzac-les-Ponts (15 min), La Grave d'Ambarès (20 min), Aubie - Saint-Antoine (15 min), Gauriaguet (15 min);2501;114;2227;31;1;0;0;0;1;0;1;0
-Saint-Romain-la-Virvée;33240;33;956;Saint-André-de-Cubzac;10;45;55;1 correspondance;4;Sainte-Eulalie - Carbon-Blanc (20 min), Cubzac-les-Ponts (15 min), La Grave d'Ambarès (20 min), Aubie - Saint-Antoine (15 min), Gauriaguet (20 min);2440;40;;0;1;0;0;0;0;0;0;0
-Le Pian-Médoc;33290;33;7292;Parempuyre;15;41;56;direct;2;Blanquefort (20 min), Ludon-Médoc (15 min), Macau (15 min);3442;315;3710;8;4;1;1;3;5;9;2;2
-Prignac-et-Marcamps;33710;33;1494;Cubzac-les-Ponts;15;41;56;1 correspondance;3;Saint-André-de-Cubzac (15 min), Aubie - Saint-Antoine (15 min), Gauriaguet (15 min);2329;78;;1;1;0;0;1;1;4;1;0
-Saint-Selve;33650;33;3746;Beautiran;10;46;56;1 correspondance;4;Saint-Médard-d'Eyrans (15 min), Portets (15 min), Podensac (20 min);3281;190;;0;2;1;0;0;2;1;1;0
-Saint-Aubin-de-Médoc;33160;33;7769;Blanquefort;20;37;57;direct;2;;4086;290;3440;34;3;1;0;2;4;15;2;3
-Arbanats;33640;33;1357;Portets;10;48;58;1 correspondance;2;Beautiran (15 min), Podensac (10 min), Cérons (15 min);2915;62;;1;1;0;0;0;1;0;0;0
-Baron;33750;33;1218;Vayres;20;38;58;direct;4;;2523;49;;0;1;0;0;0;0;0;0;1
-Camarsac;33750;33;1048;Vayres;20;38;58;direct;4;;2915;52;;0;1;0;0;0;0;0;0;0
-Camiac-et-Saint-Denis;33420;33;344;Vayres;20;38;58;direct;4;;2332;20;;0;0;0;0;0;0;0;0;0
-Croignon;33750;33;749;Vayres;20;38;58;direct;4;;3165;36;;0;0;0;0;0;0;0;0;0
-Cursan;33670;33;663;Vayres;20;38;58;direct;4;;2658;42;;2;1;0;0;0;0;0;0;0
-Espiet;33420;33;741;Vayres;20;38;58;direct;4;Saint-Émilion (20 min);2216;37;;0;1;0;0;0;0;0;0;0
-Gauriaguet;33240;33;1599;Gauriaguet;5;53;58;1 correspondance;3;Sainte-Eulalie - Carbon-Blanc (20 min), Aubie - Saint-Antoine (10 min), La Grave d'Ambarès (20 min), Saint-André-de-Cubzac (15 min), Cubzac-les-Ponts (20 min), Cavignac (15 min);2592;76;;0;2;0;0;1;0;0;0;0
-Grézillac;33420;33;693;Vayres;20;38;58;direct;4;Saint-Émilion (15 min);1786;49;;0;1;0;1;0;0;0;0;0
-Langoiran;33550;33;2215;Portets;10;48;58;1 correspondance;2;Beautiran (15 min), Podensac (20 min), Cérons (20 min);2294;133;1985;21;1;0;1;2;2;7;1;0
-Le Tourne;33550;33;833;Portets;10;48;58;1 correspondance;2;Beautiran (15 min), Podensac (20 min);2559;50;;3;1;0;0;0;5;0;0;1
-Moulon;33420;33;1068;Vayres;20;38;58;direct;4;Saint-Émilion (15 min);2493;61;2586;7;1;0;0;0;2;2;1;0
-Saint-Quentin-de-Baron;33750;33;2713;Vayres;20;38;58;direct;4;Saint-Émilion (20 min);2749;113;2244;185;1;0;0;2;1;2;1;1
-Tizac-de-Curton;33420;33;383;Vayres;20;38;58;direct;4;Saint-Émilion (15 min);2318;9;;0;1;0;0;0;0;0;0;0
-La Rivière;33126;33;409;Libourne;15;44;59;direct;5;;2600;13;;0;1;0;0;0;0;0;0;0
-Labarde;33460;33;623;Macau;10;49;59;direct;2;Ludon-Médoc (15 min), Parempuyre (20 min);2698;28;;2;1;0;0;0;0;0;0;0
-Lalande-de-Pomerol;33500;33;618;Libourne;15;44;59;direct;5;Vayres (20 min), Saint-Émilion (15 min), Coutras (20 min);2119;27;;0;1;0;0;0;1;0;0;0
-Lugon-et-l'Île-du-Carnay;33240;33;1395;Libourne;15;44;59;direct;5;Saint-André-de-Cubzac (20 min);2222;73;2076;6;1;0;0;0;1;2;1;0
-Montagne;33570;33;1510;Libourne;15;44;59;direct;5;Saint-Émilion (15 min), Coutras (20 min);2267;73;;3;1;0;0;1;2;3;1;0
-Néac;33500;33;331;Libourne;15;44;59;direct;5;Saint-Émilion (15 min), Coutras (20 min);2630;19;;0;1;0;0;0;0;0;0;0
-Podensac;33720;33;3269;Podensac;5;54;59;1 correspondance;2;Cérons (10 min), Beautiran (20 min), Portets (20 min);2448;145;2378;10;1;1;2;3;3;5;1;0
-Saint-Aignan;33126;33;192;Libourne;15;44;59;direct;5;;2121;11;;0;0;0;0;0;0;0;0;0
-Saint-Germain-de-la-Rivière;33240;33;392;Libourne;15;44;59;direct;5;Saint-André-de-Cubzac (20 min);2174;23;;0;1;0;0;0;0;0;0;0
-Villegouge;33141;33;1325;Libourne;15;44;59;direct;5;Saint-André-de-Cubzac (20 min);2162;56;;2;1;0;0;1;1;0;0;1
-Commensacq;40210;40;440;Labouheyre;15;45;60;direct;3;;1875;33;;0;1;0;0;0;0;0;0;0
-Escource;40210;40;824;Labouheyre;15;45;60;direct;3;;2495;48;;1;1;0;0;0;2;0;0;0
-Mouillac;33240;33;90;Saint-André-de-Cubzac;15;45;60;1 correspondance;4;Aubie - Saint-Antoine (15 min), Gauriaguet (15 min), Cavignac (20 min);;;;;0;0;0;0;0;0;0;0
-Solférino;40210;40;374;Labouheyre;15;45;60;direct;3;;2178;28;;0;1;0;0;0;0;0;0;0
-Arsac;33460;33;4124;Parempuyre;20;41;61;direct;2;Macau (15 min), Ludon-Médoc (20 min);3208;183;2591;10;2;1;0;1;2;6;1;0
-Coutras;33230;33;8678;Coutras;5;56;61;direct;4;;1813;494;1702;107;5;1;3;2;9;7;3;1
-Saint-Hippolyte;33330;33;118;Saint-Émilion;5;56;61;1 correspondance;3;Libourne (20 min);;;;;0;0;0;0;0;0;0;0
-Saint-Laurent-des-Combes;33330;33;231;Saint-Émilion;5;56;61;1 correspondance;3;Libourne (20 min);1928;16;;0;0;0;0;0;0;0;0;0
-Saint-Morillon;33650;33;1834;Beautiran;15;46;61;1 correspondance;4;Saint-Médard-d'Eyrans (20 min), Portets (20 min);3331;64;;0;1;0;0;1;0;0;1;0
-Saint-Sulpice-de-Faleyrens;33330;33;1344;Saint-Émilion;5;56;61;1 correspondance;3;Libourne (15 min), Vayres (20 min);2381;55;;0;1;0;0;1;1;3;1;0
-Saint-Émilion;33330;33;1608;Saint-Émilion;5;56;61;1 correspondance;3;Libourne (15 min);2534;82;4833;5;2;0;0;2;6;3;1;2
-Tarnès;33240;33;298;Cubzac-les-Ponts;20;41;61;1 correspondance;3;Libourne (20 min), Saint-André-de-Cubzac (20 min), Aubie - Saint-Antoine (20 min);2374;11;;0;0;0;0;0;0;0;0;0
-Tauriac;33710;33;1342;Cubzac-les-Ponts;20;41;61;1 correspondance;3;Saint-André-de-Cubzac (20 min), Aubie - Saint-Antoine (20 min), Gauriaguet (20 min);2107;70;;0;1;0;0;0;1;0;0;0
-Vignonet;33330;33;459;Saint-Émilion;5;56;61;1 correspondance;3;Libourne (20 min);1583;23;;0;0;0;0;0;0;0;0;0
-Virelade;33720;33;1124;Beautiran;15;46;61;1 correspondance;4;Podensac (10 min), Portets (15 min), Cérons (15 min);2307;60;;0;1;0;0;0;0;0;0;0
-Baurech;33880;33;907;Portets;15;48;63;1 correspondance;2;Beautiran (20 min);3093;36;;3;1;0;0;1;0;0;0;0
-Cubnezais;33620;33;1915;Gauriaguet;10;53;63;1 correspondance;3;Aubie - Saint-Antoine (15 min), Cavignac (10 min), Saint-André-de-Cubzac (20 min);2402;115;;0;1;0;0;1;2;1;0;0
-Cérons;33720;33;2126;Cérons;5;58;63;1 correspondance;4;Podensac (10 min);2333;123;;4;1;0;0;0;1;1;1;1
-Cézac;33620;33;2727;Gauriaguet;10;53;63;1 correspondance;3;Aubie - Saint-Antoine (15 min), Cavignac (10 min), Saint-André-de-Cubzac (20 min);2187;128;;0;1;0;0;0;0;0;1;0
-Haux;33550;33;840;Portets;15;48;63;1 correspondance;2;Beautiran (20 min);2309;38;2424;6;1;0;0;0;0;0;0;0
-Lestiac-sur-Garonne;33550;33;585;Portets;15;48;63;1 correspondance;2;Beautiran (20 min), Cérons (15 min), Podensac (20 min);2089;35;;0;1;0;0;0;0;0;0;0
-Marcenais;33620;33;863;Gauriaguet;10;53;63;1 correspondance;3;Aubie - Saint-Antoine (20 min), Cavignac (15 min);2383;31;;1;1;0;0;0;0;0;0;0
-Paillet;33550;33;1175;Portets;15;48;63;1 correspondance;2;Beautiran (20 min), Podensac (15 min), Cérons (15 min);2000;63;2064;24;1;0;0;0;0;2;1;0
-Saint-Genès-de-Fronsac;33240;33;994;Gauriaguet;10;53;63;1 correspondance;3;Saint-André-de-Cubzac (20 min), Aubie - Saint-Antoine (20 min), Cavignac (20 min);2529;45;;0;1;0;0;1;1;0;0;0
-Tabanac;33550;33;1083;Portets;15;48;63;1 correspondance;2;Beautiran (20 min);2746;57;;0;1;0;0;0;0;2;0;0
-Béguey;33410;33;1308;Podensac;10;54;64;1 correspondance;2;Cérons (10 min);2040;76;;1;1;0;2;0;0;0;0;0
-Cadillac-sur-Garonne;33410;33;2670;Podensac;10;54;64;1 correspondance;2;Cérons (10 min);2156;100;2274;34;2;2;0;1;2;6;3;1
-Cavignac;33620;33;2372;Cavignac;5;59;64;1 correspondance;3;Aubie - Saint-Antoine (15 min), Saint-André-de-Cubzac (20 min), Gauriaguet (15 min);2020;126;1932;90;1;0;3;2;4;7;2;1
-Galgon;33133;33;3144;Libourne;20;44;64;direct;5;Gauriaguet (20 min);2179;176;1858;38;2;0;1;0;3;3;1;0
-Illats;33720;33;1413;Podensac;10;54;64;1 correspondance;2;Saint-Médard-d'Eyrans (20 min), Beautiran (20 min), Cérons (15 min);2258;66;;0;1;0;0;0;0;0;0;1
-Les Artigues-de-Lussac;33570;33;1119;Libourne;20;44;64;direct;5;Coutras (15 min), Saint-Émilion (20 min);1925;43;;0;1;0;0;1;1;0;0;0
-Lussac;33570;33;1151;Libourne;20;44;64;direct;5;Saint-Émilion (15 min), Coutras (20 min);1545;54;;1;1;1;0;1;1;3;1;0
-Margaux-Cantenac;33460;33;2845;Macau;15;49;64;direct;2;Ludon-Médoc (20 min);2601;194;2471;6;2;0;0;0;1;10;1;1
-Morcenx-la-Nouvelle;40110;40;5022;Morcenx;5;59;64;direct;3;;1988;318;1566;12;6;1;2;1;3;7;2;0
-Rions;33410;33;1470;Podensac;10;54;64;1 correspondance;2;Cérons (10 min), Portets (20 min);1857;77;;0;1;0;0;1;0;1;0;0
-Saint-Michel-de-Rieufret;33720;33;868;Podensac;10;54;64;1 correspondance;2;Portets (15 min), Beautiran (20 min), Cérons (15 min);2860;38;;0;1;0;0;0;0;0;0;0
-Savignac-de-l'Isle;33910;33;612;Libourne;20;44;64;direct;5;Coutras (20 min);2216;29;;0;1;0;0;0;0;0;0;0
-Vérac;33240;33;883;Libourne;20;44;64;direct;5;Saint-André-de-Cubzac (20 min), Aubie - Saint-Antoine (20 min), Gauriaguet (20 min);1995;40;;0;1;1;0;1;0;0;0;0
-Bourg;33710;33;2244;Saint-André-de-Cubzac;20;45;65;1 correspondance;4;;1700;143;1833;10;1;1;1;0;4;6;1;0
-Lansac;33710;33;663;Saint-André-de-Cubzac;20;45;65;1 correspondance;4;;1585;33;;0;1;0;0;0;0;0;0;0
-Onesse-Laharie;40110;40;1079;Labouheyre;20;45;65;direct;3;Morcenx (20 min);2585;64;;3;2;0;0;0;0;1;1;0
-Pugnac;33710;33;2453;Saint-André-de-Cubzac;20;45;65;1 correspondance;4;Aubie - Saint-Antoine (20 min), Gauriaguet (20 min), Cavignac (20 min);2167;106;;1;2;0;1;2;3;4;1;1
-Périssac;33240;33;1184;Saint-André-de-Cubzac;20;45;65;1 correspondance;4;Gauriaguet (15 min), Aubie - Saint-Antoine (20 min), Cavignac (20 min);2365;58;;0;1;0;0;0;0;0;0;0
-Trensacq;40630;40;284;Labouheyre;20;45;65;direct;3;;2231;14;;0;1;0;0;0;0;0;0;0
-Abzac;33230;33;2048;Coutras;10;56;66;direct;4;;1633;112;;0;1;0;0;1;3;0;1;0
-Branne;33420;33;1296;Saint-Émilion;10;56;66;1 correspondance;3;;2098;60;1812;6;1;1;0;0;1;3;1;1
-Guîtres;33230;33;1631;Coutras;10;56;66;direct;4;;1631;111;;3;2;1;0;1;1;2;2;0
-Sablons;33910;33;1314;Coutras;10;56;66;direct;4;;1808;63;;0;1;0;0;0;1;0;0;0
-Saint-Christophe-des-Bardes;33330;33;386;Saint-Émilion;10;56;66;1 correspondance;3;Libourne (20 min);2326;16;;0;1;0;0;1;0;0;0;0
-Saint-Pey-d'Armens;33330;33;187;Saint-Émilion;10;56;66;1 correspondance;3;Libourne (20 min);1732;6;;0;0;0;0;0;1;0;0;1
-Saint-Étienne-de-Lisse;33330;33;180;Saint-Émilion;10;56;66;1 correspondance;3;;1734;8;;3;1;0;0;0;0;0;0;0
-Sainte-Terre;33350;33;1883;Saint-Émilion;10;56;66;1 correspondance;3;;2084;114;;0;1;0;0;0;1;2;1;0
-Barsac;33720;33;2058;Cérons;10;58;68;1 correspondance;4;Podensac (15 min);1815;129;2039;12;1;0;1;1;1;4;1;0
-Cambes;33880;33;1897;Portets;20;48;68;1 correspondance;2;;3085;84;2155;11;2;0;1;0;1;1;1;0
-Capian;33550;33;809;Portets;20;48;68;1 correspondance;2;Podensac (20 min), Cérons (20 min);2536;37;;0;1;0;0;1;0;0;0;0
-Loupiac;33410;33;1093;Cérons;10;58;68;1 correspondance;4;Podensac (15 min);2025;46;;1;1;0;0;0;1;0;0;0
-Madirac;33670;33;307;Portets;20;48;68;1 correspondance;2;;3020;11;;0;1;0;0;0;0;0;0;1
-Saint-Caprais-de-Bordeaux;33880;33;3450;Portets;20;48;68;1 correspondance;2;;3078;170;2521;24;2;0;1;0;1;4;1;2
-Saint-Genès-de-Lombaud;33670;33;394;Portets;20;48;68;1 correspondance;2;;2778;17;;0;1;0;0;0;0;0;0;0
-Villenave-de-Rions;33550;33;374;Portets;20;48;68;1 correspondance;2;Cérons (15 min), Podensac (20 min);1870;15;;4;1;0;0;0;0;0;0;0
-Cardan;33410;33;510;Podensac;15;54;69;1 correspondance;2;Cérons (15 min);2299;26;;0;1;0;0;0;0;0;0;1
-Laroque;33410;33;285;Podensac;15;54;69;1 correspondance;2;Cérons (15 min);;;;;0;0;0;0;0;0;0;0
-Laruscade;33620;33;2811;Cavignac;10;59;69;1 correspondance;3;Gauriaguet (15 min), Aubie - Saint-Antoine (20 min);2004;130;1283;8;1;0;2;0;1;0;1;0
-Omet;33410;33;280;Podensac;15;54;69;1 correspondance;2;Cérons (15 min);1474;10;;0;0;0;0;0;0;0;0;0
-Preignac;33210;33;2135;Podensac;15;54;69;1 correspondance;2;Cérons (15 min);1796;142;;4;1;0;0;2;2;10;1;1
-Saint-Mariens;33620;33;1639;Cavignac;10;59;69;1 correspondance;3;Gauriaguet (15 min), Aubie - Saint-Antoine (20 min);2043;71;1747;5;1;0;0;0;1;1;0;0
-Saint-Yzan-de-Soudiac;33920;33;2586;Aubie - Saint-Antoine;20;49;69;1 correspondance;3;Cavignac (15 min), Gauriaguet (20 min);2009;125;1825;39;1;1;0;0;2;0;1;1
-Soussans;33460;33;1719;Macau;20;49;69;direct;2;;2516;104;;2;1;0;0;0;0;0;0;0
-Tizac-de-Lapouyade;33620;33;477;Aubie - Saint-Antoine;20;49;69;1 correspondance;3;Gauriaguet (20 min), Cavignac (20 min);2121;32;;0;1;0;0;0;0;0;0;0
-Bayas;33230;33;453;Coutras;15;56;71;direct;4;;1688;32;;0;1;0;0;0;0;0;0;0
-Cabara;33420;33;526;Saint-Émilion;15;56;71;1 correspondance;3;;2250;32;;0;1;0;0;0;0;0;0;0
-Guillac;33420;33;181;Saint-Émilion;15;56;71;1 correspondance;3;;2247;11;;0;0;0;0;0;0;1;0;0
-Lagorce;33230;33;1575;Coutras;15;56;71;direct;4;;1721;83;;0;1;0;0;1;2;0;0;0
-Les Peintures;33230;33;1620;Coutras;15;56;71;direct;4;;1611;96;;0;1;0;0;1;1;0;0;0
-Lugaignac;33420;33;433;Saint-Émilion;15;56;71;1 correspondance;3;;2225;20;;0;0;0;0;0;0;0;0;0
-Puisseguin;33570;33;834;Saint-Émilion;15;56;71;1 correspondance;3;;1500;51;;0;1;0;0;2;1;1;1;0
-Saint-Aubin-de-Branne;33420;33;381;Saint-Émilion;15;56;71;1 correspondance;3;;2218;21;;0;1;0;0;0;0;0;0;0
-Saint-Denis-de-Pile;33910;33;5955;Coutras;15;56;71;direct;4;;2054;258;1704;31;2;0;1;1;2;4;1;1
-Saint-Genès-de-Castillon;33350;33;361;Saint-Émilion;15;56;71;1 correspondance;3;;2412;20;;0;1;0;0;1;0;0;0;0
-Saint-Jean-de-Blaignac;33420;33;445;Saint-Émilion;15;56;71;1 correspondance;3;;2188;21;1639;6;1;0;0;0;0;0;0;0
-Saint-Magne-de-Castillon;33350;33;2165;Saint-Émilion;15;56;71;1 correspondance;3;;2000;131;;0;1;0;1;0;2;5;0;1
-Saint-Martin-de-Laye;33910;33;540;Coutras;15;56;71;direct;4;Gauriaguet (20 min);2004;33;;0;1;0;0;0;0;0;0;0
-Sainte-Colombe;33350;33;423;Saint-Émilion;15;56;71;1 correspondance;3;;1934;20;;0;1;0;0;0;0;0;0;0
-Donzac;33410;33;122;Cérons;15;58;73;1 correspondance;4;Podensac (20 min);2046;6;;0;0;0;0;0;0;0;0;0
-Escoussans;33760;33;273;Cérons;15;58;73;1 correspondance;4;Podensac (20 min);1864;6;;0;0;0;0;0;0;0;0;0
-Gabarnac;33410;33;363;Cérons;15;58;73;1 correspondance;4;Podensac (20 min);1581;9;;0;0;0;0;0;0;0;0;0
-Maransin;33230;33;1063;Gauriaguet;20;53;73;1 correspondance;3;Coutras (20 min), Cavignac (20 min);1675;48;;0;1;0;0;1;0;2;1;0
-Monprimblanc;33410;33;276;Cérons;15;58;73;1 correspondance;4;Podensac (20 min);1742;13;;0;0;0;0;0;0;0;0;0
-Saint-Ciers-d'Abzac;33910;33;1614;Gauriaguet;20;53;73;1 correspondance;3;Coutras (20 min);1832;79;;0;1;0;0;0;1;0;0;0
-Saint-Maixant;33490;33;2057;Cérons;15;58;73;1 correspondance;4;Podensac (20 min);2221;120;;1;2;1;1;0;2;1;0;0
-Saint-Martin-du-Bois;33910;33;845;Gauriaguet;20;53;73;1 correspondance;3;Coutras (20 min);1995;36;;0;1;0;0;0;0;0;0;0
-Saint-Vivien-de-Blaye;33920;33;358;Gauriaguet;20;53;73;1 correspondance;3;Cavignac (20 min);1684;13;;0;0;0;0;0;0;0;0;0
-Sainte-Croix-du-Mont;33410;33;838;Cérons;15;58;73;1 correspondance;4;Podensac (20 min);1727;39;;2;1;0;0;0;0;0;0;0
-Bedenac;17210;17;699;Cavignac;15;59;74;1 correspondance;3;Gauriaguet (20 min);1703;31;;0;1;0;0;0;0;0;0;0
-Bommes;33210;33;459;Podensac;20;54;74;1 correspondance;2;Cérons (20 min);1976;29;;0;1;0;0;0;0;0;0;0
-Budos;33720;33;823;Podensac;20;54;74;1 correspondance;2;;1961;45;;1;1;0;0;0;0;0;0;0
-Bussac-Forêt;17210;17;1074;Cavignac;15;59;74;1 correspondance;3;;1702;58;;2;2;0;0;1;1;3;0;0
-Civrac-de-Blaye;33920;33;795;Cavignac;15;59;74;1 correspondance;3;Gauriaguet (20 min);1917;51;;0;1;0;0;0;0;0;0;0
-Fargues;33210;33;1655;Podensac;20;54;74;1 correspondance;2;;2303;95;;0;1;0;0;0;0;0;0;0
-Landiras;33720;33;2310;Podensac;20;54;74;1 correspondance;2;Cérons (20 min);2267;129;2352;6;1;0;1;2;2;1;1;0
-Langon;33210;33;7674;Podensac;20;54;74;1 correspondance;2;Cérons (20 min);2152;305;2019;260;3;3;9;8;13;15;3;2
-Lapouyade;33620;33;550;Cavignac;15;59;74;1 correspondance;3;Gauriaguet (20 min), Coutras (20 min);1800;27;;1;1;0;0;0;0;1;0;0
-Porte-de-Benauge;33760;33;602;Podensac;20;54;74;1 correspondance;2;Cérons (20 min);1908;25;;0;2;0;0;1;0;0;0;0
-Pujols-sur-Ciron;33210;33;945;Podensac;20;54;74;1 correspondance;2;Cérons (20 min);2189;57;;0;1;0;0;0;0;0;0;0
-Saint-Pierre-de-Bat;33760;33;281;Podensac;20;54;74;1 correspondance;2;Cérons (20 min);2107;12;;0;1;0;0;0;0;0;0;0
-Saint-Savin;33920;33;3582;Cavignac;15;59;74;1 correspondance;3;;1997;174;1725;19;2;0;1;0;2;1;1;0
-Soulignac;33760;33;409;Podensac;20;54;74;1 correspondance;2;Cérons (20 min);1602;27;;0;1;0;0;0;0;0;0;0
-Toulenne;33210;33;2881;Podensac;20;54;74;1 correspondance;2;Cérons (20 min);2174;151;1879;20;1;0;0;1;2;3;1;1
-Bellefond;33760;33;213;Saint-Émilion;20;56;76;1 correspondance;3;;2417;9;;0;0;0;0;0;0;0;0;0
-Belvès-de-Castillon;33350;33;327;Saint-Émilion;20;56;76;1 correspondance;3;;1500;11;;0;1;0;0;0;0;0;0;0
-Blésignac;33670;33;313;Saint-Émilion;20;56;76;1 correspondance;3;;2011;13;;0;0;0;0;0;0;0;0;0
-Bonzac;33910;33;805;Coutras;20;56;76;direct;4;;2003;31;;0;1;0;0;0;0;0;0;0
-Castillon-la-Bataille;33350;33;3344;Saint-Émilion;20;56;76;1 correspondance;3;;1128;200;1365;58;2;1;2;1;4;3;4;0
-Cercoux;17270;17;1302;Coutras;20;56;76;direct;4;;1561;82;;0;1;0;0;1;1;0;1;1
-Chamadelle;33230;33;725;Coutras;20;56;76;direct;4;;1440;38;;0;1;0;0;1;0;0;0;0
-Civrac-sur-Dordogne;33350;33;206;Saint-Émilion;20;56;76;1 correspondance;3;;1310;13;;0;1;0;0;0;0;0;0;0
-Courpiac;33760;33;121;Saint-Émilion;20;56;76;1 correspondance;3;;1757;5;;0;0;0;0;0;1;0;0;0
-Daignac;33420;33;473;Saint-Émilion;20;56;76;1 correspondance;3;;1919;18;;0;1;0;0;0;0;0;0;0
-Dardenac;33420;33;98;Saint-Émilion;20;56;76;1 correspondance;3;;1000;7;;0;0;0;0;0;0;0;0;0
-Faleyras;33760;33;430;Saint-Émilion;20;56;76;1 correspondance;3;;2450;16;;0;1;0;0;0;0;0;0;0
-Gardegan-et-Tourtirac;33350;33;274;Saint-Émilion;20;56;76;1 correspondance;3;;2322;15;;0;1;0;0;0;0;0;0;0
-Jugazan;33420;33;272;Saint-Émilion;20;56;76;1 correspondance;3;;2229;16;;0;0;0;0;0;0;0;0;0
-La Clotte;17360;17;708;Coutras;20;56;76;direct;4;;1450;44;;0;1;0;0;0;0;0;0;0
-Le Fieu;33230;33;505;Coutras;20;56;76;direct;4;;1607;32;;0;0;0;0;0;0;0;0;0
-Mouliets-et-Villemartin;33350;33;1041;Saint-Émilion;20;56;76;1 correspondance;3;;1727;57;;1;1;0;0;0;0;0;0;0
-Mérignas;33350;33;295;Saint-Émilion;20;56;76;1 correspondance;3;;1458;14;;0;0;0;0;0;0;0;0;0
-Naujan-et-Postiac;33420;33;599;Saint-Émilion;20;56;76;1 correspondance;3;;1999;22;;0;1;0;0;1;0;0;0;0
-Petit-Palais-et-Cornemps;33570;33;740;Saint-Émilion;20;56;76;1 correspondance;3;Coutras (20 min);1686;36;;0;1;0;0;0;0;0;0;0
-Pujols;33350;33;524;Saint-Émilion;20;56;76;1 correspondance;3;;1306;29;;0;1;0;0;1;0;1;0;0
-Rauzan;33420;33;1247;Saint-Émilion;20;56;76;1 correspondance;3;;2032;80;;4;1;1;0;1;3;5;1;1
-Romagne;33760;33;483;Saint-Émilion;20;56;76;1 correspondance;3;;2111;26;;0;1;0;0;0;0;0;0;0
-Saint-Cibard;33570;33;188;Saint-Émilion;20;56;76;1 correspondance;3;;1477;9;;0;0;0;0;0;0;0;0;0
-Saint-Martin-de-Coux;17360;17;444;Coutras;20;56;76;direct;4;;1341;40;;0;1;0;0;0;1;0;0;0
-Saint-Médard-de-Guizières;33230;33;2438;Coutras;20;56;76;direct;4;;1645;184;1360;5;2;1;1;0;4;3;1;0
-Saint-Pey-de-Castets;33350;33;588;Saint-Émilion;20;56;76;1 correspondance;3;;1942;37;;0;1;0;0;0;1;0;0;0
-Saint-Philippe-d'Aiguilhe;33350;33;376;Saint-Émilion;20;56;76;1 correspondance;3;;1822;21;;0;1;0;0;0;1;0;0;0
-Saint-Sauveur-de-Puynormand;33660;33;369;Coutras;20;56;76;direct;4;;1797;15;;0;1;0;0;0;0;0;0;0
-Saint-Vincent-de-Pertignas;33420;33;331;Saint-Émilion;20;56;76;1 correspondance;3;;1933;19;;1;0;0;0;0;0;0;0;0
-Sainte-Florence;33350;33;146;Saint-Émilion;20;56;76;1 correspondance;3;;1393;6;;0;0;0;0;0;0;0;0;0
-Ladaux;33760;33;190;Cérons;20;58;78;1 correspondance;4;;1836;8;;0;0;0;0;0;0;0;0;0
-Mourens;33410;33;392;Cérons;20;58;78;1 correspondance;4;;1765;17;;0;1;0;0;1;0;0;0;0
-Saint-Germain-de-Grave;33490;33;144;Cérons;20;58;78;1 correspondance;4;;2021;5;;0;0;0;0;0;0;0;0;0
-Semens;33490;33;206;Cérons;20;58;78;1 correspondance;4;;2218;14;;0;0;0;0;0;0;1;0;0
-Verdelais;33490;33;1045;Cérons;20;58;78;1 correspondance;4;;2021;72;;4;1;0;0;1;2;1;1;0
-Arengosse;40110;40;711;Morcenx;20;59;79;direct;3;;2000;25;;0;2;0;0;1;0;1;0;0
-Chepniers;17210;17;697;Cavignac;20;59;79;1 correspondance;3;;1222;51;;0;1;0;0;1;0;0;0;0
-Clérac;17270;17;1074;Cavignac;20;59;79;1 correspondance;3;;1344;59;;0;1;0;0;1;1;0;0;0
-Montlieu-la-Garde;17210;17;1310;Cavignac;20;59;79;1 correspondance;3;;1144;83;;0;2;1;0;1;2;2;1;0
-Orignolles;17210;17;698;Cavignac;20;59;79;1 correspondance;3;;1510;28;;0;1;0;0;0;0;0;0;0
-Pouillac;17210;17;294;Cavignac;20;59;79;1 correspondance;3;;1292;9;;0;1;0;0;1;0;0;0;0
-Rion-des-Landes;40370;40;3142;Morcenx;20;59;79;direct;3;;2004;175;1733;16;2;1;2;1;3;2;1;1
-Saint-Christoly-de-Blaye;33920;33;1879;Cavignac;20;59;79;1 correspondance;3;;1638;94;;0;1;0;0;1;1;3;1;1
+﻿Commune;Code postal;Département;Habitants;Gare conseillée;Voiture (min max);Gare vers Pessac (min);Voiture + train (min max);Trajet;Départs utiles le matin;Autres gares à 20 min ou moins;Prix médian maison (€/m²);Ventes de maisons;Prix médian appartement (€/m²);Ventes d'appartements;Écoles;Collèges;Supermarchés;Épiceries et supérettes;Boulangeries;Médecins généralistes;Pharmacies;Crèches;Prix médian d'une maison (k€);Surface médiane d'une maison (m²);Terrain médian (m²);Prix médian d'un appartement (k€);Forêt publique (km);Part boisée (%);Lac ou étang (km);Sentiers balisés à 5 km ou moins (km);Mer (km);Aéroport (min max);Station de ski (min max)
+Pessac;33600;33;67339;Talence Médoquine;10;2;12;direct;4;Pessac Alouette (15 min), Mérignac Arlac (10 min), Le Bouscat - Saint-Germaine (20 min), Bruges (20 min);4096;2048;3569;1525;31;5;8;12;36;66;17;22;390;95;485;183;5;32;9;17;35;20;
+Talence;33400;33;46338;Talence Médoquine;10;2;12;direct;4;Pessac Alouette (20 min), Bègles (15 min), Mérignac Arlac (20 min);4621;1174;3924;2036;18;3;7;8;16;31;9;17;409;89;205;169;7;8;8;25;38;20;
+Cestas;33610;33;16666;Gazinet Cestas;10;6;16;direct;6;Pessac Alouette (15 min), Talence Médoquine (20 min);3881;615;3917;43;10;1;5;2;7;17;5;5;418;105;898;187;2;65;17;24;28;25;
+Canéjan;33610;33;5756;Pessac Alouette;15;2;17;direct;6;Gazinet Cestas (15 min), Talence Médoquine (20 min);3463;188;3954;30;5;1;0;1;3;9;2;1;339;99;409;196;0;58;14;41;32;20;
+Villenave-d'Ornon;33140;33;42545;Pessac Alouette;15;2;17;direct;6;Talence Médoquine (15 min), Bègles (10 min), Gazinet Cestas (20 min), Mérignac Arlac (20 min), Cadaujac (15 min), Villenave-d'Ornon (15 min), Saint-Médard-d'Eyrans (15 min), Beautiran (20 min);3690;1460;3381;1066;20;2;10;9;22;37;10;13;334;89;439;166;6;16;11;19;38;20;
+Marcheprime;33380;33;5696;Marcheprime;5;15;20;direct;6;Biganos Facture (20 min);3505;216;3217;80;3;1;1;1;6;3;1;3;330;94;619;173;2;83;26;0;14;35;
+Biganos;33380;33;11431;Biganos Facture;5;16;21;direct;9;Marcheprime (20 min), Le Teich (15 min), Gujan-Mestras (20 min);3633;601;3669;165;3;1;3;3;11;70;3;5;325;90;704;163;0;75;18;24;5;45;
+Cenon;33150;33;26834;Cenon;5;16;21;direct;5;Bègles (20 min), Bassens (20 min), Sainte-Eulalie - Carbon-Blanc (15 min), Bruges (20 min), La Grave d'Ambarès (20 min);3600;639;3110;1129;18;2;8;9;11;64;8;8;285;80;329;150;12;13;4;23;;25;
+Bruges;33520;33;20020;Pessac Alouette;20;2;22;direct;6;Le Bouscat - Saint-Germaine (5 min), Bruges (5 min), Cenon (20 min), Bassens (20 min), Mérignac Arlac (20 min), Blanquefort (15 min), Sainte-Eulalie - Carbon-Blanc (20 min), La Grave d'Ambarès (20 min);4330;557;3552;1068;8;1;4;3;8;15;5;7;408;98;387;203;5;17;1;26;;15;
+Bègles;33130;33;31831;Pessac Alouette;20;2;22;direct;6;Talence Médoquine (20 min), Bègles (10 min), Cenon (20 min), Sainte-Eulalie - Carbon-Blanc (20 min), Villenave-d'Ornon (20 min), Saint-Médard-d'Eyrans (20 min);4254;1098;3396;1224;16;2;6;9;26;36;10;12;369;86;243;185;9;12;8;34;;25;
+Eysines;33320;33;24825;Pessac Alouette;20;2;22;direct;6;Le Bouscat - Saint-Germaine (15 min), Bruges (15 min), Blanquefort (15 min);3815;852;3519;902;12;2;5;5;14;78;7;11;360;94;440;170;3;11;4;32;39;20;
+Gradignan;33170;33;26952;Pessac Alouette;20;2;22;direct;6;Talence Médoquine (20 min), Bègles (20 min), Villenave-d'Ornon (20 min);3958;654;3523;958;12;3;5;5;16;34;9;8;380;101;534;162;3;29;12;31;35;25;
+Le Bouscat;33110;33;25081;Talence Médoquine;20;2;22;direct;4;Le Bouscat - Saint-Germaine (10 min), Bruges (10 min), Sainte-Eulalie - Carbon-Blanc (20 min), Blanquefort (20 min);5349;1013;3846;1158;11;4;10;3;19;38;9;11;520;96;256;230;7;4;2;22;;20;
+Le Haillan;33185;33;11392;Pessac Alouette;20;2;22;direct;6;Mérignac Arlac (20 min), Le Bouscat - Saint-Germaine (15 min), Bruges (20 min);3842;428;3591;447;5;3;2;2;11;8;3;6;376;100;533;174;3;24;6;15;36;15;
+Mérignac;33700;33;78090;Pessac Alouette;20;2;22;direct;6;Mérignac Arlac (15 min), Le Bouscat - Saint-Germaine (15 min), Bruges (15 min);4248;1918;3524;3679;30;4;18;17;37;109;22;31;410;96;420;189;6;19;7;5;35;15;
+Bassens;33530;33;8435;Bassens;5;20;25;direct;4;Sainte-Eulalie - Carbon-Blanc (10 min), Cenon (20 min), La Gorp (15 min), Bruges (15 min), Le Bouscat - Saint-Germaine (20 min), La Grave d'Ambarès (20 min), Blanquefort (20 min);3043;217;2923;157;4;1;2;0;3;4;3;3;265;88;492;149;11;11;4;5;;25;
+Floirac;33270;33;18300;Cenon;10;16;26;direct;5;Bègles (15 min), Bassens (20 min), Sainte-Eulalie - Carbon-Blanc (20 min), Villenave-d'Ornon (20 min);3437;470;3212;459;15;3;2;3;3;23;6;5;300;89;373;180;12;23;7;33;;25;
+Saint-Jean-d'Illac;33127;33;9616;Gazinet Cestas;20;6;26;direct;6;;3800;331;3784;168;4;1;3;0;12;60;2;1;415;109;1001;166;4;67;17;3;25;25;
+Ambarès-et-Lagrave;33440;33;17644;La Gorp;5;25;30;direct;4;Bassens (15 min), Sainte-Eulalie - Carbon-Blanc (10 min), Cenon (20 min), La Grave d'Ambarès (10 min), Saint-Loubès (15 min), Bruges (20 min), Cubzac-les-Ponts (20 min), Saint-André-de-Cubzac (20 min), Aubie - Saint-Antoine (20 min);2811;694;2757;162;12;2;2;2;9;13;3;5;259;90;732;138;12;16;3;6;;30;
+Carbon-Blanc;33560;33;8331;Bassens;10;20;30;direct;4;Sainte-Eulalie - Carbon-Blanc (5 min), Cenon (15 min), La Gorp (15 min), Le Bouscat - Saint-Germaine (20 min), La Grave d'Ambarès (15 min), Saint-Loubès (20 min), Bruges (20 min), Cubzac-les-Ponts (20 min), Saint-André-de-Cubzac (20 min), Aubie - Saint-Antoine (20 min);3034;334;2599;139;4;1;2;1;6;8;2;5;280;93;506;152;12;4;5;5;;25;
+Artigues-près-Bordeaux;33370;33;8687;Cenon;15;16;31;direct;5;Bègles (20 min), Bassens (20 min), Sainte-Eulalie - Carbon-Blanc (15 min), Saint-Loubès (20 min), Bruges (20 min), La Grave d'Ambarès (20 min);3315;323;3094;170;4;0;3;1;5;6;2;2;315;96;801;170;14;13;7;25;;30;
+Lormont;33310;33;25769;Cenon;15;16;31;direct;5;Bassens (15 min), Sainte-Eulalie - Carbon-Blanc (10 min), Bruges (10 min), Bègles (20 min), Le Bouscat - Saint-Germaine (15 min), La Gorp (20 min), La Grave d'Ambarès (15 min), Saint-Loubès (20 min), Blanquefort (20 min), Cubzac-les-Ponts (20 min), Saint-André-de-Cubzac (20 min), Aubie - Saint-Antoine (20 min), Gauriaguet (20 min);3104;382;2512;715;16;2;3;10;13;45;8;7;269;84;368;140;11;16;4;7;;20;
+Mios;33380;33;12043;Biganos Facture;15;16;31;direct;9;Marcheprime (20 min), Le Teich (20 min);3805;596;3718;60;7;2;1;1;5;7;2;3;378;100;848;190;0;83;16;13;10;40;
+Montussan;33450;33;3628;Cenon;15;16;31;direct;5;Bassens (20 min), Saint-Loubès (15 min), Saint-Sulpice - Izon (15 min), Vayres (15 min), Sainte-Eulalie - Carbon-Blanc (20 min), Bruges (20 min);2977;175;3034;65;3;0;1;0;2;6;1;2;299;103;894;138;18;16;9;13;;30;
+Yvrac;33370;33;2899;Cenon;15;16;31;direct;5;Bègles (20 min), Bassens (20 min), Saint-Loubès (15 min), Sainte-Eulalie - Carbon-Blanc (15 min), La Gorp (20 min), Bruges (20 min), Saint-Sulpice - Izon (20 min), La Grave d'Ambarès (20 min), Vayres (20 min);3092;131;3023;31;2;0;1;0;2;3;1;2;304;96;912;163;15;12;8;17;;30;
+Le Teich;33470;33;9180;Le Teich;5;28;33;direct;6;Biganos Facture (15 min), Gujan-Mestras (15 min), La Hume (20 min);4242;412;3938;205;2;1;2;1;2;9;2;4;401;93;687;189;2;83;16;34;3;45;
+Saint-Loubès;33450;33;10027;Saint-Loubès;5;29;34;direct;4;Saint-Sulpice - Izon (10 min), Sainte-Eulalie - Carbon-Blanc (15 min), La Gorp (20 min), La Grave d'Ambarès (15 min), Cubzac-les-Ponts (20 min), Saint-André-de-Cubzac (20 min);2982;375;2879;37;4;1;1;0;4;7;2;1;295;97;874;152;17;12;7;3;;35;
+Bouliac;33270;33;3804;Bègles;15;20;35;1 correspondance;2;Cenon (20 min), Sainte-Eulalie - Carbon-Blanc (20 min), Villenave-d'Ornon (20 min);4213;142;3364;20;2;0;2;1;6;2;1;1;492;130;1202;130;12;25;9;43;;30;
+Cadaujac;33140;33;6909;Cadaujac;5;30;35;1 correspondance;2;Bègles (20 min), Villenave-d'Ornon (10 min), Saint-Médard-d'Eyrans (15 min), Beautiran (20 min);3415;304;3226;99;2;1;2;1;3;6;2;1;317;89;534;160;7;21;14;16;;35;
+Le Barp;33114;33;5806;Marcheprime;20;15;35;direct;6;;3453;263;3382;49;4;1;3;0;3;5;1;2;342;100;862;162;1;65;14;10;22;35;
+Audenge;33980;33;9596;Biganos Facture;20;16;36;direct;9;;3958;455;3605;287;2;1;3;0;5;8;2;3;362;94;631;171;2;71;20;32;2;50;
+Beychac-et-Caillau;33750;33;2625;Cenon;20;16;36;direct;5;Vayres (10 min), Saint-Loubès (20 min), Saint-Sulpice - Izon (20 min);2961;126;;0;1;0;0;1;3;29;0;3;310;102;1026;;20;25;14;1;;35;
+Carignan-de-Bordeaux;33360;33;4388;Cenon;20;16;36;direct;5;Bègles (20 min);3615;185;3368;10;2;1;0;1;2;3;1;1;367;107;1089;261;13;25;11;56;;35;
+Fargues-Saint-Hilaire;33370;33;3543;Cenon;20;16;36;direct;5;Bègles (20 min), Sainte-Eulalie - Carbon-Blanc (20 min);3323;141;3282;107;4;1;1;1;3;9;1;2;335;100;754;140;14;32;12;39;;35;
+Latresne;33360;33;3714;Cenon;20;16;36;direct;5;Bègles (20 min), Sainte-Eulalie - Carbon-Blanc (20 min);3750;177;3354;31;2;1;2;2;3;6;2;3;410;111;1200;202;11;20;12;49;;30;
+Pompignac;33370;33;3577;Cenon;20;16;36;direct;5;Saint-Sulpice - Izon (20 min), Vayres (20 min);3313;170;3111;23;2;0;0;2;1;1;1;1;385;118;1012;145;17;30;11;19;;35;
+Sallebœuf;33370;33;2767;Cenon;20;16;36;direct;5;Vayres (15 min), Saint-Sulpice - Izon (20 min);3161;137;3809;5;1;0;1;0;1;7;1;2;350;103;912;200;17;36;14;12;;35;
+Tresses;33370;33;5290;Cenon;20;16;36;direct;5;Bègles (20 min), Saint-Loubès (20 min), Sainte-Eulalie - Carbon-Blanc (20 min), Vayres (20 min);3362;173;3286;7;3;1;1;0;1;8;1;3;345;102;844;180;17;16;9;27;;30;
+Gujan-Mestras;33470;33;22153;Gujan-Mestras;5;32;37;direct;6;Biganos Facture (20 min), Le Teich (15 min), La Hume (15 min), La Teste-de-Buch (20 min);4883;1484;4167;431;11;1;5;6;11;24;6;5;428;90;601;202;2;48;14;23;2;50;
+Saint-Sulpice-et-Cameyrac;33450;33;4881;Saint-Sulpice - Izon;5;33;38;direct;4;Saint-Loubès (10 min), Vayres (20 min);2789;183;2702;13;2;0;1;1;1;6;1;2;289;105;1015;152;20;18;10;0;;40;
+Sainte-Eulalie;33560;33;4915;Saint-Loubès;10;29;39;direct;4;Sainte-Eulalie - Carbon-Blanc (10 min), Cenon (20 min), La Gorp (15 min), Bassens (20 min), La Grave d'Ambarès (15 min), Bruges (20 min), Saint-Sulpice - Izon (20 min), Cubzac-les-Ponts (20 min), Saint-André-de-Cubzac (20 min), Aubie - Saint-Antoine (20 min);3008;194;2629;11;4;1;3;2;6;3;2;1;306;98;898;127;14;14;5;5;;30;
+Ychoux;40160;40;2338;Ychoux;5;34;39;direct;3;;2754;129;;0;2;0;1;0;2;3;1;0;237;90;972;;3;73;10;4;25;60;
+Camblanes-et-Meynac;33360;33;3181;Bègles;20;20;40;1 correspondance;2;;3603;158;4913;18;3;0;1;1;3;3;1;2;415;110;1061;216;9;23;14;48;;35;
+Cubzac-les-Ponts;33240;33;2693;La Gorp;15;25;40;direct;4;Cubzac-les-Ponts (5 min), Bassens (20 min), La Grave d'Ambarès (10 min), Saint-Loubès (15 min), Sainte-Eulalie - Carbon-Blanc (15 min), Saint-André-de-Cubzac (10 min), Aubie - Saint-Antoine (20 min), Gauriaguet (20 min);2366;157;2234;12;1;0;0;2;1;2;1;0;228;98;765;135;16;14;5;21;;30;
+Cénac;33360;33;2195;Bègles;20;20;40;1 correspondance;2;;3321;108;;0;1;0;0;1;2;2;1;1;371;103;1000;;10;39;14;58;;35;
+Martillac;33650;33;3659;Bègles;20;20;40;1 correspondance;2;Cadaujac (15 min), Saint-Médard-d'Eyrans (10 min), Villenave-d'Ornon (20 min), Beautiran (15 min), Portets (20 min);3674;148;3099;12;2;0;1;0;5;5;1;2;388;107;774;171;3;38;19;0;39;30;
+Quinsac;33360;33;2217;Bègles;20;20;40;1 correspondance;2;;3398;106;;2;1;0;0;0;2;2;1;0;370;107;1015;;7;12;15;40;;35;
+Saint-Louis-de-Montferrand;33440;33;2051;La Gorp;15;25;40;direct;4;Bassens (20 min), Sainte-Eulalie - Carbon-Blanc (20 min), La Grave d'Ambarès (20 min), Cubzac-les-Ponts (20 min), Saint-André-de-Cubzac (20 min);2500;105;2554;35;2;0;0;1;2;2;1;0;215;87;798;110;9;7;1;4;;40;
+Saint-Vincent-de-Paul;33440;33;1067;Sainte-Eulalie - Carbon-Blanc;10;31;41;1 correspondance;3;Cenon (20 min), La Gorp (15 min), Bassens (20 min), La Grave d'Ambarès (10 min), Saint-Loubès (15 min), Cubzac-les-Ponts (10 min), Saint-André-de-Cubzac (10 min), Bruges (20 min), Aubie - Saint-Antoine (15 min), Gauriaguet (15 min);2514;50;;1;1;0;0;1;1;0;0;1;242;94;966;;14;10;4;15;;30;
+Blanquefort;33290;33;17215;Blanquefort;5;37;42;direct;2;Bruges (10 min), Le Bouscat - Saint-Germaine (15 min), Parempuyre (15 min);3611;540;3229;272;10;2;3;3;8;9;5;8;358;97;570;187;2;22;3;36;;20;
+Izon;33450;33;6374;Saint-Sulpice - Izon;10;33;43;direct;4;Saint-Loubès (15 min), Vayres (15 min);2803;311;2000;7;2;0;2;1;1;6;2;1;280;100;853;153;22;18;12;0;;45;
+Vayres;33870;33;4615;Vayres;5;38;43;direct;4;Saint-Sulpice - Izon (20 min), Libourne (20 min), Saint-Émilion (20 min);2522;245;2403;28;2;0;0;0;4;6;1;0;255;100;680;115;25;11;16;0;;40;
+Liposthey;40410;40;603;Ychoux;10;34;44;direct;3;Labouheyre (20 min);2500;31;;1;1;0;0;0;0;0;0;0;265;108;1522;;2;64;17;1;32;50;
+Ambès;33810;33;3313;La Gorp;20;25;45;direct;4;Sainte-Eulalie - Carbon-Blanc (20 min), La Grave d'Ambarès (20 min), Cubzac-les-Ponts (20 min), Saint-André-de-Cubzac (20 min);2138;120;1884;95;2;0;0;2;2;4;1;1;206;85;602;85;13;15;7;5;;40;
+Ayguemorte-les-Graves;33640;33;1425;Saint-Médard-d'Eyrans;5;40;45;1 correspondance;2;Cadaujac (20 min), Beautiran (10 min), Villenave-d'Ornon (20 min), Portets (15 min), Podensac (20 min);3131;66;;0;1;0;0;1;1;48;0;1;344;109;915;;3;53;20;16;;30;
+La Teste-de-Buch;33115;33;27566;La Teste-de-Buch;5;40;45;direct;6;La Hume (10 min), Le Teich (20 min), Arcachon (10 min);5537;1711;4810;771;9;2;10;11;24;39;9;7;515;96;664;238;4;57;11;17;3;55;
+Léognan;33850;33;10670;Cadaujac;15;30;45;1 correspondance;2;Villenave-d'Ornon (20 min), Saint-Médard-d'Eyrans (20 min);3645;475;3177;22;5;1;2;0;7;11;3;3;370;100;697;199;0;57;17;26;35;35;
+Saint-Médard-d'Eyrans;33650;33;3409;Saint-Médard-d'Eyrans;5;40;45;1 correspondance;2;Bègles (20 min), Cadaujac (15 min), Villenave-d'Ornon (20 min), Beautiran (15 min), Portets (20 min);3349;138;;4;2;0;1;1;2;3;1;2;323;100;710;;5;37;18;9;;30;
+Parempuyre;33290;33;10672;Parempuyre;5;41;46;direct;2;Blanquefort (10 min), Ludon-Médoc (10 min), Bruges (20 min), Macau (15 min);3436;426;3396;188;5;1;1;1;4;6;2;3;319;93;572;175;4;11;6;39;;30;
+Arveyres;33500;33;2056;Vayres;10;38;48;direct;4;Saint-Sulpice - Izon (20 min), Libourne (15 min), Saint-Émilion (20 min);2445;94;4226;9;2;1;1;1;1;1;1;2;236;100;846;;25;14;19;0;;40;
+Cadarsac;33750;33;342;Vayres;10;38;48;direct;4;Libourne (15 min), Saint-Émilion (20 min);2430;10;;0;0;0;0;0;0;0;0;0;282;110;2630;;22;15;20;0;;40;
+Le Taillan-Médoc;33320;33;11073;Le Bouscat - Saint-Germaine;20;28;48;direct;2;Blanquefort (15 min), Bruges (20 min), Parempuyre (20 min);3663;501;3493;110;8;0;1;1;7;10;3;6;371;100;615;196;2;43;5;38;39;20;
+Saint-Germain-du-Puch;33750;33;2304;Vayres;10;38;48;direct;4;Saint-Sulpice - Izon (20 min), Libourne (20 min), Saint-Émilion (20 min);2618;108;;2;2;0;1;1;3;5;1;1;280;105;914;;21;18;18;0;;40;
+Arcachon;33120;33;11092;Arcachon;5;44;49;direct;6;La Teste-de-Buch (15 min), La Hume (20 min);8397;654;7734;1732;6;2;5;14;24;23;9;2;812;96;365;315;6;35;15;15;0;60;
+Libourne;33500;33;25036;Libourne;5;44;49;direct;5;Vayres (15 min), Saint-Émilion (15 min);2632;1165;2304;816;14;4;8;9;26;44;9;8;234;89;287;113;29;8;21;0;;45;
+Isle-Saint-Georges;33640;33;502;Saint-Médard-d'Eyrans;10;40;50;1 correspondance;2;Cadaujac (20 min), Beautiran (10 min), Portets (20 min);2551;41;;1;1;0;0;1;0;0;0;0;224;91;384;;4;9;19;31;;35;
+La Brède;33650;33;4386;Cadaujac;20;30;50;1 correspondance;2;Saint-Médard-d'Eyrans (15 min), Beautiran (15 min), Portets (20 min);3628;167;3068;47;4;2;2;2;6;6;1;2;397;107;962;142;3;63;21;1;40;35;
+Labouheyre;40210;40;2906;Labouheyre;5;45;50;direct;3;;2140;184;2029;5;2;1;1;0;1;4;1;0;195;88;820;120;1;75;19;10;30;60;
+Ludon-Médoc;33290;33;5578;Ludon-Médoc;5;45;50;direct;2;Parempuyre (15 min), Macau (10 min), Blanquefort (20 min);3239;218;2813;44;2;0;1;1;2;5;1;3;314;98;604;158;7;9;8;32;;35;
+Saint-André-de-Cubzac;33240;33;12626;Saint-André-de-Cubzac;5;45;50;1 correspondance;4;Sainte-Eulalie - Carbon-Blanc (15 min), La Gorp (20 min), Cubzac-les-Ponts (10 min), La Grave d'Ambarès (15 min), Saint-Loubès (20 min), Aubie - Saint-Antoine (15 min), Gauriaguet (15 min), Cavignac (20 min);2624;575;2416;250;6;2;6;4;4;45;3;2;245;91;600;115;18;17;8;26;;35;
+Beautiran;33640;33;2488;Beautiran;5;46;51;1 correspondance;4;Cadaujac (20 min), Saint-Médard-d'Eyrans (15 min), Portets (10 min);3055;121;;3;2;0;1;1;1;1;1;0;297;97;649;;1;26;22;23;;35;
+Cadillac-en-Fronsadais;33240;33;1336;Sainte-Eulalie - Carbon-Blanc;20;31;51;1 correspondance;3;La Grave d'Ambarès (20 min), Saint-André-de-Cubzac (15 min), Cubzac-les-Ponts (20 min), Aubie - Saint-Antoine (20 min), Gauriaguet (20 min);2391;70;;0;1;0;0;0;0;0;0;0;221;94;819;;21;25;11;3;;40;
+Castres-Gironde;33640;33;2695;Beautiran;5;46;51;1 correspondance;4;Portets (5 min), Cadaujac (20 min), Saint-Médard-d'Eyrans (15 min), Podensac (20 min);2954;142;;2;1;0;0;0;2;4;1;1;269;90;386;;0;54;23;23;;35;
+La Lande-de-Fronsac;33240;33;2729;Sainte-Eulalie - Carbon-Blanc;20;31;51;1 correspondance;3;Cubzac-les-Ponts (15 min), La Grave d'Ambarès (20 min), Saint-André-de-Cubzac (15 min), Aubie - Saint-Antoine (15 min), Gauriaguet (20 min);2454;117;2590;21;2;0;1;0;1;1;1;1;242;100;1102;115;20;20;11;5;;35;
+Marsas;33620;33;1247;Sainte-Eulalie - Carbon-Blanc;20;31;51;1 correspondance;3;Gauriaguet (10 min), Aubie - Saint-Antoine (15 min), Cavignac (10 min), Saint-André-de-Cubzac (20 min);2190;49;;0;1;1;0;0;0;2;0;0;251;109;1180;;10;25;17;0;;40;
+Peujard;33240;33;2195;Sainte-Eulalie - Carbon-Blanc;20;31;51;1 correspondance;3;Aubie - Saint-Antoine (10 min), La Grave d'Ambarès (20 min), Saint-André-de-Cubzac (15 min), Gauriaguet (10 min), Cubzac-les-Ponts (20 min), Cavignac (15 min);2452;87;;0;1;1;0;1;1;4;0;1;236;98;754;;13;30;13;7;;40;
+Saint-Laurent-d'Arce;33240;33;1580;Sainte-Eulalie - Carbon-Blanc;20;31;51;1 correspondance;3;Cubzac-les-Ponts (15 min), La Grave d'Ambarès (20 min), Saint-André-de-Cubzac (15 min), Gauriaguet (10 min), Aubie - Saint-Antoine (15 min), Cavignac (20 min);2493;86;;4;1;0;0;1;0;0;0;0;249;102;1050;;16;29;10;15;;40;
+Val de Virvée;33240;33;3793;Sainte-Eulalie - Carbon-Blanc;20;31;51;1 correspondance;3;Aubie - Saint-Antoine (10 min), La Grave d'Ambarès (20 min), Saint-André-de-Cubzac (15 min), Gauriaguet (10 min), Cubzac-les-Ponts (20 min), Cavignac (15 min);2448;176;2277;18;3;0;0;1;2;3;1;1;256;99;1026;104;16;23;12;10;;35;
+Virsac;33240;33;1304;Sainte-Eulalie - Carbon-Blanc;20;31;51;1 correspondance;3;Aubie - Saint-Antoine (10 min), La Grave d'Ambarès (20 min), Saint-André-de-Cubzac (15 min), Gauriaguet (10 min), Cubzac-les-Ponts (20 min), Cavignac (20 min);2545;56;;0;1;0;0;0;1;0;0;0;237;93;999;;15;16;10;16;;35;
+Génissac;33420;33;2041;Vayres;15;38;53;direct;4;Libourne (20 min), Saint-Émilion (15 min);2520;96;2352;24;1;0;1;1;0;1;0;1;256;100;1113;105;23;14;20;0;;40;
+Les Billaux;33500;33;1174;Vayres;15;38;53;direct;4;Libourne (15 min), Saint-Émilion (20 min);2188;57;2216;23;1;0;0;0;1;1;0;0;206;96;802;124;25;24;22;0;;45;
+Nérigean;33750;33;839;Vayres;15;38;53;direct;4;Libourne (20 min);1804;37;;0;1;0;0;1;0;0;0;0;208;106;1195;;21;22;21;0;;45;
+Portets;33640;33;2618;Portets;5;48;53;1 correspondance;2;Beautiran (10 min), Saint-Médard-d'Eyrans (20 min), Podensac (20 min);2545;149;2699;14;2;0;1;0;2;5;1;1;245;93;440;110;2;38;23;25;;40;
+Fronsac;33126;33;1130;Libourne;10;44;54;direct;5;Vayres (20 min);1648;56;;1;1;0;0;0;0;1;1;0;232;130;1213;;27;14;19;0;;50;
+Macau;33460;33;4576;Macau;5;49;54;direct;2;Ludon-Médoc (10 min), Parempuyre (20 min);2932;220;2203;9;2;0;1;0;2;2;1;1;266;93;572;170;9;19;10;21;;35;
+Parentis-en-Born;40160;40;7586;Ychoux;20;34;54;direct;3;;3241;504;2839;104;2;1;2;2;3;11;2;3;298;91;599;147;2;75;2;11;16;75;
+Pissos;40410;40;1505;Ychoux;20;34;54;direct;3;;2126;72;;2;1;0;0;1;3;2;1;0;220;102;1487;;2;76;23;23;40;60;
+Pomerol;33500;33;608;Libourne;10;44;54;direct;5;Saint-Émilion (15 min), Coutras (20 min);1932;29;;0;1;0;0;0;0;0;0;0;172;93;592;;29;3;19;0;;50;
+Saillans;33141;33;369;Libourne;10;44;54;direct;5;;1990;22;;0;1;0;0;0;0;0;0;0;224;120;973;;24;28;19;0;;50;
+Saint-Michel-de-Fronsac;33126;33;509;Libourne;10;44;54;direct;5;;1786;27;;1;1;0;0;0;1;0;0;0;204;117;1356;;26;9;17;0;;50;
+Saugnac-et-Muret;40410;40;1382;Ychoux;20;34;54;direct;3;;2200;89;;0;1;0;0;0;1;0;0;1;241;102;1500;;4;67;17;11;33;45;
+Asques;33240;33;440;Saint-André-de-Cubzac;10;45;55;1 correspondance;4;Sainte-Eulalie - Carbon-Blanc (20 min), Cubzac-les-Ponts (15 min), La Grave d'Ambarès (20 min), Aubie - Saint-Antoine (20 min);2405;23;;0;1;0;0;1;0;0;0;0;238;91;1031;;19;3;8;11;;40;
+Lüe;40210;40;621;Labouheyre;10;45;55;direct;3;Ychoux (20 min);2592;40;;1;1;0;0;0;0;0;0;0;238;94;1345;;0;83;15;0;25;65;
+Saint-Gervais;33240;33;1983;Saint-André-de-Cubzac;10;45;55;1 correspondance;4;Sainte-Eulalie - Carbon-Blanc (20 min), Cubzac-les-Ponts (15 min), La Grave d'Ambarès (20 min), Aubie - Saint-Antoine (15 min), Gauriaguet (15 min);2501;114;2227;31;1;0;0;0;1;0;1;0;240;99;800;115;17;2;9;20;;40;
+Saint-Romain-la-Virvée;33240;33;956;Saint-André-de-Cubzac;10;45;55;1 correspondance;4;Sainte-Eulalie - Carbon-Blanc (20 min), Cubzac-les-Ponts (15 min), La Grave d'Ambarès (20 min), Aubie - Saint-Antoine (15 min), Gauriaguet (20 min);2440;40;;0;1;0;0;0;0;0;0;0;287;122;1654;;20;14;9;11;;35;
+Le Pian-Médoc;33290;33;7292;Parempuyre;15;41;56;direct;2;Blanquefort (20 min), Ludon-Médoc (15 min), Macau (15 min);3442;315;3710;8;4;1;1;3;5;9;2;2;360;107;996;220;2;65;9;41;;30;
+Prignac-et-Marcamps;33710;33;1494;Cubzac-les-Ponts;15;41;56;1 correspondance;3;Saint-André-de-Cubzac (15 min), Aubie - Saint-Antoine (15 min), Gauriaguet (15 min);2329;78;;1;1;0;0;1;1;4;1;0;233;100;1184;;17;18;9;13;;40;
+Saint-Selve;33650;33;3746;Beautiran;10;46;56;1 correspondance;4;Saint-Médard-d'Eyrans (15 min), Portets (15 min), Podensac (20 min);3281;190;;0;2;1;0;0;2;1;1;0;331;107;851;;1;71;22;0;;35;
+Saint-Aubin-de-Médoc;33160;33;7769;Blanquefort;20;37;57;direct;2;;4086;290;3440;34;3;1;0;2;4;15;2;3;500;127;1024;175;0;75;10;14;36;25;
+Arbanats;33640;33;1357;Portets;10;48;58;1 correspondance;2;Beautiran (15 min), Podensac (10 min), Cérons (15 min);2915;62;;1;1;0;0;0;1;0;0;0;263;90;745;;4;42;26;18;;45;
+Baron;33750;33;1218;Vayres;20;38;58;direct;4;;2523;49;;0;1;0;0;0;0;0;0;1;274;110;1118;;18;24;21;1;;50;
+Camarsac;33750;33;1048;Vayres;20;38;58;direct;4;;2915;52;;0;1;0;0;0;0;0;0;0;306;97;960;;17;36;17;0;;40;
+Camiac-et-Saint-Denis;33420;33;344;Vayres;20;38;58;direct;4;;2332;20;;0;0;0;0;0;0;0;0;0;236;95;1380;;18;26;22;12;;50;
+Croignon;33750;33;749;Vayres;20;38;58;direct;4;;3165;36;;0;0;0;0;0;0;0;0;0;329;104;1770;;16;33;19;1;;45;
+Cursan;33670;33;663;Vayres;20;38;58;direct;4;;2658;42;;2;1;0;0;0;0;0;0;0;329;115;1352;;15;46;20;10;;50;
+Espiet;33420;33;741;Vayres;20;38;58;direct;4;Saint-Émilion (20 min);2216;37;;0;1;0;0;0;0;0;0;0;251;109;1395;;19;26;21;9;;50;
+Gauriaguet;33240;33;1599;Gauriaguet;5;53;58;1 correspondance;3;Sainte-Eulalie - Carbon-Blanc (20 min), Aubie - Saint-Antoine (10 min), La Grave d'Ambarès (20 min), Saint-André-de-Cubzac (15 min), Cubzac-les-Ponts (20 min), Cavignac (15 min);2592;76;;0;2;0;0;1;0;0;0;0;244;97;1116;;13;27;14;0;;40;
+Grézillac;33420;33;693;Vayres;20;38;58;direct;4;Saint-Émilion (15 min);1786;49;;0;1;0;1;0;0;0;0;0;174;102;572;;23;18;17;1;;50;
+Langoiran;33550;33;2215;Portets;10;48;58;1 correspondance;2;Beautiran (15 min), Podensac (20 min), Cérons (20 min);2294;133;1985;21;1;0;1;2;2;7;1;0;201;91;487;108;4;20;23;31;;45;
+Le Tourne;33550;33;833;Portets;10;48;58;1 correspondance;2;Beautiran (15 min), Podensac (20 min);2559;50;;3;1;0;0;0;5;0;0;1;221;93;370;;4;25;23;32;;45;
+Moulon;33420;33;1068;Vayres;20;38;58;direct;4;Saint-Émilion (15 min);2493;61;2586;7;1;0;0;0;2;2;1;0;250;100;1048;183;25;14;17;0;;45;
+Saint-Quentin-de-Baron;33750;33;2713;Vayres;20;38;58;direct;4;Saint-Émilion (20 min);2749;113;2244;185;1;0;0;2;1;2;1;1;250;90;644;88;19;17;22;0;;50;
+Tizac-de-Curton;33420;33;383;Vayres;20;38;58;direct;4;Saint-Émilion (15 min);2318;9;;0;1;0;0;0;0;0;0;0;245;108;1093;;21;27;19;0;;50;
+La Rivière;33126;33;409;Libourne;15;44;59;direct;5;;2600;13;;0;1;0;0;0;0;0;0;0;339;117;1332;;26;19;16;0;;50;
+Labarde;33460;33;623;Macau;10;49;59;direct;2;Ludon-Médoc (15 min), Parempuyre (20 min);2698;28;;2;1;0;0;0;0;0;0;0;295;91;661;;7;38;12;22;;40;
+Lalande-de-Pomerol;33500;33;618;Libourne;15;44;59;direct;5;Vayres (20 min), Saint-Émilion (15 min), Coutras (20 min);2119;27;;0;1;0;0;0;1;0;0;0;213;100;1412;;26;6;21;0;;50;
+Lugon-et-l'Île-du-Carnay;33240;33;1395;Libourne;15;44;59;direct;5;Saint-André-de-Cubzac (20 min);2222;73;2076;6;1;0;0;0;1;2;1;0;216;96;650;160;23;7;14;0;;45;
+Montagne;33570;33;1510;Libourne;15;44;59;direct;5;Saint-Émilion (15 min), Coutras (20 min);2267;73;;3;1;0;0;1;2;3;1;0;232;111;1220;;26;11;15;0;;55;
+Néac;33500;33;331;Libourne;15;44;59;direct;5;Saint-Émilion (15 min), Coutras (20 min);2630;19;;0;1;0;0;0;0;0;0;0;242;91;1009;;29;5;18;0;;55;
+Podensac;33720;33;3269;Podensac;5;54;59;1 correspondance;2;Cérons (10 min), Beautiran (20 min), Portets (20 min);2448;145;2378;10;1;1;2;3;3;5;1;0;235;90;690;159;8;21;27;35;;40;
+Saint-Aignan;33126;33;192;Libourne;15;44;59;direct;5;;2121;11;;0;0;0;0;0;0;0;0;0;194;100;1030;;24;7;17;0;;50;
+Saint-Germain-de-la-Rivière;33240;33;392;Libourne;15;44;59;direct;5;Saint-André-de-Cubzac (20 min);2174;23;;0;1;0;0;0;0;0;0;0;224;112;1397;;24;42;14;0;;45;
+Villegouge;33141;33;1325;Libourne;15;44;59;direct;5;Saint-André-de-Cubzac (20 min);2162;56;;2;1;0;0;1;1;0;0;1;216;101;1194;;22;16;16;0;;45;
+Commensacq;40210;40;440;Labouheyre;15;45;60;direct;3;;1875;33;;0;1;0;0;0;0;0;0;0;184;90;1516;;0;77;18;0;38;70;
+Escource;40210;40;824;Labouheyre;15;45;60;direct;3;;2495;48;;1;1;0;0;0;2;0;0;0;250;100;1263;;0;89;14;0;22;65;
+Mouillac;33240;33;90;Saint-André-de-Cubzac;15;45;60;1 correspondance;4;Aubie - Saint-Antoine (15 min), Gauriaguet (15 min), Cavignac (20 min);;;;;0;0;0;0;0;0;0;0;;;;;17;17;14;0;;40;
+Solférino;40210;40;374;Labouheyre;15;45;60;direct;3;;2178;28;;0;1;0;0;0;0;0;0;0;210;99;2285;;1;61;12;7;31;65;
+Arsac;33460;33;4124;Parempuyre;20;41;61;direct;2;Macau (15 min), Ludon-Médoc (20 min);3208;183;2591;10;2;1;0;1;2;6;1;0;340;106;1000;86;2;54;13;30;;35;
+Coutras;33230;33;8678;Coutras;5;56;61;direct;4;;1813;494;1702;107;5;1;3;2;9;7;3;1;168;92;988;74;23;19;19;0;;60;
+Saint-Hippolyte;33330;33;118;Saint-Émilion;5;56;61;1 correspondance;3;Libourne (20 min);;;;;0;0;0;0;0;0;0;0;;;;;29;6;11;0;;55;
+Saint-Laurent-des-Combes;33330;33;231;Saint-Émilion;5;56;61;1 correspondance;3;Libourne (20 min);1928;16;;0;0;0;0;0;0;0;0;0;213;92;738;;29;8;11;0;;55;
+Saint-Morillon;33650;33;1834;Beautiran;15;46;61;1 correspondance;4;Saint-Médard-d'Eyrans (20 min), Portets (20 min);3331;64;;0;1;0;0;1;0;0;1;0;360;108;1500;;3;73;19;0;;40;
+Saint-Sulpice-de-Faleyrens;33330;33;1344;Saint-Émilion;5;56;61;1 correspondance;3;Libourne (15 min), Vayres (20 min);2381;55;;0;1;0;0;1;1;3;1;0;227;98;1016;;29;4;15;0;;50;
+Saint-Émilion;33330;33;1608;Saint-Émilion;5;56;61;1 correspondance;3;Libourne (15 min);2534;82;4833;5;2;0;0;2;6;3;1;2;268;101;824;;30;2;14;0;;55;
+Tarnès;33240;33;298;Cubzac-les-Ponts;20;41;61;1 correspondance;3;Libourne (20 min), Saint-André-de-Cubzac (20 min), Aubie - Saint-Antoine (20 min);2374;11;;0;0;0;0;0;0;0;0;0;288;98;1576;;21;17;13;0;;40;
+Tauriac;33710;33;1342;Cubzac-les-Ponts;20;41;61;1 correspondance;3;Saint-André-de-Cubzac (20 min), Aubie - Saint-Antoine (20 min), Gauriaguet (20 min);2107;70;;0;1;0;0;0;1;0;0;0;190;91;1376;;15;20;11;6;;45;
+Vignonet;33330;33;459;Saint-Émilion;5;56;61;1 correspondance;3;Libourne (20 min);1583;23;;0;0;0;0;0;0;0;0;0;161;108;1056;;29;1;11;0;;55;
+Virelade;33720;33;1124;Beautiran;15;46;61;1 correspondance;4;Podensac (10 min), Portets (15 min), Cérons (15 min);2307;60;;0;1;0;0;0;0;0;0;0;233;98;822;;6;69;26;22;;45;
+Baurech;33880;33;907;Portets;15;48;63;1 correspondance;2;Beautiran (20 min);3093;36;;3;1;0;0;1;0;0;0;0;329;108;1071;;4;23;20;36;;45;
+Cubnezais;33620;33;1915;Gauriaguet;10;53;63;1 correspondance;3;Aubie - Saint-Antoine (15 min), Cavignac (10 min), Saint-André-de-Cubzac (20 min);2402;115;;0;1;0;0;1;2;1;0;0;239;100;1009;;10;29;16;0;;45;
+Cérons;33720;33;2126;Cérons;5;58;63;1 correspondance;4;Podensac (10 min);2333;123;;4;1;0;0;0;1;1;1;1;237;101;677;121;10;28;25;47;;40;
+Cézac;33620;33;2727;Gauriaguet;10;53;63;1 correspondance;3;Aubie - Saint-Antoine (15 min), Cavignac (10 min), Saint-André-de-Cubzac (20 min);2187;128;;0;1;0;0;0;0;0;1;0;234;104;1314;;8;24;17;0;;45;
+Haux;33550;33;840;Portets;15;48;63;1 correspondance;2;Beautiran (20 min);2309;38;2424;6;1;0;0;0;0;0;0;0;235;96;1114;176;8;35;23;31;;50;
+Lestiac-sur-Garonne;33550;33;585;Portets;15;48;63;1 correspondance;2;Beautiran (20 min), Cérons (15 min), Podensac (20 min);2089;35;;0;1;0;0;0;0;0;0;0;162;81;371;;6;23;26;30;;45;
+Marcenais;33620;33;863;Gauriaguet;10;53;63;1 correspondance;3;Aubie - Saint-Antoine (20 min), Cavignac (15 min);2383;31;;1;1;0;0;0;0;0;0;0;232;103;1362;;12;49;19;0;;45;
+Paillet;33550;33;1175;Portets;15;48;63;1 correspondance;2;Beautiran (20 min), Podensac (15 min), Cérons (15 min);2000;63;2064;24;1;0;0;0;0;2;1;0;197;94;333;122;6;20;27;28;;50;
+Saint-Genès-de-Fronsac;33240;33;994;Gauriaguet;10;53;63;1 correspondance;3;Saint-André-de-Cubzac (20 min), Aubie - Saint-Antoine (20 min), Cavignac (20 min);2529;45;;0;1;0;0;1;1;0;0;0;269;108;1354;;15;24;15;0;;45;
+Tabanac;33550;33;1083;Portets;15;48;63;1 correspondance;2;Beautiran (20 min);2746;57;;0;1;0;0;0;0;2;0;0;273;102;1392;;4;30;22;36;;50;
+Béguey;33410;33;1308;Podensac;10;54;64;1 correspondance;2;Cérons (10 min);2040;76;;1;1;0;2;0;0;0;0;0;192;90;498;;11;9;25;45;;45;
+Cadillac-sur-Garonne;33410;33;2670;Podensac;10;54;64;1 correspondance;2;Cérons (10 min);2156;100;2274;34;2;2;0;1;2;6;3;1;181;84;356;113;11;8;25;50;;45;
+Cavignac;33620;33;2372;Cavignac;5;59;64;1 correspondance;3;Aubie - Saint-Antoine (15 min), Saint-André-de-Cubzac (20 min), Gauriaguet (15 min);2020;126;1932;90;1;0;3;2;4;7;2;1;198;88;637;88;7;30;19;0;;45;
+Galgon;33133;33;3144;Libourne;20;44;64;direct;5;Gauriaguet (20 min);2179;176;1858;38;2;0;1;0;3;3;1;0;203;95;926;83;20;22;20;0;;50;
+Illats;33720;33;1413;Podensac;10;54;64;1 correspondance;2;Saint-Médard-d'Eyrans (20 min), Beautiran (20 min), Cérons (15 min);2258;66;;0;1;0;0;0;0;0;0;1;234;105;1157;;10;69;22;36;;40;
+Les Artigues-de-Lussac;33570;33;1119;Libourne;20;44;64;direct;5;Coutras (15 min), Saint-Émilion (20 min);1925;43;;0;1;0;0;1;1;0;0;0;198;107;1293;;26;23;17;0;;60;
+Lussac;33570;33;1151;Libourne;20;44;64;direct;5;Saint-Émilion (15 min), Coutras (20 min);1545;54;;1;1;1;0;1;1;3;1;0;175;101;1128;;23;15;13;0;;60;
+Margaux-Cantenac;33460;33;2845;Macau;15;49;64;direct;2;Ludon-Médoc (20 min);2601;194;2471;6;2;0;0;0;1;10;1;1;231;93;556;159;5;21;16;24;;45;
+Morcenx-la-Nouvelle;40110;40;5022;Morcenx;5;59;64;direct;3;;1988;318;1566;12;6;1;2;1;3;7;2;0;165;83;859;93;0;79;4;21;34;75;
+Rions;33410;33;1470;Podensac;10;54;64;1 correspondance;2;Cérons (10 min), Portets (20 min);1857;77;;0;1;0;0;1;0;1;0;0;159;88;270;;8;19;28;31;;50;
+Saint-Michel-de-Rieufret;33720;33;868;Podensac;10;54;64;1 correspondance;2;Portets (15 min), Beautiran (20 min), Cérons (15 min);2860;38;;0;1;0;0;0;0;0;0;0;255;94;961;;5;90;20;1;;45;
+Savignac-de-l'Isle;33910;33;612;Libourne;20;44;64;direct;5;Coutras (20 min);2216;29;;0;1;0;0;0;0;0;0;0;256;113;1493;;22;11;22;0;;55;
+Vérac;33240;33;883;Libourne;20;44;64;direct;5;Saint-André-de-Cubzac (20 min), Aubie - Saint-Antoine (20 min), Gauriaguet (20 min);1995;40;;0;1;1;0;1;0;0;0;0;210;105;1545;;19;21;15;0;;45;
+Bourg;33710;33;2244;Saint-André-de-Cubzac;20;45;65;1 correspondance;4;;1700;143;1833;10;1;1;1;0;4;6;1;0;160;92;601;106;13;5;10;0;;50;
+Lansac;33710;33;663;Saint-André-de-Cubzac;20;45;65;1 correspondance;4;;1585;33;;0;1;0;0;0;0;0;0;0;192;120;1506;;16;9;13;0;;50;
+Onesse-Laharie;40110;40;1079;Labouheyre;20;45;65;direct;3;Morcenx (20 min);2585;64;;3;2;0;0;0;0;1;1;0;218;94;1065;;3;82;17;20;21;70;
+Pugnac;33710;33;2453;Saint-André-de-Cubzac;20;45;65;1 correspondance;4;Aubie - Saint-Antoine (20 min), Gauriaguet (20 min), Cavignac (20 min);2167;106;;1;2;0;1;2;3;4;1;1;212;97;1244;;12;17;15;0;;45;
+Périssac;33240;33;1184;Saint-André-de-Cubzac;20;45;65;1 correspondance;4;Gauriaguet (15 min), Aubie - Saint-Antoine (20 min), Cavignac (20 min);2365;58;;0;1;0;0;0;0;0;0;0;236;98;1300;;16;26;17;0;;45;
+Trensacq;40630;40;284;Labouheyre;20;45;65;direct;3;;2231;14;;0;1;0;0;0;0;0;0;0;228;101;3782;;0;88;20;0;;70;
+Abzac;33230;33;2048;Coutras;10;56;66;direct;4;;1633;112;;0;1;0;0;1;3;0;1;0;144;91;924;;24;24;18;0;;55;
+Branne;33420;33;1296;Saint-Émilion;10;56;66;1 correspondance;3;;2098;60;1812;6;1;1;0;0;1;3;1;1;220;100;600;;25;25;14;0;;50;
+Guîtres;33230;33;1631;Coutras;10;56;66;direct;4;;1631;111;;3;2;1;0;1;1;2;2;0;154;94;490;93;20;23;23;0;;60;
+Sablons;33910;33;1314;Coutras;10;56;66;direct;4;;1808;63;;0;1;0;0;0;1;0;0;0;171;90;1433;;20;22;23;0;;65;
+Saint-Christophe-des-Bardes;33330;33;386;Saint-Émilion;10;56;66;1 correspondance;3;Libourne (20 min);2326;16;;0;1;0;0;1;0;0;0;0;212;113;1034;;28;6;12;0;;55;
+Saint-Pey-d'Armens;33330;33;187;Saint-Émilion;10;56;66;1 correspondance;3;Libourne (20 min);1732;6;;0;0;0;0;0;1;0;0;1;187;117;1101;;29;1;9;0;;55;
+Saint-Étienne-de-Lisse;33330;33;180;Saint-Émilion;10;56;66;1 correspondance;3;;1734;8;;3;1;0;0;0;0;0;0;0;214;130;1275;;26;4;9;3;;55;
+Sainte-Terre;33350;33;1883;Saint-Émilion;10;56;66;1 correspondance;3;;2084;114;;0;1;0;0;0;1;2;1;0;219;110;1295;;30;6;9;0;;60;
+Barsac;33720;33;2058;Cérons;10;58;68;1 correspondance;4;Podensac (15 min);1815;129;2039;12;1;0;1;1;1;4;1;0;173;97;503;105;13;16;22;69;;45;
+Cambes;33880;33;1897;Portets;20;48;68;1 correspondance;2;;3085;84;2155;11;2;0;1;0;1;1;1;0;310;100;847;124;4;30;19;38;;40;
+Capian;33550;33;809;Portets;20;48;68;1 correspondance;2;Podensac (20 min), Cérons (20 min);2536;37;;0;1;0;0;1;0;0;0;0;260;90;862;;9;33;27;16;;50;
+Loupiac;33410;33;1093;Cérons;10;58;68;1 correspondance;4;Podensac (15 min);2025;46;;1;1;0;0;0;1;0;0;0;229;102;1124;;13;16;23;60;;50;
+Madirac;33670;33;307;Portets;20;48;68;1 correspondance;2;;3020;11;;0;1;0;0;0;0;0;0;1;302;96;532;;8;63;19;41;;45;
+Saint-Caprais-de-Bordeaux;33880;33;3450;Portets;20;48;68;1 correspondance;2;;3078;170;2521;24;2;0;1;0;1;4;1;2;297;94;771;122;6;31;18;56;;40;
+Saint-Genès-de-Lombaud;33670;33;394;Portets;20;48;68;1 correspondance;2;;2778;17;;0;1;0;0;0;0;0;0;0;378;130;2190;;8;36;21;34;;50;
+Villenave-de-Rions;33550;33;374;Portets;20;48;68;1 correspondance;2;Cérons (15 min), Podensac (20 min);1870;15;;4;1;0;0;0;0;0;0;0;198;105;1102;;8;26;28;22;;55;
+Cardan;33410;33;510;Podensac;15;54;69;1 correspondance;2;Cérons (15 min);2299;26;;0;1;0;0;0;0;0;0;1;233;100;947;;10;23;29;20;;50;
+Laroque;33410;33;285;Podensac;15;54;69;1 correspondance;2;Cérons (15 min);;;;;0;0;0;0;0;0;0;0;;;;;12;23;26;35;;50;
+Laruscade;33620;33;2811;Cavignac;10;59;69;1 correspondance;3;Gauriaguet (15 min), Aubie - Saint-Antoine (20 min);2004;130;1283;8;1;0;2;0;1;0;1;0;205;101;1280;120;6;63;22;0;;45;
+Omet;33410;33;280;Podensac;15;54;69;1 correspondance;2;Cérons (15 min);1474;10;;0;0;0;0;0;0;0;0;0;123;116;1265;;14;17;25;39;;50;
+Preignac;33210;33;2135;Podensac;15;54;69;1 correspondance;2;Cérons (15 min);1796;142;;4;1;0;0;2;2;10;1;1;182;100;588;125;16;28;19;77;;45;
+Saint-Mariens;33620;33;1639;Cavignac;10;59;69;1 correspondance;3;Gauriaguet (15 min), Aubie - Saint-Antoine (20 min);2043;71;1747;5;1;0;0;0;1;1;0;0;188;95;1064;;5;24;21;0;;45;
+Saint-Yzan-de-Soudiac;33920;33;2586;Aubie - Saint-Antoine;20;49;69;1 correspondance;3;Cavignac (15 min), Gauriaguet (20 min);2009;125;1825;39;1;1;0;0;2;0;1;1;200;99;900;86;3;63;23;0;;50;
+Soussans;33460;33;1719;Macau;20;49;69;direct;2;;2516;104;;2;1;0;0;0;0;0;0;0;245;100;788;;6;26;18;17;39;45;
+Tizac-de-Lapouyade;33620;33;477;Aubie - Saint-Antoine;20;49;69;1 correspondance;3;Gauriaguet (20 min), Cavignac (20 min);2121;32;;0;1;0;0;0;0;0;0;0;220;108;2211;;11;47;22;2;;50;
+Bayas;33230;33;453;Coutras;15;56;71;direct;4;;1688;32;;0;1;0;0;0;0;0;0;0;162;100;3386;;17;48;26;0;;60;
+Cabara;33420;33;526;Saint-Émilion;15;56;71;1 correspondance;3;;2250;32;;0;1;0;0;0;0;0;0;0;210;106;1050;;27;13;12;0;;55;
+Guillac;33420;33;181;Saint-Émilion;15;56;71;1 correspondance;3;;2247;11;;0;0;0;0;0;0;1;0;0;275;110;1557;;22;8;17;7;;50;
+Lagorce;33230;33;1575;Coutras;15;56;71;direct;4;;1721;83;;0;1;0;0;1;2;0;0;0;175;101;2087;;18;62;24;0;;60;
+Les Peintures;33230;33;1620;Coutras;15;56;71;direct;4;;1611;96;;0;1;0;0;1;1;0;0;0;153;97;1417;;19;20;19;0;;65;
+Lugaignac;33420;33;433;Saint-Émilion;15;56;71;1 correspondance;3;;2225;20;;0;0;0;0;0;0;0;0;0;230;105;1885;;24;15;15;3;;55;
+Puisseguin;33570;33;834;Saint-Émilion;15;56;71;1 correspondance;3;;1500;51;;0;1;0;0;2;1;1;1;0;150;103;930;;23;18;11;3;;60;
+Saint-Aubin-de-Branne;33420;33;381;Saint-Émilion;15;56;71;1 correspondance;3;;2218;21;;0;1;0;0;0;0;0;0;0;264;110;2816;;25;19;13;7;;55;
+Saint-Denis-de-Pile;33910;33;5955;Coutras;15;56;71;direct;4;;2054;258;1704;31;2;0;1;1;2;4;1;1;211;99;1211;90;23;18;22;0;;55;
+Saint-Genès-de-Castillon;33350;33;361;Saint-Émilion;15;56;71;1 correspondance;3;;2412;20;;0;1;0;0;1;0;0;0;0;268;128;1962;;23;23;9;9;;60;
+Saint-Jean-de-Blaignac;33420;33;445;Saint-Émilion;15;56;71;1 correspondance;3;;2188;21;1639;6;1;0;0;0;0;0;0;0;180;95;1180;50;27;23;11;6;;60;
+Saint-Magne-de-Castillon;33350;33;2165;Saint-Émilion;15;56;71;1 correspondance;3;;2000;131;;0;1;0;1;0;2;5;0;1;185;100;1158;;26;6;6;11;;60;
+Saint-Martin-de-Laye;33910;33;540;Coutras;15;56;71;direct;4;Gauriaguet (20 min);2004;33;;0;1;0;0;0;0;0;0;0;190;98;1814;;18;37;25;0;;55;
+Sainte-Colombe;33350;33;423;Saint-Émilion;15;56;71;1 correspondance;3;;1934;20;;0;1;0;0;0;0;0;0;0;187;108;1624;;24;8;7;8;;65;
+Donzac;33410;33;122;Cérons;15;58;73;1 correspondance;4;Podensac (20 min);2046;6;;0;0;0;0;0;0;0;0;0;133;68;847;;15;33;25;36;;55;
+Escoussans;33760;33;273;Cérons;15;58;73;1 correspondance;4;Podensac (20 min);1864;6;;0;0;0;0;0;0;0;0;0;192;114;2813;;14;21;26;3;;55;
+Gabarnac;33410;33;363;Cérons;15;58;73;1 correspondance;4;Podensac (20 min);1581;9;;0;0;0;0;0;0;0;0;0;185;102;5506;;16;26;21;63;;50;
+Maransin;33230;33;1063;Gauriaguet;20;53;73;1 correspondance;3;Coutras (20 min), Cavignac (20 min);1675;48;;0;1;0;0;1;0;2;1;0;156;97;2153;;13;51;24;2;;55;
+Monprimblanc;33410;33;276;Cérons;15;58;73;1 correspondance;4;Podensac (20 min);1742;13;;0;0;0;0;0;0;0;0;0;183;108;1753;;16;32;22;50;;55;
+Saint-Ciers-d'Abzac;33910;33;1614;Gauriaguet;20;53;73;1 correspondance;3;Coutras (20 min);1832;79;;0;1;0;0;0;1;0;0;0;200;104;1922;;16;29;21;0;;50;
+Saint-Maixant;33490;33;2057;Cérons;15;58;73;1 correspondance;4;Podensac (20 min);2221;120;;1;2;1;1;0;2;1;0;0;220;95;855;;18;10;17;81;;50;
+Saint-Martin-du-Bois;33910;33;845;Gauriaguet;20;53;73;1 correspondance;3;Coutras (20 min);1995;36;;0;1;0;0;0;0;0;0;0;193;108;1770;;17;27;21;0;;55;
+Saint-Vivien-de-Blaye;33920;33;358;Gauriaguet;20;53;73;1 correspondance;3;Cavignac (20 min);1684;13;;0;0;0;0;0;0;0;0;0;208;120;1912;;12;25;17;0;;50;
+Sainte-Croix-du-Mont;33410;33;838;Cérons;15;58;73;1 correspondance;4;Podensac (20 min);1727;39;;2;1;0;0;0;0;0;0;0;165;101;705;;16;16;19;79;;50;
+Bedenac;17210;17;699;Cavignac;15;59;74;1 correspondance;3;Gauriaguet (20 min);1703;31;;0;1;0;0;0;0;0;0;0;163;110;1628;;5;82;27;0;;50;
+Bommes;33210;33;459;Podensac;20;54;74;1 correspondance;2;Cérons (20 min);1976;29;;0;1;0;0;0;0;0;0;0;188;84;794;;12;13;19;51;;50;
+Budos;33720;33;823;Podensac;20;54;74;1 correspondance;2;;1961;45;;1;1;0;0;0;0;0;0;0;221;116;1736;;11;75;17;46;;50;
+Bussac-Forêt;17210;17;1074;Cavignac;15;59;74;1 correspondance;3;;1702;58;;2;2;0;0;1;1;3;0;0;189;100;1920;;0;77;24;6;;55;
+Civrac-de-Blaye;33920;33;795;Cavignac;15;59;74;1 correspondance;3;Gauriaguet (20 min);1917;51;;0;1;0;0;0;0;0;0;0;190;100;1398;;7;26;19;0;;50;
+Fargues;33210;33;1655;Podensac;20;54;74;1 correspondance;2;;2303;95;;0;1;0;0;0;0;0;0;0;235;102;1098;;13;55;14;60;;45;
+Landiras;33720;33;2310;Podensac;20;54;74;1 correspondance;2;Cérons (20 min);2267;129;2352;6;1;0;1;2;2;1;1;0;245;103;1048;194;7;85;17;23;;45;
+Langon;33210;33;7674;Podensac;20;54;74;1 correspondance;2;Cérons (20 min);2152;305;2019;260;3;3;9;8;13;15;3;2;190;90;447;95;16;20;14;75;;45;
+Lapouyade;33620;33;550;Cavignac;15;59;74;1 correspondance;3;Gauriaguet (20 min), Coutras (20 min);1800;27;;1;1;0;0;0;0;1;0;0;190;106;1827;;11;71;24;2;;50;
+Porte-de-Benauge;33760;33;602;Podensac;20;54;74;1 correspondance;2;Cérons (20 min);1908;25;;0;2;0;0;1;0;0;0;0;228;110;1586;;16;34;25;8;;55;
+Pujols-sur-Ciron;33210;33;945;Podensac;20;54;74;1 correspondance;2;Cérons (20 min);2189;57;;0;1;0;0;0;0;0;0;0;230;102;822;;12;49;20;45;;45;
+Saint-Pierre-de-Bat;33760;33;281;Podensac;20;54;74;1 correspondance;2;Cérons (20 min);2107;12;;0;1;0;0;0;0;0;0;0;254;122;2452;;17;20;25;11;;55;
+Saint-Savin;33920;33;3582;Cavignac;15;59;74;1 correspondance;3;;1997;174;1725;19;2;0;1;0;2;1;1;0;182;94;986;70;5;50;22;0;;55;
+Soulignac;33760;33;409;Podensac;20;54;74;1 correspondance;2;Cérons (20 min);1602;27;;0;1;0;0;0;0;0;0;0;175;119;3539;;13;25;26;6;;55;
+Toulenne;33210;33;2881;Podensac;20;54;74;1 correspondance;2;Cérons (20 min);2174;151;1879;20;1;0;0;1;2;3;1;1;180;86;654;99;16;13;15;74;;45;
+Bellefond;33760;33;213;Saint-Émilion;20;56;76;1 correspondance;3;;2417;9;;0;0;0;0;0;0;0;0;0;257;92;3093;;23;24;15;14;;60;
+Belvès-de-Castillon;33350;33;327;Saint-Émilion;20;56;76;1 correspondance;3;;1500;11;;0;1;0;0;0;0;0;0;0;120;85;1294;;22;27;6;19;;65;
+Blésignac;33670;33;313;Saint-Émilion;20;56;76;1 correspondance;3;;2011;13;;0;0;0;0;0;0;0;0;0;205;110;2212;;17;22;21;13;;55;
+Bonzac;33910;33;805;Coutras;20;56;76;direct;4;;2003;31;;0;1;0;0;0;0;0;0;0;261;109;1559;;21;24;24;0;;55;
+Castillon-la-Bataille;33350;33;3344;Saint-Émilion;20;56;76;1 correspondance;3;;1128;200;1365;58;2;1;2;1;4;3;4;0;125;92;283;59;25;17;4;24;;65;
+Cercoux;17270;17;1302;Coutras;20;56;76;direct;4;;1561;82;;0;1;0;0;1;1;0;1;1;155;104;2778;;13;65;30;0;;60;
+Chamadelle;33230;33;725;Coutras;20;56;76;direct;4;;1440;38;;0;1;0;0;1;0;0;0;0;172;105;2312;;15;62;21;0;;70;
+Civrac-sur-Dordogne;33350;33;206;Saint-Émilion;20;56;76;1 correspondance;3;;1310;13;;0;1;0;0;0;0;0;0;0;184;110;1359;;28;9;6;13;;65;
+Courpiac;33760;33;121;Saint-Émilion;20;56;76;1 correspondance;3;;1757;5;;0;0;0;0;0;1;0;0;0;;;;;22;11;16;12;;60;
+Daignac;33420;33;473;Saint-Émilion;20;56;76;1 correspondance;3;;1919;18;;0;1;0;0;0;0;0;0;0;200;100;1395;;19;22;20;8;;50;
+Dardenac;33420;33;98;Saint-Émilion;20;56;76;1 correspondance;3;;1000;7;;0;0;0;0;0;0;0;0;0;160;144;980;;19;26;19;11;;55;
+Faleyras;33760;33;430;Saint-Émilion;20;56;76;1 correspondance;3;;2450;16;;0;1;0;0;0;0;0;0;0;287;115;2036;;19;26;19;13;;55;
+Gardegan-et-Tourtirac;33350;33;274;Saint-Émilion;20;56;76;1 correspondance;3;;2322;15;;0;1;0;0;0;0;0;0;0;204;96;3186;;20;35;8;22;;65;
+Jugazan;33420;33;272;Saint-Émilion;20;56;76;1 correspondance;3;;2229;16;;0;0;0;0;0;0;0;0;0;266;130;1825;;25;17;13;14;;60;
+La Clotte;17360;17;708;Coutras;20;56;76;direct;4;;1450;44;;0;1;0;0;0;0;0;0;0;160;98;3320;;16;61;26;0;;65;
+Le Fieu;33230;33;505;Coutras;20;56;76;direct;4;;1607;32;;0;0;0;0;0;0;0;0;0;146;86;2923;;16;48;15;1;;65;
+Mouliets-et-Villemartin;33350;33;1041;Saint-Émilion;20;56;76;1 correspondance;3;;1727;57;;1;1;0;0;0;0;0;0;0;177;100;2282;;24;8;2;49;;65;
+Mérignas;33350;33;295;Saint-Émilion;20;56;76;1 correspondance;3;;1458;14;;0;0;0;0;0;0;0;0;0;163;128;1289;;30;18;8;24;;70;
+Naujan-et-Postiac;33420;33;599;Saint-Émilion;20;56;76;1 correspondance;3;;1999;22;;0;1;0;0;1;0;0;0;0;229;116;2328;;23;21;15;13;;55;
+Petit-Palais-et-Cornemps;33570;33;740;Saint-Émilion;20;56;76;1 correspondance;3;Coutras (20 min);1686;36;;0;1;0;0;0;0;0;0;0;172;102;2178;;20;37;12;0;;60;
+Pujols;33350;33;524;Saint-Émilion;20;56;76;1 correspondance;3;;1306;29;;0;1;0;0;1;0;1;0;0;180;107;1990;;27;13;3;44;;65;
+Rauzan;33420;33;1247;Saint-Émilion;20;56;76;1 correspondance;3;;2032;80;;4;1;1;0;1;3;5;1;1;174;97;930;;27;17;11;18;;65;
+Romagne;33760;33;483;Saint-Émilion;20;56;76;1 correspondance;3;;2111;26;;0;1;0;0;0;0;0;0;0;235;106;1775;;21;29;17;13;;60;
+Saint-Cibard;33570;33;188;Saint-Émilion;20;56;76;1 correspondance;3;;1477;9;;0;0;0;0;0;0;0;0;0;172;104;1772;;18;13;7;13;;70;
+Saint-Martin-de-Coux;17360;17;444;Coutras;20;56;76;direct;4;;1341;40;;0;1;0;0;0;1;0;0;0;145;102;2953;;11;56;24;0;;70;
+Saint-Médard-de-Guizières;33230;33;2438;Coutras;20;56;76;direct;4;;1645;184;1360;5;2;1;1;0;4;3;1;0;145;88;693;;18;17;13;0;;60;
+Saint-Pey-de-Castets;33350;33;588;Saint-Émilion;20;56;76;1 correspondance;3;;1942;37;;0;1;0;0;0;1;0;0;0;165;96;1988;;29;11;5;26;;70;
+Saint-Philippe-d'Aiguilhe;33350;33;376;Saint-Émilion;20;56;76;1 correspondance;3;;1822;21;;0;1;0;0;0;1;0;0;0;200;118;1895;;20;18;9;15;;65;
+Saint-Sauveur-de-Puynormand;33660;33;369;Coutras;20;56;76;direct;4;;1797;15;;0;1;0;0;0;0;0;0;0;165;105;1870;;17;51;11;0;;60;
+Saint-Vincent-de-Pertignas;33420;33;331;Saint-Émilion;20;56;76;1 correspondance;3;;1933;19;;1;0;0;0;0;0;0;0;0;179;111;1910;;29;15;9;9;;65;
+Sainte-Florence;33350;33;146;Saint-Émilion;20;56;76;1 correspondance;3;;1393;6;;0;0;0;0;0;0;0;0;0;190;155;3165;;30;13;7;9;;65;
+Ladaux;33760;33;190;Cérons;20;58;78;1 correspondance;4;;1836;8;;0;0;0;0;0;0;0;0;0;218;126;1890;;16;11;23;0;;60;
+Mourens;33410;33;392;Cérons;20;58;78;1 correspondance;4;;1765;17;;0;1;0;0;1;0;0;0;0;205;125;1621;;19;11;23;15;;60;
+Saint-Germain-de-Grave;33490;33;144;Cérons;20;58;78;1 correspondance;4;;2021;5;;0;0;0;0;0;0;0;0;0;148;112;2595;;19;33;21;32;;55;
+Semens;33490;33;206;Cérons;20;58;78;1 correspondance;4;;2218;14;;0;0;0;0;0;0;1;0;0;235;109;1868;;18;41;20;55;;55;
+Verdelais;33490;33;1045;Cérons;20;58;78;1 correspondance;4;;2021;72;;4;1;0;0;1;2;1;1;0;205;100;1139;;19;23;17;78;;50;
+Arengosse;40110;40;711;Morcenx;20;59;79;direct;3;;2000;25;;0;2;0;0;1;0;1;0;0;220;106;1668;;3;92;5;5;;90;
+Chepniers;17210;17;697;Cavignac;20;59;79;1 correspondance;3;;1222;51;;0;1;0;0;1;0;0;0;0;125;101;2300;;7;60;17;25;;55;
+Clérac;17270;17;1074;Cavignac;20;59;79;1 correspondance;3;;1344;59;;0;1;0;0;1;1;0;0;0;152;103;1698;;10;71;25;2;;55;
+Montlieu-la-Garde;17210;17;1310;Cavignac;20;59;79;1 correspondance;3;;1144;83;;0;2;1;0;1;2;2;1;0;121;96;1040;;9;52;18;29;;55;
+Orignolles;17210;17;698;Cavignac;20;59;79;1 correspondance;3;;1510;28;;0;1;0;0;0;0;0;0;0;154;95;2340;;10;38;20;25;;60;
+Pouillac;17210;17;294;Cavignac;20;59;79;1 correspondance;3;;1292;9;;0;1;0;0;1;0;0;0;0;101;113;1897;;9;21;16;34;;55;
+Rion-des-Landes;40370;40;3142;Morcenx;20;59;79;direct;3;;2004;175;1733;16;2;1;2;1;3;2;1;1;200;102;1251;74;4;83;6;1;35;75;
+Saint-Christoly-de-Blaye;33920;33;1879;Cavignac;20;59;79;1 correspondance;3;;1638;94;;0;1;0;0;1;1;3;1;1;175;100;1254;;10;43;20;0;;55;

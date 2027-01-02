@@ -1,354 +1,354 @@
-﻿Commune;Code postal;Département;Habitants;Gare conseillée;Voiture (min max);Gare vers Clermont-Ferrand (min);Voiture + train (min max);Trajet;Départs utiles le matin;Autres gares à 20 min ou moins;Prix médian maison (€/m²);Ventes de maisons;Prix médian appartement (€/m²);Ventes d'appartements;Écoles;Collèges;Supermarchés;Épiceries et supérettes;Boulangeries;Médecins généralistes;Pharmacies;Crèches
-Gerzat;63360;63;10335;Gerzat;5;6;11;direct;5;Aulnat Aéroport (15 min), Riom - Châtel-Guyon (20 min), Sarliève - Cournon (20 min), Pont-du-Château (20 min);2241;343;1847;248;7;1;4;3;9;5;3;2
-Aulnat;63510;63;4139;Aulnat Aéroport;5;8;13;direct;5;Gerzat (20 min), Pont-du-Château (15 min), Sarliève - Cournon (20 min), Le Cendre - Orcet (20 min), Vertaizon (20 min);2104;158;2450;31;2;0;0;1;4;4;1;0
-Riom;63200;63;18820;Riom - Châtel-Guyon;5;9;14;direct;11;Gerzat (20 min), Pontmort (15 min), Aubiat (20 min);2241;602;1746;508;8;4;3;12;12;18;6;4
-Chamalières;63400;63;17509;Royat - Chamalières;5;10;15;direct;2;Durtol - Nohanent (15 min);3521;268;2377;1748;8;2;3;6;12;23;7;7
-Royat;63130;63;4479;Royat - Chamalières;5;10;15;direct;2;Durtol - Nohanent (15 min);2719;149;2197;374;2;0;0;3;1;7;1;2
-Ménétrol;63200;63;1640;Gerzat;10;6;16;direct;5;Riom - Châtel-Guyon (10 min), Aulnat Aéroport (20 min), Pontmort (15 min);2234;57;;1;1;0;2;0;2;6;1;0
-Saint-Beauzire;63360;63;2210;Gerzat;10;6;16;direct;5;Riom - Châtel-Guyon (15 min), Aulnat Aéroport (20 min), Pontmort (20 min);2250;117;2138;6;2;0;0;3;1;3;1;2
-Le Cendre;63670;63;5415;Le Cendre - Orcet;5;12;17;direct;7;Sarliève - Cournon (10 min), Les Martres-de-Veyre (10 min), Aulnat Aéroport (20 min), Pont-du-Château (20 min), Vic-le-Comte (20 min), Parent - Coudes - Champeix (20 min);2272;253;2427;40;4;0;2;1;4;12;2;1
-Malintrat;63510;63;1151;Aulnat Aéroport;10;8;18;direct;5;Gerzat (15 min), Pont-du-Château (15 min), Sarliève - Cournon (20 min);2074;49;;0;1;0;0;0;0;0;0;0
-Cournon-d'Auvergne;63800;63;19951;Sarliève - Cournon;10;9;19;direct;6;Le Cendre - Orcet (15 min), Pont-du-Château (15 min), Aulnat Aéroport (20 min), Vic-le-Comte (20 min), Les Martres-de-Veyre (20 min), Vertaizon (20 min);2393;765;2191;419;8;2;4;3;7;19;8;7
-Mozac;63200;63;3957;Riom - Châtel-Guyon;10;9;19;direct;11;Gerzat (20 min), Pontmort (15 min), Volvic (20 min);2380;205;2090;7;2;0;1;5;4;4;1;1
-Pérignat-lès-Sarliève;63170;63;2872;Sarliève - Cournon;10;9;19;direct;6;Aulnat Aéroport (15 min), Le Cendre - Orcet (15 min), Gerzat (20 min), Les Martres-de-Veyre (15 min), Pont-du-Château (20 min), Vic-le-Comte (20 min), Parent - Coudes - Champeix (20 min);2640;133;2719;18;2;0;1;1;1;10;1;1
-Durtol;63830;63;1914;Durtol - Nohanent;5;15;20;direct;2;Royat - Chamalières (15 min), Volvic (20 min);2611;95;1656;6;1;0;0;1;1;8;1;0
-Chappes;63720;63;1607;Gerzat;15;6;21;direct;5;Riom - Châtel-Guyon (15 min), Pontmort (20 min);2422;70;;0;1;0;0;1;1;0;0;0
-Cébazat;63118;63;8953;Gerzat;15;6;21;direct;5;Durtol - Nohanent (15 min), Riom - Châtel-Guyon (20 min), Volvic (20 min);2379;333;2331;80;5;0;3;2;5;8;2;4
-Lussat;63360;63;949;Gerzat;15;6;21;direct;5;Aulnat Aéroport (20 min), Riom - Châtel-Guyon (20 min), Pont-du-Château (20 min), Pontmort (20 min);2085;47;;0;1;0;0;0;1;0;0;0
-Les Martres-de-Veyre;63730;63;3826;Les Martres-de-Veyre;5;17;22;direct;8;Vic-le-Comte (10 min), Le Cendre - Orcet (15 min), Sarliève - Cournon (20 min), Parent - Coudes - Champeix (20 min);2158;221;1600;19;2;1;1;2;1;7;1;1
-Orcet;63670;63;2897;Le Cendre - Orcet;10;12;22;direct;7;Sarliève - Cournon (15 min), Vic-le-Comte (15 min), Aulnat Aéroport (20 min), Les Martres-de-Veyre (15 min), Parent - Coudes - Champeix (15 min);2375;161;;3;2;0;0;1;2;1;1;1
-Pérignat-sur-Allier;63800;63;1506;Le Cendre - Orcet;10;12;22;direct;7;Sarliève - Cournon (15 min), Pont-du-Château (15 min), Vic-le-Comte (15 min), Les Martres-de-Veyre (15 min), Vertaizon (20 min);2181;71;;3;1;0;1;0;3;2;1;0
-Le Cheix-sur-Morge;63200;63;695;Pontmort;5;18;23;direct;3;Gerzat (20 min), Aubiat (10 min), Riom - Châtel-Guyon (20 min), Aigueperse (10 min);2027;35;;0;1;0;0;0;1;0;1;0
-Pessat-Villeneuve;63200;63;745;Pontmort;5;18;23;direct;3;Riom - Châtel-Guyon (15 min), Gerzat (20 min), Aubiat (15 min), Aigueperse (20 min);2432;32;;0;1;0;0;1;0;0;0;0
-Varennes-sur-Morge;63720;63;429;Pontmort;5;18;23;direct;3;Riom - Châtel-Guyon (20 min), Aubiat (15 min), Aigueperse (15 min);2017;35;;1;0;0;0;0;0;0;0;0
-Aubière;63170;63;10459;Sarliève - Cournon;15;9;24;direct;6;Aulnat Aéroport (20 min), Royat - Chamalières (20 min), Le Cendre - Orcet (20 min), Les Martres-de-Veyre (20 min);2570;392;2322;201;5;2;1;4;11;9;3;4
-Châtel-Guyon;63140;63;6299;Riom - Châtel-Guyon;15;9;24;direct;11;Pontmort (20 min);2174;317;1933;280;4;1;1;2;3;8;3;1
-Clerlande;63720;63;637;Riom - Châtel-Guyon;15;9;24;direct;11;Pontmort (10 min), Gerzat (20 min), Aubiat (15 min), Aigueperse (20 min);2379;33;;0;1;0;0;0;0;0;0;0
-Ennezat;63720;63;2748;Riom - Châtel-Guyon;15;9;24;direct;11;Gerzat (20 min), Pontmort (15 min);2382;95;;4;2;0;1;0;3;5;1;1
-Enval;63530;63;1596;Riom - Châtel-Guyon;15;9;24;direct;11;Pontmort (20 min), Volvic (15 min);2295;63;;3;1;0;1;0;1;0;1;0
-La Roche-Blanche;63670;63;3311;Sarliève - Cournon;15;9;24;direct;6;Le Cendre - Orcet (15 min), Aulnat Aéroport (20 min), Les Martres-de-Veyre (15 min), Vic-le-Comte (20 min), Parent - Coudes - Champeix (20 min);2385;119;;3;2;0;1;3;2;4;1;1
-Le Crest;63450;63;1300;Sarliève - Cournon;15;9;24;direct;6;Le Cendre - Orcet (20 min), Vic-le-Comte (20 min), Les Martres-de-Veyre (20 min), Parent - Coudes - Champeix (20 min);2250;68;;0;1;0;0;0;1;0;0;0
-Lempdes;63370;63;8709;Pont-du-Château;10;14;24;direct;5;Aulnat Aéroport (15 min), Le Cendre - Orcet (15 min), Sarliève - Cournon (20 min), Vertaizon (20 min);2338;328;2028;112;6;1;3;4;8;5;3;3
-Marsat;63200;63;1426;Riom - Châtel-Guyon;15;9;24;direct;11;Gerzat (20 min), Pontmort (20 min), Volvic (15 min);2131;98;;3;1;0;0;0;0;0;0;0
-Montpeyroux;63114;63;330;Sarliève - Cournon;15;9;24;direct;6;Parent - Coudes - Champeix (10 min), Vic-le-Comte (15 min), Le Cendre - Orcet (20 min), Les Martres-de-Veyre (20 min), Issoire (20 min), Le Breuil-sur-Couze (20 min);2371;22;;0;0;0;0;1;0;0;0;0
-Mur-sur-Allier;63111;63;3111;Pont-du-Château;10;14;24;direct;5;Le Cendre - Orcet (15 min), Aulnat Aéroport (20 min), Sarliève - Cournon (20 min), Vertaizon (15 min), Vic-le-Comte (20 min), Les Martres-de-Veyre (20 min);1926;197;;1;3;0;0;1;2;2;1;0
-Plauzat;63730;63;1641;Sarliève - Cournon;15;9;24;direct;6;Vic-le-Comte (15 min), Le Cendre - Orcet (20 min), Parent - Coudes - Champeix (15 min), Les Martres-de-Veyre (20 min), Issoire (20 min);1877;80;;3;1;0;0;1;4;3;0;1
-Pont-du-Château;63430;63;12412;Pont-du-Château;10;14;24;direct;5;Aulnat Aéroport (20 min), Vertaizon (15 min);2353;613;2031;34;7;2;4;3;4;13;4;4
-Saint-Bonnet-près-Riom;63200;63;2110;Riom - Châtel-Guyon;15;9;24;direct;11;Pontmort (10 min), Gerzat (20 min), Aubiat (20 min), Aigueperse (20 min);2114;107;;4;2;0;0;1;2;6;1;0
-Vertaizon;63910;63;3527;Vertaizon;5;19;24;direct;5;Pont-du-Château (15 min), Lezoux (20 min);2096;205;1645;11;2;0;0;2;1;3;1;1
-Veyre-Monton;63960;63;3721;Sarliève - Cournon;15;9;24;direct;6;Les Martres-de-Veyre (10 min), Le Cendre - Orcet (15 min), Vic-le-Comte (15 min), Aulnat Aéroport (20 min), Parent - Coudes - Champeix (15 min);2434;199;1824;6;2;0;2;1;2;4;1;0
-Yssac-la-Tourette;63200;63;396;Riom - Châtel-Guyon;15;9;24;direct;11;Pontmort (15 min), Aubiat (20 min);2080;21;;0;1;0;0;0;0;0;0;0
-Authezat;63114;63;661;Vic-le-Comte;10;15;25;direct;10;Sarliève - Cournon (15 min), Parent - Coudes - Champeix (10 min), Le Cendre - Orcet (20 min), Les Martres-de-Veyre (20 min), Issoire (20 min), Le Breuil-sur-Couze (20 min);1502;27;;0;1;0;0;0;0;0;0;1
-Beaumont;63110;63;10728;Royat - Chamalières;15;10;25;direct;2;Aulnat Aéroport (20 min), Sarliève - Cournon (20 min), Le Cendre - Orcet (20 min);2705;299;2152;412;3;1;5;1;3;14;4;6
-Ceyrat;63122;63;6592;Royat - Chamalières;15;10;25;direct;2;Sarliève - Cournon (20 min);2740;303;2762;49;4;1;1;2;5;6;2;2
-Corent;63730;63;799;Vic-le-Comte;10;15;25;direct;10;Les Martres-de-Veyre (10 min), Sarliève - Cournon (20 min), Le Cendre - Orcet (20 min), Parent - Coudes - Champeix (20 min);2015;52;;2;1;0;0;0;0;0;0;0
-La Sauvetat;63730;63;737;Vic-le-Comte;10;15;25;direct;10;Sarliève - Cournon (15 min), Le Cendre - Orcet (15 min), Parent - Coudes - Champeix (15 min), Les Martres-de-Veyre (20 min), Issoire (20 min);1903;46;;1;1;0;0;0;0;0;0;0
-Nohanent;63830;63;2203;Durtol - Nohanent;10;15;25;direct;2;Royat - Chamalières (20 min), Volvic (15 min);2294;88;1718;8;1;0;0;1;1;3;1;1
-Orcines;63870;63;3609;Durtol - Nohanent;10;15;25;direct;2;Royat - Chamalières (15 min), Volvic (20 min);2525;136;;4;2;1;1;1;5;3;1;1
-Saint-Maurice;63270;63;968;Vic-le-Comte;10;15;25;direct;10;Les Martres-de-Veyre (15 min), Le Cendre - Orcet (20 min), Parent - Coudes - Champeix (20 min);2051;65;;0;1;0;0;0;0;0;0;0
-Sayat;63530;63;2529;Durtol - Nohanent;10;15;25;direct;2;Royat - Chamalières (20 min), Volvic (15 min);2612;112;;2;3;0;0;0;1;3;1;1
-Vic-le-Comte;63270;63;5396;Vic-le-Comte;10;15;25;direct;10;Parent - Coudes - Champeix (10 min), Les Martres-de-Veyre (15 min);2237;297;1822;17;4;1;2;2;3;8;2;1
-Blanzat;63112;63;3709;Gerzat;20;6;26;direct;5;Durtol - Nohanent (15 min), Volvic (15 min);2333;153;1911;7;2;0;1;1;1;6;2;1
-Chavaroux;63720;63;529;Gerzat;20;6;26;direct;5;Pont-du-Château (20 min), Vertaizon (20 min);2109;26;;1;0;0;0;1;0;0;0;0
-Châteaugay;63119;63;3189;Gerzat;20;6;26;direct;5;Durtol - Nohanent (15 min), Riom - Châtel-Guyon (20 min), Volvic (15 min);2169;134;1910;17;2;0;0;1;1;2;1;0
-Combronde;63460;63;2138;Gerzat;20;6;26;direct;5;Riom - Châtel-Guyon (20 min), Aubiat (15 min), Pontmort (20 min), Aigueperse (20 min);1816;165;;4;2;0;1;0;3;4;2;1
-Entraigues;63720;63;734;Gerzat;20;6;26;direct;5;Riom - Châtel-Guyon (20 min), Pontmort (15 min);1989;36;;1;1;0;0;0;1;0;0;1
-Les Martres-d'Artière;63430;63;2252;Gerzat;20;6;26;direct;5;Pont-du-Château (15 min), Vertaizon (20 min);2369;81;;0;2;0;0;1;2;1;0;0
-Coudes;63114;63;1225;Parent - Coudes - Champeix;5;22;27;direct;6;Sarliève - Cournon (15 min), Vic-le-Comte (15 min), Le Cendre - Orcet (20 min), Les Martres-de-Veyre (20 min), Issoire (15 min), Le Breuil-sur-Couze (20 min);1855;87;;2;1;0;0;1;1;2;1;0
-La Roche-Noire;63800;63;631;Les Martres-de-Veyre;10;17;27;direct;8;Le Cendre - Orcet (15 min), Vic-le-Comte (15 min), Sarliève - Cournon (20 min), Pont-du-Château (20 min);2438;47;;1;1;0;0;0;0;0;0;0
-Mirefleurs;63730;63;2373;Les Martres-de-Veyre;10;17;27;direct;8;Le Cendre - Orcet (15 min), Vic-le-Comte (15 min), Sarliève - Cournon (20 min), Pont-du-Château (20 min);2391;125;;3;2;0;0;0;1;3;1;0
-Parent;63270;63;879;Parent - Coudes - Champeix;5;22;27;direct;6;Vic-le-Comte (15 min), Sarliève - Cournon (20 min), Les Martres-de-Veyre (20 min), Issoire (20 min);1932;62;;0;1;0;0;0;2;0;0;0
-Saint-Bonnet-lès-Allier;63800;63;409;Le Cendre - Orcet;15;12;27;direct;7;Pont-du-Château (15 min), Sarliève - Cournon (20 min), Vertaizon (15 min), Vic-le-Comte (20 min), Les Martres-de-Veyre (20 min);1994;17;;0;1;0;0;0;0;0;0;0
-Chambaron sur Morge;63200;63;1766;Pontmort;10;18;28;direct;3;Aubiat (10 min), Riom - Châtel-Guyon (20 min), Aigueperse (15 min);2366;75;;0;3;0;0;0;0;0;0;1
-Davayat;63200;63;666;Pontmort;10;18;28;direct;3;Gerzat (20 min), Riom - Châtel-Guyon (20 min), Aubiat (20 min), Aigueperse (20 min);2092;34;;0;1;0;0;0;0;1;0;1
-Martres-sur-Morge;63720;63;758;Pontmort;10;18;28;direct;3;Riom - Châtel-Guyon (20 min), Aubiat (20 min), Aigueperse (20 min);2334;44;;0;1;0;0;0;0;0;0;0
-Artonne;63460;63;912;Aubiat;5;24;29;direct;2;Aigueperse (10 min), Pontmort (20 min);1447;40;;0;2;0;0;0;0;0;0;0
-Aubiat;63260;63;1023;Aubiat;5;24;29;direct;2;Pontmort (10 min), Riom - Châtel-Guyon (20 min), Aigueperse (10 min);1950;44;;0;2;0;0;1;0;0;0;0
-Beauregard-Vendon;63460;63;1328;Riom - Châtel-Guyon;20;9;29;direct;11;Pontmort (15 min), Aubiat (15 min), Aigueperse (20 min);2260;35;;0;1;0;0;0;0;0;0;0
-Beauregard-l'Évêque;63116;63;1586;Vertaizon;10;19;29;direct;5;Pont-du-Château (20 min), Lezoux (15 min);1873;68;;2;1;0;0;0;1;3;1;0
-Bouzel;63910;63;703;Vertaizon;10;19;29;direct;5;Pont-du-Château (20 min), Lezoux (15 min);2026;42;;1;1;0;0;0;1;1;0;0
-Chanonat;63450;63;1729;Sarliève - Cournon;20;9;29;direct;6;Le Cendre - Orcet (20 min), Les Martres-de-Veyre (20 min);2453;90;;3;1;0;0;0;0;2;0;0
-Chauriat;63117;63;1805;Vertaizon;10;19;29;direct;5;Pont-du-Château (15 min), Le Cendre - Orcet (20 min);1949;100;;0;1;0;0;0;1;2;1;0
-Gimeaux;63200;63;383;Riom - Châtel-Guyon;20;9;29;direct;11;Pontmort (15 min), Aubiat (20 min);2012;24;;0;1;0;0;0;0;0;0;0
-Lempty;63190;63;417;Vertaizon;10;19;29;direct;5;Pont-du-Château (20 min), Lezoux (15 min), Pont de Dore (20 min);1462;18;;0;1;0;0;0;0;0;0;0
-Moissat;63190;63;1253;Vertaizon;10;19;29;direct;5;Lezoux (10 min), Pont-du-Château (20 min), Pont de Dore (20 min);1826;76;;0;1;0;0;0;0;0;0;0
-Prompsat;63200;63;472;Riom - Châtel-Guyon;20;9;29;direct;11;Pontmort (20 min), Aubiat (20 min);2042;18;;0;1;0;0;0;0;0;0;0
-Romagnat;63540;63;7894;Sarliève - Cournon;20;9;29;direct;6;Royat - Chamalières (20 min), Le Cendre - Orcet (20 min);2446;328;1736;85;5;0;0;1;3;13;3;3
-Saint-Amant-Tallende;63450;63;1866;Sarliève - Cournon;20;9;29;direct;6;Vic-le-Comte (20 min), Les Martres-de-Veyre (20 min), Parent - Coudes - Champeix (20 min);2225;101;;2;2;0;0;1;3;5;2;1
-Saint-Georges-sur-Allier;63800;63;1395;Sarliève - Cournon;20;9;29;direct;6;Les Martres-de-Veyre (15 min), Le Cendre - Orcet (20 min), Pont-du-Château (20 min), Vic-le-Comte (20 min);2272;78;;0;1;0;0;0;0;0;0;0
-Saint-Ignat;63720;63;916;Riom - Châtel-Guyon;20;9;29;direct;11;Pontmort (15 min);1720;35;;0;1;0;0;0;0;0;0;0
-Saint-Laure;63350;63;716;Riom - Châtel-Guyon;20;9;29;direct;11;Pontmort (20 min);2070;41;;0;0;0;0;0;2;0;0;1
-Seychalles;63190;63;785;Vertaizon;10;19;29;direct;5;Pont-du-Château (20 min), Lezoux (15 min);2032;38;;1;1;0;0;1;0;0;0;0
-Surat;63720;63;611;Riom - Châtel-Guyon;20;9;29;direct;11;Pontmort (15 min), Aubiat (20 min), Aigueperse (20 min);2063;27;;2;1;0;0;0;0;0;0;0
-Tallende;63450;63;1619;Sarliève - Cournon;20;9;29;direct;6;Le Cendre - Orcet (20 min), Vic-le-Comte (20 min), Les Martres-de-Veyre (20 min), Parent - Coudes - Champeix (20 min);2660;59;;2;2;0;1;0;1;0;0;0
-Vassel;63910;63;295;Vertaizon;10;19;29;direct;5;Pont-du-Château (20 min), Lezoux (20 min);1865;12;;0;1;0;0;0;0;0;0;0
-Volvic;63530;63;4883;Riom - Châtel-Guyon;20;9;29;direct;11;Volvic (10 min), Durtol - Nohanent (20 min);2062;238;;3;4;2;0;1;2;9;1;1
-Busséol;63270;63;221;Vic-le-Comte;15;15;30;direct;10;Les Martres-de-Veyre (15 min), Le Cendre - Orcet (20 min), Parent - Coudes - Champeix (20 min);1578;11;;0;0;0;0;0;0;0;0;0
-Chanat-la-Mouteyre;63530;63;950;Durtol - Nohanent;15;15;30;direct;2;Volvic (10 min);2297;31;;0;3;0;0;0;1;0;0;0
-Laps;63270;63;601;Vic-le-Comte;15;15;30;direct;10;Les Martres-de-Veyre (20 min), Parent - Coudes - Champeix (20 min);1713;32;;0;1;0;0;0;0;0;0;0
-Malauzat;63200;63;1160;Durtol - Nohanent;15;15;30;direct;2;Volvic (10 min);2590;50;;1;1;0;0;0;1;0;0;1
-Pignols;63270;63;337;Vic-le-Comte;15;15;30;direct;10;Parent - Coudes - Champeix (15 min), Les Martres-de-Veyre (20 min);1677;14;;0;0;0;0;0;0;0;0;0
-Saint-Genès-Champanelle;63122;63;4066;Royat - Chamalières;20;10;30;direct;2;Durtol - Nohanent (20 min);2493;141;;1;2;0;0;0;1;2;1;2
-Chadeleuf;63320;63;427;Parent - Coudes - Champeix;10;22;32;direct;6;Sarliève - Cournon (20 min), Vic-le-Comte (20 min), Issoire (20 min);1606;18;;0;1;0;0;0;0;0;0;0
-Lezoux;63190;63;6528;Lezoux;5;27;32;direct;3;Vertaizon (15 min), Pont de Dore (15 min);2026;370;1356;7;3;1;1;2;4;6;2;2
-Neschers;63320;63;908;Parent - Coudes - Champeix;10;22;32;direct;6;Sarliève - Cournon (20 min), Vic-le-Comte (20 min), Issoire (20 min);1669;61;;0;1;0;0;0;0;0;0;0
-Saint-Yvoine;63500;63;553;Parent - Coudes - Champeix;10;22;32;direct;6;Sarliève - Cournon (20 min), Le Cendre - Orcet (20 min), Vic-le-Comte (20 min), Les Martres-de-Veyre (20 min), Issoire (15 min), Le Breuil-sur-Couze (20 min);1766;40;;0;1;0;0;0;0;0;0;0
-Sauvagnat-Sainte-Marthe;63500;63;460;Parent - Coudes - Champeix;10;22;32;direct;6;Vic-le-Comte (15 min), Sarliève - Cournon (20 min), Le Cendre - Orcet (20 min), Les Martres-de-Veyre (20 min), Issoire (15 min), Le Breuil-sur-Couze (20 min);1282;24;;0;1;0;0;0;0;0;0;0
-Yronde-et-Buron;63270;63;642;Parent - Coudes - Champeix;10;22;32;direct;6;Vic-le-Comte (15 min), Les Martres-de-Veyre (20 min), Issoire (20 min);1622;41;;0;1;0;0;0;0;0;0;0
-Aigueperse;63260;63;2665;Aigueperse;5;28;33;direct;3;Aubiat (15 min), Pontmort (20 min), Gannat (20 min);1665;121;1075;8;3;2;1;0;3;4;1;1
-Sardon;63260;63;303;Pontmort;15;18;33;direct;3;Aubiat (15 min), Aigueperse (15 min);1536;13;;0;0;0;0;0;0;0;0;0
-Thuret;63260;63;911;Pontmort;15;18;33;direct;3;Aubiat (15 min), Aigueperse (15 min);1809;36;;0;1;0;0;0;1;0;0;0
-Billom;63160;63;4805;Vertaizon;15;19;34;direct;5;Lezoux (20 min);1677;249;1193;17;3;2;2;0;6;5;2;1
-Chas;63160;63;361;Vertaizon;15;19;34;direct;5;Pont-du-Château (20 min), Lezoux (20 min);1551;13;;0;0;0;0;0;0;0;0;0
-Espirat;63160;63;416;Vertaizon;15;19;34;direct;5;Lezoux (20 min), Pont de Dore (20 min);1730;34;;0;1;0;0;0;0;0;0;0
-Glaine-Montaigut;63160;63;606;Vertaizon;15;19;34;direct;5;Lezoux (20 min), Pont de Dore (20 min);1679;30;;0;0;0;0;0;0;0;0;0
-Joze;63350;63;1183;Pont-du-Château;20;14;34;direct;5;Vertaizon (20 min), Lezoux (20 min);1797;57;;1;1;0;0;1;1;4;1;0
-Ravel;63190;63;739;Vertaizon;15;19;34;direct;5;Lezoux (15 min), Pont de Dore (20 min);1919;45;;0;1;0;0;2;1;0;0;0
-Reignat;63160;63;382;Vertaizon;15;19;34;direct;5;Lezoux (20 min), Pont de Dore (20 min);1342;22;;0;1;0;0;0;0;0;0;0
-Saint-Myon;63460;63;544;Aubiat;10;24;34;direct;2;Pontmort (15 min), Aigueperse (10 min);2054;24;;0;0;0;0;0;0;0;0;0
-Ludesse;63320;63;487;Vic-le-Comte;20;15;35;direct;10;Parent - Coudes - Champeix (20 min);1655;36;;0;1;0;0;0;0;0;0;0
-Saint-Julien-de-Coppel;63160;63;1281;Vic-le-Comte;20;15;35;direct;10;Vertaizon (20 min);1597;55;;1;1;0;0;0;0;0;0;0
-Saint-Sandoux;63450;63;992;Vic-le-Comte;20;15;35;direct;10;Les Martres-de-Veyre (20 min), Parent - Coudes - Champeix (20 min);2017;61;;0;1;0;0;1;0;0;0;0
-Sallèdes;63270;63;560;Vic-le-Comte;20;15;35;direct;10;Parent - Coudes - Champeix (20 min);1499;39;;0;1;0;0;0;0;0;0;0
-Vichy;03200;03;25115;Vichy;5;30;35;direct;7;;1845;767;1709;2809;10;3;6;32;27;28;12;5
-Bort-l'Étang;63190;63;727;Lezoux;10;27;37;direct;3;Vertaizon (20 min), Pont de Dore (15 min);1419;34;;0;2;0;0;0;0;0;0;0
-Champeix;63320;63;1422;Parent - Coudes - Champeix;15;22;37;direct;6;Vic-le-Comte (20 min);1300;81;1364;6;2;1;1;1;3;3;2;1
-Issoire;63500;63;15115;Issoire;5;32;37;direct;8;Parent - Coudes - Champeix (20 min), Le Breuil-sur-Couze (15 min);2100;542;1750;559;12;3;7;8;24;26;8;4
-Orbeil;63500;63;883;Parent - Coudes - Champeix;15;22;37;direct;6;Vic-le-Comte (20 min), Issoire (10 min), Le Breuil-sur-Couze (15 min), Arvant (20 min);2074;49;;0;1;0;0;0;0;0;0;0
-Pardines;63500;63;302;Parent - Coudes - Champeix;15;22;37;direct;6;Issoire (20 min);1190;9;;0;1;0;0;0;0;0;0;0
-Parentignat;63500;63;480;Parent - Coudes - Champeix;15;22;37;direct;6;Issoire (15 min), Le Breuil-sur-Couze (15 min), Arvant (20 min);1874;27;;0;1;0;0;0;1;0;0;1
-Saint-Babel;63500;63;948;Parent - Coudes - Champeix;15;22;37;direct;6;Vic-le-Comte (20 min), Issoire (20 min), Le Breuil-sur-Couze (20 min);1610;51;;0;1;0;0;2;1;0;0;0
-Saint-Jean-d'Heurs;63190;63;703;Lezoux;10;27;37;direct;3;Vertaizon (20 min), Pont de Dore (10 min);1693;20;;0;1;0;0;0;0;0;0;0
-Saint-Ours;63230;63;1708;Volvic;10;27;37;direct;2;;1600;66;2300;11;1;0;0;1;1;2;0;1
-Varennes-sur-Usson;63500;63;317;Parent - Coudes - Champeix;15;22;37;direct;6;Issoire (15 min), Le Breuil-sur-Couze (15 min);2308;11;;0;1;0;0;0;0;0;0;0
-Bussières-et-Pruns;63260;63;512;Aigueperse;10;28;38;direct;3;Aubiat (15 min), Pontmort (20 min), Gannat (20 min);1564;17;;0;0;0;0;0;0;0;0;0
-Chaptuzat;63260;63;485;Aigueperse;10;28;38;direct;3;Aubiat (15 min), Pontmort (20 min), Gannat (20 min);1426;19;;0;0;0;0;0;0;0;0;0
-Effiat;63260;63;1124;Aigueperse;10;28;38;direct;3;Aubiat (15 min), Pontmort (20 min), Gannat (20 min);1808;59;;0;1;0;0;1;0;0;0;0
-Montpensier;63260;63;465;Aigueperse;10;28;38;direct;3;Aubiat (15 min), Pontmort (20 min), Gannat (15 min);1824;24;;0;1;0;0;0;0;0;0;0
-Teilhède;63460;63;536;Pontmort;20;18;38;direct;3;Aubiat (20 min);1641;26;;0;1;0;0;0;0;0;0;0
-Vensat;63260;63;569;Aigueperse;10;28;38;direct;3;Pontmort (20 min), Aubiat (20 min), Gannat (15 min);1912;24;;0;1;0;0;0;0;0;0;0
-Culhat;63350;63;1182;Vertaizon;20;19;39;direct;5;Lezoux (20 min);1602;64;;0;1;0;0;1;0;0;0;0
-Jozerand;63460;63;553;Aubiat;15;24;39;direct;2;Aigueperse (20 min);1832;28;;0;1;0;0;0;0;0;0;0
-Mauzun;63160;63;140;Vertaizon;20;19;39;direct;5;;1274;10;;0;0;0;0;0;0;0;0;0
-Montmorin;63160;63;731;Vertaizon;20;19;39;direct;5;;1741;36;;0;1;0;0;0;0;0;0;0
-Neuville;63160;63;373;Vertaizon;20;19;39;direct;5;Lezoux (20 min), Pont de Dore (20 min);1602;21;;0;0;0;0;0;0;0;0;0
-Saint-Agoulin;63260;63;310;Aubiat;15;24;39;direct;2;Aigueperse (15 min), Gannat (20 min);1693;23;;0;1;0;0;0;1;0;0;0
-Égliseneuve-près-Billom;63160;63;937;Vertaizon;20;19;39;direct;5;;1879;51;;0;2;1;0;0;0;0;0;0
-Abrest;03200;03;2915;Vichy;10;30;40;direct;7;;1693;183;;3;1;0;0;1;1;2;1;0
-Bellerive-sur-Allier;03700;03;8943;Vichy;10;30;40;direct;7;;1911;500;1711;159;4;1;3;3;8;8;4;2
-Cusset;03300;03;13316;Vichy;10;30;40;direct;7;;1559;601;1282;408;6;2;3;5;10;13;5;2
-Gannat;03800;03;5610;Gannat;5;36;41;direct;3;Aigueperse (20 min), Saint-Bonnet-de-Rochefort (15 min);1386;351;1052;25;4;2;5;1;10;7;3;1
-Peschadoires;63920;63;2104;Pont de Dore;5;36;41;direct;3;Lezoux (15 min), Thiers (20 min);1667;104;1566;17;2;0;0;0;1;2;1;1
-Aulhat-Flat;63500;63;944;Parent - Coudes - Champeix;20;22;42;direct;6;Issoire (20 min), Le Breuil-sur-Couze (20 min);1625;38;;0;2;0;0;0;0;0;0;0
-Bergonne;63500;63;329;Parent - Coudes - Champeix;20;22;42;direct;6;Issoire (15 min), Le Breuil-sur-Couze (15 min), Arvant (20 min);1846;9;;0;1;0;0;0;0;0;0;0
-Brenat;63500;63;629;Parent - Coudes - Champeix;20;22;42;direct;6;Issoire (15 min), Le Breuil-sur-Couze (20 min);1852;25;;0;1;0;0;0;0;0;0;0
-Charbonnier-les-Mines;63340;63;930;Parent - Coudes - Champeix;20;22;42;direct;6;Le Breuil-sur-Couze (10 min), Issoire (20 min), Brassac-les-Mines - Sainte-Florine (10 min), Arvant (15 min);1374;55;;0;1;0;0;1;1;0;0;0
-Charbonnières-les-Varennes;63410;63;1935;Volvic;15;27;42;direct;2;;2000;87;;0;2;0;0;0;1;0;0;1
-Le Broc;63500;63;623;Parent - Coudes - Champeix;20;22;42;direct;6;Le Breuil-sur-Couze (10 min), Issoire (15 min), Arvant (15 min), Brassac-les-Mines - Sainte-Florine (20 min);1633;44;;1;1;0;0;1;1;0;0;0
-Les Deux-Rives;63320;63;825;Parent - Coudes - Champeix;20;22;42;direct;6;Issoire (20 min);1673;51;;0;2;0;0;1;1;0;0;0
-Les Pradeaux;63500;63;351;Parent - Coudes - Champeix;20;22;42;direct;6;Le Breuil-sur-Couze (15 min), Issoire (20 min);1502;14;;0;1;0;0;0;0;0;0;0
-Meilhaud;63320;63;507;Parent - Coudes - Champeix;20;22;42;direct;6;Issoire (20 min);1519;24;;0;1;0;0;0;0;0;0;0
-Nonette-Orsonnette;63340;63;625;Parent - Coudes - Champeix;20;22;42;direct;6;Le Breuil-sur-Couze (10 min), Issoire (20 min), Brassac-les-Mines - Sainte-Florine (20 min), Arvant (20 min);1352;35;;0;0;0;0;0;1;0;0;0
-Orléat;63190;63;2242;Lezoux;15;27;42;direct;3;Pont de Dore (15 min);2126;110;;0;1;0;0;1;1;2;1;1
-Perrier;63500;63;925;Parent - Coudes - Champeix;20;22;42;direct;6;Issoire (15 min);1884;79;;1;1;0;0;0;1;1;1;0
-Pulvérières;63230;63;419;Volvic;15;27;42;direct;2;;1638;16;;0;1;0;0;0;0;0;0;0
-Saint-Germain-Lembron;63340;63;2031;Parent - Coudes - Champeix;20;22;42;direct;6;Le Breuil-sur-Couze (10 min), Issoire (20 min), Brassac-les-Mines - Sainte-Florine (20 min), Arvant (20 min);1250;90;;0;2;1;1;1;2;5;1;1
-Saint-Martin-des-Plains;63570;63;178;Parent - Coudes - Champeix;20;22;42;direct;6;Le Breuil-sur-Couze (15 min), Issoire (20 min), Brassac-les-Mines - Sainte-Florine (20 min);1443;14;;0;0;0;0;0;1;0;0;0
-Saint-Rémy-de-Chargnat;63500;63;631;Parent - Coudes - Champeix;20;22;42;direct;6;Issoire (20 min), Le Breuil-sur-Couze (20 min);1737;22;;0;1;0;0;0;1;0;0;0
-Saint-Vincent;63320;63;417;Parent - Coudes - Champeix;20;22;42;direct;6;;1325;24;;1;1;0;0;0;0;0;0;0
-Sermentizon;63120;63;605;Lezoux;15;27;42;direct;3;Pont de Dore (15 min);776;27;;0;0;0;0;0;0;0;0;0
-Usson;63490;63;286;Parent - Coudes - Champeix;20;22;42;direct;6;Issoire (20 min), Le Breuil-sur-Couze (20 min);1996;17;;0;0;0;0;0;0;0;0;0
-Bas-et-Lezat;63310;63;352;Aigueperse;15;28;43;direct;3;Aubiat (20 min);1569;13;;1;0;0;0;0;0;0;0;0
-Charmes;03800;03;369;Aigueperse;15;28;43;direct;3;Gannat (10 min);1772;20;;0;0;0;0;0;0;0;0;0
-Saint-Clément-de-Régnat;63310;63;516;Aigueperse;15;28;43;direct;3;Aubiat (20 min);1726;35;;0;1;0;0;0;0;0;0;0
-Saint-Genès-du-Retz;63260;63;471;Aigueperse;15;28;43;direct;3;Aubiat (20 min), Gannat (15 min);1453;24;;0;1;0;0;0;0;0;0;0
-Champs;63440;63;441;Aubiat;20;24;44;direct;2;Aigueperse (20 min), Gannat (20 min);1471;28;;0;1;0;0;1;0;0;0;0
-Le Breuil-sur-Couze;63340;63;1028;Le Breuil-sur-Couze;5;39;44;direct;3;Parent - Coudes - Champeix (20 min), Issoire (20 min), Brassac-les-Mines - Sainte-Florine (15 min), Arvant (15 min);1396;56;;1;1;0;0;0;1;0;0;0
-Montcel;63460;63;550;Aubiat;20;24;44;direct;2;;1588;27;;0;1;0;0;0;0;0;0;0
-Saint-Germain-des-Fossés;03260;03;3579;Saint-Germain-des-Fossés;5;39;44;direct;6;;1288;207;818;27;3;1;0;0;5;6;2;1
-Saint-Hilaire-la-Croix;63440;63;374;Aubiat;20;24;44;direct;2;;1314;27;;0;1;0;0;0;0;0;0;0
-Saint-Pardoux;63440;63;428;Aubiat;20;24;44;direct;2;;1208;20;;0;1;0;0;1;1;1;0;1
-Saint-Priest-d'Andelot;03800;03;146;Aubiat;20;24;44;direct;2;Aigueperse (20 min), Gannat (15 min);1189;17;;0;0;0;0;0;0;0;0;0
-Charmeil;03110;03;947;Vichy;15;30;45;direct;7;Saint-Germain-des-Fossés (20 min);1979;61;;0;1;0;2;2;1;0;0;1
-Creuzier-le-Vieux;03300;03;3205;Vichy;15;30;45;direct;7;Saint-Germain-des-Fossés (15 min);1818;167;1709;23;2;0;0;2;1;3;1;1
-Le Vernet;03200;03;1919;Vichy;15;30;45;direct;7;;1734;87;;0;1;0;0;1;2;0;1;0
-Bègues;03800;03;232;Gannat;10;36;46;direct;3;Saint-Bonnet-de-Rochefort (10 min);1148;17;;0;0;0;0;0;0;0;0;0
-Mazerier;03800;03;317;Gannat;10;36;46;direct;3;Saint-Bonnet-de-Rochefort (10 min);1705;16;;0;0;0;0;0;0;0;0;0
-Monteignet-sur-l'Andelot;03800;03;266;Gannat;10;36;46;direct;3;Saint-Bonnet-de-Rochefort (20 min);1329;18;;0;1;0;0;0;0;0;0;0
-Néronde-sur-Dore;63120;63;483;Pont de Dore;10;36;46;direct;3;Lezoux (20 min);1782;25;;0;0;0;0;0;0;0;0;0
-Poëzat;03800;03;152;Gannat;10;36;46;direct;3;Aigueperse (20 min);1667;11;;0;0;0;0;0;0;0;0;0
-Antoingt;63340;63;413;Issoire;15;32;47;direct;8;Le Breuil-sur-Couze (20 min);1648;27;;0;1;0;0;0;1;0;0;0
-Bongheat;63160;63;465;Lezoux;20;27;47;direct;3;Pont de Dore (20 min);1735;21;;0;1;0;0;0;0;0;0;0
-Bromont-Lamothe;63230;63;1032;Volvic;20;27;47;direct;2;;1411;40;;0;1;0;0;1;1;2;0;0
-Bulhon;63350;63;607;Lezoux;20;27;47;direct;3;Pont de Dore (15 min);1961;17;;0;0;0;0;0;0;0;0;0
-Chapdes-Beaufort;63230;63;1140;Volvic;20;27;47;direct;2;;1434;54;;0;2;0;0;0;1;0;0;0
-Loubeyrat;63410;63;1437;Volvic;20;27;47;direct;2;;2209;56;;0;1;0;0;0;1;0;0;1
-Pontgibaud;63230;63;715;Volvic;20;27;47;direct;2;;1312;41;;0;1;1;1;1;3;7;1;0
-Solignat;63500;63;510;Issoire;15;32;47;direct;8;Le Breuil-sur-Couze (20 min);1364;25;;0;1;0;0;0;0;0;0;0
-Biozat;03800;03;933;Aigueperse;20;28;48;direct;3;Gannat (15 min);1676;45;;0;1;0;0;0;0;0;0;0
-Brugheas;03700;03;1564;Aigueperse;20;28;48;direct;3;Vichy (20 min);1697;92;;1;1;0;0;0;0;0;0;0
-Saint-André-le-Coq;63310;63;578;Aigueperse;20;28;48;direct;3;;1591;23;;0;1;0;0;0;0;0;0;0
-Serbannes;03700;03;854;Aigueperse;20;28;48;direct;3;Vichy (20 min), Gannat (20 min);1875;51;;0;1;0;0;0;0;0;0;0
-Villeneuve-les-Cerfs;63310;63;514;Aigueperse;20;28;48;direct;3;;1579;24;;0;0;0;0;0;0;0;0;0
-Auzat-la-Combelle;63570;63;1956;Le Breuil-sur-Couze;10;39;49;direct;3;Brassac-les-Mines - Sainte-Florine (15 min), Arvant (20 min);1220;201;;2;2;0;0;1;2;0;1;0
-Beaulieu;63570;63;473;Le Breuil-sur-Couze;10;39;49;direct;3;Brassac-les-Mines - Sainte-Florine (15 min), Arvant (15 min);1235;34;;0;1;0;0;0;0;0;0;0
-Billy;03260;03;817;Saint-Germain-des-Fossés;10;39;49;direct;6;Varennes-sur-Allier (20 min);1174;68;;0;1;0;0;1;1;0;0;0
-Creuzier-le-Neuf;03300;03;1225;Saint-Germain-des-Fossés;10;39;49;direct;6;Vichy (20 min);1600;65;;0;1;0;0;1;0;0;0;0
-Lempdes-sur-Allagnon;43410;43;1293;Le Breuil-sur-Couze;10;39;49;direct;3;Arvant (10 min), Brassac-les-Mines - Sainte-Florine (15 min);1094;85;;0;1;0;0;1;2;4;1;0
-Marcenat;03260;03;386;Saint-Germain-des-Fossés;10;39;49;direct;6;Varennes-sur-Allier (20 min);1565;21;;0;1;0;0;0;0;0;0;0
-Saint-Félix;03260;03;279;Saint-Germain-des-Fossés;10;39;49;direct;6;;1425;10;;0;1;0;0;0;0;0;0;0
-Seuillet;03260;03;479;Saint-Germain-des-Fossés;10;39;49;direct;6;;1370;19;;0;1;0;0;0;0;0;0;0
-Vichel;63340;63;327;Le Breuil-sur-Couze;10;39;49;direct;3;Brassac-les-Mines - Sainte-Florine (15 min), Arvant (15 min);1024;19;;0;0;0;0;0;0;0;0;0
-Bost;03300;03;183;Vichy;20;30;50;direct;7;Saint-Germain-des-Fossés (15 min);814;9;;0;0;0;0;0;0;0;0;0
-Hauterive;03270;03;1186;Vichy;20;30;50;direct;7;;1770;70;1289;25;1;0;0;0;1;0;0;0
-Saint-Bonnet-de-Rochefort;03800;03;713;Saint-Bonnet-de-Rochefort;5;45;50;direct;2;Gannat (20 min), Bellenaves (15 min);1291;44;;0;1;0;0;1;1;0;0;0
-Saint-Rémy-en-Rollat;03110;03;1774;Vichy;20;30;50;direct;7;Saint-Germain-des-Fossés (15 min);1677;104;;0;1;0;0;1;1;0;1;0
-Saint-Yorre;03270;03;2641;Vichy;20;30;50;direct;7;;1456;157;;2;2;1;1;2;2;4;1;0
-Cognat-Lyonne;03110;03;706;Gannat;15;36;51;direct;3;;1716;44;;0;1;0;0;1;0;0;0;0
-Dorat;63300;63;719;Pont de Dore;15;36;51;direct;3;Thiers (15 min);1465;30;;0;1;0;0;0;1;0;0;0
-Escurolles;03110;03;804;Gannat;15;36;51;direct;3;;1203;43;;0;1;0;0;1;1;1;0;0
-Saulzet;03800;03;396;Gannat;15;36;51;direct;3;Saint-Bonnet-de-Rochefort (15 min);1507;21;;0;1;0;0;0;0;0;0;0
-Ébreuil;03450;03;1306;Gannat;15;36;51;direct;3;Saint-Bonnet-de-Rochefort (10 min), Bellenaves (20 min);1201;72;;2;1;0;0;1;2;4;2;0
-Thiers;63300;63;11637;Thiers;5;47;52;direct;3;Pont de Dore (20 min);982;563;721;163;9;2;7;3;9;9;5;1
-Varennes-sur-Allier;03150;03;3549;Varennes-sur-Allier;5;47;52;direct;5;;1167;191;641;62;3;1;2;2;4;4;2;1
-Vodable;63500;63;194;Issoire;20;32;52;direct;8;;853;9;;0;0;0;0;0;0;0;0;0
-Brassac-les-Mines;63570;63;3412;Brassac-les-Mines - Sainte-Florine;5;48;53;direct;4;Le Breuil-sur-Couze (15 min), Arvant (15 min);1311;258;588;7;2;1;2;1;3;6;1;0
-Boudes;63340;63;260;Le Breuil-sur-Couze;15;39;54;direct;3;;868;29;;0;1;0;0;0;0;0;0;0
-Chalus;63340;63;177;Le Breuil-sur-Couze;15;39;54;direct;3;Arvant (20 min);1453;10;;0;0;0;0;0;0;0;0;0
-Chambezon;43410;43;125;Le Breuil-sur-Couze;15;39;54;direct;3;Arvant (15 min), Brassac-les-Mines - Sainte-Florine (20 min);506;7;;0;0;0;0;0;1;0;0;0
-Collanges;63340;63;157;Le Breuil-sur-Couze;15;39;54;direct;3;Arvant (20 min);854;11;;0;0;0;0;0;0;0;0;0
-Espalem;43450;43;329;Le Breuil-sur-Couze;15;39;54;direct;3;Arvant (10 min);1724;13;;1;1;0;0;0;0;0;0;0
-Gignat;63340;63;257;Le Breuil-sur-Couze;15;39;54;direct;3;Issoire (20 min), Arvant (20 min);1170;8;;0;0;0;0;0;0;0;0;0
-Jumeaux;63570;63;559;Le Breuil-sur-Couze;15;39;54;direct;3;Brassac-les-Mines - Sainte-Florine (10 min), Arvant (20 min);609;59;;1;2;0;0;0;1;0;1;0
-Lamontgie;63570;63;643;Le Breuil-sur-Couze;15;39;54;direct;3;Brassac-les-Mines - Sainte-Florine (15 min);870;49;;0;1;0;0;1;0;0;0;0
-Lorlanges;43360;43;425;Le Breuil-sur-Couze;15;39;54;direct;3;Arvant (10 min), Brassac-les-Mines - Sainte-Florine (20 min);1584;25;;0;1;0;0;0;0;0;0;0
-Madriat;63340;63;136;Le Breuil-sur-Couze;15;39;54;direct;3;;748;7;;0;0;0;0;0;0;0;0;0
-Magnet;03260;03;1053;Saint-Germain-des-Fossés;15;39;54;direct;6;;1523;53;;0;1;0;0;2;1;0;0;0
-Mareugheol;63340;63;215;Le Breuil-sur-Couze;15;39;54;direct;3;Issoire (20 min);1474;16;;0;0;0;0;0;0;0;0;0
-Moriat;63340;63;392;Le Breuil-sur-Couze;15;39;54;direct;3;Brassac-les-Mines - Sainte-Florine (15 min), Arvant (15 min);1464;23;;1;0;0;0;0;0;0;0;0
-Saint-Gervazy;63340;63;340;Le Breuil-sur-Couze;15;39;54;direct;3;Brassac-les-Mines - Sainte-Florine (20 min), Arvant (20 min);1454;27;;0;0;0;0;0;0;0;0;0
-Saint-Gérand-le-Puy;03150;03;963;Saint-Germain-des-Fossés;15;39;54;direct;6;Varennes-sur-Allier (20 min);829;74;;0;2;0;0;3;1;1;1;0
-Saint-Géron;43360;43;243;Le Breuil-sur-Couze;15;39;54;direct;3;Arvant (10 min), Brassac-les-Mines - Sainte-Florine (20 min);1392;14;;0;0;0;0;0;0;0;0;0
-Sainte-Florine;43250;43;3283;Le Breuil-sur-Couze;15;39;54;direct;3;Brassac-les-Mines - Sainte-Florine (10 min), Arvant (10 min);1288;250;854;6;4;2;1;1;2;3;2;0
-Sanssat;03150;03;276;Saint-Germain-des-Fossés;15;39;54;direct;6;Varennes-sur-Allier (20 min);1215;19;;0;1;0;0;0;0;0;0;0
-Villeneuve;63340;63;135;Le Breuil-sur-Couze;15;39;54;direct;3;;1114;17;;0;0;0;0;0;0;0;0;0
-Bellenaves;03330;03;983;Saint-Bonnet-de-Rochefort;10;45;55;direct;2;Bellenaves (5 min);1017;101;;1;1;1;0;1;2;2;1;0
-Charroux;03140;03;335;Saint-Bonnet-de-Rochefort;10;45;55;direct;2;Bellenaves (15 min);1428;31;;1;1;0;0;2;1;0;0;0
-Naves;03330;03;146;Saint-Bonnet-de-Rochefort;10;45;55;direct;2;Bellenaves (15 min);1132;23;;0;0;0;0;0;0;0;0;0
-Sussat;03450;03;107;Saint-Bonnet-de-Rochefort;10;45;55;direct;2;Bellenaves (15 min);903;17;;0;0;0;0;0;0;0;0;0
-Taxat-Senat;03140;03;222;Saint-Bonnet-de-Rochefort;10;45;55;direct;2;Bellenaves (10 min);1167;11;;0;0;0;0;0;0;0;0;0
-Valignat;03330;03;64;Saint-Bonnet-de-Rochefort;10;45;55;direct;2;Bellenaves (10 min);1020;7;;0;0;0;0;0;0;0;0;0
-Vicq;03450;03;291;Saint-Bonnet-de-Rochefort;10;45;55;direct;2;Bellenaves (15 min);1190;31;;0;0;0;0;1;0;0;0;0
-Charnat;63290;63;207;Pont de Dore;20;36;56;direct;3;;691;10;;0;0;0;0;0;0;0;0;0
-Courpière;63120;63;4166;Pont de Dore;20;36;56;direct;3;;1240;210;581;22;3;2;3;0;4;2;2;0
-Crevant-Laveine;63350;63;967;Pont de Dore;20;36;56;direct;3;;1224;43;;1;1;0;0;0;1;0;0;0
-Escoutoux;63300;63;1369;Pont de Dore;20;36;56;direct;3;Thiers (20 min);1471;51;;0;1;0;0;0;1;0;0;0
-Espinasse-Vozelle;03110;03;995;Gannat;20;36;56;direct;3;;1623;56;;0;1;0;0;0;0;0;0;0
-Jenzat;03800;03;517;Gannat;20;36;56;direct;3;Saint-Bonnet-de-Rochefort (15 min), Bellenaves (20 min);1231;49;;0;1;0;0;1;0;0;0;0
-Le Mayet-d'École;03800;03;304;Gannat;20;36;56;direct;3;Saint-Bonnet-de-Rochefort (20 min);1084;23;;0;1;0;0;0;0;0;0;0
-Noalhat;63290;63;228;Pont de Dore;20;36;56;direct;3;;1547;10;;0;0;0;0;0;0;0;0;0
-Paslières;63290;63;1491;Pont de Dore;20;36;56;direct;3;Thiers (20 min);1348;74;;0;1;0;0;0;0;0;0;0
-Saint-Germain-de-Salles;03140;03;434;Gannat;20;36;56;direct;3;Saint-Bonnet-de-Rochefort (15 min), Bellenaves (20 min);1194;43;;0;1;0;0;0;2;0;0;0
-Saint-Pont;03110;03;689;Gannat;20;36;56;direct;3;;1467;30;;0;1;0;0;0;0;0;0;0
-Saint-Quintin-sur-Sioule;63440;63;387;Gannat;20;36;56;direct;3;Saint-Bonnet-de-Rochefort (15 min);1300;29;;0;1;0;0;0;0;0;0;0
-Vinzelles;63350;63;373;Pont de Dore;20;36;56;direct;3;;1572;16;;0;0;0;0;0;0;0;0;0
-Saint-Loup;03150;03;575;Varennes-sur-Allier;10;47;57;direct;5;Bessay-sur-Allier (15 min);1057;38;;0;1;0;0;0;0;0;0;0
-Bournoncle-Saint-Pierre;43360;43;1075;Arvant;5;53;58;direct;4;Le Breuil-sur-Couze (15 min), Brassac-les-Mines - Sainte-Florine (20 min);1114;45;;2;1;0;0;1;0;1;1;0
-Frugerès-les-Mines;43250;43;548;Arvant;5;53;58;direct;4;Le Breuil-sur-Couze (15 min), Brassac-les-Mines - Sainte-Florine (15 min);1338;48;;2;1;0;0;0;0;0;0;0
-Vergongheon;43360;43;1797;Arvant;5;53;58;direct;4;Le Breuil-sur-Couze (15 min), Brassac-les-Mines - Sainte-Florine (15 min);1468;108;;1;2;0;0;2;1;1;1;1
-Ardes;63420;63;592;Le Breuil-sur-Couze;20;39;59;direct;3;;550;39;;0;1;0;0;1;0;1;1;0
-Augnat;63340;63;183;Le Breuil-sur-Couze;20;39;59;direct;3;Arvant (20 min);1097;9;;0;1;0;0;0;0;0;0;0
-Bansat;63570;63;264;Le Breuil-sur-Couze;20;39;59;direct;3;Brassac-les-Mines - Sainte-Florine (20 min);1011;14;;0;0;0;0;0;0;0;0;0
-Beaumont;43100;43;268;Le Breuil-sur-Couze;20;39;59;direct;3;Arvant (15 min);1379;12;;0;0;0;0;0;0;0;0;0
-Billezois;03120;03;363;Saint-Germain-des-Fossés;20;39;59;direct;6;;1203;29;;0;1;0;0;1;0;0;0;0
-Créchy;03150;03;428;Saint-Germain-des-Fossés;20;39;59;direct;6;Varennes-sur-Allier (20 min);1011;16;;0;1;0;0;0;0;0;0;0
-Esteil;63570;63;54;Le Breuil-sur-Couze;20;39;59;direct;3;Brassac-les-Mines - Sainte-Florine (15 min);759;6;;0;0;0;0;0;0;0;0;0
-Grenier-Montgon;43450;43;112;Le Breuil-sur-Couze;20;39;59;direct;3;Arvant (15 min);622;9;;0;0;0;0;0;0;0;0;0
-Langy;03150;03;280;Saint-Germain-des-Fossés;20;39;59;direct;6;Varennes-sur-Allier (15 min);1111;10;;0;0;0;0;0;0;0;0;0
-Loriges;03500;03;350;Saint-Germain-des-Fossés;20;39;59;direct;6;Varennes-sur-Allier (15 min);960;15;;0;1;0;0;0;0;0;0;0
-Léotoing;43410;43;226;Le Breuil-sur-Couze;20;39;59;direct;3;Arvant (15 min);989;16;;0;0;0;0;0;0;0;0;0
-Massiac;15500;15;1796;Le Breuil-sur-Couze;20;39;59;direct;3;Arvant (15 min);1281;124;805;9;2;1;2;1;3;2;2;0
-Paray-sous-Briailles;03500;03;616;Saint-Germain-des-Fossés;20;39;59;direct;6;Varennes-sur-Allier (15 min);980;23;;0;1;0;0;0;0;0;0;0
-Périgny;03120;03;484;Saint-Germain-des-Fossés;20;39;59;direct;6;;1184;29;;0;1;0;0;0;0;0;0;0
-Rongères;03150;03;555;Saint-Germain-des-Fossés;20;39;59;direct;6;Varennes-sur-Allier (15 min);1250;23;;0;1;0;0;0;0;0;0;0
-Saint-Beauzire;43100;43;457;Le Breuil-sur-Couze;20;39;59;direct;3;Arvant (15 min);1240;14;;1;1;0;0;0;0;0;0;0
-Saint-Didier-la-Forêt;03110;03;399;Saint-Germain-des-Fossés;20;39;59;direct;6;Varennes-sur-Allier (20 min);1028;29;;0;0;0;0;0;0;0;0;0
-Saint-Hérent;63340;63;111;Le Breuil-sur-Couze;20;39;59;direct;3;;668;6;;0;0;0;0;0;1;0;0;0
-Saint-Étienne-de-Vicq;03300;03;523;Saint-Germain-des-Fossés;20;39;59;direct;6;;1485;25;;0;1;0;0;0;0;0;0;1
-Torsiac;43450;43;62;Le Breuil-sur-Couze;20;39;59;direct;3;Arvant (15 min);;;;;0;0;0;0;0;0;0;0
-Vézézoux;43390;43;635;Le Breuil-sur-Couze;20;39;59;direct;3;Brassac-les-Mines - Sainte-Florine (15 min), Arvant (15 min);1271;23;;0;1;0;0;0;0;0;0;0
-Chantelle;03140;03;1131;Saint-Bonnet-de-Rochefort;15;45;60;direct;2;Bellenaves (15 min);1000;97;;0;2;0;0;2;1;3;1;1
-Chezelle;03140;03;158;Saint-Bonnet-de-Rochefort;15;45;60;direct;2;Bellenaves (10 min);972;21;;0;0;0;0;0;0;0;0;0
-Ussel-d'Allier;03140;03;166;Saint-Bonnet-de-Rochefort;15;45;60;direct;2;Bellenaves (15 min);929;12;;0;0;0;0;0;0;0;0;0
-Veauce;03450;03;40;Saint-Bonnet-de-Rochefort;15;45;60;direct;2;Bellenaves (10 min);;;;;0;0;0;0;0;0;0;0
-Étroussat;03140;03;649;Saint-Bonnet-de-Rochefort;15;45;60;direct;2;Bellenaves (20 min);1047;57;;0;1;0;0;0;0;0;0;0
-Bessay-sur-Allier;03340;03;1382;Bessay-sur-Allier;5;56;61;direct;4;Varennes-sur-Allier (20 min);1172;77;;0;1;0;0;1;1;1;0;0
-Boucé;03150;03;507;Varennes-sur-Allier;15;47;62;direct;5;;1169;44;;0;1;0;0;0;1;0;0;0
-Contigny;03500;03;573;Varennes-sur-Allier;15;47;62;direct;5;Bessay-sur-Allier (20 min);1099;31;;0;1;0;0;0;0;0;0;0
-Montoldre;03150;03;590;Varennes-sur-Allier;15;47;62;direct;5;;1132;17;;1;1;0;0;0;0;0;0;0
-Saint-Gérand-de-Vaux;03340;03;408;Varennes-sur-Allier;15;47;62;direct;5;Bessay-sur-Allier (15 min);864;24;;0;1;0;0;1;0;0;0;0
-Saint-Rémy-sur-Durolle;63550;63;1746;Thiers;15;47;62;direct;3;;988;124;;3;1;0;0;4;1;2;1;0
-Auzon;43390;43;858;Brassac-les-Mines - Sainte-Florine;15;48;63;direct;4;Arvant (15 min);885;85;;0;1;0;0;0;0;2;1;0
-Cohade;43100;43;893;Arvant;10;53;63;direct;4;Le Breuil-sur-Couze (20 min), Brassac-les-Mines - Sainte-Florine (20 min);1629;42;;0;1;0;1;1;1;0;0;0
-Saint-Jean-Saint-Gervais;63570;63;126;Brassac-les-Mines - Sainte-Florine;15;48;63;direct;4;Arvant (20 min);729;9;;0;0;0;0;0;0;0;0;0
-Chirat-l'Église;03330;03;129;Bellenaves;10;54;64;direct;2;Saint-Bonnet-de-Rochefort (20 min);697;12;;0;0;0;0;0;0;0;0;0
-Coutansouze;03330;03;154;Bellenaves;10;54;64;direct;2;Saint-Bonnet-de-Rochefort (20 min);938;19;;0;0;0;0;0;0;0;0;0
-Monestier;03140;03;291;Bellenaves;10;54;64;direct;2;Saint-Bonnet-de-Rochefort (20 min);968;31;;0;0;0;0;0;0;0;0;0
-Barberier;03140;03;150;Saint-Bonnet-de-Rochefort;20;45;65;direct;2;;1208;6;;0;0;0;0;0;0;0;0;0
-Chouvigny;03450;03;232;Saint-Bonnet-de-Rochefort;20;45;65;direct;2;Bellenaves (20 min);892;33;;0;0;0;0;0;0;0;0;0
-Fourilles;03140;03;195;Saint-Bonnet-de-Rochefort;20;45;65;direct;2;Bellenaves (20 min);848;8;;0;0;0;0;0;0;0;0;0
-Lalizolle;03450;03;399;Saint-Bonnet-de-Rochefort;20;45;65;direct;2;Bellenaves (15 min);946;34;;0;1;0;0;1;0;0;0;0
-Marcillat;63440;63;340;Saint-Bonnet-de-Rochefort;20;45;65;direct;2;;1452;30;;0;1;0;0;0;0;0;0;0
-Nades;03450;03;162;Saint-Bonnet-de-Rochefort;20;45;65;direct;2;Bellenaves (15 min);1100;17;;0;0;0;0;0;0;0;0;0
-Saint-Gal-sur-Sioule;63440;63;148;Saint-Bonnet-de-Rochefort;20;45;65;direct;2;;1144;23;;0;0;0;0;0;0;0;0;0
-Châtel-de-Neuvre;03500;03;563;Bessay-sur-Allier;10;56;66;direct;4;Varennes-sur-Allier (20 min);926;32;;0;1;0;0;1;1;0;0;0
-Gouise;03340;03;219;Bessay-sur-Allier;10;56;66;direct;4;Varennes-sur-Allier (20 min);1143;19;;0;0;0;0;0;0;0;0;0
-La Ferté-Hauterive;03340;03;254;Bessay-sur-Allier;10;56;66;direct;4;Varennes-sur-Allier (20 min);1000;11;;3;1;0;0;0;0;0;0;0
-Cindré;03220;03;276;Varennes-sur-Allier;20;47;67;direct;5;;1000;32;;0;1;0;0;0;0;0;0;0
-La Monnerie-le-Montel;63650;63;1647;Thiers;20;47;67;direct;3;;730;103;556;7;1;1;1;0;2;0;1;0
-Montaigu-le-Blin;03150;03;300;Varennes-sur-Allier;20;47;67;direct;5;;946;19;;0;1;0;0;0;0;0;0;0
-Monétay-sur-Allier;03500;03;536;Varennes-sur-Allier;20;47;67;direct;5;Bessay-sur-Allier (15 min);1314;29;;0;1;0;0;0;0;0;0;0
-Palladuc;63550;63;517;Thiers;20;47;67;direct;3;;749;36;;0;1;0;0;2;0;0;0;0
-Saint-Pourçain-sur-Sioule;03500;03;4884;Varennes-sur-Allier;20;47;67;direct;5;;1380;249;824;39;4;2;2;3;7;10;2;1
-Saint-Victor-Montvianeix;63550;63;264;Thiers;20;47;67;direct;3;;1007;20;;0;0;0;0;0;0;0;0;0
-Sainte-Agathe;63120;63;171;Thiers;20;47;67;direct;3;;816;12;;0;0;0;0;0;0;0;0;0
-Saulcet;03500;03;657;Varennes-sur-Allier;20;47;67;direct;5;;1477;38;;0;1;0;0;0;0;0;0;0
-Treteau;03220;03;520;Varennes-sur-Allier;20;47;67;direct;5;;1035;37;;0;1;0;0;0;1;0;0;0
-Verneuil-en-Bourbonnais;03500;03;239;Varennes-sur-Allier;20;47;67;direct;5;;1346;20;;0;1;0;0;0;0;0;0;0
-Azérat;43390;43;294;Brassac-les-Mines - Sainte-Florine;20;48;68;direct;4;Arvant (20 min);857;14;;0;1;0;0;0;0;0;0;0
-Brioude;43100;43;6527;Arvant;15;53;68;direct;4;;1344;296;1369;89;3;2;3;5;11;14;4;1
-Champagnat-le-Jeune;63580;63;149;Brassac-les-Mines - Sainte-Florine;20;48;68;direct;4;;1009;13;;1;0;0;0;0;0;0;0;0
-Paulhac;43100;43;590;Arvant;15;53;68;direct;4;;1577;23;;0;1;0;0;0;0;0;0;0
-Valz-sous-Châteauneuf;63580;63;52;Brassac-les-Mines - Sainte-Florine;20;48;68;direct;4;;916;5;;0;0;0;0;0;0;0;0;0
-Deneuille-lès-Chantelle;03140;03;94;Bellenaves;15;54;69;direct;2;;1000;9;;0;0;0;0;0;0;0;0;0
-Louroux-de-Bouble;03330;03;226;Bellenaves;15;54;69;direct;2;;703;38;;0;1;0;0;0;1;0;0;0
-Moureuille;63700;63;371;Bellenaves;15;54;69;direct;2;;916;24;;0;0;0;0;0;0;0;0;0
-Servant;63560;63;558;Bellenaves;15;54;69;direct;2;;750;53;;0;1;0;0;0;0;0;0;0
-Vernusse;03390;03;149;Bellenaves;15;54;69;direct;2;;660;6;;0;0;0;0;0;0;0;0;0
-Échassières;03330;03;364;Bellenaves;15;54;69;direct;2;;723;41;;0;1;0;0;1;1;0;0;0
-Chemilly;03210;03;580;Bessay-sur-Allier;15;56;71;direct;4;;1125;37;;0;1;0;0;0;0;0;0;0
-Neuilly-le-Réal;03340;03;1435;Bessay-sur-Allier;15;56;71;direct;4;;1380;76;;0;2;0;0;0;1;5;1;0
-Toulon-sur-Allier;03400;03;1166;Bessay-sur-Allier;15;56;71;direct;4;;1595;49;;0;2;0;1;0;2;1;0;1
-Blesle;43450;43;611;Arvant;20;53;73;direct;4;;1000;53;;0;1;1;0;1;1;1;1;0
-Fontannes;43100;43;875;Arvant;20;53;73;direct;4;;1182;36;;0;1;0;0;1;1;0;0;1
-Frugières-le-Pin;43230;43;185;Arvant;20;53;73;direct;4;;1217;20;;0;0;0;0;0;0;0;0;0
-Javaugues;43100;43;174;Arvant;20;53;73;direct;4;;213;10;;0;1;0;0;0;0;0;0;0
-Lamothe;43100;43;819;Arvant;20;53;73;direct;4;;880;39;;0;1;0;0;0;0;0;0;0
-Lavaudieu;43100;43;243;Arvant;20;53;73;direct;4;;989;18;;0;0;0;0;0;0;0;0;0
-Lubilhac;43100;43;105;Arvant;20;53;73;direct;4;;397;9;;0;0;0;0;0;0;0;0;0
-Saint-Laurent-Chabreuges;43100;43;253;Arvant;20;53;73;direct;4;;1276;5;;0;0;0;0;0;0;0;0;0
-Vieille-Brioude;43100;43;1236;Arvant;20;53;73;direct;4;;1034;93;889;26;1;0;0;0;2;0;0;0
-Blomard;03390;03;222;Bellenaves;20;54;74;direct;2;;1012;11;;0;0;0;0;0;0;0;0;0
-Durmignat;63700;63;214;Bellenaves;20;54;74;direct;2;;976;21;;1;0;0;0;0;0;0;0;0
-Fleuriel;03140;03;336;Bellenaves;20;54;74;direct;2;;1114;26;;0;1;0;0;0;0;0;0;0
-Target;03140;03;244;Bellenaves;20;54;74;direct;2;;948;10;;0;1;0;0;1;0;0;0;0
-Voussac;03140;03;494;Bellenaves;20;54;74;direct;2;;806;59;;0;1;0;0;1;1;0;0;0
-Besson;03210;03;728;Bessay-sur-Allier;20;56;76;direct;4;;1190;38;;0;1;0;0;1;0;1;1;0
-Bresnay;03210;03;386;Bessay-sur-Allier;20;56;76;direct;4;;1015;19;;0;1;0;0;0;0;0;0;0
-Bressolles;03000;03;1143;Bessay-sur-Allier;20;56;76;direct;4;;1688;47;;0;1;0;0;0;0;0;0;1
-Chapeau;03340;03;231;Bessay-sur-Allier;20;56;76;direct;4;;1332;23;;0;0;0;0;0;0;0;0;0
-Cressanges;03240;03;644;Bessay-sur-Allier;20;56;76;direct;4;;937;43;;0;1;0;0;0;1;0;0;0
-Meillard;03500;03;303;Bessay-sur-Allier;20;56;76;direct;4;;1216;21;;0;1;0;0;0;0;0;0;0
-Mercy;03340;03;244;Bessay-sur-Allier;20;56;76;direct;4;;726;31;;0;0;0;0;0;0;0;0;0
-Montbeugny;03340;03;638;Bessay-sur-Allier;20;56;76;direct;4;;1306;38;;0;1;0;0;0;0;0;0;0
-Saint-Voir;03220;03;201;Bessay-sur-Allier;20;56;76;direct;4;;1026;5;;0;0;0;0;0;0;0;0;0
+﻿Commune;Code postal;Département;Habitants;Gare conseillée;Voiture (min max);Gare vers Clermont-Ferrand (min);Voiture + train (min max);Trajet;Départs utiles le matin;Autres gares à 20 min ou moins;Prix médian maison (€/m²);Ventes de maisons;Prix médian appartement (€/m²);Ventes d'appartements;Écoles;Collèges;Supermarchés;Épiceries et supérettes;Boulangeries;Médecins généralistes;Pharmacies;Crèches;Prix médian d'une maison (k€);Surface médiane d'une maison (m²);Terrain médian (m²);Prix médian d'un appartement (k€);Forêt publique (km);Part boisée (%);Lac ou étang (km);Sentiers balisés à 5 km ou moins (km);Mer (km);Aéroport (min max);Station de ski (min max)
+Gerzat;63360;63;10335;Gerzat;5;6;11;direct;5;Aulnat Aéroport (15 min), Riom - Châtel-Guyon (20 min), Sarliève - Cournon (20 min), Pont-du-Château (20 min);2241;343;1847;248;7;1;4;3;9;5;3;2;198;90;317;96;7;4;11;9;;15;70
+Aulnat;63510;63;4139;Aulnat Aéroport;5;8;13;direct;5;Gerzat (20 min), Pont-du-Château (15 min), Sarliève - Cournon (20 min), Le Cendre - Orcet (20 min), Vertaizon (20 min);2104;158;2450;31;2;0;0;1;4;4;1;0;180;89;312;120;8;1;10;16;;5;70
+Riom;63200;63;18820;Riom - Châtel-Guyon;5;9;14;direct;11;Gerzat (20 min), Pontmort (15 min), Aubiat (20 min);2241;602;1746;508;8;4;3;12;12;18;6;4;212;91;439;109;5;5;13;48;;25;70
+Chamalières;63400;63;17509;Royat - Chamalières;5;10;15;direct;2;Durtol - Nohanent (15 min);3521;268;2377;1748;8;2;3;6;12;23;7;7;380;110;394;140;1;8;11;67;;25;60
+Royat;63130;63;4479;Royat - Chamalières;5;10;15;direct;2;Durtol - Nohanent (15 min);2719;149;2197;374;2;0;0;3;1;7;1;2;268;92;436;86;0;66;9;69;;35;60
+Ménétrol;63200;63;1640;Gerzat;10;6;16;direct;5;Riom - Châtel-Guyon (10 min), Aulnat Aéroport (20 min), Pontmort (15 min);2234;57;;1;1;0;2;0;2;6;1;0;212;90;521;;7;5;13;33;;25;70
+Saint-Beauzire;63360;63;2210;Gerzat;10;6;16;direct;5;Riom - Châtel-Guyon (15 min), Aulnat Aéroport (20 min), Pontmort (20 min);2250;117;2138;6;2;0;0;3;1;3;1;2;215;101;601;171;11;0;8;0;;20;70
+Le Cendre;63670;63;5415;Le Cendre - Orcet;5;12;17;direct;7;Sarliève - Cournon (10 min), Les Martres-de-Veyre (10 min), Aulnat Aéroport (20 min), Pont-du-Château (20 min), Vic-le-Comte (20 min), Parent - Coudes - Champeix (20 min);2272;253;2427;40;4;0;2;1;4;12;2;1;211;92;510;170;5;6;14;46;;20;60
+Malintrat;63510;63;1151;Aulnat Aéroport;10;8;18;direct;5;Gerzat (15 min), Pont-du-Château (15 min), Sarliève - Cournon (20 min);2074;49;;0;1;0;0;0;0;0;0;0;230;94;413;;11;0;8;3;;15;70
+Cournon-d'Auvergne;63800;63;19951;Sarliève - Cournon;10;9;19;direct;6;Le Cendre - Orcet (15 min), Pont-du-Château (15 min), Aulnat Aéroport (20 min), Vic-le-Comte (20 min), Les Martres-de-Veyre (20 min), Vertaizon (20 min);2393;765;2191;419;8;2;4;3;7;19;8;7;218;91;458;132;6;5;12;58;;20;70
+Mozac;63200;63;3957;Riom - Châtel-Guyon;10;9;19;direct;11;Gerzat (20 min), Pontmort (15 min), Volvic (20 min);2380;205;2090;7;2;0;1;5;4;4;1;1;229;96;520;176;4;15;12;81;;30;70
+Pérignat-lès-Sarliève;63170;63;2872;Sarliève - Cournon;10;9;19;direct;6;Aulnat Aéroport (15 min), Le Cendre - Orcet (15 min), Gerzat (20 min), Les Martres-de-Veyre (15 min), Pont-du-Château (20 min), Vic-le-Comte (20 min), Parent - Coudes - Champeix (20 min);2640;133;2719;18;2;0;1;1;1;10;1;1;280;108;606;168;4;10;12;53;;15;60
+Durtol;63830;63;1914;Durtol - Nohanent;5;15;20;direct;2;Royat - Chamalières (15 min), Volvic (20 min);2611;95;1656;6;1;0;0;1;1;8;1;0;288;102;678;119;0;60;12;89;;30;60
+Chappes;63720;63;1607;Gerzat;15;6;21;direct;5;Riom - Châtel-Guyon (15 min), Pontmort (20 min);2422;70;;0;1;0;0;1;1;0;0;0;231;100;570;;13;1;6;0;;25;80
+Cébazat;63118;63;8953;Gerzat;15;6;21;direct;5;Durtol - Nohanent (15 min), Riom - Châtel-Guyon (20 min), Volvic (20 min);2379;333;2331;80;5;0;3;2;5;8;2;4;216;92;517;143;4;10;14;55;;25;70
+Lussat;63360;63;949;Gerzat;15;6;21;direct;5;Aulnat Aéroport (20 min), Riom - Châtel-Guyon (20 min), Pont-du-Château (20 min), Pontmort (20 min);2085;47;;0;1;0;0;0;1;0;0;0;200;91;618;;13;0;5;0;;20;80
+Les Martres-de-Veyre;63730;63;3826;Les Martres-de-Veyre;5;17;22;direct;8;Vic-le-Comte (10 min), Le Cendre - Orcet (15 min), Sarliève - Cournon (20 min), Parent - Coudes - Champeix (20 min);2158;221;1600;19;2;1;1;2;1;7;1;1;177;90;356;106;3;17;15;48;;25;60
+Orcet;63670;63;2897;Le Cendre - Orcet;10;12;22;direct;7;Sarliève - Cournon (15 min), Vic-le-Comte (15 min), Aulnat Aéroport (20 min), Les Martres-de-Veyre (15 min), Parent - Coudes - Champeix (15 min);2375;161;;3;2;0;0;1;2;1;1;1;242;102;566;;4;11;13;45;;20;60
+Pérignat-sur-Allier;63800;63;1506;Le Cendre - Orcet;10;12;22;direct;7;Sarliève - Cournon (15 min), Pont-du-Château (15 min), Vic-le-Comte (15 min), Les Martres-de-Veyre (15 min), Vertaizon (20 min);2181;71;;3;1;0;1;0;3;2;1;0;219;100;574;;3;11;12;63;;25;70
+Le Cheix-sur-Morge;63200;63;695;Pontmort;5;18;23;direct;3;Gerzat (20 min), Aubiat (10 min), Riom - Châtel-Guyon (20 min), Aigueperse (10 min);2027;35;;0;1;0;0;0;1;0;1;0;198;93;776;;8;3;14;0;;30;80
+Pessat-Villeneuve;63200;63;745;Pontmort;5;18;23;direct;3;Riom - Châtel-Guyon (15 min), Gerzat (20 min), Aubiat (15 min), Aigueperse (20 min);2432;32;;0;1;0;0;1;0;0;0;0;242;97;611;;7;2;14;4;;25;80
+Varennes-sur-Morge;63720;63;429;Pontmort;5;18;23;direct;3;Riom - Châtel-Guyon (20 min), Aubiat (15 min), Aigueperse (15 min);2017;35;;1;0;0;0;0;0;0;0;0;216;106;662;;9;5;13;0;;30;80
+Aubière;63170;63;10459;Sarliève - Cournon;15;9;24;direct;6;Aulnat Aéroport (20 min), Royat - Chamalières (20 min), Le Cendre - Orcet (20 min), Les Martres-de-Veyre (20 min);2570;392;2322;201;5;2;1;4;11;9;3;4;224;88;362;113;3;12;11;49;;20;60
+Châtel-Guyon;63140;63;6299;Riom - Châtel-Guyon;15;9;24;direct;11;Pontmort (20 min);2174;317;1933;280;4;1;1;2;3;8;3;1;200;98;487;76;0;48;9;91;;30;70
+Clerlande;63720;63;637;Riom - Châtel-Guyon;15;9;24;direct;11;Pontmort (10 min), Gerzat (20 min), Aubiat (15 min), Aigueperse (20 min);2379;33;;0;1;0;0;0;0;0;0;0;241;100;634;;10;1;11;2;;30;80
+Ennezat;63720;63;2748;Riom - Châtel-Guyon;15;9;24;direct;11;Gerzat (20 min), Pontmort (15 min);2382;95;;4;2;0;1;0;3;5;1;1;245;102;546;133;13;0;7;6;;30;80
+Enval;63530;63;1596;Riom - Châtel-Guyon;15;9;24;direct;11;Pontmort (20 min), Volvic (15 min);2295;63;;3;1;0;1;0;1;0;1;0;214;100;642;;0;42;10;122;;30;70
+La Roche-Blanche;63670;63;3311;Sarliève - Cournon;15;9;24;direct;6;Le Cendre - Orcet (15 min), Aulnat Aéroport (20 min), Les Martres-de-Veyre (15 min), Vic-le-Comte (20 min), Parent - Coudes - Champeix (20 min);2385;119;;3;2;0;1;3;2;4;1;1;238;96;497;;1;17;10;69;;25;60
+Le Crest;63450;63;1300;Sarliève - Cournon;15;9;24;direct;6;Le Cendre - Orcet (20 min), Vic-le-Comte (20 min), Les Martres-de-Veyre (20 min), Parent - Coudes - Champeix (20 min);2250;68;;0;1;0;0;0;1;0;0;0;200;97;314;;2;21;10;72;;25;50
+Lempdes;63370;63;8709;Pont-du-Château;10;14;24;direct;5;Aulnat Aéroport (15 min), Le Cendre - Orcet (15 min), Sarliève - Cournon (20 min), Vertaizon (20 min);2338;328;2028;112;6;1;3;4;8;5;3;3;210;91;418;126;8;5;10;56;;15;70
+Marsat;63200;63;1426;Riom - Châtel-Guyon;15;9;24;direct;11;Gerzat (20 min), Pontmort (20 min), Volvic (15 min);2131;98;;3;1;0;0;0;0;0;0;0;190;102;654;;4;46;12;95;;30;70
+Montpeyroux;63114;63;330;Sarliève - Cournon;15;9;24;direct;6;Parent - Coudes - Champeix (10 min), Vic-le-Comte (15 min), Le Cendre - Orcet (20 min), Les Martres-de-Veyre (20 min), Issoire (20 min), Le Breuil-sur-Couze (20 min);2371;22;;0;0;0;0;1;0;0;0;0;281;111;340;;5;19;17;55;;25;60
+Mur-sur-Allier;63111;63;3111;Pont-du-Château;10;14;24;direct;5;Le Cendre - Orcet (15 min), Aulnat Aéroport (20 min), Sarliève - Cournon (20 min), Vertaizon (15 min), Vic-le-Comte (20 min), Les Martres-de-Veyre (20 min);1926;197;;1;3;0;0;1;2;2;1;0;173;95;288;;6;28;9;73;;20;80
+Plauzat;63730;63;1641;Sarliève - Cournon;15;9;24;direct;6;Vic-le-Comte (15 min), Le Cendre - Orcet (20 min), Parent - Coudes - Champeix (15 min), Les Martres-de-Veyre (20 min), Issoire (20 min);1877;80;;3;1;0;0;1;4;3;0;1;170;90;157;;6;8;13;52;;25;50
+Pont-du-Château;63430;63;12412;Pont-du-Château;10;14;24;direct;5;Aulnat Aéroport (20 min), Vertaizon (15 min);2353;613;2031;34;7;2;4;3;4;13;4;4;213;90;478;127;11;10;5;53;;20;80
+Saint-Bonnet-près-Riom;63200;63;2110;Riom - Châtel-Guyon;15;9;24;direct;11;Pontmort (10 min), Gerzat (20 min), Aubiat (20 min), Aigueperse (20 min);2114;107;;4;2;0;0;1;2;6;1;0;191;97;445;;4;2;11;49;;25;70
+Vertaizon;63910;63;3527;Vertaizon;5;19;24;direct;5;Pont-du-Château (15 min), Lezoux (20 min);2096;205;1645;11;2;0;0;2;1;3;1;1;195;92;486;106;8;11;7;66;;25;80
+Veyre-Monton;63960;63;3721;Sarliève - Cournon;15;9;24;direct;6;Les Martres-de-Veyre (10 min), Le Cendre - Orcet (15 min), Vic-le-Comte (15 min), Aulnat Aéroport (20 min), Parent - Coudes - Champeix (15 min);2434;199;1824;6;2;0;2;1;2;4;1;0;240;102;722;145;5;15;13;48;;20;60
+Yssac-la-Tourette;63200;63;396;Riom - Châtel-Guyon;15;9;24;direct;11;Pontmort (15 min), Aubiat (20 min);2080;21;;0;1;0;0;0;0;0;0;0;200;94;350;;2;8;9;64;;30;70
+Authezat;63114;63;661;Vic-le-Comte;10;15;25;direct;10;Sarliève - Cournon (15 min), Parent - Coudes - Champeix (10 min), Le Cendre - Orcet (20 min), Les Martres-de-Veyre (20 min), Issoire (20 min), Le Breuil-sur-Couze (20 min);1502;27;;0;1;0;0;0;0;0;0;1;169;100;509;;7;8;15;41;;25;50
+Beaumont;63110;63;10728;Royat - Chamalières;15;10;25;direct;2;Aulnat Aéroport (20 min), Sarliève - Cournon (20 min), Le Cendre - Orcet (20 min);2705;299;2152;412;3;1;5;1;3;14;4;6;253;95;426;123;1;9;10;68;;25;60
+Ceyrat;63122;63;6592;Royat - Chamalières;15;10;25;direct;2;Sarliève - Cournon (20 min);2740;303;2762;49;4;1;1;2;5;6;2;2;304;108;566;174;0;54;7;71;;25;50
+Corent;63730;63;799;Vic-le-Comte;10;15;25;direct;10;Les Martres-de-Veyre (10 min), Sarliève - Cournon (20 min), Le Cendre - Orcet (20 min), Parent - Coudes - Champeix (20 min);2015;52;;2;1;0;0;0;0;0;0;0;161;94;460;;3;46;15;49;;30;60
+La Sauvetat;63730;63;737;Vic-le-Comte;10;15;25;direct;10;Sarliève - Cournon (15 min), Le Cendre - Orcet (15 min), Parent - Coudes - Champeix (15 min), Les Martres-de-Veyre (20 min), Issoire (20 min);1903;46;;1;1;0;0;0;0;0;0;0;164;80;261;;7;6;14;47;;25;50
+Nohanent;63830;63;2203;Durtol - Nohanent;10;15;25;direct;2;Royat - Chamalières (20 min), Volvic (15 min);2294;88;1718;8;1;0;0;1;1;3;1;1;222;97;356;123;0;51;14;87;;35;60
+Orcines;63870;63;3609;Durtol - Nohanent;10;15;25;direct;2;Royat - Chamalières (15 min), Volvic (20 min);2525;136;;4;2;1;1;1;5;3;1;1;260;100;907;;0;61;10;85;;40;50
+Saint-Maurice;63270;63;968;Vic-le-Comte;10;15;25;direct;10;Les Martres-de-Veyre (15 min), Le Cendre - Orcet (20 min), Parent - Coudes - Champeix (20 min);2051;65;;0;1;0;0;0;0;0;0;0;181;90;453;;0;41;18;46;;35;70
+Sayat;63530;63;2529;Durtol - Nohanent;10;15;25;direct;2;Royat - Chamalières (20 min), Volvic (15 min);2612;112;;2;3;0;0;0;1;3;1;1;251;96;601;;0;50;12;96;;35;60
+Vic-le-Comte;63270;63;5396;Vic-le-Comte;10;15;25;direct;10;Parent - Coudes - Champeix (10 min), Les Martres-de-Veyre (15 min);2237;297;1822;17;4;1;2;2;3;8;2;1;198;90;464;130;3;24;19;58;;35;60
+Blanzat;63112;63;3709;Gerzat;20;6;26;direct;5;Durtol - Nohanent (15 min), Volvic (15 min);2333;153;1911;7;2;0;1;1;1;6;2;1;218;92;508;131;3;33;14;74;;30;70
+Chavaroux;63720;63;529;Gerzat;20;6;26;direct;5;Pont-du-Château (20 min), Vertaizon (20 min);2109;26;;1;0;0;0;1;0;0;0;0;206;99;578;;17;1;2;5;;25;80
+Châteaugay;63119;63;3189;Gerzat;20;6;26;direct;5;Durtol - Nohanent (15 min), Riom - Châtel-Guyon (20 min), Volvic (15 min);2169;134;1910;17;2;0;0;1;1;2;1;0;208;99;467;72;4;16;13;73;;30;70
+Combronde;63460;63;2138;Gerzat;20;6;26;direct;5;Riom - Châtel-Guyon (20 min), Aubiat (15 min), Pontmort (20 min), Aigueperse (20 min);1816;165;;4;2;0;1;0;3;4;2;1;141;86;444;114;1;29;7;34;;30;70
+Entraigues;63720;63;734;Gerzat;20;6;26;direct;5;Riom - Châtel-Guyon (20 min), Pontmort (15 min);1989;36;;1;1;0;0;0;1;0;0;1;196;102;616;;16;1;5;6;;30;80
+Les Martres-d'Artière;63430;63;2252;Gerzat;20;6;26;direct;5;Pont-du-Château (15 min), Vertaizon (20 min);2369;81;;0;2;0;0;1;2;1;0;0;225;100;590;;15;8;2;13;;20;80
+Coudes;63114;63;1225;Parent - Coudes - Champeix;5;22;27;direct;6;Sarliève - Cournon (15 min), Vic-le-Comte (15 min), Le Cendre - Orcet (20 min), Les Martres-de-Veyre (20 min), Issoire (15 min), Le Breuil-sur-Couze (20 min);1855;87;;2;1;0;0;1;1;2;1;0;166;85;404;;5;24;17;56;;25;50
+La Roche-Noire;63800;63;631;Les Martres-de-Veyre;10;17;27;direct;8;Le Cendre - Orcet (15 min), Vic-le-Comte (15 min), Sarliève - Cournon (20 min), Pont-du-Château (20 min);2438;47;;1;1;0;0;0;0;0;0;0;261;109;1001;;1;33;15;41;;25;70
+Mirefleurs;63730;63;2373;Les Martres-de-Veyre;10;17;27;direct;8;Le Cendre - Orcet (15 min), Vic-le-Comte (15 min), Sarliève - Cournon (20 min), Pont-du-Château (20 min);2391;125;;3;2;0;0;0;1;3;1;0;238;102;594;;1;41;16;38;;25;70
+Parent;63270;63;879;Parent - Coudes - Champeix;5;22;27;direct;6;Vic-le-Comte (15 min), Sarliève - Cournon (20 min), Les Martres-de-Veyre (20 min), Issoire (20 min);1932;62;;0;1;0;0;0;2;0;0;0;153;100;528;;3;34;19;59;;30;60
+Saint-Bonnet-lès-Allier;63800;63;409;Le Cendre - Orcet;15;12;27;direct;7;Pont-du-Château (15 min), Sarliève - Cournon (20 min), Vertaizon (15 min), Vic-le-Comte (20 min), Les Martres-de-Veyre (20 min);1994;17;;0;1;0;0;0;0;0;0;0;229;105;552;;5;11;10;63;;25;80
+Chambaron sur Morge;63200;63;1766;Pontmort;10;18;28;direct;3;Aubiat (10 min), Riom - Châtel-Guyon (20 min), Aigueperse (15 min);2366;75;;0;3;0;0;0;0;0;0;1;234;100;845;;7;3;13;5;;30;80
+Davayat;63200;63;666;Pontmort;10;18;28;direct;3;Gerzat (20 min), Riom - Châtel-Guyon (20 min), Aubiat (20 min), Aigueperse (20 min);2092;34;;0;1;0;0;0;0;1;0;1;184;99;487;;3;6;10;34;;30;70
+Martres-sur-Morge;63720;63;758;Pontmort;10;18;28;direct;3;Riom - Châtel-Guyon (20 min), Aubiat (20 min), Aigueperse (20 min);2334;44;;0;1;0;0;0;0;0;0;0;226;110;751;;12;5;11;5;;35;80
+Artonne;63460;63;912;Aubiat;5;24;29;direct;2;Aigueperse (10 min), Pontmort (20 min);1447;40;;0;2;0;0;0;0;0;0;0;169;114;668;;5;6;12;20;;35;70
+Aubiat;63260;63;1023;Aubiat;5;24;29;direct;2;Pontmort (10 min), Riom - Châtel-Guyon (20 min), Aigueperse (10 min);1950;44;;0;2;0;0;1;0;0;0;0;186;94;848;;7;1;13;9;;35;80
+Beauregard-Vendon;63460;63;1328;Riom - Châtel-Guyon;20;9;29;direct;11;Pontmort (15 min), Aubiat (15 min), Aigueperse (20 min);2260;35;;0;1;0;0;0;0;0;0;0;211;100;622;;3;2;9;32;;35;70
+Beauregard-l'Évêque;63116;63;1586;Vertaizon;10;19;29;direct;5;Pont-du-Château (20 min), Lezoux (15 min);1873;68;;2;1;0;0;0;1;3;1;0;145;80;304;;13;12;2;32;;30;80
+Bouzel;63910;63;703;Vertaizon;10;19;29;direct;5;Pont-du-Château (20 min), Lezoux (15 min);2026;42;;1;1;0;0;0;1;1;0;0;176;94;494;;10;3;7;39;;25;70
+Chanonat;63450;63;1729;Sarliève - Cournon;20;9;29;direct;6;Le Cendre - Orcet (20 min), Les Martres-de-Veyre (20 min);2453;90;;3;1;0;0;0;0;2;0;0;243;100;514;;1;41;7;85;;30;50
+Chauriat;63117;63;1805;Vertaizon;10;19;29;direct;5;Pont-du-Château (15 min), Le Cendre - Orcet (20 min);1949;100;;0;1;0;0;0;1;2;1;0;166;93;408;;6;9;9;61;;25;80
+Gimeaux;63200;63;383;Riom - Châtel-Guyon;20;9;29;direct;11;Pontmort (15 min), Aubiat (20 min);2012;24;;0;1;0;0;0;0;0;0;0;220;100;411;;2;14;8;53;;30;70
+Lempty;63190;63;417;Vertaizon;10;19;29;direct;5;Pont-du-Château (20 min), Lezoux (15 min), Pont de Dore (20 min);1462;18;;0;1;0;0;0;0;0;0;0;171;116;1166;;13;3;3;31;;30;70
+Moissat;63190;63;1253;Vertaizon;10;19;29;direct;5;Lezoux (10 min), Pont-du-Château (20 min), Pont de Dore (20 min);1826;76;;0;1;0;0;0;0;0;0;0;181;90;564;;10;3;8;25;;30;70
+Prompsat;63200;63;472;Riom - Châtel-Guyon;20;9;29;direct;11;Pontmort (20 min), Aubiat (20 min);2042;18;;0;1;0;0;0;0;0;0;0;160;89;524;;0;37;7;64;;35;70
+Romagnat;63540;63;7894;Sarliève - Cournon;20;9;29;direct;6;Royat - Chamalières (20 min), Le Cendre - Orcet (20 min);2446;328;1736;85;5;0;0;1;3;13;3;3;235;96;487;122;2;32;9;64;;25;60
+Saint-Amant-Tallende;63450;63;1866;Sarliève - Cournon;20;9;29;direct;6;Vic-le-Comte (20 min), Les Martres-de-Veyre (20 min), Parent - Coudes - Champeix (20 min);2225;101;;2;2;0;0;1;3;5;2;1;226;106;380;;4;35;9;72;;30;50
+Saint-Georges-sur-Allier;63800;63;1395;Sarliève - Cournon;20;9;29;direct;6;Les Martres-de-Veyre (15 min), Le Cendre - Orcet (20 min), Pont-du-Château (20 min), Vic-le-Comte (20 min);2272;78;;0;1;0;0;0;0;0;0;0;224;94;520;;1;8;14;47;;30;70
+Saint-Ignat;63720;63;916;Riom - Châtel-Guyon;20;9;29;direct;11;Pontmort (15 min);1720;35;;0;1;0;0;0;0;0;0;0;166;95;1252;;16;5;8;9;;35;80
+Saint-Laure;63350;63;716;Riom - Châtel-Guyon;20;9;29;direct;11;Pontmort (20 min);2070;41;;0;0;0;0;0;2;0;0;1;176;90;639;;17;2;5;13;;30;80
+Seychalles;63190;63;785;Vertaizon;10;19;29;direct;5;Pont-du-Château (20 min), Lezoux (15 min);2032;38;;1;1;0;0;1;0;0;0;0;162;90;344;;12;7;5;30;;30;70
+Surat;63720;63;611;Riom - Châtel-Guyon;20;9;29;direct;11;Pontmort (15 min), Aubiat (20 min), Aigueperse (20 min);2063;27;;2;1;0;0;0;0;0;0;0;231;106;964;;14;0;10;6;;35;80
+Tallende;63450;63;1619;Sarliève - Cournon;20;9;29;direct;6;Le Cendre - Orcet (20 min), Vic-le-Comte (20 min), Les Martres-de-Veyre (20 min), Parent - Coudes - Champeix (20 min);2660;59;;2;2;0;1;0;1;0;0;0;280;100;555;;4;7;10;71;;30;60
+Vassel;63910;63;295;Vertaizon;10;19;29;direct;5;Pont-du-Château (20 min), Lezoux (20 min);1865;12;;0;1;0;0;0;0;0;0;0;216;102;723;;9;3;8;44;;30;70
+Volvic;63530;63;4883;Riom - Châtel-Guyon;20;9;29;direct;11;Volvic (10 min), Durtol - Nohanent (20 min);2062;238;;3;4;2;0;1;2;9;1;1;188;96;359;;3;60;9;139;;35;70
+Busséol;63270;63;221;Vic-le-Comte;15;15;30;direct;10;Les Martres-de-Veyre (15 min), Le Cendre - Orcet (20 min), Parent - Coudes - Champeix (20 min);1578;11;;0;0;0;0;0;0;0;0;0;136;94;876;;0;25;16;39;;30;70
+Chanat-la-Mouteyre;63530;63;950;Durtol - Nohanent;15;15;30;direct;2;Volvic (10 min);2297;31;;0;3;0;0;0;1;0;0;0;221;110;605;;0;69;10;103;;40;60
+Laps;63270;63;601;Vic-le-Comte;15;15;30;direct;10;Les Martres-de-Veyre (20 min), Parent - Coudes - Champeix (20 min);1713;32;;0;1;0;0;0;0;0;0;0;152;96;539;;2;25;18;51;;35;70
+Malauzat;63200;63;1160;Durtol - Nohanent;15;15;30;direct;2;Volvic (10 min);2590;50;;1;1;0;0;0;1;0;0;1;300;106;733;;2;35;11;118;;35;70
+Pignols;63270;63;337;Vic-le-Comte;15;15;30;direct;10;Parent - Coudes - Champeix (15 min), Les Martres-de-Veyre (20 min);1677;14;;0;0;0;0;0;0;0;0;0;209;95;1150;;0;48;21;47;;40;70
+Saint-Genès-Champanelle;63122;63;4066;Royat - Chamalières;20;10;30;direct;2;Durtol - Nohanent (20 min);2493;141;;1;2;0;0;0;1;2;1;2;218;95;675;;0;48;4;70;;40;40
+Chadeleuf;63320;63;427;Parent - Coudes - Champeix;10;22;32;direct;6;Sarliève - Cournon (20 min), Vic-le-Comte (20 min), Issoire (20 min);1606;18;;0;1;0;0;0;0;0;0;0;154;108;325;;8;14;17;59;;30;50
+Lezoux;63190;63;6528;Lezoux;5;27;32;direct;3;Vertaizon (15 min), Pont de Dore (15 min);2026;370;1356;7;3;1;1;2;4;6;2;2;176;90;592;102;10;21;6;28;;30;70
+Neschers;63320;63;908;Parent - Coudes - Champeix;10;22;32;direct;6;Sarliève - Cournon (20 min), Vic-le-Comte (20 min), Issoire (20 min);1669;61;;0;1;0;0;0;0;0;0;0;138;92;384;;8;20;16;57;;30;50
+Saint-Yvoine;63500;63;553;Parent - Coudes - Champeix;10;22;32;direct;6;Sarliève - Cournon (20 min), Le Cendre - Orcet (20 min), Vic-le-Comte (20 min), Les Martres-de-Veyre (20 min), Issoire (15 min), Le Breuil-sur-Couze (20 min);1766;40;;0;1;0;0;0;0;0;0;0;180;90;1032;;5;26;21;66;;30;60
+Sauvagnat-Sainte-Marthe;63500;63;460;Parent - Coudes - Champeix;10;22;32;direct;6;Vic-le-Comte (15 min), Sarliève - Cournon (20 min), Le Cendre - Orcet (20 min), Les Martres-de-Veyre (20 min), Issoire (15 min), Le Breuil-sur-Couze (20 min);1282;24;;0;1;0;0;0;0;0;0;0;130;94;292;;6;13;19;71;;25;50
+Yronde-et-Buron;63270;63;642;Parent - Coudes - Champeix;10;22;32;direct;6;Vic-le-Comte (15 min), Les Martres-de-Veyre (20 min), Issoire (20 min);1622;41;;0;1;0;0;0;0;0;0;0;154;90;332;;2;48;21;63;;30;60
+Aigueperse;63260;63;2665;Aigueperse;5;28;33;direct;3;Aubiat (15 min), Pontmort (20 min), Gannat (20 min);1665;121;1075;8;3;2;1;0;3;4;1;1;150;98;513;87;11;1;17;19;;40;80
+Sardon;63260;63;303;Pontmort;15;18;33;direct;3;Aubiat (15 min), Aigueperse (15 min);1536;13;;0;0;0;0;0;0;0;0;0;184;94;590;;12;0;14;0;;35;80
+Thuret;63260;63;911;Pontmort;15;18;33;direct;3;Aubiat (15 min), Aigueperse (15 min);1809;36;;0;1;0;0;0;1;0;0;0;195;100;850;;14;1;14;0;;40;90
+Billom;63160;63;4805;Vertaizon;15;19;34;direct;5;Lezoux (20 min);1677;249;1193;17;3;2;2;0;6;5;2;1;180;93;403;68;7;8;13;35;;35;70
+Chas;63160;63;361;Vertaizon;15;19;34;direct;5;Pont-du-Château (20 min), Lezoux (20 min);1551;13;;0;0;0;0;0;0;0;0;0;180;136;315;;7;1;9;44;;30;70
+Espirat;63160;63;416;Vertaizon;15;19;34;direct;5;Lezoux (20 min), Pont de Dore (20 min);1730;34;;0;1;0;0;0;0;0;0;0;172;104;374;;9;5;10;29;;30;70
+Glaine-Montaigut;63160;63;606;Vertaizon;15;19;34;direct;5;Lezoux (20 min), Pont de Dore (20 min);1679;30;;0;0;0;0;0;0;0;0;0;178;100;1004;;8;14;12;12;;35;60
+Joze;63350;63;1183;Pont-du-Château;20;14;34;direct;5;Vertaizon (20 min), Lezoux (20 min);1797;57;;1;1;0;0;1;1;4;1;0;174;90;839;;17;16;1;8;;25;80
+Ravel;63190;63;739;Vertaizon;15;19;34;direct;5;Lezoux (15 min), Pont de Dore (20 min);1919;45;;0;1;0;0;2;1;0;0;0;181;100;550;;7;40;10;20;;35;70
+Reignat;63160;63;382;Vertaizon;15;19;34;direct;5;Lezoux (20 min), Pont de Dore (20 min);1342;22;;0;1;0;0;0;0;0;0;0;99;78;313;;10;2;11;18;;35;70
+Saint-Myon;63460;63;544;Aubiat;10;24;34;direct;2;Pontmort (15 min), Aigueperse (10 min);2054;24;;0;0;0;0;0;0;0;0;0;194;105;485;;4;5;11;21;;35;70
+Ludesse;63320;63;487;Vic-le-Comte;20;15;35;direct;10;Parent - Coudes - Champeix (20 min);1655;36;;0;1;0;0;0;0;0;0;0;139;86;244;;4;19;11;60;;30;40
+Saint-Julien-de-Coppel;63160;63;1281;Vic-le-Comte;20;15;35;direct;10;Vertaizon (20 min);1597;55;;1;1;0;0;0;0;0;0;0;175;100;967;;4;26;15;35;;35;70
+Saint-Sandoux;63450;63;992;Vic-le-Comte;20;15;35;direct;10;Les Martres-de-Veyre (20 min), Parent - Coudes - Champeix (20 min);2017;61;;0;1;0;0;1;0;0;0;0;169;94;439;;2;37;9;65;;30;50
+Sallèdes;63270;63;560;Vic-le-Comte;20;15;35;direct;10;Parent - Coudes - Champeix (20 min);1499;39;;0;1;0;0;0;0;0;0;0;140;92;1086;;0;38;20;42;;40;70
+Vichy;03200;03;25115;Vichy;5;30;35;direct;7;;1845;767;1709;2809;10;3;6;32;27;28;12;5;165;93;178;83;5;;0;23;;55;90
+Bort-l'Étang;63190;63;727;Lezoux;10;27;37;direct;3;Vertaizon (20 min), Pont de Dore (15 min);1419;34;;0;2;0;0;0;0;0;0;0;165;100;1271;;5;22;12;19;;40;60
+Champeix;63320;63;1422;Parent - Coudes - Champeix;15;22;37;direct;6;Vic-le-Comte (20 min);1300;81;1364;6;2;1;1;1;3;3;2;1;113;90;202;69;6;31;13;67;;35;40
+Issoire;63500;63;15115;Issoire;5;32;37;direct;8;Parent - Coudes - Champeix (20 min), Le Breuil-sur-Couze (15 min);2100;542;1750;559;12;3;7;8;24;26;8;4;185;90;478;97;8;10;24;55;;35;60
+Orbeil;63500;63;883;Parent - Coudes - Champeix;15;22;37;direct;6;Vic-le-Comte (20 min), Issoire (10 min), Le Breuil-sur-Couze (15 min), Arvant (20 min);2074;49;;0;1;0;0;0;0;0;0;0;165;94;650;;6;42;25;47;;35;60
+Pardines;63500;63;302;Parent - Coudes - Champeix;15;22;37;direct;6;Issoire (20 min);1190;9;;0;1;0;0;0;0;0;0;0;158;98;754;;10;17;18;60;;35;50
+Parentignat;63500;63;480;Parent - Coudes - Champeix;15;22;37;direct;6;Issoire (15 min), Le Breuil-sur-Couze (15 min), Arvant (20 min);1874;27;;0;1;0;0;0;1;0;0;1;201;112;678;;9;26;25;50;;30;60
+Saint-Babel;63500;63;948;Parent - Coudes - Champeix;15;22;37;direct;6;Vic-le-Comte (20 min), Issoire (20 min), Le Breuil-sur-Couze (20 min);1610;51;;0;1;0;0;2;1;0;0;0;150;98;605;;2;39;25;47;;40;70
+Saint-Jean-d'Heurs;63190;63;703;Lezoux;10;27;37;direct;3;Vertaizon (20 min), Pont de Dore (10 min);1693;20;;0;1;0;0;0;0;0;0;0;166;84;1512;;5;38;12;20;;35;60
+Saint-Ours;63230;63;1708;Volvic;10;27;37;direct;2;;1600;66;2300;11;1;0;0;1;1;2;0;1;139;90;622;49;1;54;4;97;;45;60
+Varennes-sur-Usson;63500;63;317;Parent - Coudes - Champeix;15;22;37;direct;6;Issoire (15 min), Le Breuil-sur-Couze (15 min);2308;11;;0;1;0;0;0;0;0;0;0;215;99;1000;;9;17;23;43;;35;70
+Bussières-et-Pruns;63260;63;512;Aigueperse;10;28;38;direct;3;Aubiat (15 min), Pontmort (20 min), Gannat (20 min);1564;17;;0;0;0;0;0;0;0;0;0;182;100;1290;;12;1;18;5;;40;90
+Chaptuzat;63260;63;485;Aigueperse;10;28;38;direct;3;Aubiat (15 min), Pontmort (20 min), Gannat (20 min);1426;19;;0;0;0;0;0;0;0;0;0;176;102;1009;;9;7;15;25;;40;80
+Effiat;63260;63;1124;Aigueperse;10;28;38;direct;3;Aubiat (15 min), Pontmort (20 min), Gannat (20 min);1808;59;;0;1;0;0;1;0;0;0;0;181;94;1261;;15;5;15;3;;40;90
+Montpensier;63260;63;465;Aigueperse;10;28;38;direct;3;Aubiat (15 min), Pontmort (20 min), Gannat (15 min);1824;24;;0;1;0;0;0;0;0;0;0;191;96;1534;;12;2;18;14;;40;90
+Teilhède;63460;63;536;Pontmort;20;18;38;direct;3;Aubiat (20 min);1641;26;;0;1;0;0;0;0;0;0;0;191;114;1222;;0;22;7;57;;35;70
+Vensat;63260;63;569;Aigueperse;10;28;38;direct;3;Pontmort (20 min), Aubiat (20 min), Gannat (15 min);1912;24;;0;1;0;0;0;0;0;0;0;203;98;1146;;11;11;16;23;;45;80
+Culhat;63350;63;1182;Vertaizon;20;19;39;direct;5;Lezoux (20 min);1602;64;;0;1;0;0;1;0;0;0;0;167;93;884;;15;15;3;16;;35;80
+Jozerand;63460;63;553;Aubiat;15;24;39;direct;2;Aigueperse (20 min);1832;28;;0;1;0;0;0;0;0;0;0;170;96;1474;;4;21;9;34;;30;70
+Mauzun;63160;63;140;Vertaizon;20;19;39;direct;5;;1274;10;;0;0;0;0;0;0;0;0;0;120;107;790;;9;14;18;26;;40;60
+Montmorin;63160;63;731;Vertaizon;20;19;39;direct;5;;1741;36;;0;1;0;0;0;0;0;0;0;165;100;1158;;6;32;16;37;;40;70
+Neuville;63160;63;373;Vertaizon;20;19;39;direct;5;Lezoux (20 min), Pont de Dore (20 min);1602;21;;0;0;0;0;0;0;0;0;0;180;124;1333;;5;24;15;11;;40;70
+Saint-Agoulin;63260;63;310;Aubiat;15;24;39;direct;2;Aigueperse (15 min), Gannat (20 min);1693;23;;0;1;0;0;0;1;0;0;0;202;106;1250;;7;11;13;33;;35;70
+Égliseneuve-près-Billom;63160;63;937;Vertaizon;20;19;39;direct;5;;1879;51;;0;2;1;0;0;0;0;0;0;214;97;806;;9;29;15;28;;40;70
+Abrest;03200;03;2915;Vichy;10;30;40;direct;7;;1693;183;;3;1;0;0;1;1;2;1;0;149;89;910;;3;;2;28;;60;100
+Bellerive-sur-Allier;03700;03;8943;Vichy;10;30;40;direct;7;;1911;500;1711;159;4;1;3;3;8;8;4;2;180;98;672;80;7;;0;22;;50;90
+Cusset;03300;03;13316;Vichy;10;30;40;direct;7;;1559;601;1282;408;6;2;3;5;10;13;5;2;134;88;514;68;4;;3;20;;65;100
+Gannat;03800;03;5610;Gannat;5;36;41;direct;3;Aigueperse (20 min), Saint-Bonnet-de-Rochefort (15 min);1386;351;1052;25;4;2;5;1;10;7;3;1;110;85;506;62;15;;17;18;;35;80
+Peschadoires;63920;63;2104;Pont de Dore;5;36;41;direct;3;Lezoux (15 min), Thiers (20 min);1667;104;1566;17;2;0;0;0;1;2;1;1;144;91;1038;66;5;40;15;29;;40;60
+Aulhat-Flat;63500;63;944;Parent - Coudes - Champeix;20;22;42;direct;6;Issoire (20 min), Le Breuil-sur-Couze (20 min);1625;38;;0;2;0;0;0;0;0;0;0;203;109;742;;5;11;26;40;;35;70
+Bergonne;63500;63;329;Parent - Coudes - Champeix;20;22;42;direct;6;Issoire (15 min), Le Breuil-sur-Couze (15 min), Arvant (20 min);1846;9;;0;1;0;0;0;0;0;0;0;152;88;1127;;13;23;21;48;;40;60
+Brenat;63500;63;629;Parent - Coudes - Champeix;20;22;42;direct;6;Issoire (15 min), Le Breuil-sur-Couze (20 min);1852;25;;0;1;0;0;0;0;0;0;0;189;99;800;;6;10;24;41;;35;70
+Charbonnier-les-Mines;63340;63;930;Parent - Coudes - Champeix;20;22;42;direct;6;Le Breuil-sur-Couze (10 min), Issoire (20 min), Brassac-les-Mines - Sainte-Florine (10 min), Arvant (15 min);1374;55;;0;1;0;0;1;1;0;0;0;114;82;543;;15;22;23;57;;40;70
+Charbonnières-les-Varennes;63410;63;1935;Volvic;15;27;42;direct;2;;2000;87;;0;2;0;0;0;1;0;0;1;198;100;1000;;2;41;6;119;;35;70
+Le Broc;63500;63;623;Parent - Coudes - Champeix;20;22;42;direct;6;Le Breuil-sur-Couze (10 min), Issoire (15 min), Arvant (15 min), Brassac-les-Mines - Sainte-Florine (20 min);1633;44;;1;1;0;0;1;1;0;0;0;156;92;415;;13;25;23;51;;35;60
+Les Deux-Rives;63320;63;825;Parent - Coudes - Champeix;20;22;42;direct;6;Issoire (20 min);1673;51;;0;2;0;0;1;1;0;0;0;135;93;376;;9;6;17;73;;35;40
+Les Pradeaux;63500;63;351;Parent - Coudes - Champeix;20;22;42;direct;6;Le Breuil-sur-Couze (15 min), Issoire (20 min);1502;14;;0;1;0;0;0;0;0;0;0;155;101;329;;11;16;23;50;;35;70
+Meilhaud;63320;63;507;Parent - Coudes - Champeix;20;22;42;direct;6;Issoire (20 min);1519;24;;0;1;0;0;0;0;0;0;0;159;89;438;;9;16;18;67;;40;50
+Nonette-Orsonnette;63340;63;625;Parent - Coudes - Champeix;20;22;42;direct;6;Le Breuil-sur-Couze (10 min), Issoire (20 min), Brassac-les-Mines - Sainte-Florine (20 min), Arvant (20 min);1352;35;;0;0;0;0;0;1;0;0;0;140;98;494;;15;20;23;57;;40;70
+Orléat;63190;63;2242;Lezoux;15;27;42;direct;3;Pont de Dore (15 min);2126;110;;0;1;0;0;1;1;2;1;1;213;102;1880;;10;30;9;14;;30;70
+Perrier;63500;63;925;Parent - Coudes - Champeix;20;22;42;direct;6;Issoire (15 min);1884;79;;1;1;0;0;0;1;1;1;0;175;99;797;;10;19;20;53;;35;50
+Pulvérières;63230;63;419;Volvic;15;27;42;direct;2;;1638;16;;0;1;0;0;0;0;0;0;0;110;80;1685;;2;19;0;84;;40;60
+Saint-Germain-Lembron;63340;63;2031;Parent - Coudes - Champeix;20;22;42;direct;6;Le Breuil-sur-Couze (10 min), Issoire (20 min), Brassac-les-Mines - Sainte-Florine (20 min), Arvant (20 min);1250;90;;0;2;1;1;1;2;5;1;1;125;90;199;;11;5;21;51;;40;60
+Saint-Martin-des-Plains;63570;63;178;Parent - Coudes - Champeix;20;22;42;direct;6;Le Breuil-sur-Couze (15 min), Issoire (20 min), Brassac-les-Mines - Sainte-Florine (20 min);1443;14;;0;0;0;0;0;1;0;0;0;138;94;558;;13;3;21;46;;40;70
+Saint-Rémy-de-Chargnat;63500;63;631;Parent - Coudes - Champeix;20;22;42;direct;6;Issoire (20 min), Le Breuil-sur-Couze (20 min);1737;22;;0;1;0;0;0;1;0;0;0;146;90;473;;10;10;21;40;;35;70
+Saint-Vincent;63320;63;417;Parent - Coudes - Champeix;20;22;42;direct;6;;1325;24;;1;1;0;0;0;0;0;0;0;184;103;842;;8;23;16;70;;40;40
+Sermentizon;63120;63;605;Lezoux;15;27;42;direct;3;Pont de Dore (15 min);776;27;;0;0;0;0;0;0;0;0;0;95;94;1713;;0;37;18;18;;45;60
+Usson;63490;63;286;Parent - Coudes - Champeix;20;22;42;direct;6;Issoire (20 min), Le Breuil-sur-Couze (20 min);1996;17;;0;0;0;0;0;0;0;0;0;229;117;1045;;9;18;21;40;;40;70
+Bas-et-Lezat;63310;63;352;Aigueperse;15;28;43;direct;3;Aubiat (20 min);1569;13;;1;0;0;0;0;0;0;0;0;155;98;1776;;13;36;14;0;;45;90
+Charmes;03800;03;369;Aigueperse;15;28;43;direct;3;Gannat (10 min);1772;20;;0;0;0;0;0;0;0;0;0;176;104;1668;;15;;13;11;;40;80
+Saint-Clément-de-Régnat;63310;63;516;Aigueperse;15;28;43;direct;3;Aubiat (20 min);1726;35;;0;1;0;0;0;0;0;0;0;170;110;1418;;13;1;16;0;;45;90
+Saint-Genès-du-Retz;63260;63;471;Aigueperse;15;28;43;direct;3;Aubiat (20 min), Gannat (15 min);1453;24;;0;1;0;0;0;0;0;0;0;160;95;1207;;13;5;17;21;;45;80
+Champs;63440;63;441;Aubiat;20;24;44;direct;2;Aigueperse (20 min), Gannat (20 min);1471;28;;0;1;0;0;1;0;0;0;0;135;93;1125;;7;38;11;44;;35;70
+Le Breuil-sur-Couze;63340;63;1028;Le Breuil-sur-Couze;5;39;44;direct;3;Parent - Coudes - Champeix (20 min), Issoire (20 min), Brassac-les-Mines - Sainte-Florine (15 min), Arvant (15 min);1396;56;;1;1;0;0;0;1;0;0;0;140;94;627;;14;14;23;57;;35;70
+Montcel;63460;63;550;Aubiat;20;24;44;direct;2;;1588;27;;0;1;0;0;0;0;0;0;0;178;110;828;;2;35;7;36;;30;70
+Saint-Germain-des-Fossés;03260;03;3579;Saint-Germain-des-Fossés;5;39;44;direct;6;;1288;207;818;27;3;1;0;0;5;6;2;1;116;82;743;50;3;;8;0;;65;100
+Saint-Hilaire-la-Croix;63440;63;374;Aubiat;20;24;44;direct;2;;1314;27;;0;1;0;0;0;0;0;0;0;130;93;1073;;5;38;8;49;;35;70
+Saint-Pardoux;63440;63;428;Aubiat;20;24;44;direct;2;;1208;20;;0;1;0;0;1;1;1;0;1;139;102;1302;;4;32;8;41;;35;70
+Saint-Priest-d'Andelot;03800;03;146;Aubiat;20;24;44;direct;2;Aigueperse (20 min), Gannat (15 min);1189;17;;0;0;0;0;0;0;0;0;0;112;100;1978;;11;;16;28;;40;80
+Charmeil;03110;03;947;Vichy;15;30;45;direct;7;Saint-Germain-des-Fossés (20 min);1979;61;;0;1;0;2;2;1;0;0;1;181;99;1140;;5;;2;1;;55;90
+Creuzier-le-Vieux;03300;03;3205;Vichy;15;30;45;direct;7;Saint-Germain-des-Fossés (15 min);1818;167;1709;23;2;0;0;2;1;3;1;1;182;100;1224;74;6;;3;2;;60;100
+Le Vernet;03200;03;1919;Vichy;15;30;45;direct;7;;1734;87;;0;1;0;0;1;2;0;1;0;167;97;1130;;2;;3;26;;65;100
+Bègues;03800;03;232;Gannat;10;36;46;direct;3;Saint-Bonnet-de-Rochefort (10 min);1148;17;;0;0;0;0;0;0;0;0;0;93;86;1035;;11;;20;24;;35;70
+Mazerier;03800;03;317;Gannat;10;36;46;direct;3;Saint-Bonnet-de-Rochefort (10 min);1705;16;;0;0;0;0;0;0;0;0;0;166;96;1131;;13;;17;17;;35;80
+Monteignet-sur-l'Andelot;03800;03;266;Gannat;10;36;46;direct;3;Saint-Bonnet-de-Rochefort (20 min);1329;18;;0;1;0;0;0;0;0;0;0;164;105;1833;;11;;12;12;;40;80
+Néronde-sur-Dore;63120;63;483;Pont de Dore;10;36;46;direct;3;Lezoux (20 min);1782;25;;0;0;0;0;0;0;0;0;0;195;108;1000;;3;36;18;26;;40;60
+Poëzat;03800;03;152;Gannat;10;36;46;direct;3;Aigueperse (20 min);1667;11;;0;0;0;0;0;0;0;0;0;198;94;1494;;15;;15;20;;45;80
+Antoingt;63340;63;413;Issoire;15;32;47;direct;8;Le Breuil-sur-Couze (20 min);1648;27;;0;1;0;0;0;1;0;0;0;165;108;550;;9;3;18;64;;45;50
+Bongheat;63160;63;465;Lezoux;20;27;47;direct;3;Pont de Dore (20 min);1735;21;;0;1;0;0;0;0;0;0;0;132;82;1291;;7;32;16;18;;40;70
+Bromont-Lamothe;63230;63;1032;Volvic;20;27;47;direct;2;;1411;40;;0;1;0;0;1;1;2;0;0;107;75;1387;;0;32;2;70;;40;50
+Bulhon;63350;63;607;Lezoux;20;27;47;direct;3;Pont de Dore (15 min);1961;17;;0;0;0;0;0;0;0;0;0;211;95;1594;;13;18;8;26;;30;70
+Chapdes-Beaufort;63230;63;1140;Volvic;20;27;47;direct;2;;1434;54;;0;2;0;0;0;1;0;0;0;132;95;1380;;1;41;4;64;;45;60
+Loubeyrat;63410;63;1437;Volvic;20;27;47;direct;2;;2209;56;;0;1;0;0;0;1;0;0;1;225;92;1340;;3;30;5;77;;30;60
+Pontgibaud;63230;63;715;Volvic;20;27;47;direct;2;;1312;41;;0;1;1;1;1;3;7;1;0;130;91;428;;1;42;1;73;;40;50
+Solignat;63500;63;510;Issoire;15;32;47;direct;8;Le Breuil-sur-Couze (20 min);1364;25;;0;1;0;0;0;0;0;0;0;135;90;533;;9;16;18;60;;50;50
+Biozat;03800;03;933;Aigueperse;20;28;48;direct;3;Gannat (15 min);1676;45;;0;1;0;0;0;0;0;0;0;138;86;1369;;15;;12;10;;40;80
+Brugheas;03700;03;1564;Aigueperse;20;28;48;direct;3;Vichy (20 min);1697;92;;1;1;0;0;0;0;0;0;0;150;100;1271;;9;;6;10;;50;90
+Saint-André-le-Coq;63310;63;578;Aigueperse;20;28;48;direct;3;;1591;23;;0;1;0;0;0;0;0;0;0;183;106;1388;;12;1;12;8;;40;90
+Serbannes;03700;03;854;Aigueperse;20;28;48;direct;3;Vichy (20 min), Gannat (20 min);1875;51;;0;1;0;0;0;0;0;0;0;236;128;1990;;10;;5;11;;45;80
+Villeneuve-les-Cerfs;63310;63;514;Aigueperse;20;28;48;direct;3;;1579;24;;0;0;0;0;0;0;0;0;0;166;101;1513;;10;27;14;0;;50;90
+Auzat-la-Combelle;63570;63;1956;Le Breuil-sur-Couze;10;39;49;direct;3;Brassac-les-Mines - Sainte-Florine (15 min), Arvant (20 min);1220;201;;2;2;0;0;1;2;0;1;0;95;76;663;;14;47;20;61;;45;80
+Beaulieu;63570;63;473;Le Breuil-sur-Couze;10;39;49;direct;3;Brassac-les-Mines - Sainte-Florine (15 min), Arvant (15 min);1235;34;;0;1;0;0;0;0;0;0;0;90;88;410;;15;16;23;56;;40;70
+Billy;03260;03;817;Saint-Germain-des-Fossés;10;39;49;direct;6;Varennes-sur-Allier (20 min);1174;68;;0;1;0;0;1;1;0;0;0;95;84;1061;;3;;11;0;;60;100
+Creuzier-le-Neuf;03300;03;1225;Saint-Germain-des-Fossés;10;39;49;direct;6;Vichy (20 min);1600;65;;0;1;0;0;1;0;0;0;0;158;100;1396;;6;;5;0;;65;100
+Lempdes-sur-Allagnon;43410;43;1293;Le Breuil-sur-Couze;10;39;49;direct;3;Arvant (10 min), Brassac-les-Mines - Sainte-Florine (15 min);1094;85;;0;1;0;0;1;2;4;1;0;91;86;368;;13;11;23;62;;40;70
+Marcenat;03260;03;386;Saint-Germain-des-Fossés;10;39;49;direct;6;Varennes-sur-Allier (20 min);1565;21;;0;1;0;0;0;0;0;0;0;190;120;2722;;0;;10;0;;60;100
+Saint-Félix;03260;03;279;Saint-Germain-des-Fossés;10;39;49;direct;6;;1425;10;;0;1;0;0;0;0;0;0;0;164;123;1500;;7;;11;0;;70;110
+Seuillet;03260;03;479;Saint-Germain-des-Fossés;10;39;49;direct;6;;1370;19;;0;1;0;0;0;0;0;0;0;158;96;1572;;6;;8;0;;65;110
+Vichel;63340;63;327;Le Breuil-sur-Couze;10;39;49;direct;3;Brassac-les-Mines - Sainte-Florine (15 min), Arvant (15 min);1024;19;;0;0;0;0;0;0;0;0;0;147;94;812;;12;27;21;52;;45;70
+Bost;03300;03;183;Vichy;20;30;50;direct;7;Saint-Germain-des-Fossés (15 min);814;9;;0;0;0;0;0;0;0;0;0;103;122;3130;;8;;9;0;;70;100
+Hauterive;03270;03;1186;Vichy;20;30;50;direct;7;;1770;70;1289;25;1;0;0;0;1;0;0;0;154;96;1241;55;3;;4;27;;55;90
+Saint-Bonnet-de-Rochefort;03800;03;713;Saint-Bonnet-de-Rochefort;5;45;50;direct;2;Gannat (20 min), Bellenaves (15 min);1291;44;;0;1;0;0;1;1;0;0;0;127;92;1258;;8;;20;21;;40;80
+Saint-Rémy-en-Rollat;03110;03;1774;Vichy;20;30;50;direct;7;Saint-Germain-des-Fossés (15 min);1677;104;;0;1;0;0;1;1;0;1;0;170;100;1372;;2;;5;0;;55;90
+Saint-Yorre;03270;03;2641;Vichy;20;30;50;direct;7;;1456;157;;2;2;1;1;2;2;4;1;0;132;88;835;;4;;6;24;;60;90
+Cognat-Lyonne;03110;03;706;Gannat;15;36;51;direct;3;;1716;44;;0;1;0;0;1;0;0;0;0;171;106;1414;;11;;8;12;;40;80
+Dorat;63300;63;719;Pont de Dore;15;36;51;direct;3;Thiers (15 min);1465;30;;0;1;0;0;0;1;0;0;0;135;88;1552;;11;44;15;12;;35;70
+Escurolles;03110;03;804;Gannat;15;36;51;direct;3;;1203;43;;0;1;0;0;1;1;1;0;0;132;104;800;;9;;11;6;;40;80
+Saulzet;03800;03;396;Gannat;15;36;51;direct;3;Saint-Bonnet-de-Rochefort (15 min);1507;21;;0;1;0;0;0;0;0;0;0;106;89;1200;;12;;15;9;;35;70
+Ébreuil;03450;03;1306;Gannat;15;36;51;direct;3;Saint-Bonnet-de-Rochefort (10 min), Bellenaves (20 min);1201;72;;2;1;0;0;1;2;4;2;0;105;85;672;;8;;16;37;;35;70
+Thiers;63300;63;11637;Thiers;5;47;52;direct;3;Pont de Dore (20 min);982;563;721;163;9;2;7;3;9;9;5;1;95;87;639;48;7;46;19;50;;40;60
+Varennes-sur-Allier;03150;03;3549;Varennes-sur-Allier;5;47;52;direct;5;;1167;191;641;62;3;1;2;2;4;4;2;1;98;81;899;40;1;;6;0;;70;110
+Vodable;63500;63;194;Issoire;20;32;52;direct;8;;853;9;;0;0;0;0;0;0;0;0;0;82;90;537;;7;21;16;54;;50;50
+Brassac-les-Mines;63570;63;3412;Brassac-les-Mines - Sainte-Florine;5;48;53;direct;4;Le Breuil-sur-Couze (15 min), Arvant (15 min);1311;258;588;7;2;1;2;1;3;6;1;0;110;81;598;33;13;16;19;74;;45;80
+Boudes;63340;63;260;Le Breuil-sur-Couze;15;39;54;direct;3;;868;29;;0;1;0;0;0;0;0;0;0;88;84;152;;8;28;17;60;;45;60
+Chalus;63340;63;177;Le Breuil-sur-Couze;15;39;54;direct;3;Arvant (20 min);1453;10;;0;0;0;0;0;0;0;0;0;146;120;753;;10;17;19;63;;40;60
+Chambezon;43410;43;125;Le Breuil-sur-Couze;15;39;54;direct;3;Arvant (15 min), Brassac-les-Mines - Sainte-Florine (20 min);506;7;;0;0;0;0;0;1;0;0;0;;;;;11;42;22;62;;50;70
+Collanges;63340;63;157;Le Breuil-sur-Couze;15;39;54;direct;3;Arvant (20 min);854;11;;0;0;0;0;0;0;0;0;0;95;67;530;;10;26;19;54;;45;60
+Espalem;43450;43;329;Le Breuil-sur-Couze;15;39;54;direct;3;Arvant (10 min);1724;13;;1;1;0;0;0;0;0;0;0;163;88;1340;;8;15;24;53;;50;70
+Gignat;63340;63;257;Le Breuil-sur-Couze;15;39;54;direct;3;Issoire (20 min), Arvant (20 min);1170;8;;0;0;0;0;0;0;0;0;0;77;73;468;;11;17;20;56;;40;60
+Jumeaux;63570;63;559;Le Breuil-sur-Couze;15;39;54;direct;3;Brassac-les-Mines - Sainte-Florine (10 min), Arvant (20 min);609;59;;1;2;0;0;0;1;0;1;0;65;78;210;;12;73;18;71;;50;80
+Lamontgie;63570;63;643;Le Breuil-sur-Couze;15;39;54;direct;3;Brassac-les-Mines - Sainte-Florine (15 min);870;49;;0;1;0;0;1;0;0;0;0;92;88;185;;13;18;19;53;;45;80
+Lorlanges;43360;43;425;Le Breuil-sur-Couze;15;39;54;direct;3;Arvant (10 min), Brassac-les-Mines - Sainte-Florine (20 min);1584;25;;0;1;0;0;0;0;0;0;0;124;94;900;;11;22;25;56;;45;70
+Madriat;63340;63;136;Le Breuil-sur-Couze;15;39;54;direct;3;;748;7;;0;0;0;0;0;0;0;0;0;113;107;200;;7;20;17;52;;45;60
+Magnet;03260;03;1053;Saint-Germain-des-Fossés;15;39;54;direct;6;;1523;53;;0;1;0;0;2;1;0;0;0;127;90;1210;;9;;11;0;;70;110
+Mareugheol;63340;63;215;Le Breuil-sur-Couze;15;39;54;direct;3;Issoire (20 min);1474;16;;0;0;0;0;0;0;0;0;0;133;86;356;;8;29;17;61;;45;50
+Moriat;63340;63;392;Le Breuil-sur-Couze;15;39;54;direct;3;Brassac-les-Mines - Sainte-Florine (15 min), Arvant (15 min);1464;23;;1;0;0;0;0;0;0;0;0;132;89;613;;13;23;23;55;;45;70
+Saint-Gervazy;63340;63;340;Le Breuil-sur-Couze;15;39;54;direct;3;Brassac-les-Mines - Sainte-Florine (20 min), Arvant (20 min);1454;27;;0;0;0;0;0;0;0;0;0;121;98;1106;;10;22;19;47;;50;60
+Saint-Gérand-le-Puy;03150;03;963;Saint-Germain-des-Fossés;15;39;54;direct;6;Varennes-sur-Allier (20 min);829;74;;0;2;0;0;3;1;1;1;0;81;100;1010;;8;;13;7;;75;110
+Saint-Géron;43360;43;243;Le Breuil-sur-Couze;15;39;54;direct;3;Arvant (10 min), Brassac-les-Mines - Sainte-Florine (20 min);1392;14;;0;0;0;0;0;0;0;0;0;150;92;1484;;12;29;24;59;;45;70
+Sainte-Florine;43250;43;3283;Le Breuil-sur-Couze;15;39;54;direct;3;Brassac-les-Mines - Sainte-Florine (10 min), Arvant (10 min);1288;250;854;6;4;2;1;1;2;3;2;0;111;87;631;52;14;7;20;77;;45;80
+Sanssat;03150;03;276;Saint-Germain-des-Fossés;15;39;54;direct;6;Varennes-sur-Allier (20 min);1215;19;;0;1;0;0;0;0;0;0;0;106;88;1917;;7;;12;1;;70;110
+Villeneuve;63340;63;135;Le Breuil-sur-Couze;15;39;54;direct;3;;1114;17;;0;0;0;0;0;0;0;0;0;112;95;381;;9;22;18;63;;45;60
+Bellenaves;03330;03;983;Saint-Bonnet-de-Rochefort;10;45;55;direct;2;Bellenaves (5 min);1017;101;;1;1;1;0;1;2;2;1;0;87;80;1339;;2;;13;16;;50;90
+Charroux;03140;03;335;Saint-Bonnet-de-Rochefort;10;45;55;direct;2;Bellenaves (15 min);1428;31;;1;1;0;0;2;1;0;0;0;137;80;614;;7;;19;16;;45;80
+Naves;03330;03;146;Saint-Bonnet-de-Rochefort;10;45;55;direct;2;Bellenaves (15 min);1132;23;;0;0;0;0;0;0;0;0;0;82;77;1182;;5;;16;25;;45;80
+Sussat;03450;03;107;Saint-Bonnet-de-Rochefort;10;45;55;direct;2;Bellenaves (15 min);903;17;;0;0;0;0;0;0;0;0;0;95;97;2380;;3;;15;17;;45;80
+Taxat-Senat;03140;03;222;Saint-Bonnet-de-Rochefort;10;45;55;direct;2;Bellenaves (10 min);1167;11;;0;0;0;0;0;0;0;0;0;126;98;7513;;5;;17;19;;50;90
+Valignat;03330;03;64;Saint-Bonnet-de-Rochefort;10;45;55;direct;2;Bellenaves (10 min);1020;7;;0;0;0;0;0;0;0;0;0;51;50;359;;3;;14;16;;45;80
+Vicq;03450;03;291;Saint-Bonnet-de-Rochefort;10;45;55;direct;2;Bellenaves (15 min);1190;31;;0;0;0;0;1;0;0;0;0;115;84;1567;;5;;17;24;;40;80
+Charnat;63290;63;207;Pont de Dore;20;36;56;direct;3;;691;10;;0;0;0;0;0;0;0;0;0;78;98;1599;;7;26;14;9;;40;80
+Courpière;63120;63;4166;Pont de Dore;20;36;56;direct;3;;1240;210;581;22;3;2;3;0;4;2;2;0;118;90;951;41;3;35;21;14;;45;50
+Crevant-Laveine;63350;63;967;Pont de Dore;20;36;56;direct;3;;1224;43;;1;1;0;0;0;1;0;0;0;154;108;1665;;12;24;9;27;;35;80
+Escoutoux;63300;63;1369;Pont de Dore;20;36;56;direct;3;Thiers (20 min);1471;51;;0;1;0;0;0;1;0;0;0;134;90;1292;;5;48;21;52;;45;50
+Espinasse-Vozelle;03110;03;995;Gannat;20;36;56;direct;3;;1623;56;;0;1;0;0;0;0;0;0;0;176;98;1700;;8;;7;9;;45;80
+Jenzat;03800;03;517;Gannat;20;36;56;direct;3;Saint-Bonnet-de-Rochefort (15 min), Bellenaves (20 min);1231;49;;0;1;0;0;1;0;0;0;0;124;102;1055;;10;;17;10;;40;80
+Le Mayet-d'École;03800;03;304;Gannat;20;36;56;direct;3;Saint-Bonnet-de-Rochefort (20 min);1084;23;;0;1;0;0;0;0;0;0;0;84;85;1633;;8;;13;0;;40;80
+Noalhat;63290;63;228;Pont de Dore;20;36;56;direct;3;;1547;10;;0;0;0;0;0;0;0;0;0;139;94;2924;;9;30;14;6;;45;70
+Paslières;63290;63;1491;Pont de Dore;20;36;56;direct;3;Thiers (20 min);1348;74;;0;1;0;0;0;0;0;0;0;135;94;1833;;7;58;17;6;;40;70
+Saint-Germain-de-Salles;03140;03;434;Gannat;20;36;56;direct;3;Saint-Bonnet-de-Rochefort (15 min), Bellenaves (20 min);1194;43;;0;1;0;0;0;2;0;0;0;110;87;1365;;9;;16;5;;45;80
+Saint-Pont;03110;03;689;Gannat;20;36;56;direct;3;;1467;30;;0;1;0;0;0;0;0;0;0;160;110;2215;;6;;9;0;;45;90
+Saint-Quintin-sur-Sioule;63440;63;387;Gannat;20;36;56;direct;3;Saint-Bonnet-de-Rochefort (15 min);1300;29;;0;1;0;0;0;0;0;0;0;94;87;2000;;9;29;14;45;;40;80
+Vinzelles;63350;63;373;Pont de Dore;20;36;56;direct;3;;1572;16;;0;0;0;0;0;0;0;0;0;154;90;2150;;9;25;11;22;;40;80
+Saint-Loup;03150;03;575;Varennes-sur-Allier;10;47;57;direct;5;Bessay-sur-Allier (15 min);1057;38;;0;1;0;0;0;0;0;0;0;125;101;1616;;4;;5;0;;70;110
+Bournoncle-Saint-Pierre;43360;43;1075;Arvant;5;53;58;direct;4;Le Breuil-sur-Couze (15 min), Brassac-les-Mines - Sainte-Florine (20 min);1114;45;;2;1;0;0;1;0;1;1;0;108;91;847;;13;8;23;66;;50;80
+Frugerès-les-Mines;43250;43;548;Arvant;5;53;58;direct;4;Le Breuil-sur-Couze (15 min), Brassac-les-Mines - Sainte-Florine (15 min);1338;48;;2;1;0;0;0;0;0;0;0;109;89;661;;15;15;22;68;;45;80
+Vergongheon;43360;43;1797;Arvant;5;53;58;direct;4;Le Breuil-sur-Couze (15 min), Brassac-les-Mines - Sainte-Florine (15 min);1468;108;;1;2;0;0;2;1;1;1;1;136;91;1125;;15;10;21;80;;45;80
+Ardes;63420;63;592;Le Breuil-sur-Couze;20;39;59;direct;3;;550;39;;0;1;0;0;1;0;1;1;0;55;70;196;;3;47;12;42;;50;50
+Augnat;63340;63;183;Le Breuil-sur-Couze;20;39;59;direct;3;Arvant (20 min);1097;9;;0;1;0;0;0;0;0;0;0;56;76;205;;7;34;16;51;;50;60
+Bansat;63570;63;264;Le Breuil-sur-Couze;20;39;59;direct;3;Brassac-les-Mines - Sainte-Florine (20 min);1011;14;;0;0;0;0;0;0;0;0;0;105;85;690;;13;46;19;43;;40;70
+Beaumont;43100;43;268;Le Breuil-sur-Couze;20;39;59;direct;3;Arvant (15 min);1379;12;;0;0;0;0;0;0;0;0;0;171;127;1285;;10;23;23;66;;50;80
+Billezois;03120;03;363;Saint-Germain-des-Fossés;20;39;59;direct;6;;1203;29;;0;1;0;0;1;0;0;0;0;85;89;1809;;13;;14;0;;75;100
+Créchy;03150;03;428;Saint-Germain-des-Fossés;20;39;59;direct;6;Varennes-sur-Allier (20 min);1011;16;;0;1;0;0;0;0;0;0;0;110;89;1074;;3;;11;0;;70;110
+Esteil;63570;63;54;Le Breuil-sur-Couze;20;39;59;direct;3;Brassac-les-Mines - Sainte-Florine (15 min);759;6;;0;0;0;0;0;0;0;0;0;120;55;905;;10;79;16;50;;50;90
+Grenier-Montgon;43450;43;112;Le Breuil-sur-Couze;20;39;59;direct;3;Arvant (15 min);622;9;;0;0;0;0;0;0;0;0;0;57;70;2344;;6;57;23;39;;55;70
+Langy;03150;03;280;Saint-Germain-des-Fossés;20;39;59;direct;6;Varennes-sur-Allier (15 min);1111;10;;0;0;0;0;0;0;0;0;0;120;109;2064;;6;;10;1;;75;110
+Loriges;03500;03;350;Saint-Germain-des-Fossés;20;39;59;direct;6;Varennes-sur-Allier (15 min);960;15;;0;1;0;0;0;0;0;0;0;79;90;1990;;1;;12;0;;60;100
+Léotoing;43410;43;226;Le Breuil-sur-Couze;20;39;59;direct;3;Arvant (15 min);989;16;;0;0;0;0;0;0;0;0;0;93;98;660;;9;40;21;65;;50;60
+Massiac;15500;15;1796;Le Breuil-sur-Couze;20;39;59;direct;3;Arvant (15 min);1281;124;805;9;2;1;2;1;3;2;2;0;118;86;583;48;3;53;25;26;;55;60
+Paray-sous-Briailles;03500;03;616;Saint-Germain-des-Fossés;20;39;59;direct;6;Varennes-sur-Allier (15 min);980;23;;0;1;0;0;0;0;0;0;0;100;102;1830;;4;;10;0;;60;100
+Périgny;03120;03;484;Saint-Germain-des-Fossés;20;39;59;direct;6;;1184;29;;0;1;0;0;0;0;0;0;0;92;94;2471;;10;;15;12;;75;110
+Rongères;03150;03;555;Saint-Germain-des-Fossés;20;39;59;direct;6;Varennes-sur-Allier (15 min);1250;23;;0;1;0;0;0;0;0;0;0;130;102;1800;;3;;7;0;;75;110
+Saint-Beauzire;43100;43;457;Le Breuil-sur-Couze;20;39;59;direct;3;Arvant (15 min);1240;14;;1;1;0;0;0;0;0;0;0;132;96;803;;4;44;28;40;;50;70
+Saint-Didier-la-Forêt;03110;03;399;Saint-Germain-des-Fossés;20;39;59;direct;6;Varennes-sur-Allier (20 min);1028;29;;0;0;0;0;0;0;0;0;0;116;90;2442;;0;;11;0;;55;90
+Saint-Hérent;63340;63;111;Le Breuil-sur-Couze;20;39;59;direct;3;;668;6;;0;0;0;0;0;1;0;0;0;70;78;1379;;5;40;14;48;;50;50
+Saint-Étienne-de-Vicq;03300;03;523;Saint-Germain-des-Fossés;20;39;59;direct;6;;1485;25;;0;1;0;0;0;0;0;0;1;163;116;1999;;9;;10;0;;70;100
+Torsiac;43450;43;62;Le Breuil-sur-Couze;20;39;59;direct;3;Arvant (15 min);;;;;0;0;0;0;0;0;0;0;;;;;8;57;21;60;;50;60
+Vézézoux;43390;43;635;Le Breuil-sur-Couze;20;39;59;direct;3;Brassac-les-Mines - Sainte-Florine (15 min), Arvant (15 min);1271;23;;0;1;0;0;0;0;0;0;0;96;84;836;;12;48;18;76;;55;80
+Chantelle;03140;03;1131;Saint-Bonnet-de-Rochefort;15;45;60;direct;2;Bellenaves (15 min);1000;97;;0;2;0;0;2;1;3;1;1;86;92;724;;2;;17;13;;50;90
+Chezelle;03140;03;158;Saint-Bonnet-de-Rochefort;15;45;60;direct;2;Bellenaves (10 min);972;21;;0;0;0;0;0;0;0;0;0;60;80;3595;;3;;15;18;;50;90
+Ussel-d'Allier;03140;03;166;Saint-Bonnet-de-Rochefort;15;45;60;direct;2;Bellenaves (15 min);929;12;;0;0;0;0;0;0;0;0;0;120;97;1815;;6;;18;12;;45;80
+Veauce;03450;03;40;Saint-Bonnet-de-Rochefort;15;45;60;direct;2;Bellenaves (10 min);;;;;0;0;0;0;0;0;0;0;;;;;2;;14;13;;45;80
+Étroussat;03140;03;649;Saint-Bonnet-de-Rochefort;15;45;60;direct;2;Bellenaves (20 min);1047;57;;0;1;0;0;0;0;0;0;0;115;96;1160;;6;;17;1;;50;90
+Bessay-sur-Allier;03340;03;1382;Bessay-sur-Allier;5;56;61;direct;4;Varennes-sur-Allier (20 min);1172;77;;0;1;0;0;1;1;1;0;0;110;92;1239;;9;;10;7;;75;110
+Boucé;03150;03;507;Varennes-sur-Allier;15;47;62;direct;5;;1169;44;;0;1;0;0;0;1;0;0;0;118;88;1712;;2;;6;0;;75;110
+Contigny;03500;03;573;Varennes-sur-Allier;15;47;62;direct;5;Bessay-sur-Allier (20 min);1099;31;;0;1;0;0;0;0;0;0;0;134;108;1838;;9;;10;12;;70;110
+Montoldre;03150;03;590;Varennes-sur-Allier;15;47;62;direct;5;;1132;17;;1;1;0;0;0;0;0;0;0;130;86;2168;;0;;3;0;;75;110
+Saint-Gérand-de-Vaux;03340;03;408;Varennes-sur-Allier;15;47;62;direct;5;Bessay-sur-Allier (15 min);864;24;;0;1;0;0;1;0;0;0;0;72;93;1909;;4;;3;0;;75;110
+Saint-Rémy-sur-Durolle;63550;63;1746;Thiers;15;47;62;direct;3;;988;124;;3;1;0;0;4;1;2;1;0;81;80;540;;7;54;23;23;;45;60
+Auzon;43390;43;858;Brassac-les-Mines - Sainte-Florine;15;48;63;direct;4;Arvant (15 min);885;85;;0;1;0;0;0;0;2;1;0;68;85;444;;10;54;16;74;;55;90
+Cohade;43100;43;893;Arvant;10;53;63;direct;4;Le Breuil-sur-Couze (20 min), Brassac-les-Mines - Sainte-Florine (20 min);1629;42;;0;1;0;1;1;1;0;0;0;182;100;1002;;12;1;19;75;;50;80
+Saint-Jean-Saint-Gervais;63570;63;126;Brassac-les-Mines - Sainte-Florine;15;48;63;direct;4;Arvant (20 min);729;9;;0;0;0;0;0;0;0;0;0;57;82;1131;;10;77;16;60;;55;90
+Chirat-l'Église;03330;03;129;Bellenaves;10;54;64;direct;2;Saint-Bonnet-de-Rochefort (20 min);697;12;;0;0;0;0;0;0;0;0;0;66;73;3414;;0;;8;13;;55;100
+Coutansouze;03330;03;154;Bellenaves;10;54;64;direct;2;Saint-Bonnet-de-Rochefort (20 min);938;19;;0;0;0;0;0;0;0;0;0;59;76;1724;;0;;7;16;;55;90
+Monestier;03140;03;291;Bellenaves;10;54;64;direct;2;Saint-Bonnet-de-Rochefort (20 min);968;31;;0;0;0;0;0;0;0;0;0;90;95;2387;;0;;14;6;;55;90
+Barberier;03140;03;150;Saint-Bonnet-de-Rochefort;20;45;65;direct;2;;1208;6;;0;0;0;0;0;0;0;0;0;118;70;2868;;4;;15;1;;50;90
+Chouvigny;03450;03;232;Saint-Bonnet-de-Rochefort;20;45;65;direct;2;Bellenaves (20 min);892;33;;0;0;0;0;0;0;0;0;0;83;94;3230;;5;;12;10;;45;90
+Fourilles;03140;03;195;Saint-Bonnet-de-Rochefort;20;45;65;direct;2;Bellenaves (20 min);848;8;;0;0;0;0;0;0;0;0;0;92;98;838;;3;;20;12;;50;90
+Lalizolle;03450;03;399;Saint-Bonnet-de-Rochefort;20;45;65;direct;2;Bellenaves (15 min);946;34;;0;1;0;0;1;0;0;0;0;82;86;1262;;2;;12;11;;50;90
+Marcillat;63440;63;340;Saint-Bonnet-de-Rochefort;20;45;65;direct;2;;1452;30;;0;1;0;0;0;0;0;0;0;124;100;1469;;7;33;11;33;;40;80
+Nades;03450;03;162;Saint-Bonnet-de-Rochefort;20;45;65;direct;2;Bellenaves (15 min);1100;17;;0;0;0;0;0;0;0;0;0;103;88;2465;;0;;10;19;;50;90
+Saint-Gal-sur-Sioule;63440;63;148;Saint-Bonnet-de-Rochefort;20;45;65;direct;2;;1144;23;;0;0;0;0;0;0;0;0;0;103;84;1402;;7;37;14;13;;45;80
+Châtel-de-Neuvre;03500;03;563;Bessay-sur-Allier;10;56;66;direct;4;Varennes-sur-Allier (20 min);926;32;;0;1;0;0;1;1;0;0;0;80;90;1169;;10;;11;19;;70;110
+Gouise;03340;03;219;Bessay-sur-Allier;10;56;66;direct;4;Varennes-sur-Allier (20 min);1143;19;;0;0;0;0;0;0;0;0;0;140;97;5080;;6;;5;0;;80;120
+La Ferté-Hauterive;03340;03;254;Bessay-sur-Allier;10;56;66;direct;4;Varennes-sur-Allier (20 min);1000;11;;3;1;0;0;0;0;0;0;0;90;85;2240;;9;;8;11;;75;110
+Cindré;03220;03;276;Varennes-sur-Allier;20;47;67;direct;5;;1000;32;;0;1;0;0;0;0;0;0;0;110;100;2396;;8;;10;4;;80;120
+La Monnerie-le-Montel;63650;63;1647;Thiers;20;47;67;direct;3;;730;103;556;7;1;1;1;0;2;0;1;0;64;80;629;;5;51;24;41;;40;50
+Montaigu-le-Blin;03150;03;300;Varennes-sur-Allier;20;47;67;direct;5;;946;19;;0;1;0;0;0;0;0;0;0;107;110;3827;;5;;9;6;;80;120
+Monétay-sur-Allier;03500;03;536;Varennes-sur-Allier;20;47;67;direct;5;Bessay-sur-Allier (15 min);1314;29;;0;1;0;0;0;0;0;0;0;130;82;2132;;10;;11;13;;75;110
+Palladuc;63550;63;517;Thiers;20;47;67;direct;3;;749;36;;0;1;0;0;2;0;0;0;0;86;83;1298;;5;62;23;16;;45;60
+Saint-Pourçain-sur-Sioule;03500;03;4884;Varennes-sur-Allier;20;47;67;direct;5;;1380;249;824;39;4;2;2;3;7;10;2;1;124;88;886;49;7;;13;8;;60;100
+Saint-Victor-Montvianeix;63550;63;264;Thiers;20;47;67;direct;3;;1007;20;;0;0;0;0;0;0;0;0;0;92;80;2376;;2;88;23;18;;55;70
+Sainte-Agathe;63120;63;171;Thiers;20;47;67;direct;3;;816;12;;0;0;0;0;0;0;0;0;0;85;90;1516;;2;69;24;63;;50;50
+Saulcet;03500;03;657;Varennes-sur-Allier;20;47;67;direct;5;;1477;38;;0;1;0;0;0;0;0;0;0;145;96;1580;;9;;14;13;;65;110
+Treteau;03220;03;520;Varennes-sur-Allier;20;47;67;direct;5;;1035;37;;0;1;0;0;0;1;0;0;0;85;84;1744;;5;;6;1;;80;120
+Verneuil-en-Bourbonnais;03500;03;239;Varennes-sur-Allier;20;47;67;direct;5;;1346;20;;0;1;0;0;0;0;0;0;0;147;110;1251;;11;;14;12;;70;110
+Azérat;43390;43;294;Brassac-les-Mines - Sainte-Florine;20;48;68;direct;4;Arvant (20 min);857;14;;0;1;0;0;0;0;0;0;0;84;82;756;;11;48;17;73;;60;90
+Brioude;43100;43;6527;Arvant;15;53;68;direct;4;;1344;296;1369;89;3;2;3;5;11;14;4;1;138;93;680;81;11;8;22;75;;55;80
+Champagnat-le-Jeune;63580;63;149;Brassac-les-Mines - Sainte-Florine;20;48;68;direct;4;;1009;13;;1;0;0;0;0;0;0;0;0;67;94;888;;6;47;12;30;;50;80
+Paulhac;43100;43;590;Arvant;15;53;68;direct;4;;1577;23;;0;1;0;0;0;0;0;0;0;174;95;742;;9;22;23;61;;55;80
+Valz-sous-Châteauneuf;63580;63;52;Brassac-les-Mines - Sainte-Florine;20;48;68;direct;4;;916;5;;0;0;0;0;0;0;0;0;0;94;68;975;;6;63;12;33;;60;90
+Deneuille-lès-Chantelle;03140;03;94;Bellenaves;15;54;69;direct;2;;1000;9;;0;0;0;0;0;0;0;0;0;68;79;3456;;1;;17;11;;55;100
+Louroux-de-Bouble;03330;03;226;Bellenaves;15;54;69;direct;2;;703;38;;0;1;0;0;0;1;0;0;0;73;78;2210;;0;;5;17;;60;100
+Moureuille;63700;63;371;Bellenaves;15;54;69;direct;2;;916;24;;0;0;0;0;0;0;0;0;0;80;91;3780;;2;8;6;19;;60;100
+Servant;63560;63;558;Bellenaves;15;54;69;direct;2;;750;53;;0;1;0;0;0;0;0;0;0;75;80;1520;;2;29;7;26;;55;90
+Vernusse;03390;03;149;Bellenaves;15;54;69;direct;2;;660;6;;0;0;0;0;0;0;0;0;0;74;84;14592;;2;;4;12;;60;100
+Échassières;03330;03;364;Bellenaves;15;54;69;direct;2;;723;41;;0;1;0;0;1;1;0;0;0;69;82;1812;;1;;8;16;;55;90
+Chemilly;03210;03;580;Bessay-sur-Allier;15;56;71;direct;4;;1125;37;;0;1;0;0;0;0;0;0;0;114;96;1510;;2;;17;22;;65;100
+Neuilly-le-Réal;03340;03;1435;Bessay-sur-Allier;15;56;71;direct;4;;1380;76;;0;2;0;0;0;1;5;1;0;136;101;1408;;7;;11;12;;75;110
+Toulon-sur-Allier;03400;03;1166;Bessay-sur-Allier;15;56;71;direct;4;;1595;49;;0;2;0;1;0;2;1;0;1;165;98;1002;;3;;18;22;;70;110
+Blesle;43450;43;611;Arvant;20;53;73;direct;4;;1000;53;;0;1;1;0;1;1;1;1;0;85;85;373;;6;57;19;54;;55;70
+Fontannes;43100;43;875;Arvant;20;53;73;direct;4;;1182;36;;0;1;0;0;1;1;0;0;1;132;120;755;;8;18;20;70;;55;90
+Frugières-le-Pin;43230;43;185;Arvant;20;53;73;direct;4;;1217;20;;0;0;0;0;0;0;0;0;0;94;101;1050;;5;47;17;75;;60;90
+Javaugues;43100;43;174;Arvant;20;53;73;direct;4;;213;10;;0;1;0;0;0;0;0;0;0;46;80;440;;7;56;18;69;;60;90
+Lamothe;43100;43;819;Arvant;20;53;73;direct;4;;880;39;;0;1;0;0;0;0;0;0;0;115;97;782;;10;30;18;55;;60;90
+Lavaudieu;43100;43;243;Arvant;20;53;73;direct;4;;989;18;;0;0;0;0;0;0;0;0;0;116;110;453;;5;43;20;73;;60;90
+Lubilhac;43100;43;105;Arvant;20;53;73;direct;4;;397;9;;0;0;0;0;0;0;0;0;0;31;76;1830;;2;53;28;31;;55;70
+Saint-Laurent-Chabreuges;43100;43;253;Arvant;20;53;73;direct;4;;1276;5;;0;0;0;0;0;0;0;0;0;91;106;208;;7;61;25;65;;55;80
+Vieille-Brioude;43100;43;1236;Arvant;20;53;73;direct;4;;1034;93;889;26;1;0;0;0;2;0;0;0;99;91;918;33;7;48;23;81;;60;90
+Blomard;03390;03;222;Bellenaves;20;54;74;direct;2;;1012;11;;0;0;0;0;0;0;0;0;0;78;77;1365;;0;;5;6;;55;90
+Durmignat;63700;63;214;Bellenaves;20;54;74;direct;2;;976;21;;1;0;0;0;0;0;0;0;0;65;75;2784;;3;19;5;19;;60;100
+Fleuriel;03140;03;336;Bellenaves;20;54;74;direct;2;;1114;26;;0;1;0;0;0;0;0;0;0;137;110;3240;;2;;19;11;;60;100
+Target;03140;03;244;Bellenaves;20;54;74;direct;2;;948;10;;0;1;0;0;1;0;0;0;0;85;85;1572;;2;;11;0;;60;100
+Voussac;03140;03;494;Bellenaves;20;54;74;direct;2;;806;59;;0;1;0;0;1;1;0;0;0;77;86;2560;;0;;13;0;;55;90
+Besson;03210;03;728;Bessay-sur-Allier;20;56;76;direct;4;;1190;38;;0;1;0;0;1;0;1;1;0;119;93;1653;;2;;18;41;;70;110
+Bresnay;03210;03;386;Bessay-sur-Allier;20;56;76;direct;4;;1015;19;;0;1;0;0;0;0;0;0;0;124;97;2281;;4;;17;35;;65;110
+Bressolles;03000;03;1143;Bessay-sur-Allier;20;56;76;direct;4;;1688;47;;0;1;0;0;0;0;0;0;1;155;94;1205;;3;;21;30;;70;110
+Chapeau;03340;03;231;Bessay-sur-Allier;20;56;76;direct;4;;1332;23;;0;0;0;0;0;0;0;0;0;138;98;6339;;2;;15;0;;75;110
+Cressanges;03240;03;644;Bessay-sur-Allier;20;56;76;direct;4;;937;43;;0;1;0;0;0;1;0;0;0;96;96;1438;;5;;16;20;;55;100
+Meillard;03500;03;303;Bessay-sur-Allier;20;56;76;direct;4;;1216;21;;0;1;0;0;0;0;0;0;0;124;100;2436;;10;;16;4;;70;110
+Mercy;03340;03;244;Bessay-sur-Allier;20;56;76;direct;4;;726;31;;0;0;0;0;0;0;0;0;0;78;85;5281;;5;;12;10;;80;120
+Montbeugny;03340;03;638;Bessay-sur-Allier;20;56;76;direct;4;;1306;38;;0;1;0;0;0;0;0;0;0;106;93;903;;2;;14;1;;70;110
+Saint-Voir;03220;03;201;Bessay-sur-Allier;20;56;76;direct;4;;1026;5;;0;0;0;0;0;0;0;0;0;89;93;2002;;7;;7;9;;85;120
