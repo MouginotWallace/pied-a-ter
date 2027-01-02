@@ -8,9 +8,18 @@ const pose=([a,b])=>a!=null||b!=null;
 export const borne=([a,b],f)=>a!=null&&b!=null?`${f(a)} à ${f(b)}`:a!=null?`${f(a)} ou plus`:`${f(b)} ou moins`;
 const tailles=[['Moins de 2 000 habitants',0,1999],['2 000 à 10 000 habitants',2000,10000],['Plus de 10 000 habitants',10001,1e9]];
 const connu=c=>vente(c)?'':`Moins de 5 ventes connues pour ${F.bien==='m'?'une':'un'} ${nomBien()}.`;
-// Curseurs à deux poignées : valeurs possibles et lecture de la commune
+// Budget : au moins une vente sur quatre sous le maximum, et une sur quatre au-dessus du minimum (1er et 3e quarts)
+const quarts=c=>{const v=vente(c);return v&&[v[1]*1000,v[3]*1000]};
+const sous=c=>F.bud[1]==null||quarts(c)[0]<=F.bud[1],dessus=c=>F.bud[0]==null||quarts(c)[1]>=F.bud[0];
+// Quand le prix habituel sort du budget, ce qui fait garder la commune
+export function quart(c){
+ const v=vente(c),[a,b]=F.bud;if(!v)return '';
+ if(b!=null&&v[2]*1000>b&&sous(c))return `1 vente sur 4 à ${euros(v[1]*1000)} ou moins`;
+ return a!=null&&v[2]*1000<a&&dessus(c)?`1 vente sur 4 à ${euros(v[3]*1000)} ou plus`:'';
+}
+// Curseurs à deux poignées : valeurs possibles et lecture de la commune. etendue : du premier au dernier prix, pour les barres
 export const PLAGES={
- bud:{nom:'Budget',unite:'€',val:c=>vente(c)?vente(c)[2]*1000:null,f:euros,pas:[0,50,75,100,125,150,175,200,225,250,275,300,325,350,375,400,450,500,550,600,700,800,1000,1200].map(x=>x*1000)},
+ bud:{nom:'Budget',unite:'€',etendue:quarts,f:euros,pas:[0,50,75,100,125,150,175,200,225,250,275,300,325,350,375,400,450,500,550,600,700,800,1000,1200].map(x=>x*1000)},
  m2:{nom:'Prix au m²',unite:'€/m²',val:c=>prixM2(c),f:parM2,pas:[0,750,1000,1250,1500,1750,2000,2250,2500,2750,3000,3250,3500,3750,4000,4500,5000,5500,6000,7000,8000,10000]},
  surf:{nom:'Surface habitable',unite:'m²',val:c=>vente(c)?.[4]??null,f:m2,pas:[0,20,30,40,50,60,70,80,90,100,110,120,130,140,150,160,180,200]},
  ter:{nom:'Surface du terrain',unite:'m²',val:c=>F.bien==='m'?vente(c)?.[5]??null:null,f:m2,pas:[0,100,200,300,400,500,600,700,800,900,1000,1250,1500,1750,2000,2500,3000,5000]},
@@ -23,7 +32,7 @@ export const CRIT=[
  {k:['dir'],g:'trajet',on:()=>F.dir,mot:()=>'Trains directs'},
  {k:['dep'],g:'trajet',on:()=>F.dep>0,ok:(c,i)=>E.G[i].n>=F.dep,non:(c,i)=>`${E.G[i].n} ${E.G[i].n>1?'départs':'départ'} le matin seulement.`,mot:()=>`${F.dep} départs le matin ou plus`},
  {k:['pi'],g:'bien',on:()=>F.pi>0,ok:c=>!!vente(c),non:connu,mot:()=>maj(nomBien(2))},
- plage('bud','bien','Prix habituel\u00a0:'),
+ {k:['bud'],g:'bien',on:()=>pose(F.bud),ok:c=>!!vente(c)&&sous(c)&&dessus(c),non:c=>!vente(c)?connu(c):`Moins d'un quart des ventes à ${sous(c)?`${euros(F.bud[0])} ou plus`:`${euros(F.bud[1])} ou moins`}.`,mot:()=>borne(F.bud,euros)},
  plage('m2','bien','Prix\u00a0:'),
  {...plage('surf','bien','Surface habituelle\u00a0:'),mot:()=>borne(F.surf,m2)},
  {...plage('ter','bien','Terrain habituel\u00a0:'),mot:()=>'Terrain\u00a0: '+borne(F.ter,m2)},

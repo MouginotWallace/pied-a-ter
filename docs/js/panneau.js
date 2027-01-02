@@ -32,7 +32,7 @@ function creer(boite){
   dit.textContent=a==null&&b==null?'Sans limite':a!=null&&b!=null?`${P.f(a)} à ${P.f(b)}`:a!=null?`dès ${P.f(a)}`:`jusqu'à ${P.f(b)}`;
   [...C.map(c=>c.r),...C.map(c=>c.t)].forEach(x=>x.disabled=!ok);
   // Barres : combien de communes à chaque prix, une fois les autres critères appliqués
-  const T=Array(n).fill(0);if(ok)trouver({sauf:k}).forEach(r=>{const v=P.val(r.c);if(v!=null)T[P.pas.findLastIndex(x=>x<=v)]++});
+  const T=Array(n).fill(0);if(ok)trouver({sauf:k}).forEach(r=>{const v=P.val?.(r.c),e=P.etendue?P.etendue(r.c):v!=null&&[v,v];if(!e)return;const [x,y]=e.map(m=>P.pas.findLastIndex(p=>p<=m));for(let q=x;q<=y;q++)T[q]++});
   const max=Math.max(...T,1);[...barres.children].forEach((x,q)=>{x.style.height=T[q]?Math.max(6,T[q]/max*100)+'%':'0';x.className=q>=i&&q<j?'dans':''});
  }};
 }
@@ -53,7 +53,7 @@ export function remplir(){
  // Communes masquées seulement parce que leur prix est inconnu
  let n=0;const P=['pi','bud','m2','surf','ter'];
  if(ok&&actifs().some(x=>P.includes(x.k[0]))){const g=P.map(k=>F[k]),pi=F.pi;F.pi=0;P.slice(1).forEach(k=>F[k]=[null,null]);n=trouver().filter(r=>!vente(r.c,F.bien,pi)).length;P.forEach((k,i)=>F[k]=g[i])}
- $('noteprix').textContent=!ok?'Les prix des ventes ne sont pas publiés en Alsace ni en Moselle.':`Nous comparons votre recherche au prix médian des ventes de 2021 à 2025 pour ${F.bien==='m'?'une':'un'} ${nomBien()}.`+(E.C.some(sansVentes)?' Non publié en Alsace et en Moselle.':'')+(n?` Sans prix connu, donc masqués\u00a0: ${lieux(n)}.`:'');
+ $('noteprix').textContent=!ok?'Les prix des ventes ne sont pas publiés en Alsace ni en Moselle.':`D'après les ventes de 2021 à 2025 pour ${F.bien==='m'?'une':'un'} ${nomBien()}. Le budget garde les communes où au moins une vente sur quatre est ${F.bud[0]==null?'sous votre maximum':F.bud[1]==null?'au-dessus de votre minimum':'sous votre maximum, et une sur quatre au-dessus de votre minimum'}.`+(E.C.some(sansVentes)?' Non publié en Alsace et en Moselle.':'')+(n?` Sans prix connu, donc masqués\u00a0: ${lieux(n)}.`:'');
  const A=actifs();document.querySelectorAll('[data-g]').forEach(g=>{const n=A.filter(x=>x.g===g.dataset.g).length,b=g.querySelector('.compte');b.textContent=n||'';b.hidden=!n;b.setAttribute('aria-label',`${n} ${n>1?'critères actifs':'critère actif'}`)});
  document.querySelectorAll('.nbcriteres').forEach(b=>{b.textContent=A.length;b.hidden=!A.length});
  document.querySelectorAll('.sans').forEach(b=>b.hidden=neuf());

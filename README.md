@@ -131,7 +131,7 @@ Les horaires ne se mettent pas à jour seuls : vérifiez-les avant de décider.
 | **Période** | De 2021 à 2025 | De juillet 2021 à juin 2026 |
 | **Source** | [Demandes de valeurs foncières géolocalisées](https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres-geolocalisees) : 1,8 million de ventes d'un seul logement | [Statistiques DVF](https://www.data.gouv.fr/datasets/statistiques-dvf) |
 
-- **Le filtre de budget** garde les communes où le prix habituel entre dans votre budget. Ailleurs, des biens moins chers existent aussi, mais ils sont plus rares.
+- **Le filtre de budget** garde les communes où au moins une vente sur quatre est sous votre maximum, et une sur quatre au-dessus de votre minimum. Le prix habituel peut donc sortir du budget : la liste le signale.
 - **Cinq ans de ventes** : le prix d'aujourd'hui peut être différent.
 - **Cinq ventes au moins** : en dessous, aucun prix n'est affiché. Dans les petites communes, quelques ventes suffisent à faire bouger le chiffre ; la fiche indique leur nombre. Aucune vente n'est montrée seule.
 - **Petites maisons** : celles d'une ou deux pièces se vendent rarement. Ces choix masquent donc beaucoup de communes, et la page dit combien.

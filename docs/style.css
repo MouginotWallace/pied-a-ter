@@ -216,7 +216,7 @@ summary::-webkit-details-marker{display:none}
 
 .fin{display:flex;flex-direction:column;align-items:flex-end;gap:2px}.fin .rond{position:relative;z-index:1}
 .faits{display:flex;flex-wrap:wrap;gap:3px 14px;margin-top:5px;font-size:.9375rem;line-height:1.35;font-weight:700}
-.fait{display:inline-flex;align-items:center;gap:5px}.fait .ico{width:17px;height:17px;color:var(--encre-douce)}
+.quart{font-weight:400;color:var(--encre-douce)}.fait{display:inline-flex;align-items:center;gap:5px}.fait .ico{width:17px;height:17px;color:var(--encre-douce)}
 
 /* Fiche d'une ville ou d'un village */
 .vuehaut{position:relative}
