@@ -9,7 +9,7 @@
 --encre:light-dark(#123B36,#F6F5EC);--encre-douce:light-dark(#48605A,#B3C7BF);--encre-tuile:light-dark(#A83412,#FF9F82);
 --trait:light-dark(#D3DACD,#2C534C);--trait-fort:light-dark(#6A8079,#86A39A);--focus:light-dark(#1A7DBD,#F5C542);--alerte:light-dark(#7A5200,#F5C542);
 /* Temps total, du vert au rouge : teintes choisies pour rester distinctes en cas de daltonisme */
---mieux:light-dark(#DDF1E7,#1F5A4B);--sapin-vif:#1D4F48;--choisi:light-dark(#123B36,#F5C542);--sur-choisi:light-dark(#F6F5EC,#0B2522);--t1:#2E9F78;--t2:#FADF6B;--t3:#F59B42;--t4:#E85B43;
+--terre:light-dark(#FBE0D2,#5A3325);--ciel:light-dark(#D3E8EF,#1F4A57);--mieux:light-dark(#DDF1E7,#1F5A4B);--sapin-vif:#1D4F48;--choisi:light-dark(#123B36,#F5C542);--sur-choisi:light-dark(#F6F5EC,#0B2522);--t1:#2E9F78;--t2:#FADF6B;--t3:#F59B42;--t4:#E85B43;
 --r-s:8px;--r-m:16px;--r-l:28px;--titre:Outfit,"Century Gothic",system-ui,sans-serif;--corps:"Hanken Grotesk","Segoe UI",system-ui,sans-serif;
 --marge:max(2.5vw,16px);--ombre:0 8px 28px light-dark(rgba(11,37,34,.18),rgba(0,0,0,.5));--onglets:0px;--barre:0px}
 *{box-sizing:border-box;min-width:0}
@@ -230,16 +230,26 @@ summary::-webkit-details-marker{display:none}
 .porte .train::before{left:-17px;background:var(--colza)}
 .porte::after{right:0;background:radial-gradient(circle,var(--tuile) 8px,var(--surface) 8.6px)}
 .porte .ico{width:28px;height:28px;flex:none}
-#fiche dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px;margin:14px 0;border-top:1px solid var(--trait);padding-top:14px}
+#fiche dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px;margin:14px 0;padding:16px 18px;border:1px solid var(--trait);border-radius:var(--r-m);background:var(--surface)}
 #fiche dd small{margin-top:2px;font:400 .875rem/1.35 var(--corps)}#fiche dd.ailleurs{font:400 1rem/1.35 var(--corps);color:var(--encre-douce)}
-.ventes{width:100%;margin-top:14px;border-collapse:collapse;font-weight:700}
-.ventes caption{padding-bottom:4px;text-align:left;font:600 1.0625rem/1.3 var(--titre)}
-.ventes th,.ventes td{padding:8px 8px 8px 0;border-top:1px solid var(--trait);text-align:left;vertical-align:top}.ventes thead th{font-size:.875rem;font-weight:400;color:var(--encre-douce)}
-.ventes small{font-weight:400}.ventes .voulu{background:var(--surface-douce)}.ventes .voulu>:first-child{padding-left:8px}.ventes+p{margin-top:10px}
+/* Se loger : un bloc par type de bien, terre cuite pour les maisons, ciel pour les appartements */
+.biens{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22em),1fr));align-items:start;gap:14px;margin:14px 0 12px}
+.bien{--teinte:var(--surface-douce);border:1px solid var(--trait);border-radius:var(--r-m);background:var(--surface);overflow:hidden}.bien.m{--teinte:var(--terre)}.bien.a{--teinte:var(--ciel)}
+.tetebien{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0 12px;padding:14px 18px 16px;background:var(--teinte)}.vide .tetebien{padding-block:12px}
+.tetebien h4{display:flex;align-items:center;gap:8px;margin:0;font:600 1.125rem/1.3 var(--titre)}.tetebien small{color:var(--encre)}.tetebien p{grid-column:1/-1;font-size:.9375rem;line-height:1.4}
+.tetebien p span{display:inline-block}.tetebien .gros{margin-top:8px;font:600 2.125rem/1.1 var(--titre);letter-spacing:-.02em}
+.pourvous{display:flex;gap:10px;padding:12px 18px;border-bottom:1px solid var(--trait);font-size:.9375rem;line-height:1.4}.pourvous p+p{margin-top:4px}
+#fiche .bien dl{grid-template-columns:repeat(auto-fit,minmax(5.5em,1fr));margin:0;padding:14px 18px;border:0;border-radius:0}
+.pieces{border-top:1px solid var(--trait)}.pieces summary{display:flex;align-items:center;justify-content:space-between;min-height:48px;padding:6px 18px;font-weight:700;cursor:pointer;list-style:none}.pieces summary::-webkit-details-marker{display:none}
+.pieces summary::after{content:"";width:8px;height:8px;margin:-4px 4px 0 0;border:solid var(--encre);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .2s}.pieces[open] summary::after{margin-top:4px;transform:rotate(225deg)}
+.pieces summary:hover{background:var(--surface-douce)}.pieces summary:focus-visible{outline-offset:-3px}
+.ventes{width:100%;border-collapse:collapse;table-layout:fixed;font-weight:700}
+.ventes th,.ventes td{padding:9px 8px;border-top:1px solid var(--trait);text-align:left;vertical-align:top}.ventes :is(th,td):first-child{padding-left:18px}.ventes :is(th,td):last-child{padding-right:18px;text-align:right}
+.ventes thead th{padding-block:0 6px;border:0;font-size:.875rem;font-weight:400;color:var(--encre-douce)}.ventes small{font-weight:400}.ventes .voulu{background:var(--teinte)}.ventes .voulu small{color:var(--encre)}
 #fiche dt{font-size:.875rem;color:var(--encre-douce)}#fiche dd{margin:0;font:600 1.25rem/1.25 var(--titre)}
 .alerte{display:flex;gap:8px;align-items:start;margin-top:8px;font-size:.9375rem;color:var(--alerte)}
 #fiche>.btn{margin-top:20px}
-#fiche h3{display:flex;align-items:center;gap:10px;margin-top:34px}
+#fiche h3{display:flex;align-items:center;gap:12px;margin-top:36px}#fiche h3 .ico{box-sizing:content-box;width:22px;height:22px;padding:8px;border-radius:50%;background:var(--surface-douce)}
 .autres{margin:8px 0 0;padding:0;list-style:none}
 .autres li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:start;padding:12px 0;border-top:1px solid var(--trait)}
 .autres b{font:600 1.125rem/1.25 var(--titre)}

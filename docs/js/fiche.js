@@ -1,5 +1,5 @@
 // Ce qu'on dit d'une commune : bulle au survol, faits en bref dans la liste, aperçu sur mobile, fiche complète
-import {el,ico,bouton,fr,maj,de,euros,parM2,distance,duree,lieux} from './outils.js?v=19';
+import {$,el,ico,bouton,fr,maj,de,euros,parM2,distance,duree,lieux} from './outils.js?v=19';
 import {E,F,BIEN,EQ,best,classe,how,departs,plageMatin,prixM2,vente,nomBien,sansVentes,ecart,foret,bois,lac,sentiers,mer,aeroport,ski,habitants} from './etat.js?v=19';
 import {motif,actifs} from './criteres.js?v=19';
 import {mensualite} from './pret.js?v=19';
@@ -72,21 +72,36 @@ function alerte(t){const p=el('p',null,'alerte');p.append(ico('alerte'),el('span
 function liste(L){const dl=el('dl');L.filter(Boolean).forEach(([a,b,sous,cl])=>{const x=el('div'),y=el('dd',b,cl);if(sous)y.append(el('small',sous));x.append(el('dt',a),y);dl.append(x)});return dl}
 function partie(i,t){const h=el('h3');h.append(ico(i),t);return h}
 // Prix réels par nombre de pièces : médiane, puis fourchette de la moitié des ventes
-function ventes(c,b){
- const L=(c.v?.[b]||[]).map((v,i)=>[v,i]).filter(([v])=>v);if(!L.length)return null;
- const t=el('table',null,'ventes'),h=el('tr'),hd=el('thead'),bd=el('tbody');t.append(el('caption',maj(BIEN[b].pl)),hd,bd);hd.append(h);
- ['Pièces','Prix habituel','Surface'].forEach(x=>{const y=el('th',x);y.scope='col';h.append(y)});
- L.forEach(([v,i])=>{const r=el('tr',null,i&&i===F.pi&&b===F.bien?'voulu':''),n=el('th',BIEN[b].pieces[i]);n.scope='row';n.append(el('small',`${fr(v[0])} ventes`));
-  const p=el('td',euros(v[2]*1000)),s=el('td',v[4]?fr(v[4])+'\u00a0m²':'');p.append(el('small',`souvent de ${fr(v[1])} à ${fr(v[3])}\u00a0k€`));if(v[5])s.append(el('small',`terrain ${fr(v[5])}\u00a0m²`));r.append(n,p,s);bd.append(r)});
- return t;
+function parPieces(c,b){
+ const L=c.v[b].map((v,i)=>[v,i]).filter(([v,i])=>v&&i);if(!L.length)return null;
+ // Ouvert pour le type de bien cherché, ou quand les deux blocs tiennent côte à côte
+ const D=el('details',null,'pieces'),t=el('table',null,'ventes'),h=el('tr'),hd=el('thead'),bd=el('tbody');D.open=b===F.bien||$('resultats').clientWidth>760;
+ D.append(el('summary','Selon le nombre de pièces'),t);t.append(el('caption',`${maj(BIEN[b].pl)} : prix par nombre de pièces`,'sr'),hd,bd);hd.append(h);
+ ['Pièces','Surface','Prix habituel'].forEach(x=>{const y=el('th',x);y.scope='col';h.append(y)});
+ L.forEach(([v,i])=>{const r=el('tr',null,i===F.pi&&b===F.bien?'voulu':''),n=el('th',BIEN[b].pieces[i]),s=el('td',v[4]?fr(v[4])+'\u00a0m²':''),p=el('td',euros(v[2]*1000));n.scope='row';n.append(el('small',`${fr(v[0])} ventes`));
+  if(v[5])s.append(el('small',`terrain ${fr(v[5])}\u00a0m²`));p.append(el('small',`${fr(v[1])} à ${fr(v[3])}\u00a0k€`));r.append(n,s,p);bd.append(r)});
+ return D;
+}
+// Un bloc par type de bien : le prix en grand sur la couleur, le détail dessous
+function bien(c,b){
+ const v=vente(c,b,0),p=prixM2(c,b),d=el('div',null,`bien ${v||p?b:'vide'}`),h=el('div',null,'tetebien'),t=el('h4');t.append(ico(b==='m'?'maison':'immeuble'),maj(BIEN[b].pl));h.append(t);d.append(h);
+ if(!v&&!p){h.append(el('small','Trop peu de ventes'));return d}
+ if(v){h.append(el('small',`${fr(v[0])} ventes`),el('p',euros(v[2]*1000),'gros'));const q=el('p','Prix habituel, ');q.append(el('span',`souvent de ${fr(v[1]*1000)} à ${euros(v[3]*1000)}`));h.append(q)}
+ else h.append(el('p',parM2(p),'gros'),el('p','Prix médian au m². Trop peu de ventes pour en dire plus.'));
+ if(b===F.bien){
+  const x=vente(c),max=F.bud[1],L=[];
+  if(max&&p)L.push([`Environ ${fr(Math.round(max/p))}\u00a0m²`,` ici avec ${euros(max)}.`]);
+  if(x&&E.pret)L.push([`Environ ${euros(mensualite(x[2]*1000))} par mois`,`, avec votre apport et votre prêt, pour ${F.bien==='m'?'une':'un'} ${nomBien()} au prix habituel.`]);
+  if(L.length){const o=el('div',null,'pourvous'),t=el('div');L.forEach(([a,b])=>{const q=el('p');q.append(el('b',a),b);t.append(q)});o.append(ico('calcul'),t);d.append(o)}
+ }
+ if(v){d.append(liste([v[4]&&['Surface',fr(v[4])+'\u00a0m²'],v[5]&&['Terrain',fr(v[5])+'\u00a0m²'],p&&['Prix au m²',euros(p)]]));const q=parPieces(c,b);if(q)d.append(q)}
+ return d;
 }
 function logement(c){
- const S=[partie('prix','Se loger')],T=['m','a'].map(b=>ventes(c,b)).filter(Boolean),b=F.bien,p=prixM2(c),v=vente(c),max=F.bud[1];
- if(max&&p){const q=max/p;S.push(el('p',`Avec ${euros(max)}, vous pouvez viser environ ${fr(Math.round(q))} m² pour ${b==='m'?'une maison':'un appartement'} ici.`,'encart'))}
- if(v&&E.pret)S.push(el('p',`${maj(nomBien())} au prix habituel\u00a0: environ ${euros(mensualite(v[2]*1000))} par mois, avec votre apport et votre prêt.`,'encart'));
- S.push(liste(['m','a'].map(k=>[maj(BIEN[k].nom)+' au m²',prixM2(c,k)?euros(prixM2(c,k)):maj(trop(c)),null,prixM2(c,k)?'':'ailleurs'])));
- if(T.length)S.push(...T,el('p','« Habituel » veut dire médian : la moitié des biens s\'est vendue moins cher. « Souvent » couvre la moitié des ventes, sans les plus basses ni les plus hautes. Ventes de 2021 à 2025, au m² de juillet 2021 à juin 2026.','doux petit'));
- return S;
+ const S=[partie('prix','Se loger')];
+ if(sansVentes(c)&&!c.v&&!c.p)return [...S,el('p','Les prix des ventes ne sont pas publiés en Alsace ni en Moselle.','encart')];
+ const d=el('div',null,'biens');d.append(...(F.bien==='a'?['a','m']:['m','a']).map(b=>bien(c,b)));
+ return [...S,d,el('p','«\u00a0Habituel\u00a0» veut dire médian\u00a0: la moitié des biens s\'est vendue moins cher. «\u00a0Souvent\u00a0» couvre la moitié des ventes, sans les plus basses ni les plus hautes. Ventes de 2021 à 2025, prix au m² de juillet 2021 à juin 2026.','doux petit')];
 }
 function dehors(c){
  const f=foret(c),l=lac(c),loin='À plus de 40 km';if(!c.n)return[];
