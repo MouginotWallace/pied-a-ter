@@ -50,7 +50,7 @@ function reperer(){
 let trait,vueAvant=null;// vueAvant : la carte y revient quand on ferme la fiche, sauf si la personne l'a bougée entre-temps
 export function tracer(c,cadre){
  trait?.remove();trait=null;
- if(!c){if(vueAvant){const v=vueAvant;vueAvant=null;auto=v.auto;if(auto)cadrer(null,true);else if(calme.matches)map.setView(v.centre,v.zoom,{animate:false});else map.flyTo(v.centre,v.zoom,{duration:.6})}return}// flyTo s'interrompt si un autre cadrage suit, pas setView
+ if(!c){if(vueAvant){const v=vueAvant;vueAvant=null;auto=v.auto;if(auto)cadrer(null,true);else if(calme.matches)map.setView(v.centre,v.zoom,{animate:false});else{map.flyTo(v.centre,v.zoom,{duration:.6});vol=true}}return}// flyTo s'interrompt si un autre cadrage suit, pas setView
  if(cadre)vueAvant??={auto,centre:map.getCenter(),zoom:map.getZoom()};auto=false;
  const ll=p=>L.latLng(p[1],p[0]),a=ll(c.xy),b=ll(E.G[c.o[0][0]].xy),d=ll(E.ARR[E.A].xy),p=map.project(b,12),q=map.project(d,12),m=p.add(q).divideBy(2).add([(q.y-p.y)*.16,(p.x-q.x)*.16]);
  const arc=Array.from({length:33},(_,k)=>{const t=k/32,u=1-t;return map.unproject(p.multiplyBy(u*u).add(m.multiplyBy(2*u*t)).add(q.multiplyBy(t*t)),12)});
@@ -73,12 +73,15 @@ const Bulle=L.Tooltip.extend({options:{className:'bulle',opacity:1},_setPosition
 }});
 const bulle=(f,o)=>new Bulle(o).setContent(f);
 
+// Carte touchée en plein recadrage : elle se pose là où elle est. Sans cela, Leaflet garde les communes à leur ancienne place et les clics tombent à côté.
+let vol=false;
+function poser(){if(vol)map.setView(map.getCenter(),map.getZoom(),{reset:true})}
 // Le bas de la carte peut dépasser de l'écran : on cadre sur la partie visible, tant que la personne n'a pas bougé la carte
 function cache(){const r=$('map').getBoundingClientRect();return moyen.matches&&r.top>0?Math.min(r.height*.5,Math.max(0,r.bottom-innerHeight)):0}
 export function cadrer(zone,anime){
  if(!ZO.length||!map.getSize().x)return;
  const B=zone||tourC.getBounds(),o={paddingTopLeft:[8,8],paddingBottomRight:[8,8+cache()]};
- if(anime&&!calme.matches)map.flyToBounds(B,{...o,duration:.9});else map.fitBounds(B,{...o,animate:false});
+ if(anime&&!calme.matches){map.flyToBounds(B,{...o,duration:.9});vol=true}else map.fitBounds(B,{...o,animate:false});
 }
 // La carte a changé de place ou de taille (onglet, panneau replié, rotation)
 export function taille(){if(!map)return;map.invalidateSize({animate:false});if(!E.C)return;if(auto)cadrer();else nommer()}
@@ -165,7 +168,7 @@ export function arriver(){
 export function apresArrivee(){reperer();ajuster();nommer();deployer()}
 export const fermerBulles=()=>{if(E.C)[...E.C.map(c=>c.l),...gm].forEach(l=>l.closeTooltip())};
 // Clic sur le fond, là où il n'y a ni commune ni gare à ouvrir. Court délai : un double-clic zoome, sans rien fermer.
-let vise,fond,avantClic;
+let vise,fond,avantClic,zoome=false;
 export function demarrer(f,g,surFond){
  surCommune=f;surGare=g;const bouge=!calme.matches;
  map=L.map('map',{zoomSnap:.25,minZoom:6,maxZoom:14,attributionControl:false,zoomControl:false,zoomAnimation:bouge,fadeAnimation:bouge,inertia:bouge}).setView([45.76,4.86],8);
@@ -173,8 +176,9 @@ export function demarrer(f,g,surFond){
  map.getPane('mapPane').setAttribute('aria-hidden','true');
  ['zone','com','rail','gares','trajet','noms','arrivee'].forEach((n,i)=>{const p=map.createPane(n);p.style.zIndex=300+i*50;if(n!=='com'&&n!=='gares')p.style.pointerEvents='none'});
  R={zone:L.canvas({pane:'zone'}),com:L.canvas({pane:'com'}),rail:L.svg({pane:'rail'}),gares:L.svg({pane:'gares'}),trajet:L.svg({pane:'trajet',padding:1})};
- ['wheel','pointerdown','keydown'].forEach(t=>$('map').addEventListener(t,e=>{if(e.key==='Tab'||e.key==='Escape')return;clearTimeout(fond);avantClic={auto,vueAvant};auto=false;vueAvant=null},{passive:true}));
- map.on('click',e=>{if(e.originalEvent===vise)return;const v=avantClic;clearTimeout(fond);fond=setTimeout(()=>{if(v)({auto,vueAvant}=v);surFond()},250)}).on('dblclick',()=>clearTimeout(fond));
+ ['wheel','pointerdown','keydown'].forEach(t=>$('map').addEventListener(t,e=>{if(e.key==='Tab'||e.key==='Escape')return;if(t==='pointerdown')poser();clearTimeout(fond);avantClic={auto,vueAvant};auto=false;vueAvant=null},{passive:true,capture:true}));// capture : avant que Leaflet ne note où la carte est attrapée
+ map.on('zoomstart',()=>zoome=true).on('zoomend',()=>zoome=false).on('moveend',()=>vol=false);
+ map.on('click',e=>{if(e.originalEvent===vise||zoome)return;const v=avantClic;clearTimeout(fond);fond=setTimeout(()=>{if(v)({auto,vueAvant}=v);surFond()},250)}).on('dblclick',()=>clearTimeout(fond));
  map.on('zoomend',()=>{ajuster();nommer()}).on('moveend',()=>{if(E.C&&map.getZoom()===vuZ)montrerNoms()});document.fonts.ready.then(nommer);
  let pause;addEventListener('scroll',()=>{clearTimeout(pause);pause=setTimeout(()=>{if(auto&&moyen.matches&&E.C)cadrer()},120)},{passive:true});
  new ResizeObserver(()=>taille()).observe($('map'));
