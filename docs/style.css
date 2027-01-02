@@ -9,7 +9,7 @@
 --encre:light-dark(#123B36,#F6F5EC);--encre-douce:light-dark(#48605A,#B3C7BF);--encre-tuile:light-dark(#A83412,#FF9F82);
 --trait:light-dark(#D3DACD,#2C534C);--trait-fort:light-dark(#6A8079,#86A39A);--focus:light-dark(#1A7DBD,#F5C542);--alerte:light-dark(#7A5200,#F5C542);
 /* Temps total, du vert au rouge : teintes choisies pour rester distinctes en cas de daltonisme */
---terre:light-dark(#FBE0D2,#5A3325);--ciel:light-dark(#D3E8EF,#1F4A57);--mieux:light-dark(#DDF1E7,#1F5A4B);--sapin-vif:#1D4F48;--choisi:light-dark(#123B36,#F5C542);--sur-choisi:light-dark(#F6F5EC,#0B2522);--t1:#2E9F78;--t2:#FADF6B;--t3:#F59B42;--t4:#E85B43;
+--terre:light-dark(#FBE0D2,#5A3325);--ciel:light-dark(#D3E8EF,#1F4A57);--brume:light-dark(#E3E0F3,#3B3A5E);--ble:light-dark(#FBEBB3,#56481C);--sable:light-dark(#EBE1CC,#4A4233);--mieux:light-dark(#DDF1E7,#1F5A4B);--sapin-vif:#1D4F48;--choisi:light-dark(#123B36,#F5C542);--sur-choisi:light-dark(#F6F5EC,#0B2522);--t1:#2E9F78;--t2:#FADF6B;--t3:#F59B42;--t4:#E85B43;
 --r-s:8px;--r-m:16px;--r-l:28px;--titre:Outfit,"Century Gothic",system-ui,sans-serif;--corps:"Hanken Grotesk","Segoe UI",system-ui,sans-serif;
 --marge:max(2.5vw,16px);--ombre:0 8px 28px light-dark(rgba(11,37,34,.18),rgba(0,0,0,.5));--onglets:0px;--barre:0px}
 *{box-sizing:border-box;min-width:0}
@@ -93,7 +93,7 @@ input[type=range]:disabled{opacity:.5;cursor:not-allowed}
 #fermerfiltres,.piedfiltres{display:none}
 /* Un cadre par groupe, comme dans la fiche : la couleur du prix suit le bien cherché, les autres groupes restent neutres */
 .bloc{--teinte:var(--surface-douce);flex:none;border:1px solid var(--trait);border-radius:var(--r-m);background:var(--surface);overflow:hidden}.bloc+.bloc{margin-top:12px}
-.bloc[data-g=bien]{--teinte:var(--terre)}.bloc[data-g=bien]:has([value=a]:checked){--teinte:var(--ciel)}
+.bloc[data-g=acces]{--teinte:var(--brume)}.bloc[data-g=commune]{--teinte:var(--ble)}.bloc[data-g=trajet]{--teinte:var(--sable)}.bloc[data-g=bien]{--teinte:var(--terre)}.bloc[data-g=bien]:has([value=a]:checked){--teinte:var(--ciel)}
 .bloc>summary{display:flex;align-items:center;gap:8px;min-height:64px;padding:8px 14px;background:var(--teinte);list-style:none;cursor:pointer;transition:background .25s}.bloc>summary:focus-visible{outline-offset:-4px;border-radius:var(--r-m)}
 summary::-webkit-details-marker{display:none}
 .bloc h3{flex:1;display:flex;align-items:center;gap:12px;font-size:1.125rem;line-height:1.25}
