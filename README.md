@@ -62,7 +62,7 @@ Les tableaux utilisent le point-virgule comme séparateur. Une commune entre deu
 
 1. Choisissez en haut votre métropole et votre gare d'arrivée.
 2. Fixez votre temps total maximum, par exemple 50 minutes.
-3. Ouvrez « Affiner » pour fixer un prix au m², demander une école ou un supermarché, limiter le temps de voiture ou garder seulement les trains directs.
+3. Ouvrez « Affiner » pour fixer un prix au m², demander une école ou un supermarché, limiter le temps de voiture ou garder seulement les trains directs. « Enlever tous les critères » remet ce panneau à zéro, sans toucher à votre temps total.
 4. Touchez une commune pour voir ses gares, le temps de train, le nombre de départs le matin, les prix au m², les écoles et les commerces.
 5. Copiez la liste des communes et utilisez-la sur votre site d'annonces.
 

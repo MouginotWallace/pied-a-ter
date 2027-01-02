@@ -68,7 +68,9 @@ form{position:relative;margin-top:-48px;margin-inline:var(--marge);container-typ
 .choix .btn{min-width:15.6rem}
 /* Sur l'aplat sapin, l'anneau de focus déborde : liseré clair pour rester visible sur les deux fonds */
 .choix :is(.champ:has(:focus-visible),.btn:focus-visible){outline-color:var(--colza);box-shadow:0 0 0 3px var(--sur-tuile),0 0 0 8px var(--sur-tuile)}
-.plus{margin-top:6px}
+/* Panneau fermé : le bouton est à côté de « Affiner » ; ouvert : il suit les critères */
+.affinage{display:flex;flex-wrap:wrap;align-items:center;gap:0 16px;margin-top:6px}.plus{max-width:100%}.plus[open]{flex:0 0 100%}
+.affinage>.btn{min-height:44px;padding:8px 20px 8px 14px}.plus[open]+.btn{margin-bottom:12px}.affinage>.btn .ico{width:20px;height:20px}
 .plus summary{display:inline-flex;align-items:center;gap:6px;list-style:none;min-height:44px;padding:10px 6px;font-weight:700;cursor:pointer}
 .plus summary::-webkit-details-marker{display:none}
 .plus summary .ico{transform:rotate(-90deg);width:20px;height:20px}.plus[open] summary .ico{transform:rotate(90deg)}
