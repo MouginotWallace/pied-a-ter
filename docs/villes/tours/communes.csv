@@ -1,398 +1,398 @@
-﻿Commune;Code postal;Département;Habitants;Gare conseillée;Voiture (min max);Gare vers Tours (min);Voiture + train (min max);Trajet;Départs utiles le matin;Autres gares à 20 min ou moins;Prix médian maison (€/m²);Ventes de maisons;Prix médian appartement (€/m²);Ventes d'appartements;Écoles;Collèges;Supermarchés;Épiceries et supérettes;Boulangeries;Médecins généralistes;Pharmacies;Crèches
-Saint-Pierre-des-Corps;37700;37;15898;Saint-Pierre-des-Corps;5;5;10;direct;11;Montlouis-sur-Loire (20 min), Véretz - Montlouis (20 min), Notre-Dame-d'Oé (20 min), Monnaie (20 min);2631;452;1506;332;12;3;3;4;12;3;5;6
-Monts;37260;37;8080;Monts;5;10;15;direct;2;Villeperdue (20 min), Sainte-Maure - Noyant (20 min);2490;380;1643;35;4;1;1;1;3;7;2;3
-La Membrolle-sur-Choisille;37390;37;3290;La Membrolle-sur-Choisille;5;12;17;direct;4;Notre-Dame-d'Oé (20 min);2767;154;2808;10;3;0;0;0;2;8;1;1
-Montlouis-sur-Loire;37270;37;11335;Montlouis-sur-Loire;5;13;18;direct;4;Véretz - Montlouis (10 min), Saint-Pierre-des-Corps (20 min), Azay-sur-Cher (15 min), Saint-Martin-le-Beau (20 min);2481;560;2678;76;6;1;2;3;12;11;3;1
-Cinq-Mars-la-Pile;37130;37;4015;Cinq-Mars-la-Pile;5;14;19;direct;3;Langeais (15 min);2098;212;;3;2;0;1;0;2;5;1;1
-La Ville-aux-Dames;37700;37;5606;Saint-Pierre-des-Corps;15;5;20;direct;11;Montlouis-sur-Loire (15 min), Véretz - Montlouis (15 min), Azay-sur-Cher (20 min);2545;274;2639;31;2;0;3;2;3;5;1;1
-Saint-Avertin;37550;37;14999;Saint-Pierre-des-Corps;15;5;20;direct;11;Véretz - Montlouis (15 min), Montlouis-sur-Loire (20 min), Azay-sur-Cher (20 min), Notre-Dame-d'Oé (20 min), Monnaie (20 min);2978;728;2551;253;6;1;2;4;7;21;5;6
-Sorigny;37250;37;2938;Monts;10;10;20;direct;2;Villeperdue (10 min), Sainte-Maure - Noyant (20 min);2425;128;;2;2;0;1;2;1;4;1;2
-Véretz;37270;37;4644;Véretz - Montlouis;5;15;20;direct;3;Saint-Pierre-des-Corps (20 min), Montlouis-sur-Loire (15 min), Azay-sur-Cher (15 min), Saint-Martin-le-Beau (20 min);2474;212;;1;2;0;1;0;1;6;1;1
-Villeperdue;37260;37;1126;Villeperdue;5;16;21;direct;2;Sainte-Maure - Noyant (20 min);2014;61;;1;1;0;0;1;1;0;0;0
-Charentilly;37390;37;1365;La Membrolle-sur-Choisille;10;12;22;direct;4;Notre-Dame-d'Oé (20 min);2539;62;;0;1;0;0;0;1;2;0;0
-Fondettes;37230;37;10954;La Membrolle-sur-Choisille;10;12;22;direct;4;;2957;510;2889;55;6;2;2;0;5;14;4;2
-Mettray;37390;37;2070;La Membrolle-sur-Choisille;10;12;22;direct;4;Notre-Dame-d'Oé (10 min), Monnaie (20 min);2676;94;;0;1;0;0;0;1;2;1;1
-Saint-Roch;37390;37;1342;La Membrolle-sur-Choisille;10;12;22;direct;4;Notre-Dame-d'Oé (20 min);2590;54;;3;1;0;0;0;1;0;0;0
-Vouvray;37210;37;3420;Montlouis-sur-Loire;10;13;23;direct;4;Saint-Pierre-des-Corps (20 min), Véretz - Montlouis (15 min), Monnaie (15 min), Azay-sur-Cher (20 min), Notre-Dame-d'Oé (20 min), Amboise (20 min);2750;176;2736;25;3;2;1;1;1;5;1;1
-Azay-sur-Cher;37270;37;3243;Azay-sur-Cher;5;19;24;direct;3;Véretz - Montlouis (10 min), Montlouis-sur-Loire (20 min), Saint-Martin-le-Beau (15 min), Bléré - La Croix (20 min);2429;142;;2;2;0;0;1;2;1;1;1
-Chanceaux-sur-Choisille;37390;37;3499;Notre-Dame-d'Oé;5;19;24;direct;3;La Membrolle-sur-Choisille (20 min), Monnaie (15 min);2606;132;;2;3;0;1;0;2;1;1;0
-Langeais;37130;37;4367;Langeais;5;19;24;direct;3;Cinq-Mars-la-Pile (15 min);2042;248;;3;2;1;1;3;5;6;2;1
-Mazières-de-Touraine;37130;37;1488;Cinq-Mars-la-Pile;10;14;24;direct;3;Langeais (15 min);2013;81;;0;1;0;0;0;2;0;0;0
-Notre-Dame-d'Oé;37390;37;4515;Notre-Dame-d'Oé;5;19;24;direct;3;La Membrolle-sur-Choisille (20 min), Monnaie (15 min);2740;154;2610;28;2;0;2;0;4;6;1;1
-Artannes-sur-Indre;37260;37;2795;Monts;15;10;25;direct;2;Villeperdue (15 min), Cinq-Mars-la-Pile (20 min), Langeais (20 min);2500;152;;1;1;0;1;1;1;3;1;0
-Chambray-lès-Tours;37170;37;12720;Saint-Pierre-des-Corps;20;5;25;direct;11;;2742;413;2651;435;7;1;9;0;10;18;4;6
-Larçay;37270;37;2657;Véretz - Montlouis;10;15;25;direct;3;Saint-Pierre-des-Corps (20 min), Montlouis-sur-Loire (15 min), Azay-sur-Cher (15 min), Saint-Martin-le-Beau (20 min);2628;154;;3;2;0;0;0;1;3;1;1
-Montbazon;37250;37;4874;Monts;15;10;25;direct;2;Villeperdue (20 min);2544;262;2583;11;2;1;0;2;3;6;1;1
-Rochecorbon;37210;37;3219;Saint-Pierre-des-Corps;20;5;25;direct;11;Montlouis-sur-Loire (15 min), Véretz - Montlouis (20 min), Monnaie (15 min), Notre-Dame-d'Oé (20 min);3035;192;2563;19;2;0;0;2;3;3;1;1
-Veigné;37250;37;6865;Monts;15;10;25;direct;2;;2618;389;2752;24;4;0;1;4;4;2;2;2
-Amboise;37400;37;12937;Amboise;5;21;26;direct;5;Montlouis-sur-Loire (20 min), Saint-Martin-le-Beau (20 min), Bléré - La Croix (20 min);2500;621;2202;272;10;3;7;3;12;9;4;1
-Sainte-Catherine-de-Fierbois;37800;37;732;Villeperdue;10;16;26;direct;2;Sainte-Maure - Noyant (15 min), Maillé (20 min);1579;38;;0;1;0;0;1;2;0;0;0
-Thilouze;37260;37;1815;Villeperdue;10;16;26;direct;2;Monts (20 min);2111;80;;1;1;0;0;1;1;1;1;0
-La Riche;37520;37;10487;La Membrolle-sur-Choisille;15;12;27;direct;4;Saint-Pierre-des-Corps (20 min);2958;244;2808;649;4;0;3;1;4;9;4;7
-Saint-Antoine-du-Rocher;37360;37;1824;La Membrolle-sur-Choisille;15;12;27;direct;4;Notre-Dame-d'Oé (15 min), Monnaie (20 min);2727;104;2073;12;1;0;0;1;1;0;0;0
-Saint-Cyr-sur-Loire;37540;37;17029;La Membrolle-sur-Choisille;15;12;27;direct;4;Saint-Pierre-des-Corps (20 min);3531;652;2723;663;7;2;4;7;10;28;5;4
-Semblançay;37360;37;2200;La Membrolle-sur-Choisille;15;12;27;direct;4;Notre-Dame-d'Oé (20 min);2298;79;;2;2;0;0;2;1;2;1;1
-Noizay;37210;37;1168;Montlouis-sur-Loire;15;13;28;direct;4;Amboise (15 min), Véretz - Montlouis (20 min), Monnaie (20 min);2157;91;;0;1;0;0;1;1;0;0;0
-Saint-Martin-le-Beau;37270;37;3216;Saint-Martin-le-Beau;5;23;28;direct;3;Azay-sur-Cher (10 min), Véretz - Montlouis (15 min), Montlouis-sur-Loire (20 min), Bléré - La Croix (15 min), Amboise (20 min);2282;154;;1;2;0;0;1;3;4;1;0
-Vernou-sur-Brenne;37210;37;2870;Montlouis-sur-Loire;15;13;28;direct;4;Véretz - Montlouis (20 min), Monnaie (15 min), Notre-Dame-d'Oé (20 min), Amboise (20 min);2430;170;;3;2;0;1;1;3;3;1;0
-Bréhémont;37130;37;737;Langeais;10;19;29;direct;3;Cinq-Mars-la-Pile (20 min);1619;65;;0;1;0;0;0;1;0;0;0
-Druye;37190;37;1024;Cinq-Mars-la-Pile;15;14;29;direct;3;Monts (20 min), Langeais (15 min);2460;51;;0;1;0;0;0;0;0;0;0
-La Chapelle-aux-Naux;37130;37;562;Langeais;10;19;29;direct;3;Cinq-Mars-la-Pile (15 min);1692;33;;0;1;0;0;0;0;0;0;0
-La Croix-en-Touraine;37150;37;2543;Bléré - La Croix;5;24;29;direct;5;Véretz - Montlouis (20 min), Saint-Martin-le-Beau (15 min), Azay-sur-Cher (20 min), Amboise (20 min), Chenonceaux (15 min);2088;158;;1;2;0;0;1;1;5;1;0
-Lignières-de-Touraine;37130;37;1318;Langeais;10;19;29;direct;3;Cinq-Mars-la-Pile (15 min);1807;73;;0;1;0;0;0;1;0;0;0
-Noyant-de-Touraine;37800;37;1160;Sainte-Maure - Noyant;5;24;29;direct;2;Villeperdue (20 min), Maillé (15 min), Port-de-Piles (20 min);1786;59;;0;1;0;0;0;1;0;0;0
-Parçay-Meslay;37210;37;2574;Notre-Dame-d'Oé;10;19;29;direct;3;Saint-Pierre-des-Corps (20 min), Monnaie (15 min);2744;102;;2;2;0;0;2;2;3;1;2
-Saint-Étienne-de-Chigny;37230;37;1579;Cinq-Mars-la-Pile;15;14;29;direct;3;Langeais (20 min);2191;114;;1;1;0;0;1;1;1;0;0
-Vallères;37190;37;1345;Cinq-Mars-la-Pile;15;14;29;direct;3;Langeais (15 min);2255;65;;0;1;0;1;0;0;0;0;0
-Villandry;37510;37;1143;Cinq-Mars-la-Pile;15;14;29;direct;3;Langeais (15 min);2148;71;;0;1;0;0;0;4;0;0;0
-Ballan-Miré;37510;37;8477;Monts;20;10;30;direct;2;La Membrolle-sur-Choisille (20 min), Cinq-Mars-la-Pile (20 min);2857;337;2660;88;3;1;1;2;3;5;2;3
-Joué-lès-Tours;37300;37;38423;Monts;20;10;30;direct;2;La Membrolle-sur-Choisille (20 min);2588;1229;2141;1469;17;5;8;15;13;43;11;12
-Saint-Branchs;37320;37;2637;Monts;20;10;30;direct;2;Villeperdue (20 min);2000;148;;1;1;0;0;1;1;2;1;0
-Chargé;37530;37;1359;Amboise;10;21;31;direct;5;;2114;82;;1;2;0;0;0;0;6;0;0
-Limeray;37530;37;1252;Amboise;10;21;31;direct;5;Onzain - Chaumont-sur-Loire (20 min);1914;96;;1;1;0;0;0;0;0;1;0
-Louans;37320;37;709;Villeperdue;15;16;31;direct;2;;1725;38;;0;1;0;0;0;1;0;0;0
-Monnaie;37380;37;4833;Monnaie;5;26;31;direct;3;Notre-Dame-d'Oé (15 min), Château-Renault (20 min);2337;243;1984;7;2;0;2;0;2;3;1;1
-Nazelles-Négron;37530;37;3776;Amboise;10;21;31;direct;5;Monnaie (20 min);2087;209;;2;2;0;0;1;3;0;2;2
-Neuil;37190;37;413;Villeperdue;15;16;31;direct;2;Sainte-Maure - Noyant (20 min);1798;27;;0;0;0;0;0;0;0;0;0
-Pocé-sur-Cisse;37530;37;1711;Amboise;10;21;31;direct;5;;2188;93;;3;1;0;1;0;1;9;1;0
-Pont-de-Ruan;37260;37;1214;Villeperdue;15;16;31;direct;2;Monts (20 min);2262;61;;0;1;0;0;0;0;0;0;0
-Saché;37190;37;1403;Villeperdue;15;16;31;direct;2;Cinq-Mars-la-Pile (20 min);2190;64;;1;1;0;0;1;1;1;0;0
-Saint-Ouen-les-Vignes;37530;37;963;Amboise;10;21;31;direct;5;;2183;63;;0;1;0;0;0;1;0;0;0
-Saint-Épain;37800;37;1471;Villeperdue;15;16;31;direct;2;Sainte-Maure - Noyant (10 min), Maillé (20 min);1725;114;;0;1;0;0;1;3;3;1;0
-Sainte-Maure-de-Touraine;37800;37;4092;Villeperdue;15;16;31;direct;2;Sainte-Maure - Noyant (10 min), Maillé (15 min), Port-de-Piles (20 min);1695;241;1224;16;3;1;5;2;4;8;2;1
-Luynes;37230;37;5062;La Membrolle-sur-Choisille;20;12;32;direct;4;Cinq-Mars-la-Pile (20 min);2500;233;2040;21;4;1;1;0;1;6;1;1
-Neuillé-Pont-Pierre;37360;37;2252;La Membrolle-sur-Choisille;20;12;32;direct;4;Saint-Paterne-Racan (15 min);2134;108;1220;11;3;1;1;0;2;3;1;0
-Pernay;37230;37;1609;La Membrolle-sur-Choisille;20;12;32;direct;4;Cinq-Mars-la-Pile (20 min);2354;86;;0;1;0;0;1;2;2;0;1
-Saint-Christophe-sur-le-Nais;37370;37;1067;Saint-Paterne-Racan;5;27;32;direct;2;Château-du-Loir (20 min);1330;62;;0;1;0;0;1;0;1;0;0
-Saint-Genouph;37510;37;1019;La Membrolle-sur-Choisille;20;12;32;direct;4;;2222;47;;0;1;0;0;0;0;0;0;0
-Saint-Paterne-Racan;37370;37;1715;Saint-Paterne-Racan;5;27;32;direct;2;Château-du-Loir (20 min);1657;126;848;7;2;0;0;1;1;2;1;1
-Sonzay;37360;37;1410;La Membrolle-sur-Choisille;20;12;32;direct;4;Saint-Paterne-Racan (15 min);1866;80;;0;1;0;0;1;1;0;0;0
-Souvigné;37330;37;933;La Membrolle-sur-Choisille;20;12;32;direct;4;Saint-Paterne-Racan (20 min);1825;60;;0;1;0;0;0;0;1;0;1
-Chançay;37210;37;1122;Montlouis-sur-Loire;20;13;33;direct;4;Monnaie (15 min), Amboise (20 min);1983;67;;0;1;0;0;0;0;0;0;0
-Dierre;37150;37;645;Saint-Martin-le-Beau;10;23;33;direct;3;Bléré - La Croix (10 min), Azay-sur-Cher (15 min), Véretz - Montlouis (20 min), Amboise (20 min), Chenonceaux (20 min);2153;35;;0;1;0;0;0;0;0;0;0
-Ambillou;37340;37;1746;Cinq-Mars-la-Pile;20;14;34;direct;3;;2069;97;;0;1;0;1;0;0;2;0;1
-Athée-sur-Cher;37270;37;2855;Azay-sur-Cher;15;19;34;direct;3;Véretz - Montlouis (20 min), Saint-Martin-le-Beau (15 min), Bléré - La Croix (15 min);2296;147;;0;2;0;0;1;1;6;1;1
-Azay-le-Rideau;37190;37;3438;Cinq-Mars-la-Pile;20;14;34;direct;3;Langeais (20 min);2092;169;1731;25;2;1;2;4;5;5;2;1
-Berthenay;37510;37;707;Cinq-Mars-la-Pile;20;14;34;direct;3;Langeais (20 min);2149;30;;0;1;0;0;0;0;0;0;0
-Bléré;37150;37;5352;Bléré - La Croix;10;24;34;direct;5;Azay-sur-Cher (20 min), Chenonceaux (15 min), Saint-Martin-le-Beau (20 min), Chissay-en-Touraine (20 min);2222;310;2533;21;3;1;5;2;6;6;2;1
-Cerelles;37390;37;1252;Notre-Dame-d'Oé;15;19;34;direct;3;La Membrolle-sur-Choisille (20 min), Monnaie (15 min);2382;58;;0;1;0;0;0;0;0;0;0
-Chenonceaux;37150;37;334;Chenonceaux;5;29;34;direct;3;Bléré - La Croix (15 min), Chissay-en-Touraine (15 min), Montrichard (20 min);2006;27;;0;1;0;0;1;1;0;0;0
-Chisseaux;37150;37;610;Chenonceaux;5;29;34;direct;3;Chissay-en-Touraine (10 min), Bléré - La Croix (20 min), Montrichard (15 min);1768;68;;2;1;0;0;0;0;1;1;0
-Civray-de-Touraine;37150;37;1819;Chenonceaux;5;29;34;direct;3;Bléré - La Croix (15 min), Amboise (20 min), Chissay-en-Touraine (20 min), Montrichard (20 min);2156;118;;0;1;0;0;0;1;0;0;0
-Cléré-les-Pins;37340;37;1429;Cinq-Mars-la-Pile;20;14;34;direct;3;Langeais (20 min);1828;93;;0;1;0;0;0;1;1;1;0
-Coteaux-sur-Loire;37130;37;1867;Langeais;15;19;34;direct;3;Port Boulet (20 min);1586;122;;0;3;0;0;1;1;0;0;0
-Draché;37800;37;698;Maillé;5;29;34;direct;2;Sainte-Maure - Noyant (15 min), Port-de-Piles (10 min);1669;45;;1;1;0;0;0;1;0;0;0
-Lussault-sur-Loire;37400;37;886;Azay-sur-Cher;15;19;34;direct;3;Montlouis-sur-Loire (20 min), Amboise (15 min), Véretz - Montlouis (20 min), Saint-Martin-le-Beau (15 min);2307;60;;0;1;0;0;0;0;0;0;0
-Maillé;37800;37;557;Maillé;5;29;34;direct;2;Sainte-Maure - Noyant (15 min), Port-de-Piles (15 min);1479;26;;0;1;0;0;0;0;0;0;0
-Pouzay;37800;37;867;Sainte-Maure - Noyant;10;24;34;direct;2;Maillé (10 min), Port-de-Piles (20 min);1410;48;;0;1;0;0;0;0;0;0;0
-Rouziers-de-Touraine;37360;37;1362;Notre-Dame-d'Oé;15;19;34;direct;3;La Membrolle-sur-Choisille (20 min), Monnaie (20 min);2222;63;;0;1;0;0;0;1;5;1;0
-Savonnières;37510;37;3392;Cinq-Mars-la-Pile;20;14;34;direct;3;Langeais (20 min);2679;169;2529;7;2;0;0;2;2;5;1;0
-Trogues;37220;37;285;Sainte-Maure - Noyant;10;24;34;direct;2;Villeperdue (20 min), Maillé (20 min);1372;18;;0;1;0;0;0;0;0;0;0
-Autrèche;37110;37;419;Amboise;15;21;36;direct;5;Château-Renault (15 min);1867;18;;0;1;0;0;0;0;0;0;0
-Bossée;37240;37;327;Villeperdue;20;16;36;direct;2;Sainte-Maure - Noyant (15 min), Maillé (20 min);1369;30;;0;1;0;0;0;1;0;0;0
-Cangey;37530;37;1021;Amboise;15;21;36;direct;5;Onzain - Chaumont-sur-Loire (15 min);1921;68;;0;1;0;0;1;0;0;0;0
-Crissay-sur-Manse;37220;37;107;Villeperdue;20;16;36;direct;2;Sainte-Maure - Noyant (20 min);2019;10;;0;0;0;0;0;0;0;0;0
-Le Louroux;37240;37;533;Villeperdue;20;16;36;direct;2;;1803;32;;0;1;0;0;0;0;0;0;0
-Montreuil-en-Touraine;37530;37;740;Amboise;15;21;36;direct;5;Monnaie (20 min), Château-Renault (20 min);1676;36;;0;1;0;0;0;2;0;0;0
-Mosnes;37530;37;812;Amboise;15;21;36;direct;5;Onzain - Chaumont-sur-Loire (20 min);1818;67;;0;1;0;0;1;1;0;0;0
-Reugny;37380;37;1759;Monnaie;10;26;36;direct;3;Amboise (20 min), Château-Renault (20 min);2000;103;;0;1;0;0;1;1;0;1;0
-Saint-Règle;37530;37;599;Amboise;15;21;36;direct;5;Bléré - La Croix (20 min), Chenonceaux (20 min), Chissay-en-Touraine (20 min), Montrichard (20 min);2336;23;;2;1;0;0;0;0;0;0;0
-Villaines-les-Rochers;37190;37;1051;Villeperdue;20;16;36;direct;2;;1778;71;;0;1;0;0;1;0;0;0;0
-Brèches;37330;37;239;Saint-Paterne-Racan;10;27;37;direct;2;Château-du-Loir (20 min);1228;15;;0;0;0;0;0;0;0;0;0
-Veuzain-sur-Loire;41150;41;3333;Onzain - Chaumont-sur-Loire;5;32;37;direct;4;;1648;222;;0;2;1;2;1;2;3;1;1
-Villebourg;37370;37;303;Saint-Paterne-Racan;10;27;37;direct;2;Château-du-Loir (15 min);1117;28;;0;1;0;0;0;0;0;0;0
-Avrillé-les-Ponceaux;37340;37;479;Langeais;20;19;39;direct;3;;1315;34;;0;1;0;0;0;0;0;0;0
-Beaumont-Louestault;37360;37;1813;Notre-Dame-d'Oé;20;19;39;direct;3;Monnaie (20 min), Château-Renault (20 min);1783;87;;1;1;0;0;1;1;2;0;0
-Cheillé;37190;37;1907;Langeais;20;19;39;direct;3;;2122;83;;0;1;0;0;1;1;3;1;1
-Cigogné;37310;37;460;Azay-sur-Cher;20;19;39;direct;3;Saint-Martin-le-Beau (20 min), Bléré - La Croix (20 min), Chenonceaux (20 min);1758;28;;0;1;0;0;0;0;0;0;0
-Crouzilles;37220;37;528;Sainte-Maure - Noyant;15;24;39;direct;2;;1546;35;;0;1;0;0;0;1;0;0;0
-Francueil;37150;37;1461;Chenonceaux;10;29;39;direct;3;Bléré - La Croix (20 min), Chissay-en-Touraine (15 min), Montrichard (20 min);1833;109;;0;1;0;0;1;1;0;0;1
-Hommes;37340;37;865;Langeais;20;19;39;direct;3;;1471;57;;0;1;0;0;1;1;0;0;1
-La Celle-Saint-Avant;37160;37;1079;Port-de-Piles;5;34;39;direct;2;Maillé (10 min), Sainte-Maure - Noyant (15 min);1222;73;;0;1;0;0;0;1;3;1;0
-Marcé-sur-Esves;37160;37;251;Maillé;10;29;39;direct;2;Sainte-Maure - Noyant (15 min), Port-de-Piles (10 min);1449;17;;0;1;0;0;0;0;0;0;0
-Nouâtre;37800;37;786;Maillé;10;29;39;direct;2;Sainte-Maure - Noyant (15 min), Port-de-Piles (15 min);1406;69;;0;1;1;0;1;1;1;1;0
-Port-de-Piles;86220;86;545;Port-de-Piles;5;34;39;direct;2;Maillé (15 min), Sainte-Maure - Noyant (20 min);1345;39;;0;1;0;0;0;1;0;0;0
-Rigny-Ussé;37420;37;512;Langeais;20;19;39;direct;3;;1560;52;;0;1;0;0;1;0;0;0;0
-Rilly-sur-Vienne;37220;37;458;Sainte-Maure - Noyant;15;24;39;direct;2;Maillé (15 min), Port-de-Piles (20 min);1162;24;;0;1;0;0;0;0;0;0;0
-Rivarennes;37190;37;1000;Langeais;20;19;39;direct;3;;1556;63;;0;1;0;0;0;0;2;1;0
-Saint-Georges-sur-Cher;41400;41;2710;Chenonceaux;10;29;39;direct;3;Chissay-en-Touraine (10 min), Montrichard (15 min);1718;211;;1;1;0;1;0;3;8;1;0
-Sepmes;37800;37;604;Sainte-Maure - Noyant;15;24;39;direct;2;Maillé (15 min), Port-de-Piles (15 min);1394;38;;0;1;0;0;0;1;0;0;1
-Sublaines;37310;37;176;Bléré - La Croix;15;24;39;direct;5;Saint-Martin-le-Beau (20 min), Chenonceaux (20 min);2089;24;;0;0;0;0;0;0;0;0;0
-Truyes;37320;37;2442;Azay-sur-Cher;20;19;39;direct;3;Saint-Martin-le-Beau (20 min), Bléré - La Croix (20 min);2257;104;;0;2;0;0;0;0;1;0;2
-Bourgueil;37140;37;3631;Port Boulet;10;30;40;direct;3;;1635;245;1107;31;3;2;3;2;3;2;2;1
-Chouzé-sur-Loire;37140;37;2132;Port Boulet;10;30;40;direct;3;;1445;149;;0;2;0;0;1;1;4;1;0
-La Chapelle-sur-Loire;37140;37;1468;Port Boulet;10;30;40;direct;3;Langeais (20 min);1516;111;;1;1;0;0;0;1;0;0;0
-Saint-Nicolas-de-Bourgueil;37140;37;1116;Port Boulet;10;30;40;direct;3;;1569;55;;0;1;0;0;0;2;2;0;0
-Château-Renault;37110;37;4392;Château-Renault;5;36;41;direct;3;Monnaie (20 min), Saint-Amand-Longpré (20 min);1527;258;1020;21;4;1;3;2;4;16;3;1
-Crotelles;37380;37;649;Monnaie;15;26;41;direct;3;Château-Renault (15 min);2076;30;;0;1;0;0;0;0;0;0;0
-Dame-Marie-les-Bois;37110;37;343;Amboise;20;21;41;direct;5;Château-Renault (20 min);1757;18;;0;1;0;0;0;0;0;0;0
-Mesland;41150;41;539;Amboise;20;21;41;direct;5;Onzain - Chaumont-sur-Loire (15 min);1600;25;;0;1;0;0;0;0;0;0;0
-Montval-sur-Loir;72500;72;5641;Château-du-Loir;5;36;41;direct;2;;1194;417;1059;24;7;2;4;0;4;6;2;1
-Neuillé-le-Lierre;37380;37;753;Monnaie;15;26;41;direct;3;Amboise (20 min), Château-Renault (15 min);1810;45;;0;1;0;0;0;1;0;0;0
-Nouzilly;37380;37;1234;Monnaie;15;26;41;direct;3;Notre-Dame-d'Oé (20 min), Château-Renault (20 min);2079;62;;0;1;0;0;1;1;0;1;0
-Rilly-sur-Loire;41150;41;445;Amboise;20;21;41;direct;5;Onzain - Chaumont-sur-Loire (15 min);1324;27;;0;1;0;0;0;0;0;0;0
-Saint-Laurent-en-Gâtines;37380;37;873;Monnaie;15;26;41;direct;3;Château-Renault (15 min);1838;48;;0;1;0;0;1;1;3;0;0
-Souvigny-de-Touraine;37530;37;380;Amboise;20;21;41;direct;5;Chenonceaux (20 min), Montrichard (15 min), Chissay-en-Touraine (20 min);1538;23;;3;1;0;0;0;0;0;0;0
-Villedômer;37110;37;1290;Monnaie;15;26;41;direct;3;Château-Renault (10 min);1775;67;;0;1;0;0;1;1;1;1;0
-Bueil-en-Touraine;37370;37;323;Saint-Paterne-Racan;15;27;42;direct;2;Château-du-Loir (20 min);1425;25;;0;1;0;0;1;0;0;0;0
-Candé-sur-Beuvron;41120;41;1463;Onzain - Chaumont-sur-Loire;10;32;42;direct;4;Blois - Chambord (20 min);1756;58;;0;1;0;0;2;1;0;0;1
-Chaumont-sur-Loire;41150;41;1096;Onzain - Chaumont-sur-Loire;10;32;42;direct;4;;1562;65;;1;1;0;0;1;1;2;1;0
-Chissay-en-Touraine;41400;41;1100;Chissay-en-Touraine;5;37;42;direct;2;Chenonceaux (15 min), Montrichard (10 min);1614;78;;0;1;0;1;0;1;0;0;0
-Couesmes;37330;37;543;Saint-Paterne-Racan;15;27;42;direct;2;Château-du-Loir (20 min);1074;28;;0;0;0;0;0;1;0;0;0
-Dissay-sous-Courcillon;72500;72;966;Saint-Paterne-Racan;15;27;42;direct;2;Château-du-Loir (10 min);1270;81;;0;1;0;0;0;1;0;0;0
-Monteaux;41150;41;729;Onzain - Chaumont-sur-Loire;10;32;42;direct;4;Amboise (20 min);1458;48;;0;1;0;0;1;0;0;0;0
-Montrichard Val de Cher;41400;41;3611;Montrichard;5;37;42;direct;3;Chissay-en-Touraine (10 min), Chenonceaux (20 min);1550;275;1236;96;2;1;1;5;8;5;3;1
-Neuvy-le-Roi;37370;37;1048;Saint-Paterne-Racan;15;27;42;direct;2;;1672;61;;0;1;1;0;2;1;1;1;0
-Saint-Aubin-le-Dépeint;37370;37;340;Saint-Paterne-Racan;15;27;42;direct;2;Château-du-Loir (10 min);912;35;;0;1;0;0;0;0;0;0;0
-Saint-Pierre-de-Chevillé;72500;72;334;Saint-Paterne-Racan;15;27;42;direct;2;Château-du-Loir (15 min);1082;32;;0;1;0;0;0;1;0;0;0
-Courçay;37310;37;792;Saint-Martin-le-Beau;20;23;43;direct;3;;1912;34;;0;1;0;0;0;0;0;0;0
-Avon-les-Roches;37220;37;534;Sainte-Maure - Noyant;20;24;44;direct;2;;1569;30;;0;1;0;0;0;0;0;0;0
-Blois;41000;41;47219;Blois - Chambord;5;39;44;direct;5;;1971;1192;1808;2173;40;8;11;28;37;40;11;11
-Bournan;37240;37;277;Sainte-Maure - Noyant;20;24;44;direct;2;Maillé (20 min), Port-de-Piles (20 min);993;20;;0;1;0;0;0;0;0;0;0
-Chezelles;37220;37;130;Sainte-Maure - Noyant;20;24;44;direct;2;Maillé (20 min);;;;;0;0;0;0;0;0;0;0
-Civray-sur-Esves;37160;37;212;Sainte-Maure - Noyant;20;24;44;direct;2;Maillé (20 min), Port-de-Piles (20 min);1240;19;;0;0;0;0;0;0;0;0;0
-L'Île-Bouchard;37220;37;1606;Sainte-Maure - Noyant;20;24;44;direct;2;;1264;106;1021;12;2;1;2;1;3;7;1;1
-Les Ormes;86220;86;1613;Port-de-Piles;10;34;44;direct;2;Maillé (20 min);1142;98;;0;1;0;0;1;2;0;0;0
-Luzillé;37150;37;987;Chenonceaux;15;29;44;direct;3;Bléré - La Croix (20 min), Chissay-en-Touraine (20 min);1640;73;;0;1;0;0;1;0;1;1;0
-Luzé;37120;37;276;Sainte-Maure - Noyant;20;24;44;direct;2;Port-de-Piles (20 min);1575;15;;0;1;0;0;0;0;0;0;0
-Marcilly-sur-Vienne;37800;37;550;Maillé;15;29;44;direct;2;Sainte-Maure - Noyant (20 min), Port-de-Piles (15 min);1377;29;;0;1;0;0;0;0;0;0;0
-Panzoult;37220;37;585;Sainte-Maure - Noyant;20;24;44;direct;2;;1447;44;;0;1;0;0;0;2;0;0;0
-Parçay-sur-Vienne;37220;37;616;Sainte-Maure - Noyant;20;24;44;direct;2;Maillé (20 min);1250;33;;0;1;0;0;0;0;0;0;0
-Ports-sur-Vienne;37800;37;352;Port-de-Piles;10;34;44;direct;2;Sainte-Maure - Noyant (20 min), Maillé (20 min);1056;22;;0;0;0;0;0;0;0;0;0
-Pussigny;37800;37;159;Port-de-Piles;10;34;44;direct;2;Maillé (20 min);1100;10;;0;0;0;0;0;0;0;0;0
-Reignac-sur-Indre;37310;37;1288;Bléré - La Croix;20;24;44;direct;5;;1750;81;;0;1;0;0;2;2;2;1;0
-Theneuil;37220;37;294;Sainte-Maure - Noyant;20;24;44;direct;2;;1222;11;;0;0;0;0;0;0;0;0;0
-Verneuil-le-Château;37120;37;124;Sainte-Maure - Noyant;20;24;44;direct;2;Maillé (20 min), Port-de-Piles (20 min);1359;9;;0;0;0;0;0;0;0;0;0
-Épeigné-les-Bois;37150;37;401;Chenonceaux;15;29;44;direct;3;Chissay-en-Touraine (15 min), Montrichard (20 min);1800;39;;0;1;0;0;0;0;0;0;0
-Avoine;37420;37;2067;Port Boulet;15;30;45;direct;3;;1800;73;1396;24;2;1;1;0;1;7;1;2
-Candes-Saint-Martin;37500;37;180;Port Boulet;15;30;45;direct;3;;1624;24;;0;0;0;0;0;0;0;0;0
-Restigné;37140;37;1139;Port Boulet;15;30;45;direct;3;;1584;73;;0;1;0;0;0;1;4;1;0
-Saumur;49400;49;26241;Saumur;5;40;45;direct;5;;1931;1196;1632;1021;20;8;13;20;23;24;13;7
-Savigny-en-Véron;37420;37;1541;Port Boulet;15;30;45;direct;3;;1712;89;;0;1;0;0;0;1;0;0;0
-Varennes-sur-Loire;49730;49;1922;Port Boulet;15;30;45;direct;3;Saumur (20 min);1762;92;;0;1;0;0;1;1;2;1;0
-Auzouer-en-Touraine;37110;37;2159;Château-Renault;10;36;46;direct;3;Monnaie (20 min);1854;95;;1;1;0;0;0;0;0;0;0
-La Bruère-sur-Loir;72500;72;250;Château-du-Loir;10;36;46;direct;2;Saint-Paterne-Racan (20 min);1107;16;;0;1;0;0;0;0;0;0;0
-La Ferrière;37110;37;306;Monnaie;20;26;46;direct;3;Château-Renault (20 min);1524;22;;0;1;0;0;0;0;0;0;0
-Le Boulay;37110;37;810;Château-Renault;10;36;46;direct;3;Monnaie (20 min);1667;39;;0;1;0;0;0;1;0;0;0
-Neuville-sur-Brenne;37110;37;872;Château-Renault;10;36;46;direct;3;Saint-Amand-Longpré (15 min);1569;48;;0;1;0;0;0;0;0;0;0
-Nogent-sur-Loir;72500;72;361;Château-du-Loir;10;36;46;direct;2;Saint-Paterne-Racan (20 min);1017;36;;0;1;0;0;0;0;0;0;0
-Beaumont-sur-Dême;72340;72;326;Saint-Paterne-Racan;20;27;47;direct;2;Château-du-Loir (20 min);1092;25;;0;1;0;0;0;0;0;0;0
-Chenu;72500;72;421;Saint-Paterne-Racan;20;27;47;direct;2;Château-du-Loir (15 min);950;30;;0;1;0;0;0;0;0;0;0
-Château-la-Vallière;37330;37;1734;Saint-Paterne-Racan;20;27;47;direct;2;;1619;119;1719;6;3;1;1;1;2;6;2;0
-Faverolles-sur-Cher;41400;41;1408;Montrichard;10;37;47;direct;3;Chenonceaux (20 min), Chissay-en-Touraine (15 min);1595;66;;0;1;0;1;0;2;0;1;0
-Les Montils;41120;41;1945;Onzain - Chaumont-sur-Loire;15;32;47;direct;4;Blois - Chambord (20 min);1880;99;;0;2;0;0;1;1;3;1;0
-Marçon;72340;72;1057;Saint-Paterne-Racan;20;27;47;direct;2;Château-du-Loir (15 min);1171;67;;0;1;0;0;0;1;0;0;0
-Saint-Germain-d'Arcé;72800;72;337;Saint-Paterne-Racan;20;27;47;direct;2;Château-du-Loir (20 min);1027;30;;0;1;0;0;0;0;0;0;0
-Saint-Julien-de-Chédon;41400;41;791;Montrichard;10;37;47;direct;3;Chissay-en-Touraine (15 min);1604;60;;0;1;0;0;0;0;0;0;0
-Valaire;41120;41;85;Onzain - Chaumont-sur-Loire;15;32;47;direct;4;Blois - Chambord (20 min);1368;8;;0;0;0;0;0;0;0;0;0
-Valloire-sur-Cisse;41150;41;2385;Onzain - Chaumont-sur-Loire;15;32;47;direct;4;Blois - Chambord (20 min);1702;151;;1;2;0;0;1;2;1;1;0
-Villiers-au-Bouin;37330;37;727;Saint-Paterne-Racan;20;27;47;direct;2;Château-du-Loir (20 min);1453;39;;0;1;0;0;0;2;0;0;0
-Épeigné-sur-Dême;37370;37;162;Saint-Paterne-Racan;20;27;47;direct;2;;1258;19;;0;0;0;0;0;0;0;0;0
-Antogny-le-Tillac;37800;37;485;Port-de-Piles;15;34;49;direct;2;;1211;42;;0;0;0;0;0;0;0;0;0
-Buxeuil;37160;86;887;Port-de-Piles;15;34;49;direct;2;Maillé (20 min);1250;61;;0;1;0;0;0;1;0;0;0
-Dangé-Saint-Romain;86220;86;2959;Port-de-Piles;15;34;49;direct;2;;1235;167;;0;4;2;1;1;2;1;1;0
-Descartes;37160;37;3369;Maillé;20;29;49;direct;2;Port-de-Piles (20 min);1154;259;725;33;3;1;1;3;3;7;2;1
-Le Liège;37460;37;326;Chenonceaux;20;29;49;direct;3;Chissay-en-Touraine (20 min);1319;14;;0;0;0;0;0;1;1;0;0
-Marigny-Marmande;37120;37;601;Port-de-Piles;15;34;49;direct;2;;1176;39;;0;1;0;0;0;0;0;0;0
-Vallières-les-Grandes;41400;41;943;Chenonceaux;20;29;49;direct;3;Montrichard (15 min), Onzain - Chaumont-sur-Loire (20 min), Chissay-en-Touraine (20 min);1698;42;;0;1;0;0;1;1;0;0;0
-Allonnes;49650;49;2911;Port Boulet;20;30;50;direct;3;Saumur (20 min);1665;174;;0;2;0;1;0;1;1;1;1
-Beaumont-en-Véron;37420;37;2717;Port Boulet;20;30;50;direct;3;;1652;137;;0;2;0;0;0;2;0;1;0
-Benais;37140;37;945;Port Boulet;20;30;50;direct;3;;1535;63;;0;1;0;0;0;1;0;0;0
-Brain-sur-Allonnes;49650;49;2056;Port Boulet;20;30;50;direct;3;Saumur (20 min);1524;101;;1;1;0;0;1;1;1;1;0
-Couziers;37500;37;121;Port Boulet;20;30;50;direct;3;;1735;7;;0;0;0;0;0;0;0;0;0
-Fontevraud-l'Abbaye;49590;49;1453;Port Boulet;20;30;50;direct;3;;1227;81;;0;2;0;0;1;1;0;1;0
-Huismes;37420;37;1498;Port Boulet;20;30;50;direct;3;;1629;88;;0;1;0;0;0;1;0;0;0
-Montsoreau;49730;49;408;Port Boulet;20;30;50;direct;3;Saumur (20 min);1941;42;;1;1;0;0;2;1;0;0;0
-Neuillé;49680;49;1028;Port Boulet;20;30;50;direct;3;Saumur (20 min);1770;68;;0;2;0;0;1;0;0;0;0
-Parnay;49730;49;373;Port Boulet;20;30;50;direct;3;Saumur (20 min);1619;34;;0;1;0;0;0;1;0;0;0
-Saint-Germain-sur-Vienne;37500;37;360;Port Boulet;20;30;50;direct;3;;1448;36;;0;1;0;0;0;0;0;0;0
-Thizay;37500;37;307;Port Boulet;20;30;50;direct;3;;1697;13;;0;1;0;0;0;0;0;0;0
-Turquant;49730;49;566;Port Boulet;20;30;50;direct;3;Saumur (20 min);1643;33;;0;1;0;0;0;0;0;0;1
-Villebernier;49400;49;1441;Saumur;10;40;50;direct;5;;1633;85;;0;1;0;0;1;0;0;0;0
-Vivy;49680;49;2582;Port Boulet;20;30;50;direct;3;Saumur (15 min);1753;147;1615;7;2;0;0;1;1;2;1;1
-Authon;41310;41;753;Château-Renault;15;36;51;direct;3;Saint-Amand-Longpré (20 min);1290;50;;0;2;0;0;0;0;0;0;0
-Flée;72500;72;528;Château-du-Loir;15;36;51;direct;2;;1261;55;;0;0;0;0;0;0;0;0;0
-Lavernat;72500;72;586;Château-du-Loir;15;36;51;direct;2;Écommoy (20 min);1270;56;;0;0;0;0;0;0;0;0;0
-Luceau;72500;72;1225;Château-du-Loir;15;36;51;direct;2;;1466;62;;0;1;0;0;1;0;0;0;0
-Monthodon;37110;37;643;Château-Renault;15;36;51;direct;3;;1382;39;;0;1;0;0;0;0;0;0;0
-Morand;37110;37;351;Château-Renault;15;36;51;direct;3;;1660;26;;0;1;0;0;0;0;0;0;0
-Saint-Nicolas-des-Motets;37110;37;238;Château-Renault;15;36;51;direct;3;Saint-Amand-Longpré (20 min);1659;16;;0;0;0;0;0;0;0;0;0
-Saunay;37110;37;640;Château-Renault;15;36;51;direct;3;Saint-Amand-Longpré (20 min);1621;36;;0;1;0;0;0;0;0;0;0
-Thoiré-sur-Dinan;72500;72;399;Château-du-Loir;15;36;51;direct;2;;982;28;;0;0;0;0;0;0;0;0;0
-Vaas;72500;72;1371;Château-du-Loir;15;36;51;direct;2;;1085;142;;0;1;0;0;1;1;1;1;1
-Villechauve;41310;41;256;Château-Renault;15;36;51;direct;3;Saint-Amand-Longpré (15 min);1082;20;;0;0;0;0;0;0;0;0;0
-Angé;41400;41;795;Montrichard;15;37;52;direct;3;Chissay-en-Touraine (20 min), Saint-Aignan - Noyers (20 min);1476;62;;0;1;0;0;0;0;0;0;0
-Monthou-sur-Bièvre;41120;41;793;Onzain - Chaumont-sur-Loire;20;32;52;direct;4;;1595;46;;0;1;0;0;0;0;0;0;0
-Pontlevoy;41400;41;1556;Montrichard;15;37;52;direct;3;Onzain - Chaumont-sur-Loire (20 min), Chissay-en-Touraine (20 min);1454;94;;1;1;0;1;0;1;4;1;1
-Pouillé;41110;41;774;Montrichard;15;37;52;direct;3;Chissay-en-Touraine (20 min), Saint-Aignan - Noyers (15 min);1252;64;;0;1;0;0;0;1;0;0;0
-Sambin;41120;41;862;Onzain - Chaumont-sur-Loire;20;32;52;direct;4;;1453;50;;0;2;1;0;1;1;0;0;0
-Santenay;41190;41;296;Onzain - Chaumont-sur-Loire;20;32;52;direct;4;;1440;16;;0;0;0;0;0;0;0;0;0
-Seur;41120;41;479;Onzain - Chaumont-sur-Loire;20;32;52;direct;4;Blois - Chambord (20 min);1806;34;;0;1;0;0;0;0;0;0;0
-Noyers-sur-Cher;41140;41;2631;Saint-Aignan - Noyers;5;48;53;direct;3;Selles-sur-Cher (15 min);1323;183;;1;2;0;1;1;4;4;1;0
-Braslou;37120;37;319;Port-de-Piles;20;34;54;direct;2;;1136;25;;0;0;0;0;0;0;0;0;0
-Chailles;41120;41;2726;Blois - Chambord;15;39;54;direct;5;Onzain - Chaumont-sur-Loire (20 min);2024;159;;0;2;0;1;1;1;2;1;1
-Cussay;37240;37;571;Port-de-Piles;20;34;54;direct;2;;1313;46;;0;1;0;0;0;0;0;0;0
-La Chaussée-Saint-Victor;41260;41;4471;Blois - Chambord;15;39;54;direct;5;;2017;198;1818;131;2;0;1;1;5;10;1;3
-Mondion;86230;86;120;Port-de-Piles;20;34;54;direct;2;;750;10;;0;0;0;0;0;0;0;0;0
-Saint-Gervais-la-Forêt;41350;41;3180;Blois - Chambord;15;39;54;direct;5;;2035;201;1778;8;3;0;3;2;3;2;1;3
-Saint-Rémy-sur-Creuse;86220;86;462;Port-de-Piles;20;34;54;direct;2;;1110;32;;0;1;0;0;0;0;0;0;0
-Saint-Sulpice-de-Pommeray;41000;41;1829;Blois - Chambord;15;39;54;direct;5;;1975;89;;3;2;0;0;1;0;0;1;0
-Valencisse;41190;41;2324;Blois - Chambord;15;39;54;direct;5;Onzain - Chaumont-sur-Loire (20 min);1699;133;;0;3;0;0;1;2;0;0;0
-Vellèches;86230;86;347;Port-de-Piles;20;34;54;direct;2;;856;23;;0;1;0;0;0;1;0;0;0
-Villebarou;41000;41;2584;Blois - Chambord;15;39;54;direct;5;;1807;100;1676;25;2;0;1;0;1;0;1;1
-Vineuil;41350;41;8064;Blois - Chambord;15;39;54;direct;5;;2100;384;2220;29;5;2;4;0;7;5;2;3
-Distré;49400;49;1806;Saumur;15;40;55;direct;5;;2100;99;;0;1;0;3;0;4;0;0;1
-Gennes-Val-de-Loire;49160;49;8429;Les Rosiers-sur-Loire;5;50;55;direct;2;La Ménitré (10 min), Saint-Mathurin-sur-Loire (20 min);1875;514;799;8;9;1;1;1;8;7;3;1
-Saint-Amand-Longpré;41310;41;1218;Saint-Amand-Longpré;5;50;55;direct;3;;1369;69;;0;2;1;0;1;1;7;1;0
-Aubigné-Racan;72800;72;2158;Château-du-Loir;20;36;56;direct;2;;1124;187;;0;2;0;0;0;1;1;1;1
-Beaumont-Pied-de-Bœuf;72500;72;472;Château-du-Loir;20;36;56;direct;2;;1186;40;;0;1;0;0;0;0;0;0;0
-Chahaignes;72340;72;664;Château-du-Loir;20;36;56;direct;2;;1020;66;;1;1;0;0;1;2;0;0;0
-La Chapelle-aux-Choux;72800;72;283;Château-du-Loir;20;36;56;direct;2;;871;16;;0;0;0;0;0;0;0;0;0
-La Chartre-sur-le-Loir;72340;72;1370;Château-du-Loir;20;36;56;direct;2;;1040;122;1176;7;2;1;1;1;1;2;1;0
-Prunay-Cassereau;41310;41;577;Château-Renault;20;36;56;direct;3;Saint-Amand-Longpré (15 min);1288;43;;0;1;0;0;0;0;0;1;0
-Saint-Arnoult;41800;41;302;Château-Renault;20;36;56;direct;3;Saint-Amand-Longpré (20 min);897;24;;0;0;0;0;0;0;1;0;0
-Saint-Cyr-du-Gault;41190;41;173;Château-Renault;20;36;56;direct;3;Saint-Amand-Longpré (15 min);1026;15;;0;0;0;0;0;0;0;0;0
-Saint-Étienne-des-Guérets;41190;41;115;Château-Renault;20;36;56;direct;3;Saint-Amand-Longpré (20 min);1646;8;;0;0;0;0;0;0;0;0;0
-Verneil-le-Chétif;72360;72;584;Château-du-Loir;20;36;56;direct;2;Écommoy (20 min);1227;52;;0;1;0;0;0;0;0;0;0
-Villeporcher;41310;41;146;Château-Renault;20;36;56;direct;3;Saint-Amand-Longpré (15 min);1417;14;;0;0;0;0;0;0;0;0;0
-Céré-la-Ronde;37460;37;418;Chissay-en-Touraine;20;37;57;direct;2;Montrichard (20 min);1389;41;;2;2;0;0;1;2;0;0;1
-Mer;41500;41;6250;Mer;5;52;57;direct;4;Beaugency (20 min);1651;355;1180;24;4;2;3;2;2;7;2;1
-Monthou-sur-Cher;41400;41;986;Montrichard;20;37;57;direct;3;Saint-Aignan - Noyers (20 min);1355;77;;0;1;0;0;0;1;0;0;0
-Thésée;41140;41;1152;Montrichard;20;37;57;direct;3;Saint-Aignan - Noyers (15 min);1205;91;;0;1;0;0;0;2;1;1;0
-Saint-Aignan;41110;41;2789;Saint-Aignan - Noyers;10;48;58;direct;3;;1324;211;1075;11;3;1;2;3;3;3;2;2
-Saint-Biez-en-Belin;72220;72;710;Écommoy;5;53;58;direct;2;;1693;32;515;5;1;0;0;0;0;0;0;0
-Saint-Romain-sur-Cher;41140;41;1473;Saint-Aignan - Noyers;10;48;58;direct;3;;1250;91;;0;1;0;0;0;1;1;1;0
-Écommoy;72220;72;4868;Écommoy;5;53;58;direct;2;;1612;265;1043;12;3;1;3;1;5;7;2;1
-Fossé;41330;41;1254;Blois - Chambord;20;39;59;direct;5;;1744;48;;0;1;0;0;0;0;0;0;0
-Marolles;41330;41;714;Blois - Chambord;20;39;59;direct;5;;1703;45;;0;1;0;0;0;0;0;0;0
-Montlivault;41350;41;1293;Blois - Chambord;20;39;59;direct;5;;1857;84;;0;2;0;0;1;1;1;1;0
-Saint-Bohaire;41330;41;500;Blois - Chambord;20;39;59;direct;5;;1810;26;;0;1;0;0;0;0;0;0;0
-Saint-Claude-de-Diray;41350;41;1764;Blois - Chambord;20;39;59;direct;5;;1853;78;;2;2;0;0;1;1;1;0;0
-Saint-Denis-sur-Loire;41000;41;904;Blois - Chambord;20;39;59;direct;5;;2056;52;;0;1;0;0;0;2;0;0;0
-Saint-Lubin-en-Vergonnois;41190;41;774;Blois - Chambord;20;39;59;direct;5;;1858;41;;0;1;0;0;0;1;0;0;0
-Selles-sur-Cher;41130;41;4184;Selles-sur-Cher;5;54;59;direct;2;;1145;353;833;9;2;1;2;0;2;4;3;1
-Villerbon;41000;41;849;Blois - Chambord;20;39;59;direct;5;Mer (20 min);1981;32;;0;1;0;0;0;0;0;0;0
-Ambloy;41310;41;187;Saint-Amand-Longpré;10;50;60;direct;3;;1195;19;;0;0;0;0;0;0;0;0;0
-Artannes-sur-Thouet;49260;49;405;Saumur;20;40;60;direct;5;;1969;17;;0;0;0;0;0;0;0;0;0
-Bellevigne-les-Châteaux;49260;49;3435;Saumur;20;40;60;direct;5;;1760;174;1319;20;4;0;0;3;5;5;1;0
-Blou;49160;49;929;Saumur;20;40;60;direct;5;;1537;57;;0;1;0;0;0;0;0;0;0
-Courchamps;49260;49;533;Saumur;20;40;60;direct;5;;1565;29;;0;1;0;0;0;0;0;0;0
-Gombergean;41310;41;167;Saint-Amand-Longpré;10;50;60;direct;3;;1371;10;;0;0;0;0;0;0;0;0;0
-Huisseau-en-Beauce;41310;41;406;Saint-Amand-Longpré;10;50;60;direct;3;;1326;22;;0;0;0;0;0;0;0;0;0
-Lancé;41310;41;471;Saint-Amand-Longpré;10;50;60;direct;3;;1154;27;;0;1;0;0;0;0;0;0;0
-Le Coudray-Macouard;49260;49;918;Saumur;20;40;60;direct;5;;1670;56;;0;1;0;0;1;0;0;0;0
-Les Ulmes;49700;49;544;Saumur;20;40;60;direct;5;;1927;26;;0;1;0;0;0;0;0;0;0
-Nourray;41310;41;127;Saint-Amand-Longpré;10;50;60;direct;3;;1382;8;;0;0;0;0;0;0;0;0;0
-Rou-Marson;49400;49;638;Saumur;20;40;60;direct;5;;1716;23;;0;1;0;0;0;0;0;0;0
-Saint-Clément-des-Levées;49350;49;1128;Les Rosiers-sur-Loire;10;50;60;direct;2;Saumur (20 min), La Ménitré (15 min);1746;79;;2;1;0;0;1;1;0;0;1
-Saint-Gourgon;41310;41;96;Saint-Amand-Longpré;10;50;60;direct;3;Château-Renault (20 min);1254;8;;0;0;0;0;0;0;0;0;0
-Souzay-Champigny;49400;49;686;Saumur;20;40;60;direct;5;;1469;49;;0;1;0;0;0;0;0;0;0
-Varrains;49400;49;1312;Saumur;20;40;60;direct;5;;1786;71;;0;2;0;0;0;0;1;1;0
-La Ménitré;49250;49;2079;La Ménitré;5;56;61;direct;2;Les Rosiers-sur-Loire (10 min), Saint-Mathurin-sur-Loire (15 min);1933;98;;0;3;0;0;1;1;2;1;1
-Avaray;41500;41;672;Mer;10;52;62;direct;4;Beaugency (15 min);1530;42;833;5;1;0;0;0;0;0;0;0
-Courbouzon;41500;41;420;Mer;10;52;62;direct;4;Beaugency (15 min);1764;18;;2;0;0;0;0;0;0;0;0
-Muides-sur-Loire;41500;41;1264;Mer;10;52;62;direct;4;;1514;77;;0;1;0;0;1;1;3;1;0
-Suèvres;41500;41;1564;Mer;10;52;62;direct;4;;1608;85;;0;2;0;0;1;0;0;1;0
-Couddes;41700;41;530;Saint-Aignan - Noyers;15;48;63;direct;3;;1250;35;;0;1;0;0;0;1;0;0;0
-Mareuil-sur-Cher;41110;41;1150;Saint-Aignan - Noyers;15;48;63;direct;3;;1284;70;;0;0;0;0;0;1;0;0;0
-Méhers;41140;41;303;Saint-Aignan - Noyers;15;48;63;direct;3;Selles-sur-Cher (15 min);1167;22;;0;0;0;0;0;2;0;0;0
-Saint-Ouen-en-Belin;72220;72;1313;Écommoy;10;53;63;direct;2;;1562;69;;0;1;0;0;2;0;0;0;0
-Seigy;41110;41;971;Saint-Aignan - Noyers;15;48;63;direct;3;;1430;94;;1;1;0;0;0;0;0;0;0
-Billy;41130;41;1118;Selles-sur-Cher;10;54;64;direct;2;Saint-Aignan - Noyers (20 min);1266;91;;0;1;0;0;0;1;0;0;0
-Châtillon-sur-Cher;41130;41;1700;Selles-sur-Cher;10;54;64;direct;2;Saint-Aignan - Noyers (15 min);1159;136;;0;1;0;0;0;1;1;0;0
-La Vernelle;36600;36;799;Selles-sur-Cher;10;54;64;direct;2;;991;52;;0;1;0;0;0;0;0;0;0
-Beaufort-en-Anjou;49250;49;6901;Les Rosiers-sur-Loire;15;50;65;direct;2;La Ménitré (15 min), Saint-Mathurin-sur-Loire (20 min);1933;361;1451;9;3;1;3;3;6;6;2;3
-Beaugency;45190;45;8024;Beaugency;5;60;65;direct;4;Mer (20 min);1814;419;1415;209;7;2;2;5;6;1;2;2
-Crucheray;41100;41;427;Saint-Amand-Longpré;15;50;65;direct;3;;1183;19;;0;1;0;0;0;0;0;0;0
-Françay;41190;41;271;Saint-Amand-Longpré;15;50;65;direct;3;;1527;11;;0;0;0;0;0;0;0;0;0
-Lancôme;41190;41;123;Saint-Amand-Longpré;15;50;65;direct;3;;1274;9;;0;0;0;0;0;0;0;0;0
-Loire-Authion;49140;49;16765;Saint-Mathurin-sur-Loire;5;60;65;direct;2;La Ménitré (10 min), Les Rosiers-sur-Loire (15 min);2386;807;2084;9;12;0;2;4;9;14;5;4
-Longué-Jumelles;49160;49;6564;Les Rosiers-sur-Loire;15;50;65;direct;2;;1552;350;;0;4;2;2;3;6;7;3;1
-Pray;41190;41;278;Saint-Amand-Longpré;15;50;65;direct;3;;1465;19;;0;0;0;0;0;0;0;0;0
-Sainte-Anne;41100;41;476;Saint-Amand-Longpré;15;50;65;direct;3;;1765;17;;0;0;0;0;0;0;0;0;0
-Sasnières;41310;41;88;Saint-Amand-Longpré;15;50;65;direct;3;;1616;7;;0;0;0;0;0;0;0;0;0
-Villerable;41100;41;485;Saint-Amand-Longpré;15;50;65;direct;3;;1421;28;;0;1;0;0;0;0;0;0;0
-Villiersfaux;41100;41;246;Saint-Amand-Longpré;15;50;65;direct;3;;1474;11;;0;1;0;0;0;0;0;0;0
-Cour-sur-Loire;41500;41;259;Mer;15;52;67;direct;4;;1812;20;;0;0;0;0;0;0;0;0;0
-La Chapelle-Saint-Martin-en-Plaine;41500;41;687;Mer;15;52;67;direct;4;;1356;45;;0;1;0;0;0;1;0;0;0
-Lestiou;41500;41;291;Mer;15;52;67;direct;4;Beaugency (15 min);1724;17;;0;0;0;0;0;0;0;0;0
-Mulsans;41500;41;508;Mer;15;52;67;direct;4;;1597;23;;0;0;0;0;0;0;0;0;0
-Séris;41500;41;388;Mer;15;52;67;direct;4;Beaugency (20 min);1477;29;;0;0;0;0;0;0;0;0;0
-Talcy;41370;41;279;Mer;15;52;67;direct;4;;1196;16;;0;1;0;0;0;0;0;0;0
-Villexanton;41500;41;198;Mer;15;52;67;direct;4;;1200;15;;0;0;0;0;0;0;0;0;0
-Choussy;41700;41;351;Saint-Aignan - Noyers;20;48;68;direct;3;;1400;23;;0;1;0;0;0;0;0;0;0
-Château-l'Hermitage;72510;72;256;Écommoy;15;53;68;direct;2;;1286;9;;0;0;0;0;0;0;0;0;0
-Châteauvieux;41110;41;514;Saint-Aignan - Noyers;20;48;68;direct;3;;1102;31;;0;1;0;0;0;1;0;0;0
-Couffy;41110;41;506;Saint-Aignan - Noyers;20;48;68;direct;3;Selles-sur-Cher (20 min);1077;34;;0;1;0;0;0;0;0;0;0
-Laigné-Saint-Gervais;72220;72;4252;Écommoy;15;53;68;direct;2;;1853;213;;0;4;0;1;0;4;4;1;1
-Le Controis-en-Sologne;41120;41;6860;Saint-Aignan - Noyers;20;48;68;direct;3;;1579;412;2502;6;7;1;2;6;5;5;3;1
-Marigné-Laillé;72220;72;1653;Écommoy;15;53;68;direct;2;;1328;107;;0;1;0;0;0;0;0;0;0
-Mayet;72360;72;3187;Écommoy;15;53;68;direct;2;;1358;244;;1;3;1;1;1;2;3;1;0
-Moncé-en-Belin;72230;72;3697;Écommoy;15;53;68;direct;2;;1930;195;;0;2;0;0;0;2;1;1;1
-Mulsanne;72230;72;5244;Écommoy;15;53;68;direct;2;;1951;237;5470;5;2;1;2;0;5;2;1;1
-Oisly;41700;41;392;Saint-Aignan - Noyers;20;48;68;direct;3;;1446;27;;0;1;0;0;0;0;0;0;0
-Requeil;72510;72;1108;Écommoy;15;53;68;direct;2;;1276;72;;0;1;0;0;1;2;0;0;0
-Saint-Mars-d'Outillé;72220;72;2483;Écommoy;15;53;68;direct;2;;1465;127;;0;2;0;0;1;1;1;1;0
-Sassay;41700;41;1142;Saint-Aignan - Noyers;20;48;68;direct;3;;1670;87;;0;1;0;0;0;0;0;0;0
-Teloché;72220;72;3067;Écommoy;15;53;68;direct;2;;1857;178;;0;3;1;0;2;2;1;1;1
-Yvré-le-Pôlin;72330;72;1717;Écommoy;15;53;68;direct;2;;1523;123;;0;2;0;0;0;1;2;1;0
-Chabris;36210;36;2740;Selles-sur-Cher;15;54;69;direct;2;;1059;221;;2;3;1;1;2;2;2;1;0
-Chémery;41700;41;925;Selles-sur-Cher;15;54;69;direct;2;Saint-Aignan - Noyers (20 min);1327;58;;0;1;0;0;1;1;1;0;0
-Fontguenand;36600;36;248;Selles-sur-Cher;15;54;69;direct;2;;988;20;;0;0;0;0;0;0;0;0;0
-Gy-en-Sologne;41230;41;475;Selles-sur-Cher;15;54;69;direct;2;;1304;43;;0;1;0;0;0;2;0;0;0
-Meusnes;41130;41;1013;Selles-sur-Cher;15;54;69;direct;2;Saint-Aignan - Noyers (20 min);1214;95;;0;1;0;0;1;1;3;1;0
-Pruniers-en-Sologne;41200;41;2245;Selles-sur-Cher;15;54;69;direct;2;;1456;155;;0;2;0;1;1;1;3;1;1
-Rougeou;41230;41;150;Selles-sur-Cher;15;54;69;direct;2;;;;;;0;0;0;0;0;0;0;0
-Baule;45130;45;1985;Beaugency;10;60;70;direct;4;;1841;103;;0;2;0;1;1;2;0;1;1
-Herbault;41190;41;1133;Saint-Amand-Longpré;20;50;70;direct;3;;1451;69;;1;2;0;1;1;1;2;1;0
-Houssay;41800;41;365;Saint-Amand-Longpré;20;50;70;direct;3;;1269;25;;0;1;0;0;0;2;0;0;0
-Lailly-en-Val;45740;45;3101;Beaugency;10;60;70;direct;4;;1897;179;1741;7;2;0;0;2;1;2;1;0
-Lavardin;41800;41;179;Saint-Amand-Longpré;20;50;70;direct;3;;1215;27;;1;0;0;0;0;0;0;0;0
-Les Bois d'Anjou;49250;49;2525;Les Rosiers-sur-Loire;20;50;70;direct;2;;1589;147;;0;4;0;0;1;0;0;0;1
-Marcilly-en-Beauce;41100;41;319;Saint-Amand-Longpré;20;50;70;direct;3;;1140;15;;0;1;0;0;0;0;0;0;0
-Naveil;41100;41;2442;Saint-Amand-Longpré;20;50;70;direct;3;;1694;133;4857;9;2;0;0;2;1;3;1;0
-Périgny;41100;41;166;Saint-Amand-Longpré;20;50;70;direct;3;;1376;19;;0;1;0;0;0;0;0;0;0
-Saint-Rimay;41800;41;294;Saint-Amand-Longpré;20;50;70;direct;3;;1217;23;;0;0;0;0;0;0;0;0;0
-Tavers;45190;45;1334;Beaugency;10;60;70;direct;4;Mer (20 min);1855;86;;0;1;0;2;0;2;6;0;1
-Thoré-la-Rochette;41100;41;810;Saint-Amand-Longpré;20;50;70;direct;3;;1491;50;;0;2;0;0;1;1;0;0;0
-Tourailles;41190;41;129;Saint-Amand-Longpré;20;50;70;direct;3;;1418;8;;0;0;0;0;0;0;0;0;0
-Vendôme;41100;41;15758;Saint-Amand-Longpré;20;50;70;direct;3;;1803;664;1782;438;12;3;5;9;13;12;7;3
-Villavard;41800;41;122;Saint-Amand-Longpré;20;50;70;direct;3;;1287;10;;0;0;0;0;0;0;0;0;0
-Villeromain;41100;41;216;Saint-Amand-Longpré;20;50;70;direct;3;;976;11;;0;1;0;0;0;0;0;0;0
-Villiers-sur-Loir;41100;41;1105;Saint-Amand-Longpré;20;50;70;direct;3;;1724;73;;0;1;0;0;1;2;0;0;0
-Villorceau;45190;45;1084;Beaugency;10;60;70;direct;4;;1750;45;;0;1;0;0;0;0;0;0;0
-Blaison-Saint-Sulpice;49320;49;1337;La Ménitré;15;56;71;direct;2;Saint-Mathurin-sur-Loire (15 min);2349;68;;0;1;0;0;0;1;0;0;0
-Mazé-Milon;49140;49;5761;La Ménitré;15;56;71;direct;2;Les Rosiers-sur-Loire (20 min), Saint-Mathurin-sur-Loire (15 min);2000;289;3444;7;3;0;1;0;4;6;1;2
-Chambord;41250;41;102;Mer;20;52;72;direct;4;;;;;;0;0;0;0;0;0;0;1
-Concriers;41370;41;184;Mer;20;52;72;direct;4;Beaugency (20 min);1684;10;;0;0;0;0;0;0;0;0;0
-Crouy-sur-Cosson;41220;41;507;Mer;20;52;72;direct;4;;1488;35;;0;1;0;0;0;0;0;0;0
-Josnes;41370;41;878;Mer;20;52;72;direct;4;Beaugency (15 min);1450;73;;0;1;0;0;1;1;1;0;0
-La Madeleine-Villefrouin;41370;41;33;Mer;20;52;72;direct;4;;;;;;0;0;0;0;0;0;0;0
-Maslives;41250;41;649;Mer;20;52;72;direct;4;;1854;40;;0;1;0;0;0;1;0;0;0
-Maves;41500;41;671;Mer;20;52;72;direct;4;;1374;36;;0;2;0;0;1;0;0;0;0
-Menars;41500;41;609;Mer;20;52;72;direct;4;;1615;37;;2;2;0;0;1;1;1;0;0
-Roches;41370;41;63;Mer;20;52;72;direct;4;Beaugency (20 min);1021;5;;0;0;0;0;0;0;0;0;0
-Saint-Dyé-sur-Loire;41500;41;1153;Mer;20;52;72;direct;4;;1753;53;;0;1;0;0;1;1;0;0;0
-Thoury;41220;41;430;Mer;20;52;72;direct;4;;1549;22;;0;1;0;0;0;0;0;0;0
-Brette-les-Pins;72250;72;2131;Écommoy;20;53;73;direct;2;;1721;100;;0;1;0;0;1;1;0;0;0
-Oizé;72330;72;1322;Écommoy;20;53;73;direct;2;;1516;70;;0;1;0;0;0;1;0;0;0
-Pontvallain;72510;72;1607;Écommoy;20;53;73;direct;2;;1337;114;;0;1;1;0;0;2;0;1;1
-Gièvres;41130;41;2268;Selles-sur-Cher;20;54;74;direct;2;;1182;173;;0;2;0;0;1;2;0;1;0
-Lassay-sur-Croisne;41230;41;241;Selles-sur-Cher;20;54;74;direct;2;;1840;12;;0;0;0;0;0;0;0;0;0
-Lye;36600;36;758;Selles-sur-Cher;20;54;74;direct;2;;1054;62;;0;1;0;0;1;1;0;0;0
-Menetou-sur-Nahon;36210;36;132;Selles-sur-Cher;20;54;74;direct;2;;1179;7;;0;0;0;0;0;0;0;0;0
-Sembleçay;36210;36;100;Selles-sur-Cher;20;54;74;direct;2;;1207;7;;0;0;0;0;0;0;0;0;0
-Soings-en-Sologne;41230;41;1546;Selles-sur-Cher;20;54;74;direct;2;;1581;83;;0;1;0;0;0;1;1;1;0
-Val-Fouzon;36210;36;968;Selles-sur-Cher;20;54;74;direct;2;;868;84;;0;1;0;0;0;1;0;0;0
-Cravant;45190;45;946;Beaugency;15;60;75;direct;4;;1517;55;;1;1;0;0;0;0;0;0;0
-Dry;45370;45;1408;Beaugency;15;60;75;direct;4;;2118;51;;0;2;0;0;1;1;0;0;1
-Messas;45190;45;1003;Beaugency;15;60;75;direct;4;;1871;48;;1;1;0;0;1;0;0;0;0
-Saint-Laurent-Nouan;41220;41;4236;Beaugency;15;60;75;direct;4;;1611;232;1187;10;4;1;1;2;2;3;1;1
-Briou;41370;41;143;Beaugency;20;60;80;direct;4;;1077;10;;0;0;0;0;0;0;0;0;0
-Cléry-Saint-André;45370;45;3596;Beaugency;20;60;80;direct;4;;2143;188;;1;3;1;1;3;1;5;1;1
-Cornillé-les-Caves;49140;49;484;Saint-Mathurin-sur-Loire;20;60;80;direct;2;;1872;33;;0;1;0;0;0;0;0;0;0
-Jouy-le-Potier;45370;45;1643;Beaugency;20;60;80;direct;4;;2168;76;;0;1;0;1;0;1;4;1;1
-La Ferté-Saint-Cyr;41220;41;1093;Beaugency;20;60;80;direct;4;;1750;89;;0;1;0;0;1;1;0;0;0
-Le Bardon;45130;45;984;Beaugency;20;60;80;direct;4;;1823;49;;0;1;0;0;0;0;0;0;0
-Lorges;41370;41;359;Beaugency;20;60;80;direct;4;;1574;27;;0;1;0;0;0;0;0;0;0
-Meung-sur-Loire;45130;45;6670;Beaugency;20;60;80;direct;4;;2000;321;1757;57;5;2;0;2;5;8;2;3
+﻿Commune;Code postal;Département;Habitants;Gare conseillée;Voiture (min max);Gare vers Tours (min);Voiture + train (min max);Trajet;Départs utiles le matin;Autres gares à 20 min ou moins;Prix médian maison (€/m²);Ventes de maisons;Prix médian appartement (€/m²);Ventes d'appartements;Écoles;Collèges;Supermarchés;Épiceries et supérettes;Boulangeries;Médecins généralistes;Pharmacies;Crèches;Prix médian d'une maison (k€);Surface médiane d'une maison (m²);Terrain médian (m²);Prix médian d'un appartement (k€);Forêt publique (km);Part boisée (%);Lac ou étang (km);Sentiers balisés à 5 km ou moins (km);Mer (km);Aéroport (min max);Station de ski (min max)
+Saint-Pierre-des-Corps;37700;37;15898;Saint-Pierre-des-Corps;5;5;10;direct;11;Montlouis-sur-Loire (20 min), Véretz - Montlouis (20 min), Notre-Dame-d'Oé (20 min), Monnaie (20 min);2631;452;1506;332;12;3;3;4;12;3;5;6;210;82;294;100;6;8;2;99;;15;
+Monts;37260;37;8080;Monts;5;10;15;direct;2;Villeperdue (20 min), Sainte-Maure - Noyant (20 min);2490;380;1643;35;4;1;1;1;3;7;2;3;236;97;730;123;3;29;8;68;;30;
+La Membrolle-sur-Choisille;37390;37;3290;La Membrolle-sur-Choisille;5;12;17;direct;4;Notre-Dame-d'Oé (20 min);2767;154;2808;10;3;0;0;0;2;8;1;1;280;100;702;158;8;20;8;57;;20;
+Montlouis-sur-Loire;37270;37;11335;Montlouis-sur-Loire;5;13;18;direct;4;Véretz - Montlouis (10 min), Saint-Pierre-des-Corps (20 min), Azay-sur-Cher (15 min), Saint-Martin-le-Beau (20 min);2481;560;2678;76;6;1;2;3;12;11;3;1;236;96;565;141;6;15;7;103;;30;
+Cinq-Mars-la-Pile;37130;37;4015;Cinq-Mars-la-Pile;5;14;19;direct;3;Langeais (15 min);2098;212;;3;2;0;1;0;2;5;1;1;200;94;650;;8;28;13;92;;35;
+La Ville-aux-Dames;37700;37;5606;Saint-Pierre-des-Corps;15;5;20;direct;11;Montlouis-sur-Loire (15 min), Véretz - Montlouis (15 min), Azay-sur-Cher (20 min);2545;274;2639;31;2;0;3;2;3;5;1;1;230;89;510;141;6;16;3;107;;25;
+Saint-Avertin;37550;37;14999;Saint-Pierre-des-Corps;15;5;20;direct;11;Véretz - Montlouis (15 min), Montlouis-sur-Loire (20 min), Azay-sur-Cher (20 min), Notre-Dame-d'Oé (20 min), Monnaie (20 min);2978;728;2551;253;6;1;2;4;7;21;5;6;312;105;721;152;3;9;0;98;;15;
+Sorigny;37250;37;2938;Monts;10;10;20;direct;2;Villeperdue (10 min), Sainte-Maure - Noyant (20 min);2425;128;;2;2;0;1;2;1;4;1;2;250;93;826;;6;14;11;67;;25;
+Véretz;37270;37;4644;Véretz - Montlouis;5;15;20;direct;3;Saint-Pierre-des-Corps (20 min), Montlouis-sur-Loire (15 min), Azay-sur-Cher (15 min), Saint-Martin-le-Beau (20 min);2474;212;;1;2;0;1;0;1;6;1;1;246;102;695;;3;13;5;97;;30;
+Villeperdue;37260;37;1126;Villeperdue;5;16;21;direct;2;Sainte-Maure - Noyant (20 min);2014;61;;1;1;0;0;1;1;0;0;0;184;92;958;;6;8;11;21;;40;
+Charentilly;37390;37;1365;La Membrolle-sur-Choisille;10;12;22;direct;4;Notre-Dame-d'Oé (20 min);2539;62;;0;1;0;0;0;1;2;0;0;290;105;1025;;11;39;8;67;;30;
+Fondettes;37230;37;10954;La Membrolle-sur-Choisille;10;12;22;direct;4;;2957;510;2889;55;6;2;2;0;5;14;4;2;325;110;955;152;4;16;6;81;;25;
+Mettray;37390;37;2070;La Membrolle-sur-Choisille;10;12;22;direct;4;Notre-Dame-d'Oé (10 min), Monnaie (20 min);2676;94;;0;1;0;0;0;1;2;1;1;301;116;914;;9;18;10;64;;20;
+Saint-Roch;37390;37;1342;La Membrolle-sur-Choisille;10;12;22;direct;4;Notre-Dame-d'Oé (20 min);2590;54;;3;1;0;0;0;1;0;0;0;270;108;937;;9;29;8;55;;30;
+Vouvray;37210;37;3420;Montlouis-sur-Loire;10;13;23;direct;4;Saint-Pierre-des-Corps (20 min), Véretz - Montlouis (15 min), Monnaie (15 min), Azay-sur-Cher (20 min), Notre-Dame-d'Oé (20 min), Amboise (20 min);2750;176;2736;25;3;2;1;1;1;5;1;1;252;98;696;152;8;10;6;98;;20;
+Azay-sur-Cher;37270;37;3243;Azay-sur-Cher;5;19;24;direct;3;Véretz - Montlouis (10 min), Montlouis-sur-Loire (20 min), Saint-Martin-le-Beau (15 min), Bléré - La Croix (20 min);2429;142;;2;2;0;0;1;2;1;1;1;250;100;1033;;4;15;8;99;;35;
+Chanceaux-sur-Choisille;37390;37;3499;Notre-Dame-d'Oé;5;19;24;direct;3;La Membrolle-sur-Choisille (20 min), Monnaie (15 min);2606;132;;2;3;0;1;0;2;1;1;0;257;94;696;;9;17;11;52;;15;
+Langeais;37130;37;4367;Langeais;5;19;24;direct;3;Cinq-Mars-la-Pile (15 min);2042;248;;3;2;1;1;3;5;6;2;1;178;90;736;;4;72;16;84;;35;
+Mazières-de-Touraine;37130;37;1488;Cinq-Mars-la-Pile;10;14;24;direct;3;Langeais (15 min);2013;81;;0;1;0;0;0;2;0;0;0;204;96;1306;;4;57;10;60;;45;
+Notre-Dame-d'Oé;37390;37;4515;Notre-Dame-d'Oé;5;19;24;direct;3;La Membrolle-sur-Choisille (20 min), Monnaie (15 min);2740;154;2610;28;2;0;2;0;4;6;1;1;272;96;630;142;10;2;9;52;;15;
+Artannes-sur-Indre;37260;37;2795;Monts;15;10;25;direct;2;Villeperdue (15 min), Cinq-Mars-la-Pile (20 min), Langeais (20 min);2500;152;;1;1;0;1;1;1;3;1;0;251;110;1155;;5;19;9;75;;35;
+Chambray-lès-Tours;37170;37;12720;Saint-Pierre-des-Corps;20;5;25;direct;11;;2742;413;2651;435;7;1;9;0;10;18;4;6;272;98;644;115;0;23;3;64;;20;
+Larçay;37270;37;2657;Véretz - Montlouis;10;15;25;direct;3;Saint-Pierre-des-Corps (20 min), Montlouis-sur-Loire (15 min), Azay-sur-Cher (15 min), Saint-Martin-le-Beau (20 min);2628;154;;3;2;0;0;0;1;3;1;1;279;102;683;;3;37;3;100;;25;
+Montbazon;37250;37;4874;Monts;15;10;25;direct;2;Villeperdue (20 min);2544;262;2583;11;2;1;0;2;3;6;1;1;240;96;606;155;2;41;9;77;;30;
+Rochecorbon;37210;37;3219;Saint-Pierre-des-Corps;20;5;25;direct;11;Montlouis-sur-Loire (15 min), Véretz - Montlouis (20 min), Monnaie (15 min), Notre-Dame-d'Oé (20 min);3035;192;2563;19;2;0;0;2;3;3;1;1;304;99;799;150;8;19;4;88;;15;
+Veigné;37250;37;6865;Monts;15;10;25;direct;2;;2618;389;2752;24;4;0;1;4;4;2;2;2;261;100;747;134;4;40;9;81;;30;
+Amboise;37400;37;12937;Amboise;5;21;26;direct;5;Montlouis-sur-Loire (20 min), Saint-Martin-le-Beau (20 min), Bléré - La Croix (20 min);2500;621;2202;272;10;3;7;3;12;9;4;1;225;91;665;118;4;57;9;65;;35;
+Sainte-Catherine-de-Fierbois;37800;37;732;Villeperdue;10;16;26;direct;2;Sainte-Maure - Noyant (15 min), Maillé (20 min);1579;38;;0;1;0;0;1;2;0;0;0;128;96;779;;5;22;8;35;;40;
+Thilouze;37260;37;1815;Villeperdue;10;16;26;direct;2;Monts (20 min);2111;80;;1;1;0;0;1;1;1;1;0;213;98;1142;;8;13;15;56;;40;
+La Riche;37520;37;10487;La Membrolle-sur-Choisille;15;12;27;direct;4;Saint-Pierre-des-Corps (20 min);2958;244;2808;649;4;0;3;1;4;9;4;7;265;90;349;136;3;5;3;88;;25;
+Saint-Antoine-du-Rocher;37360;37;1824;La Membrolle-sur-Choisille;15;12;27;direct;4;Notre-Dame-d'Oé (15 min), Monnaie (20 min);2727;104;2073;12;1;0;0;1;1;0;0;0;280;104;984;119;11;27;8;76;;25;
+Saint-Cyr-sur-Loire;37540;37;17029;La Membrolle-sur-Choisille;15;12;27;direct;4;Saint-Pierre-des-Corps (20 min);3531;652;2723;663;7;2;4;7;10;28;5;4;356;100;602;153;4;10;4;85;;20;
+Semblançay;37360;37;2200;La Membrolle-sur-Choisille;15;12;27;direct;4;Notre-Dame-d'Oé (20 min);2298;79;;2;2;0;0;2;1;2;1;1;245;96;1118;;14;38;4;46;;35;
+Noizay;37210;37;1168;Montlouis-sur-Loire;15;13;28;direct;4;Amboise (15 min), Véretz - Montlouis (20 min), Monnaie (20 min);2157;91;;0;1;0;0;1;1;0;0;0;200;90;1127;;10;15;12;105;;30;
+Saint-Martin-le-Beau;37270;37;3216;Saint-Martin-le-Beau;5;23;28;direct;3;Azay-sur-Cher (10 min), Véretz - Montlouis (15 min), Montlouis-sur-Loire (20 min), Bléré - La Croix (15 min), Amboise (20 min);2282;154;;1;2;0;0;1;3;4;1;0;208;96;778;;9;35;13;98;;40;
+Vernou-sur-Brenne;37210;37;2870;Montlouis-sur-Loire;15;13;28;direct;4;Véretz - Montlouis (20 min), Monnaie (15 min), Notre-Dame-d'Oé (20 min), Amboise (20 min);2430;170;;3;2;0;1;1;3;3;1;0;201;84;756;;10;15;9;101;;25;
+Bréhémont;37130;37;737;Langeais;10;19;29;direct;3;Cinq-Mars-la-Pile (20 min);1619;65;;0;1;0;0;0;1;0;0;0;140;91;1590;;1;28;15;97;;40;
+Druye;37190;37;1024;Cinq-Mars-la-Pile;15;14;29;direct;3;Monts (20 min), Langeais (15 min);2460;51;;0;1;0;0;0;0;0;0;0;236;94;774;;5;35;9;54;;30;
+La Chapelle-aux-Naux;37130;37;562;Langeais;10;19;29;direct;3;Cinq-Mars-la-Pile (15 min);1692;33;;0;1;0;0;0;0;0;0;0;160;86;1210;;4;21;16;99;;35;
+La Croix-en-Touraine;37150;37;2543;Bléré - La Croix;5;24;29;direct;5;Véretz - Montlouis (20 min), Saint-Martin-le-Beau (15 min), Azay-sur-Cher (20 min), Amboise (20 min), Chenonceaux (15 min);2088;158;;1;2;0;0;1;1;5;1;0;200;94;775;;6;25;7;79;;40;
+Lignières-de-Touraine;37130;37;1318;Langeais;10;19;29;direct;3;Cinq-Mars-la-Pile (15 min);1807;73;;0;1;0;0;0;1;0;0;0;180;95;927;;3;23;18;95;;35;
+Noyant-de-Touraine;37800;37;1160;Sainte-Maure - Noyant;5;24;29;direct;2;Villeperdue (20 min), Maillé (15 min), Port-de-Piles (20 min);1786;59;;0;1;0;0;0;1;0;0;0;180;99;1027;;3;15;16;68;;35;
+Parçay-Meslay;37210;37;2574;Notre-Dame-d'Oé;10;19;29;direct;3;Saint-Pierre-des-Corps (20 min), Monnaie (15 min);2744;102;;2;2;0;0;2;2;3;1;2;288;108;860;;11;8;7;65;;15;
+Saint-Étienne-de-Chigny;37230;37;1579;Cinq-Mars-la-Pile;15;14;29;direct;3;Langeais (20 min);2191;114;;1;1;0;0;1;1;1;0;0;216;96;978;;5;59;9;92;;40;
+Vallères;37190;37;1345;Cinq-Mars-la-Pile;15;14;29;direct;3;Langeais (15 min);2255;65;;0;1;0;1;0;0;0;0;0;204;96;864;;7;34;13;80;;30;
+Villandry;37510;37;1143;Cinq-Mars-la-Pile;15;14;29;direct;3;Langeais (15 min);2148;71;;0;1;0;0;0;4;0;0;0;205;98;1172;;6;24;9;89;;35;
+Ballan-Miré;37510;37;8477;Monts;20;10;30;direct;2;La Membrolle-sur-Choisille (20 min), Cinq-Mars-la-Pile (20 min);2857;337;2660;88;3;1;1;2;3;5;2;3;290;106;674;170;0;33;2;60;;30;
+Joué-lès-Tours;37300;37;38423;Monts;20;10;30;direct;2;La Membrolle-sur-Choisille (20 min);2588;1229;2141;1469;17;5;8;15;13;43;11;12;229;89;501;107;2;14;2;65;;25;
+Saint-Branchs;37320;37;2637;Monts;20;10;30;direct;2;Villeperdue (20 min);2000;148;;1;1;0;0;1;1;2;1;0;190;93;973;;10;14;8;88;;35;
+Chargé;37530;37;1359;Amboise;10;21;31;direct;5;;2114;82;;1;2;0;0;0;0;6;0;0;215;98;1034;;4;18;8;61;;35;
+Limeray;37530;37;1252;Amboise;10;21;31;direct;5;Onzain - Chaumont-sur-Loire (20 min);1914;96;;1;1;0;0;0;0;0;1;0;165;90;903;;7;10;10;52;;35;
+Louans;37320;37;709;Villeperdue;15;16;31;direct;2;;1725;38;;0;1;0;0;0;1;0;0;0;190;106;1795;;12;11;4;69;;40;
+Monnaie;37380;37;4833;Monnaie;5;26;31;direct;3;Notre-Dame-d'Oé (15 min), Château-Renault (20 min);2337;243;1984;7;2;0;2;0;2;3;1;1;241;100;721;135;4;28;14;13;;20;
+Nazelles-Négron;37530;37;3776;Amboise;10;21;31;direct;5;Monnaie (20 min);2087;209;;2;2;0;0;1;3;0;2;2;183;83;774;;7;19;12;90;;35;
+Neuil;37190;37;413;Villeperdue;15;16;31;direct;2;Sainte-Maure - Noyant (20 min);1798;27;;0;0;0;0;0;0;0;0;0;162;87;1484;;2;35;19;49;;45;
+Pocé-sur-Cisse;37530;37;1711;Amboise;10;21;31;direct;5;;2188;93;;3;1;0;1;0;1;9;1;0;190;95;1018;;6;24;10;81;;35;
+Pont-de-Ruan;37260;37;1214;Villeperdue;15;16;31;direct;2;Monts (20 min);2262;61;;0;1;0;0;0;0;0;0;0;240;94;652;;6;39;11;79;;35;
+Saché;37190;37;1403;Villeperdue;15;16;31;direct;2;Cinq-Mars-la-Pile (20 min);2190;64;;1;1;0;0;1;1;1;0;0;197;90;1617;;6;35;13;78;;35;
+Saint-Ouen-les-Vignes;37530;37;963;Amboise;10;21;31;direct;5;;2183;63;;0;1;0;0;0;1;0;0;0;224;104;1682;;9;24;13;63;;30;
+Saint-Épain;37800;37;1471;Villeperdue;15;16;31;direct;2;Sainte-Maure - Noyant (10 min), Maillé (20 min);1725;114;;0;1;0;0;1;3;3;1;0;150;87;1797;;2;18;17;63;;40;
+Sainte-Maure-de-Touraine;37800;37;4092;Villeperdue;15;16;31;direct;2;Sainte-Maure - Noyant (10 min), Maillé (15 min), Port-de-Piles (20 min);1695;241;1224;16;3;1;5;2;4;8;2;1;145;83;695;72;4;14;12;58;;40;
+Luynes;37230;37;5062;La Membrolle-sur-Choisille;20;12;32;direct;4;Cinq-Mars-la-Pile (20 min);2500;233;2040;21;4;1;1;0;1;6;1;1;226;96;781;127;4;40;7;94;;35;
+Neuillé-Pont-Pierre;37360;37;2252;La Membrolle-sur-Choisille;20;12;32;direct;4;Saint-Paterne-Racan (15 min);2134;108;1220;11;3;1;1;0;2;3;1;0;193;89;844;92;13;18;3;31;;25;
+Pernay;37230;37;1609;La Membrolle-sur-Choisille;20;12;32;direct;4;Cinq-Mars-la-Pile (20 min);2354;86;;0;1;0;0;1;2;2;0;1;225;93;900;;9;41;6;35;;35;
+Saint-Christophe-sur-le-Nais;37370;37;1067;Saint-Paterne-Racan;5;27;32;direct;2;Château-du-Loir (20 min);1330;62;;0;1;0;0;1;0;1;0;0;105;80;1060;;14;9;4;25;;40;
+Saint-Genouph;37510;37;1019;La Membrolle-sur-Choisille;20;12;32;direct;4;;2222;47;;0;1;0;0;0;0;0;0;0;230;107;1025;;1;8;4;93;;35;
+Saint-Paterne-Racan;37370;37;1715;Saint-Paterne-Racan;5;27;32;direct;2;Château-du-Loir (20 min);1657;126;848;7;2;0;0;1;1;2;1;1;135;82;1485;48;13;19;4;29;;35;
+Sonzay;37360;37;1410;La Membrolle-sur-Choisille;20;12;32;direct;4;Saint-Paterne-Racan (15 min);1866;80;;0;1;0;0;1;1;0;0;0;174;91;1367;;6;43;2;43;;35;
+Souvigné;37330;37;933;La Membrolle-sur-Choisille;20;12;32;direct;4;Saint-Paterne-Racan (20 min);1825;60;;0;1;0;0;0;0;1;0;1;170;90;1158;;2;36;3;49;;40;
+Chançay;37210;37;1122;Montlouis-sur-Loire;20;13;33;direct;4;Monnaie (15 min), Amboise (20 min);1983;67;;0;1;0;0;0;0;0;0;0;196;94;1366;;12;29;13;94;;30;
+Dierre;37150;37;645;Saint-Martin-le-Beau;10;23;33;direct;3;Bléré - La Croix (10 min), Azay-sur-Cher (15 min), Véretz - Montlouis (20 min), Amboise (20 min), Chenonceaux (20 min);2153;35;;0;1;0;0;0;0;0;0;0;194;96;942;;7;38;10;84;;40;
+Ambillou;37340;37;1746;Cinq-Mars-la-Pile;20;14;34;direct;3;;2069;97;;0;1;0;1;0;0;2;0;1;200;99;1081;;6;64;2;37;;45;
+Athée-sur-Cher;37270;37;2855;Azay-sur-Cher;15;19;34;direct;3;Véretz - Montlouis (20 min), Saint-Martin-le-Beau (15 min), Bléré - La Croix (15 min);2296;147;;0;2;0;0;1;1;6;1;1;235;97;1018;;9;15;11;79;;40;
+Azay-le-Rideau;37190;37;3438;Cinq-Mars-la-Pile;20;14;34;direct;3;Langeais (20 min);2092;169;1731;25;2;1;2;4;5;5;2;1;206;90;733;80;2;31;16;68;;35;
+Berthenay;37510;37;707;Cinq-Mars-la-Pile;20;14;34;direct;3;Langeais (20 min);2149;30;;0;1;0;0;0;0;0;0;0;237;115;1593;;5;15;8;94;;40;
+Bléré;37150;37;5352;Bléré - La Croix;10;24;34;direct;5;Azay-sur-Cher (20 min), Chenonceaux (15 min), Saint-Martin-le-Beau (20 min), Chissay-en-Touraine (20 min);2222;310;2533;21;3;1;5;2;6;6;2;1;195;88;692;183;7;12;7;88;;35;
+Cerelles;37390;37;1252;Notre-Dame-d'Oé;15;19;34;direct;3;La Membrolle-sur-Choisille (20 min), Monnaie (15 min);2382;58;;0;1;0;0;0;0;0;0;0;272;115;1099;;7;34;11;73;;25;
+Chenonceaux;37150;37;334;Chenonceaux;5;29;34;direct;3;Bléré - La Croix (15 min), Chissay-en-Touraine (15 min), Montrichard (20 min);2006;27;;0;1;0;0;1;1;0;0;0;177;88;1442;;6;60;4;96;;45;
+Chisseaux;37150;37;610;Chenonceaux;5;29;34;direct;3;Chissay-en-Touraine (10 min), Bléré - La Croix (20 min), Montrichard (15 min);1768;68;;2;1;0;0;0;0;1;1;0;150;90;1074;;6;47;4;100;;45;
+Civray-de-Touraine;37150;37;1819;Chenonceaux;5;29;34;direct;3;Bléré - La Croix (15 min), Amboise (20 min), Chissay-en-Touraine (20 min), Montrichard (20 min);2156;118;;0;1;0;0;0;1;0;0;0;206;93;1250;;6;31;4;93;;40;
+Cléré-les-Pins;37340;37;1429;Cinq-Mars-la-Pile;20;14;34;direct;3;Langeais (20 min);1828;93;;0;1;0;0;0;1;1;1;0;173;94;1832;;1;46;6;53;;45;
+Coteaux-sur-Loire;37130;37;1867;Langeais;15;19;34;direct;3;Port Boulet (20 min);1586;122;;0;3;0;0;1;1;0;0;0;150;92;1913;;2;56;11;84;;45;
+Draché;37800;37;698;Maillé;5;29;34;direct;2;Sainte-Maure - Noyant (15 min), Port-de-Piles (10 min);1669;45;;1;1;0;0;0;1;0;0;0;162;92;1480;;10;15;15;48;;40;
+Lussault-sur-Loire;37400;37;886;Azay-sur-Cher;15;19;34;direct;3;Montlouis-sur-Loire (20 min), Amboise (15 min), Véretz - Montlouis (20 min), Saint-Martin-le-Beau (15 min);2307;60;;0;1;0;0;0;0;0;0;0;217;90;1210;;8;47;12;93;;40;
+Maillé;37800;37;557;Maillé;5;29;34;direct;2;Sainte-Maure - Noyant (15 min), Port-de-Piles (15 min);1479;26;;0;1;0;0;0;0;0;0;0;160;95;1099;;10;16;18;55;;45;
+Pouzay;37800;37;867;Sainte-Maure - Noyant;10;24;34;direct;2;Maillé (10 min), Port-de-Piles (20 min);1410;48;;0;1;0;0;0;0;0;0;0;122;82;1145;;7;7;19;69;;40;
+Rouziers-de-Touraine;37360;37;1362;Notre-Dame-d'Oé;15;19;34;direct;3;La Membrolle-sur-Choisille (20 min), Monnaie (20 min);2222;63;;0;1;0;0;0;1;5;1;0;216;95;802;;9;16;9;72;;25;
+Savonnières;37510;37;3392;Cinq-Mars-la-Pile;20;14;34;direct;3;Langeais (20 min);2679;169;2529;7;2;0;0;2;2;5;1;0;280;106;1154;178;3;13;7;85;;35;
+Trogues;37220;37;285;Sainte-Maure - Noyant;10;24;34;direct;2;Villeperdue (20 min), Maillé (20 min);1372;18;;0;1;0;0;0;0;0;0;0;144;95;2040;;6;35;21;71;;40;
+Autrèche;37110;37;419;Amboise;15;21;36;direct;5;Château-Renault (15 min);1867;18;;0;1;0;0;0;0;0;0;0;145;74;1258;;9;39;17;23;;25;
+Bossée;37240;37;327;Villeperdue;20;16;36;direct;2;Sainte-Maure - Noyant (15 min), Maillé (20 min);1369;30;;0;1;0;0;0;1;0;0;0;126;95;2743;;11;6;5;50;;45;
+Cangey;37530;37;1021;Amboise;15;21;36;direct;5;Onzain - Chaumont-sur-Loire (15 min);1921;68;;0;1;0;0;1;0;0;0;0;188;94;1545;;8;19;11;48;;35;
+Crissay-sur-Manse;37220;37;107;Villeperdue;20;16;36;direct;2;Sainte-Maure - Noyant (20 min);2019;10;;0;0;0;0;0;0;0;0;0;157;110;2927;;3;48;21;63;;50;
+Le Louroux;37240;37;533;Villeperdue;20;16;36;direct;2;;1803;32;;0;1;0;0;0;0;0;0;0;186;111;2344;;15;16;0;48;;45;
+Montreuil-en-Touraine;37530;37;740;Amboise;15;21;36;direct;5;Monnaie (20 min), Château-Renault (20 min);1676;36;;0;1;0;0;0;2;0;0;0;200;100;1668;;11;23;16;53;;30;
+Mosnes;37530;37;812;Amboise;15;21;36;direct;5;Onzain - Chaumont-sur-Loire (20 min);1818;67;;0;1;0;0;1;1;0;0;0;160;91;1091;;8;20;9;65;;40;
+Reugny;37380;37;1759;Monnaie;10;26;36;direct;3;Amboise (20 min), Château-Renault (20 min);2000;103;;0;1;0;0;1;1;0;1;0;191;96;1437;;9;21;16;69;;30;
+Saint-Règle;37530;37;599;Amboise;15;21;36;direct;5;Bléré - La Croix (20 min), Chenonceaux (20 min), Chissay-en-Touraine (20 min), Montrichard (20 min);2336;23;;2;1;0;0;0;0;0;0;0;270;122;1616;;2;37;5;27;;40;
+Villaines-les-Rochers;37190;37;1051;Villeperdue;20;16;36;direct;2;;1778;71;;0;1;0;0;1;0;0;0;0;160;88;1006;;2;27;18;50;;45;
+Brèches;37330;37;239;Saint-Paterne-Racan;10;27;37;direct;2;Château-du-Loir (20 min);1228;15;;0;0;0;0;0;0;0;0;0;130;100;2288;;7;24;4;29;;40;
+Veuzain-sur-Loire;41150;41;3333;Onzain - Chaumont-sur-Loire;5;32;37;direct;4;;1648;222;;0;2;1;2;1;2;3;1;1;149;88;1060;;7;26;3;83;;45;
+Villebourg;37370;37;303;Saint-Paterne-Racan;10;27;37;direct;2;Château-du-Loir (15 min);1117;28;;0;1;0;0;0;0;0;0;0;100;70;1183;;12;9;7;30;;40;
+Avrillé-les-Ponceaux;37340;37;479;Langeais;20;19;39;direct;3;;1315;34;;0;1;0;0;0;0;0;0;0;125;87;2965;;4;65;6;48;;55;
+Beaumont-Louestault;37360;37;1813;Notre-Dame-d'Oé;20;19;39;direct;3;Monnaie (20 min), Château-Renault (20 min);1783;87;;1;1;0;0;1;1;2;0;0;175;96;1000;;7;41;12;48;;25;
+Cheillé;37190;37;1907;Langeais;20;19;39;direct;3;;2122;83;;0;1;0;0;1;1;3;1;1;175;82;936;;1;71;17;66;;35;
+Cigogné;37310;37;460;Azay-sur-Cher;20;19;39;direct;3;Saint-Martin-le-Beau (20 min), Bléré - La Croix (20 min), Chenonceaux (20 min);1758;28;;0;1;0;0;0;0;0;0;0;218;110;1362;;9;11;9;29;;35;
+Crouzilles;37220;37;528;Sainte-Maure - Noyant;15;24;39;direct;2;;1546;35;;0;1;0;0;0;1;0;0;0;146;93;1815;;6;19;23;76;;45;
+Francueil;37150;37;1461;Chenonceaux;10;29;39;direct;3;Bléré - La Croix (20 min), Chissay-en-Touraine (15 min), Montrichard (20 min);1833;109;;0;1;0;0;1;1;0;0;1;179;98;1251;;8;24;4;108;;45;
+Hommes;37340;37;865;Langeais;20;19;39;direct;3;;1471;57;;0;1;0;0;1;1;0;0;1;142;90;2240;;6;28;3;59;;50;
+La Celle-Saint-Avant;37160;37;1079;Port-de-Piles;5;34;39;direct;2;Maillé (10 min), Sainte-Maure - Noyant (15 min);1222;73;;0;1;0;0;0;1;3;1;0;126;90;1509;;13;13;19;37;;40;
+Marcé-sur-Esves;37160;37;251;Maillé;10;29;39;direct;2;Sainte-Maure - Noyant (15 min), Port-de-Piles (10 min);1449;17;;0;1;0;0;0;0;0;0;0;148;100;1942;;14;17;15;23;;45;
+Nouâtre;37800;37;786;Maillé;10;29;39;direct;2;Sainte-Maure - Noyant (15 min), Port-de-Piles (15 min);1406;69;;0;1;1;0;1;1;1;1;0;104;82;1008;;10;14;20;45;;45;
+Port-de-Piles;86220;86;545;Port-de-Piles;5;34;39;direct;2;Maillé (15 min), Sainte-Maure - Noyant (20 min);1345;39;;0;1;0;0;0;1;0;0;0;98;80;758;;15;18;20;44;;45;
+Rigny-Ussé;37420;37;512;Langeais;20;19;39;direct;3;;1560;52;;0;1;0;0;1;0;0;0;0;170;100;1254;;1;54;10;80;;50;
+Rilly-sur-Vienne;37220;37;458;Sainte-Maure - Noyant;15;24;39;direct;2;Maillé (15 min), Port-de-Piles (20 min);1162;24;;0;1;0;0;0;0;0;0;0;89;88;850;;11;13;23;33;;45;
+Rivarennes;37190;37;1000;Langeais;20;19;39;direct;3;;1556;63;;0;1;0;0;0;0;2;1;0;142;82;1206;;0;60;14;86;;45;
+Saint-Georges-sur-Cher;41400;41;2710;Chenonceaux;10;29;39;direct;3;Chissay-en-Touraine (10 min), Montrichard (15 min);1718;211;;1;1;0;1;0;3;8;1;0;155;87;1386;;5;27;5;96;;50;
+Sepmes;37800;37;604;Sainte-Maure - Noyant;15;24;39;direct;2;Maillé (15 min), Port-de-Piles (15 min);1394;38;;0;1;0;0;0;1;0;0;1;137;103;750;;11;12;11;62;;40;
+Sublaines;37310;37;176;Bléré - La Croix;15;24;39;direct;5;Saint-Martin-le-Beau (20 min), Chenonceaux (20 min);2089;24;;0;0;0;0;0;0;0;0;0;190;104;1612;;8;7;4;11;;35;
+Truyes;37320;37;2442;Azay-sur-Cher;20;19;39;direct;3;Saint-Martin-le-Beau (20 min), Bléré - La Croix (20 min);2257;104;;0;2;0;0;0;0;1;0;2;217;92;982;;7;32;12;69;;35;
+Bourgueil;37140;37;3631;Port Boulet;10;30;40;direct;3;;1635;245;1107;31;3;2;3;2;3;2;2;1;165;96;827;60;2;51;2;84;;50;
+Chouzé-sur-Loire;37140;37;2132;Port Boulet;10;30;40;direct;3;;1445;149;;0;2;0;0;1;1;4;1;0;133;88;1619;;4;12;3;59;;50;
+La Chapelle-sur-Loire;37140;37;1468;Port Boulet;10;30;40;direct;3;Langeais (20 min);1516;111;;1;1;0;0;0;1;0;0;0;144;93;2290;;0;17;5;68;;50;
+Saint-Nicolas-de-Bourgueil;37140;37;1116;Port Boulet;10;30;40;direct;3;;1569;55;;0;1;0;0;0;2;2;0;0;152;100;2066;;2;39;3;62;;50;
+Château-Renault;37110;37;4392;Château-Renault;5;36;41;direct;3;Monnaie (20 min), Saint-Amand-Longpré (20 min);1527;258;1020;21;4;1;3;2;4;16;3;1;120;83;495;62;1;7;23;50;;30;
+Crotelles;37380;37;649;Monnaie;15;26;41;direct;3;Château-Renault (15 min);2076;30;;0;1;0;0;0;0;0;0;0;204;100;1870;;2;9;20;44;;30;
+Dame-Marie-les-Bois;37110;37;343;Amboise;20;21;41;direct;5;Château-Renault (20 min);1757;18;;0;1;0;0;0;0;0;0;0;184;130;1505;;11;43;15;18;;30;
+Mesland;41150;41;539;Amboise;20;21;41;direct;5;Onzain - Chaumont-sur-Loire (15 min);1600;25;;0;1;0;0;0;0;0;0;0;165;90;1873;;10;33;7;63;;35;
+Montval-sur-Loir;72500;72;5641;Château-du-Loir;5;36;41;direct;2;;1194;417;1059;24;7;2;4;0;4;6;2;1;94;80;643;65;7;6;5;16;;40;
+Neuillé-le-Lierre;37380;37;753;Monnaie;15;26;41;direct;3;Amboise (20 min), Château-Renault (15 min);1810;45;;0;1;0;0;0;1;0;0;0;190;96;1400;;7;19;20;55;;30;
+Nouzilly;37380;37;1234;Monnaie;15;26;41;direct;3;Notre-Dame-d'Oé (20 min), Château-Renault (20 min);2079;62;;0;1;0;0;1;1;0;1;0;230;98;1402;;0;48;16;45;;30;
+Rilly-sur-Loire;41150;41;445;Amboise;20;21;41;direct;5;Onzain - Chaumont-sur-Loire (15 min);1324;27;;0;1;0;0;0;0;0;0;0;126;98;1136;;10;46;7;69;;45;
+Saint-Laurent-en-Gâtines;37380;37;873;Monnaie;15;26;41;direct;3;Château-Renault (15 min);1838;48;;0;1;0;0;1;1;3;0;0;186;92;1019;;3;21;20;62;;30;
+Souvigny-de-Touraine;37530;37;380;Amboise;20;21;41;direct;5;Chenonceaux (20 min), Montrichard (15 min), Chissay-en-Touraine (20 min);1538;23;;3;1;0;0;0;0;0;0;0;150;90;886;;4;66;4;22;;45;
+Villedômer;37110;37;1290;Monnaie;15;26;41;direct;3;Château-Renault (10 min);1775;67;;0;1;0;0;1;1;1;1;0;182;94;1166;;3;22;22;61;;35;
+Bueil-en-Touraine;37370;37;323;Saint-Paterne-Racan;15;27;42;direct;2;Château-du-Loir (20 min);1425;25;;0;1;0;0;1;0;0;0;0;134;91;2008;;13;15;8;35;;35;
+Candé-sur-Beuvron;41120;41;1463;Onzain - Chaumont-sur-Loire;10;32;42;direct;4;Blois - Chambord (20 min);1756;58;;0;1;0;0;2;1;0;0;1;145;88;1385;;4;32;2;86;;55;
+Chaumont-sur-Loire;41150;41;1096;Onzain - Chaumont-sur-Loire;10;32;42;direct;4;;1562;65;;1;1;0;0;1;1;2;1;0;143;89;1297;;8;41;3;74;;50;
+Chissay-en-Touraine;41400;41;1100;Chissay-en-Touraine;5;37;42;direct;2;Chenonceaux (15 min), Montrichard (10 min);1614;78;;0;1;0;1;0;1;0;0;0;140;93;1020;;4;27;5;90;;50;
+Couesmes;37330;37;543;Saint-Paterne-Racan;15;27;42;direct;2;Château-du-Loir (20 min);1074;28;;0;0;0;0;0;1;0;0;0;105;86;1493;;6;37;3;51;;45;
+Dissay-sous-Courcillon;72500;72;966;Saint-Paterne-Racan;15;27;42;direct;2;Château-du-Loir (10 min);1270;81;;0;1;0;0;0;1;0;0;0;107;82;1299;;10;16;5;11;;40;
+Monteaux;41150;41;729;Onzain - Chaumont-sur-Loire;10;32;42;direct;4;Amboise (20 min);1458;48;;0;1;0;0;1;0;0;0;0;132;92;1138;;11;30;8;80;;40;
+Montrichard Val de Cher;41400;41;3611;Montrichard;5;37;42;direct;3;Chissay-en-Touraine (10 min), Chenonceaux (20 min);1550;275;1236;96;2;1;1;5;8;5;3;1;130;84;720;36;1;60;8;70;;55;
+Neuvy-le-Roi;37370;37;1048;Saint-Paterne-Racan;15;27;42;direct;2;;1672;61;;0;1;1;0;2;1;1;1;0;136;84;996;;14;11;8;40;;30;
+Saint-Aubin-le-Dépeint;37370;37;340;Saint-Paterne-Racan;15;27;42;direct;2;Château-du-Loir (10 min);912;35;;0;1;0;0;0;0;0;0;0;100;80;1430;;11;20;5;8;;45;
+Saint-Pierre-de-Chevillé;72500;72;334;Saint-Paterne-Racan;15;27;42;direct;2;Château-du-Loir (15 min);1082;32;;0;1;0;0;0;1;0;0;0;66;70;1140;;12;6;6;5;;45;
+Courçay;37310;37;792;Saint-Martin-le-Beau;20;23;43;direct;3;;1912;34;;0;1;0;0;0;0;0;0;0;201;99;1478;;11;23;9;46;;40;
+Avon-les-Roches;37220;37;534;Sainte-Maure - Noyant;20;24;44;direct;2;;1569;30;;0;1;0;0;0;0;0;0;0;135;91;1185;;3;29;24;61;;50;
+Blois;41000;41;47219;Blois - Chambord;5;39;44;direct;5;;1971;1192;1808;2173;40;8;11;28;37;40;11;11;175;90;480;87;3;30;12;77;;45;
+Bournan;37240;37;277;Sainte-Maure - Noyant;20;24;44;direct;2;Maillé (20 min), Port-de-Piles (20 min);993;20;;0;1;0;0;0;0;0;0;0;120;100;1336;;14;13;8;55;;45;
+Chezelles;37220;37;130;Sainte-Maure - Noyant;20;24;44;direct;2;Maillé (20 min);;;;;0;0;0;0;0;0;0;0;;;;;7;15;27;30;;50;
+Civray-sur-Esves;37160;37;212;Sainte-Maure - Noyant;20;24;44;direct;2;Maillé (20 min), Port-de-Piles (20 min);1240;19;;0;0;0;0;0;0;0;0;0;122;100;2250;;14;16;11;38;;45;
+L'Île-Bouchard;37220;37;1606;Sainte-Maure - Noyant;20;24;44;direct;2;;1264;106;1021;12;2;1;2;1;3;7;1;1;120;84;428;57;6;3;25;60;;50;
+Les Ormes;86220;86;1613;Port-de-Piles;10;34;44;direct;2;Maillé (20 min);1142;98;;0;1;0;0;1;2;0;0;0;115;96;995;;19;16;22;46;;50;
+Luzillé;37150;37;987;Chenonceaux;15;29;44;direct;3;Bléré - La Croix (20 min), Chissay-en-Touraine (20 min);1640;73;;0;1;0;0;1;0;1;1;0;160;100;1360;;8;18;1;39;;40;
+Luzé;37120;37;276;Sainte-Maure - Noyant;20;24;44;direct;2;Port-de-Piles (20 min);1575;15;;0;1;0;0;0;0;0;0;0;148;86;1976;;8;27;28;9;;50;
+Marcilly-sur-Vienne;37800;37;550;Maillé;15;29;44;direct;2;Sainte-Maure - Noyant (20 min), Port-de-Piles (15 min);1377;29;;0;1;0;0;0;0;0;0;0;120;75;1291;;11;7;21;40;;50;
+Panzoult;37220;37;585;Sainte-Maure - Noyant;20;24;44;direct;2;;1447;44;;0;1;0;0;0;2;0;0;0;121;82;2072;;2;51;22;54;;50;
+Parçay-sur-Vienne;37220;37;616;Sainte-Maure - Noyant;20;24;44;direct;2;Maillé (20 min);1250;33;;0;1;0;0;0;0;0;0;0;108;82;1350;;8;17;22;62;;45;
+Ports-sur-Vienne;37800;37;352;Port-de-Piles;10;34;44;direct;2;Sainte-Maure - Noyant (20 min), Maillé (20 min);1056;22;;0;0;0;0;0;0;0;0;0;90;82;1208;;14;15;22;48;;50;
+Pussigny;37800;37;159;Port-de-Piles;10;34;44;direct;2;Maillé (20 min);1100;10;;0;0;0;0;0;0;0;0;0;118;82;1138;;16;7;23;46;;50;
+Reignac-sur-Indre;37310;37;1288;Bléré - La Croix;20;24;44;direct;5;;1750;81;;0;1;0;0;2;2;2;1;0;180;90;1001;;8;24;7;37;;40;
+Theneuil;37220;37;294;Sainte-Maure - Noyant;20;24;44;direct;2;;1222;11;;0;0;0;0;0;0;0;0;0;110;90;1606;;8;15;25;51;;50;
+Verneuil-le-Château;37120;37;124;Sainte-Maure - Noyant;20;24;44;direct;2;Maillé (20 min), Port-de-Piles (20 min);1359;9;;0;0;0;0;0;0;0;0;0;85;76;1601;;8;9;27;13;;50;
+Épeigné-les-Bois;37150;37;401;Chenonceaux;15;29;44;direct;3;Chissay-en-Touraine (15 min), Montrichard (20 min);1800;39;;0;1;0;0;0;0;0;0;0;160;100;3335;;10;26;4;75;;45;
+Avoine;37420;37;2067;Port Boulet;15;30;45;direct;3;;1800;73;1396;24;2;1;1;0;1;7;1;2;174;102;830;82;3;19;6;57;;55;
+Candes-Saint-Martin;37500;37;180;Port Boulet;15;30;45;direct;3;;1624;24;;0;0;0;0;0;0;0;0;0;142;92;412;;2;25;8;71;;55;
+Restigné;37140;37;1139;Port Boulet;15;30;45;direct;3;;1584;73;;0;1;0;0;0;1;4;1;0;168;100;1429;;1;25;5;89;;55;
+Saumur;49400;49;26241;Saumur;5;40;45;direct;5;;1931;1196;1632;1021;20;8;13;20;23;24;13;7;180;95;543;88;4;17;6;30;;65;
+Savigny-en-Véron;37420;37;1541;Port Boulet;15;30;45;direct;3;;1712;89;;0;1;0;0;0;1;0;0;0;144;92;1102;;2;22;6;52;;55;
+Varennes-sur-Loire;49730;49;1922;Port Boulet;15;30;45;direct;3;Saumur (20 min);1762;92;;0;1;0;0;1;1;2;1;0;169;102;1677;;5;7;7;55;;60;
+Auzouer-en-Touraine;37110;37;2159;Château-Renault;10;36;46;direct;3;Monnaie (20 min);1854;95;;1;1;0;0;0;0;0;0;0;172;90;976;;4;23;23;52;;30;
+La Bruère-sur-Loir;72500;72;250;Château-du-Loir;10;36;46;direct;2;Saint-Paterne-Racan (20 min);1107;16;;0;1;0;0;0;0;0;0;0;90;74;1887;;9;18;9;36;;45;
+La Ferrière;37110;37;306;Monnaie;20;26;46;direct;3;Château-Renault (20 min);1524;22;;0;1;0;0;0;0;0;0;0;169;110;1034;;8;50;15;64;;35;
+Le Boulay;37110;37;810;Château-Renault;10;36;46;direct;3;Monnaie (20 min);1667;39;;0;1;0;0;0;1;0;0;0;185;100;1002;;3;23;22;60;;35;
+Neuville-sur-Brenne;37110;37;872;Château-Renault;10;36;46;direct;3;Saint-Amand-Longpré (15 min);1569;48;;0;1;0;0;0;0;0;0;0;175;91;1750;;4;9;20;43;;35;
+Nogent-sur-Loir;72500;72;361;Château-du-Loir;10;36;46;direct;2;Saint-Paterne-Racan (20 min);1017;36;;0;1;0;0;0;0;0;0;0;108;97;2994;;8;19;8;23;;40;
+Beaumont-sur-Dême;72340;72;326;Saint-Paterne-Racan;20;27;47;direct;2;Château-du-Loir (20 min);1092;25;;0;1;0;0;0;0;0;0;0;89;93;2016;;9;11;4;8;;40;
+Chenu;72500;72;421;Saint-Paterne-Racan;20;27;47;direct;2;Château-du-Loir (15 min);950;30;;0;1;0;0;0;0;0;0;0;84;92;2482;;12;27;7;23;;45;
+Château-la-Vallière;37330;37;1734;Saint-Paterne-Racan;20;27;47;direct;2;;1619;119;1719;6;3;1;1;1;2;6;2;0;130;82;705;100;5;51;0;63;;45;
+Faverolles-sur-Cher;41400;41;1408;Montrichard;10;37;47;direct;3;Chenonceaux (20 min), Chissay-en-Touraine (15 min);1595;66;;0;1;0;1;0;2;0;1;0;165;103;1516;;3;21;9;62;;55;
+Les Montils;41120;41;1945;Onzain - Chaumont-sur-Loire;15;32;47;direct;4;Blois - Chambord (20 min);1880;99;;0;2;0;0;1;1;3;1;0;170;95;1008;;3;32;4;100;;60;
+Marçon;72340;72;1057;Saint-Paterne-Racan;20;27;47;direct;2;Château-du-Loir (15 min);1171;67;;0;1;0;0;0;1;0;0;0;93;88;2590;;5;14;0;20;;45;
+Saint-Germain-d'Arcé;72800;72;337;Saint-Paterne-Racan;20;27;47;direct;2;Château-du-Loir (20 min);1027;30;;0;1;0;0;0;0;0;0;0;78;78;1322;;13;32;9;37;;45;
+Saint-Julien-de-Chédon;41400;41;791;Montrichard;10;37;47;direct;3;Chissay-en-Touraine (15 min);1604;60;;0;1;0;0;0;0;0;0;0;146;86;1401;;2;23;10;57;;60;
+Valaire;41120;41;85;Onzain - Chaumont-sur-Loire;15;32;47;direct;4;Blois - Chambord (20 min);1368;8;;0;0;0;0;0;0;0;0;0;206;127;2370;;2;43;4;76;;55;
+Valloire-sur-Cisse;41150;41;2385;Onzain - Chaumont-sur-Loire;15;32;47;direct;4;Blois - Chambord (20 min);1702;151;;1;2;0;0;1;2;1;1;0;170;96;1100;;2;37;2;81;;55;
+Villiers-au-Bouin;37330;37;727;Saint-Paterne-Racan;20;27;47;direct;2;Château-du-Loir (20 min);1453;39;;0;1;0;0;0;2;0;0;0;135;90;1794;;8;22;3;52;;45;
+Épeigné-sur-Dême;37370;37;162;Saint-Paterne-Racan;20;27;47;direct;2;;1258;19;;0;0;0;0;0;0;0;0;0;130;96;2161;;13;18;7;22;;40;
+Antogny-le-Tillac;37800;37;485;Port-de-Piles;15;34;49;direct;2;;1211;42;;0;0;0;0;0;0;0;0;0;108;90;1292;;17;23;24;49;;55;
+Buxeuil;37160;86;887;Port-de-Piles;15;34;49;direct;2;Maillé (20 min);1250;61;;0;1;0;0;0;1;0;0;0;115;87;903;;20;30;19;38;;55;
+Dangé-Saint-Romain;86220;86;2959;Port-de-Piles;15;34;49;direct;2;;1235;167;;0;4;2;1;1;2;1;1;0;116;90;802;;16;21;25;48;;60;
+Descartes;37160;37;3369;Maillé;20;29;49;direct;2;Port-de-Piles (20 min);1154;259;725;33;3;1;1;3;3;7;2;1;92;80;582;44;21;14;18;29;;55;
+Le Liège;37460;37;326;Chenonceaux;20;29;49;direct;3;Chissay-en-Touraine (20 min);1319;14;;0;0;0;0;0;1;1;0;0;150;112;1434;;6;33;6;37;;45;
+Marigny-Marmande;37120;37;601;Port-de-Piles;15;34;49;direct;2;;1176;39;;0;1;0;0;0;0;0;0;0;114;82;3094;;10;18;28;19;;55;
+Vallières-les-Grandes;41400;41;943;Chenonceaux;20;29;49;direct;3;Montrichard (15 min), Onzain - Chaumont-sur-Loire (20 min), Chissay-en-Touraine (20 min);1698;42;;0;1;0;0;1;1;0;0;0;176;105;2780;;5;31;5;32;;50;
+Allonnes;49650;49;2911;Port Boulet;20;30;50;direct;3;Saumur (20 min);1665;174;;0;2;0;1;0;1;1;1;1;160;98;1636;;2;23;5;19;;60;
+Beaumont-en-Véron;37420;37;2717;Port Boulet;20;30;50;direct;3;;1652;137;;0;2;0;0;0;2;0;1;0;162;101;970;;3;26;7;56;;55;
+Benais;37140;37;945;Port Boulet;20;30;50;direct;3;;1535;63;;0;1;0;0;0;1;0;0;0;145;86;900;;2;61;5;78;;55;
+Brain-sur-Allonnes;49650;49;2056;Port Boulet;20;30;50;direct;3;Saumur (20 min);1524;101;;1;1;0;0;1;1;1;1;0;140;92;1631;;0;49;4;32;;60;
+Couziers;37500;37;121;Port Boulet;20;30;50;direct;3;;1735;7;;0;0;0;0;0;0;0;0;0;203;110;3078;;2;48;12;66;;60;
+Fontevraud-l'Abbaye;49590;49;1453;Port Boulet;20;30;50;direct;3;;1227;81;;0;2;0;0;1;1;0;1;0;100;85;567;;4;55;11;64;;60;
+Huismes;37420;37;1498;Port Boulet;20;30;50;direct;3;;1629;88;;0;1;0;0;0;1;0;0;0;150;96;1286;;1;37;7;73;;55;
+Montsoreau;49730;49;408;Port Boulet;20;30;50;direct;3;Saumur (20 min);1941;42;;1;1;0;0;2;1;0;0;0;176;86;372;;3;10;8;64;;55;
+Neuillé;49680;49;1028;Port Boulet;20;30;50;direct;3;Saumur (20 min);1770;68;;0;2;0;0;1;0;0;0;0;173;94;1461;;7;42;6;15;;60;
+Parnay;49730;49;373;Port Boulet;20;30;50;direct;3;Saumur (20 min);1619;34;;0;1;0;0;0;1;0;0;0;177;103;1097;;2;31;11;49;;60;
+Saint-Germain-sur-Vienne;37500;37;360;Port Boulet;20;30;50;direct;3;;1448;36;;0;1;0;0;0;0;0;0;0;110;80;1534;;1;34;9;77;;55;
+Thizay;37500;37;307;Port Boulet;20;30;50;direct;3;;1697;13;;0;1;0;0;0;0;0;0;0;158;96;2403;;0;40;10;87;;60;
+Turquant;49730;49;566;Port Boulet;20;30;50;direct;3;Saumur (20 min);1643;33;;0;1;0;0;0;0;0;0;1;153;88;788;;3;48;10;57;;60;
+Villebernier;49400;49;1441;Saumur;10;40;50;direct;5;;1633;85;;0;1;0;0;1;0;0;0;0;165;100;1022;;4;7;9;40;;65;
+Vivy;49680;49;2582;Port Boulet;20;30;50;direct;3;Saumur (15 min);1753;147;1615;7;2;0;0;1;1;2;1;1;169;92;1008;93;7;18;7;17;;55;
+Authon;41310;41;753;Château-Renault;15;36;51;direct;3;Saint-Amand-Longpré (20 min);1290;50;;0;2;0;0;0;0;0;0;0;126;94;1650;;7;23;17;29;;40;
+Flée;72500;72;528;Château-du-Loir;15;36;51;direct;2;;1261;55;;0;0;0;0;0;0;0;0;0;110;88;5011;;3;19;3;19;;45;
+Lavernat;72500;72;586;Château-du-Loir;15;36;51;direct;2;Écommoy (20 min);1270;56;;0;0;0;0;0;0;0;0;0;93;88;2271;;2;50;11;62;;40;
+Luceau;72500;72;1225;Château-du-Loir;15;36;51;direct;2;;1466;62;;0;1;0;0;1;0;0;0;0;142;97;1622;;5;11;6;16;;40;
+Monthodon;37110;37;643;Château-Renault;15;36;51;direct;3;;1382;39;;0;1;0;0;0;0;0;0;0;148;96;2556;;8;11;18;29;;45;
+Morand;37110;37;351;Château-Renault;15;36;51;direct;3;;1660;26;;0;1;0;0;0;0;0;0;0;170;97;1014;;9;16;17;23;;25;
+Saint-Nicolas-des-Motets;37110;37;238;Château-Renault;15;36;51;direct;3;Saint-Amand-Longpré (20 min);1659;16;;0;0;0;0;0;0;0;0;0;170;96;1274;;10;4;17;19;;30;
+Saunay;37110;37;640;Château-Renault;15;36;51;direct;3;Saint-Amand-Longpré (20 min);1621;36;;0;1;0;0;0;0;0;0;0;167;97;1270;;6;38;20;42;;30;
+Thoiré-sur-Dinan;72500;72;399;Château-du-Loir;15;36;51;direct;2;;982;28;;0;0;0;0;0;0;0;0;0;100;84;3623;;2;36;5;32;;45;
+Vaas;72500;72;1371;Château-du-Loir;15;36;51;direct;2;;1085;142;;0;1;0;0;1;1;1;1;1;95;86;903;;7;28;12;67;;40;
+Villechauve;41310;41;256;Château-Renault;15;36;51;direct;3;Saint-Amand-Longpré (15 min);1082;20;;0;0;0;0;0;0;0;0;0;110;91;2000;;8;9;16;30;;35;
+Angé;41400;41;795;Montrichard;15;37;52;direct;3;Chissay-en-Touraine (20 min), Saint-Aignan - Noyers (20 min);1476;62;;0;1;0;0;0;0;0;0;0;136;96;2170;;3;29;10;59;;55;
+Monthou-sur-Bièvre;41120;41;793;Onzain - Chaumont-sur-Loire;20;32;52;direct;4;;1595;46;;0;1;0;0;0;0;0;0;0;140;89;1422;;1;36;5;92;;60;
+Pontlevoy;41400;41;1556;Montrichard;15;37;52;direct;3;Onzain - Chaumont-sur-Loire (20 min), Chissay-en-Touraine (20 min);1454;94;;1;1;0;1;0;1;4;1;1;126;88;750;;3;23;4;33;;60;
+Pouillé;41110;41;774;Montrichard;15;37;52;direct;3;Chissay-en-Touraine (20 min), Saint-Aignan - Noyers (15 min);1252;64;;0;1;0;0;0;1;0;0;0;105;85;1552;;5;35;6;71;;50;
+Sambin;41120;41;862;Onzain - Chaumont-sur-Loire;20;32;52;direct;4;;1453;50;;0;2;1;0;1;1;0;0;0;134;94;1307;;1;17;5;70;;65;
+Santenay;41190;41;296;Onzain - Chaumont-sur-Loire;20;32;52;direct;4;;1440;16;;0;0;0;0;0;0;0;0;0;137;82;1510;;8;25;11;15;;35;
+Seur;41120;41;479;Onzain - Chaumont-sur-Loire;20;32;52;direct;4;Blois - Chambord (20 min);1806;34;;0;1;0;0;0;0;0;0;0;212;100;1697;;1;50;7;118;;60;
+Noyers-sur-Cher;41140;41;2631;Saint-Aignan - Noyers;5;48;53;direct;3;Selles-sur-Cher (15 min);1323;183;;1;2;0;1;1;4;4;1;0;105;83;1264;;15;41;4;84;;55;
+Braslou;37120;37;319;Port-de-Piles;20;34;54;direct;2;;1136;25;;0;0;0;0;0;0;0;0;0;109;96;2586;;3;26;30;1;;55;
+Chailles;41120;41;2726;Blois - Chambord;15;39;54;direct;5;Onzain - Chaumont-sur-Loire (20 min);2024;159;;0;2;0;1;1;1;2;1;1;192;99;838;;0;49;6;92;;60;
+Cussay;37240;37;571;Port-de-Piles;20;34;54;direct;2;;1313;46;;0;1;0;0;0;0;0;0;0;117;90;2324;;18;16;10;38;;55;
+La Chaussée-Saint-Victor;41260;41;4471;Blois - Chambord;15;39;54;direct;5;;2017;198;1818;131;2;0;1;1;5;10;1;3;183;95;568;110;5;9;15;88;;45;
+Mondion;86230;86;120;Port-de-Piles;20;34;54;direct;2;;750;10;;0;0;0;0;0;0;0;0;0;72;93;1364;;12;29;23;40;;65;
+Saint-Gervais-la-Forêt;41350;41;3180;Blois - Chambord;15;39;54;direct;5;;2035;201;1778;8;3;0;3;2;3;2;1;3;195;93;703;84;0;61;12;93;;50;
+Saint-Rémy-sur-Creuse;86220;86;462;Port-de-Piles;20;34;54;direct;2;;1110;32;;0;1;0;0;0;0;0;0;0;82;70;1880;;21;37;20;41;;60;
+Saint-Sulpice-de-Pommeray;41000;41;1829;Blois - Chambord;15;39;54;direct;5;;1975;89;;3;2;0;0;1;0;0;1;0;185;96;674;127;0;46;12;42;;50;
+Valencisse;41190;41;2324;Blois - Chambord;15;39;54;direct;5;Onzain - Chaumont-sur-Loire (20 min);1699;133;;0;3;0;0;1;2;0;0;0;170;99;1398;;0;55;9;63;;45;
+Vellèches;86230;86;347;Port-de-Piles;20;34;54;direct;2;;856;23;;0;1;0;0;0;1;0;0;0;82;115;2096;;15;30;24;44;;60;
+Villebarou;41000;41;2584;Blois - Chambord;15;39;54;direct;5;;1807;100;1676;25;2;0;1;0;1;0;1;1;164;97;697;86;5;0;15;65;;45;
+Vineuil;41350;41;8064;Blois - Chambord;15;39;54;direct;5;;2100;384;2220;29;5;2;4;0;7;5;2;3;190;92;704;118;1;25;12;96;;45;
+Distré;49400;49;1806;Saumur;15;40;55;direct;5;;2100;99;;0;1;0;3;0;4;0;0;1;210;100;868;;2;16;5;29;;70;
+Gennes-Val-de-Loire;49160;49;8429;Les Rosiers-sur-Loire;5;50;55;direct;2;La Ménitré (10 min), Saint-Mathurin-sur-Loire (20 min);1875;514;799;8;9;1;1;1;8;7;3;1;180;95;1080;75;1;30;11;22;;75;
+Saint-Amand-Longpré;41310;41;1218;Saint-Amand-Longpré;5;50;55;direct;3;;1369;69;;0;2;1;0;1;1;7;1;0;130;88;898;;13;4;11;5;;45;
+Aubigné-Racan;72800;72;2158;Château-du-Loir;20;36;56;direct;2;;1124;187;;0;2;0;0;0;1;1;1;1;90;80;1095;;7;27;16;87;;45;
+Beaumont-Pied-de-Bœuf;72500;72;472;Château-du-Loir;20;36;56;direct;2;;1186;40;;0;1;0;0;0;0;0;0;0;99;85;2234;;2;29;8;36;;45;
+Chahaignes;72340;72;664;Château-du-Loir;20;36;56;direct;2;;1020;66;;1;1;0;0;1;2;0;0;0;90;85;2819;;2;24;3;25;;55;
+La Chapelle-aux-Choux;72800;72;283;Château-du-Loir;20;36;56;direct;2;;871;16;;0;0;0;0;0;0;0;0;0;76;71;1103;;14;35;12;37;;50;
+La Chartre-sur-le-Loir;72340;72;1370;Château-du-Loir;20;36;56;direct;2;;1040;122;1176;7;2;1;1;1;1;2;1;0;100;84;715;61;6;13;0;17;;45;
+Prunay-Cassereau;41310;41;577;Château-Renault;20;36;56;direct;3;Saint-Amand-Longpré (15 min);1288;43;;0;1;0;0;0;0;0;1;0;127;91;2548;;12;14;12;53;;45;
+Saint-Arnoult;41800;41;302;Château-Renault;20;36;56;direct;3;Saint-Amand-Longpré (20 min);897;24;;0;0;0;0;0;0;1;0;0;95;73;2243;;14;17;13;56;;45;
+Saint-Cyr-du-Gault;41190;41;173;Château-Renault;20;36;56;direct;3;Saint-Amand-Longpré (15 min);1026;15;;0;0;0;0;0;0;0;0;0;80;80;1504;;11;13;18;22;;35;
+Saint-Étienne-des-Guérets;41190;41;115;Château-Renault;20;36;56;direct;3;Saint-Amand-Longpré (20 min);1646;8;;0;0;0;0;0;0;0;0;0;192;120;8330;;12;9;16;14;;35;
+Verneil-le-Chétif;72360;72;584;Château-du-Loir;20;36;56;direct;2;Écommoy (20 min);1227;52;;0;1;0;0;0;0;0;0;0;125;105;1654;;2;24;12;81;;45;
+Villeporcher;41310;41;146;Château-Renault;20;36;56;direct;3;Saint-Amand-Longpré (15 min);1417;14;;0;0;0;0;0;0;0;0;0;133;85;2238;;9;19;16;24;;40;
+Céré-la-Ronde;37460;37;418;Chissay-en-Touraine;20;37;57;direct;2;Montrichard (20 min);1389;41;;2;2;0;0;1;2;0;0;1;108;87;2278;;10;45;10;39;;55;
+Mer;41500;41;6250;Mer;5;52;57;direct;4;Beaugency (20 min);1651;355;1180;24;4;2;3;2;2;7;2;1;140;89;610;75;5;9;5;25;;50;
+Monthou-sur-Cher;41400;41;986;Montrichard;20;37;57;direct;3;Saint-Aignan - Noyers (20 min);1355;77;;0;1;0;0;0;1;0;0;0;138;93;2062;;4;29;7;70;;60;
+Thésée;41140;41;1152;Montrichard;20;37;57;direct;3;Saint-Aignan - Noyers (15 min);1205;91;;0;1;0;0;0;2;1;1;0;121;89;1671;;6;31;5;74;;55;
+Saint-Aignan;41110;41;2789;Saint-Aignan - Noyers;10;48;58;direct;3;;1324;211;1075;11;3;1;2;3;3;3;2;2;110;85;517;70;14;31;5;92;;55;
+Saint-Biez-en-Belin;72220;72;710;Écommoy;5;53;58;direct;2;;1693;32;515;5;1;0;0;0;0;0;0;0;179;99;2024;;8;25;3;43;;50;
+Saint-Romain-sur-Cher;41140;41;1473;Saint-Aignan - Noyers;10;48;58;direct;3;;1250;91;;0;1;0;0;0;1;1;1;0;130;90;1608;;13;38;1;42;;55;
+Écommoy;72220;72;4868;Écommoy;5;53;58;direct;2;;1612;265;1043;12;3;1;3;1;5;7;2;1;160;96;747;80;6;30;6;46;;45;
+Fossé;41330;41;1254;Blois - Chambord;20;39;59;direct;5;;1744;48;;0;1;0;0;0;0;0;0;0;175;95;883;;4;17;15;44;;50;
+Marolles;41330;41;714;Blois - Chambord;20;39;59;direct;5;;1703;45;;0;1;0;0;0;0;0;0;0;162;88;642;;6;14;17;38;;45;
+Montlivault;41350;41;1293;Blois - Chambord;20;39;59;direct;5;;1857;84;;0;2;0;0;1;1;1;1;0;167;89;872;;4;13;13;107;;55;
+Saint-Bohaire;41330;41;500;Blois - Chambord;20;39;59;direct;5;;1810;26;;0;1;0;0;0;0;0;0;0;186;102;1608;;4;16;16;41;;50;
+Saint-Claude-de-Diray;41350;41;1764;Blois - Chambord;20;39;59;direct;5;;1853;78;;2;2;0;0;1;1;1;0;0;202;110;835;;4;6;13;119;;50;
+Saint-Denis-sur-Loire;41000;41;904;Blois - Chambord;20;39;59;direct;5;;2056;52;;0;1;0;0;0;2;0;0;0;220;104;818;;6;7;15;89;;45;
+Saint-Lubin-en-Vergonnois;41190;41;774;Blois - Chambord;20;39;59;direct;5;;1858;41;;0;1;0;0;0;1;0;0;0;168;92;1274;;0;20;12;41;;50;
+Selles-sur-Cher;41130;41;4184;Selles-sur-Cher;5;54;59;direct;2;;1145;353;833;9;2;1;2;0;2;4;3;1;89;79;746;35;16;30;6;30;;65;
+Villerbon;41000;41;849;Blois - Chambord;20;39;59;direct;5;Mer (20 min);1981;32;;0;1;0;0;0;0;0;0;0;173;98;1064;;10;1;17;31;;45;
+Ambloy;41310;41;187;Saint-Amand-Longpré;10;50;60;direct;3;;1195;19;;0;0;0;0;0;0;0;0;0;115;96;3059;;12;13;9;43;;45;
+Artannes-sur-Thouet;49260;49;405;Saumur;20;40;60;direct;5;;1969;17;;0;0;0;0;0;0;0;0;0;175;99;1110;;5;12;8;25;;75;
+Bellevigne-les-Châteaux;49260;49;3435;Saumur;20;40;60;direct;5;;1760;174;1319;20;4;0;0;3;5;5;1;0;160;92;679;72;5;29;8;36;;75;
+Blou;49160;49;929;Saumur;20;40;60;direct;5;;1537;57;;0;1;0;0;0;0;0;0;0;160;109;1958;;5;14;6;15;;60;
+Courchamps;49260;49;533;Saumur;20;40;60;direct;5;;1565;29;;0;1;0;0;0;0;0;0;0;172;101;1372;;3;13;6;31;;75;
+Gombergean;41310;41;167;Saint-Amand-Longpré;10;50;60;direct;3;;1371;10;;0;0;0;0;0;0;0;0;0;100;84;2200;;12;12;16;4;;45;
+Huisseau-en-Beauce;41310;41;406;Saint-Amand-Longpré;10;50;60;direct;3;;1326;22;;0;0;0;0;0;0;0;0;0;130;98;1368;;9;10;7;17;;45;
+Lancé;41310;41;471;Saint-Amand-Longpré;10;50;60;direct;3;;1154;27;;0;1;0;0;0;0;0;0;0;115;87;1380;;13;23;11;0;;50;
+Le Coudray-Macouard;49260;49;918;Saumur;20;40;60;direct;5;;1670;56;;0;1;0;0;1;0;0;0;0;168;90;710;;4;18;7;23;;70;
+Les Ulmes;49700;49;544;Saumur;20;40;60;direct;5;;1927;26;;0;1;0;0;0;0;0;0;0;178;100;1050;;1;21;4;31;;75;
+Nourray;41310;41;127;Saint-Amand-Longpré;10;50;60;direct;3;;1382;8;;0;0;0;0;0;0;0;0;0;142;105;1738;;10;3;9;0;;50;
+Rou-Marson;49400;49;638;Saumur;20;40;60;direct;5;;1716;23;;0;1;0;0;0;0;0;0;0;180;97;1363;;0;51;2;26;;75;
+Saint-Clément-des-Levées;49350;49;1128;Les Rosiers-sur-Loire;10;50;60;direct;2;Saumur (20 min), La Ménitré (15 min);1746;79;;2;1;0;0;1;1;0;0;1;170;102;1198;;2;2;8;23;;70;
+Saint-Gourgon;41310;41;96;Saint-Amand-Longpré;10;50;60;direct;3;Château-Renault (20 min);1254;8;;0;0;0;0;0;0;0;0;0;118;97;1096;;12;3;14;5;;40;
+Souzay-Champigny;49400;49;686;Saumur;20;40;60;direct;5;;1469;49;;0;1;0;0;0;0;0;0;0;158;95;1046;;2;29;11;46;;65;
+Varrains;49400;49;1312;Saumur;20;40;60;direct;5;;1786;71;;0;2;0;0;0;0;1;1;0;206;112;829;;4;18;7;37;;70;
+La Ménitré;49250;49;2079;La Ménitré;5;56;61;direct;2;Les Rosiers-sur-Loire (10 min), Saint-Mathurin-sur-Loire (15 min);1933;98;;0;3;0;0;1;1;2;1;1;188;101;947;;6;1;16;24;;80;
+Avaray;41500;41;672;Mer;10;52;62;direct;4;Beaugency (15 min);1530;42;833;5;1;0;0;0;0;0;0;0;135;82;784;44;7;14;1;34;;50;
+Courbouzon;41500;41;420;Mer;10;52;62;direct;4;Beaugency (15 min);1764;18;;2;0;0;0;0;0;0;0;0;130;83;1278;72;6;11;3;32;;50;
+Muides-sur-Loire;41500;41;1264;Mer;10;52;62;direct;4;;1514;77;;0;1;0;0;1;1;3;1;0;144;96;874;;1;24;6;54;;55;
+Suèvres;41500;41;1564;Mer;10;52;62;direct;4;;1608;85;;0;2;0;0;1;0;0;1;0;156;90;728;;4;6;10;63;;55;
+Couddes;41700;41;530;Saint-Aignan - Noyers;15;48;63;direct;3;;1250;35;;0;1;0;0;0;1;0;0;0;125;88;3160;;12;22;1;24;;55;
+Mareuil-sur-Cher;41110;41;1150;Saint-Aignan - Noyers;15;48;63;direct;3;;1284;70;;0;0;0;0;0;1;0;0;0;116;90;1920;;10;45;4;79;;60;
+Méhers;41140;41;303;Saint-Aignan - Noyers;15;48;63;direct;3;Selles-sur-Cher (15 min);1167;22;;0;0;0;0;0;2;0;0;0;98;80;2785;;17;33;3;37;;55;
+Saint-Ouen-en-Belin;72220;72;1313;Écommoy;10;53;63;direct;2;;1562;69;;0;1;0;0;2;0;0;0;0;161;101;2027;;10;23;1;29;;55;
+Seigy;41110;41;971;Saint-Aignan - Noyers;15;48;63;direct;3;;1430;94;;1;1;0;0;0;0;0;0;0;123;93;1410;;16;19;6;96;;60;
+Billy;41130;41;1118;Selles-sur-Cher;10;54;64;direct;2;Saint-Aignan - Noyers (20 min);1266;91;;0;1;0;0;0;1;0;0;0;117;92;2123;;17;37;2;29;;60;
+Châtillon-sur-Cher;41130;41;1700;Selles-sur-Cher;10;54;64;direct;2;Saint-Aignan - Noyers (15 min);1159;136;;0;1;0;0;0;1;1;0;0;101;94;1804;;20;38;3;51;;60;
+La Vernelle;36600;36;799;Selles-sur-Cher;10;54;64;direct;2;;991;52;;0;1;0;0;0;0;0;0;0;83;82;1568;;16;29;8;30;;70;
+Beaufort-en-Anjou;49250;49;6901;Les Rosiers-sur-Loire;15;50;65;direct;2;La Ménitré (15 min), Saint-Mathurin-sur-Loire (20 min);1933;361;1451;9;3;1;3;3;6;6;2;3;186;96;840;75;10;15;20;0;;70;
+Beaugency;45190;45;8024;Beaugency;5;60;65;direct;4;Mer (20 min);1814;419;1415;209;7;2;2;5;6;1;2;2;171;92;560;81;15;9;8;47;;60;
+Crucheray;41100;41;427;Saint-Amand-Longpré;15;50;65;direct;3;;1183;19;;0;1;0;0;0;0;0;0;0;123;98;1820;;9;10;9;4;;55;
+Françay;41190;41;271;Saint-Amand-Longpré;15;50;65;direct;3;;1527;11;;0;0;0;0;0;0;0;0;0;135;91;3505;;8;25;15;8;;40;
+Lancôme;41190;41;123;Saint-Amand-Longpré;15;50;65;direct;3;;1274;9;;0;0;0;0;0;0;0;0;0;135;110;4780;;10;26;18;8;;45;
+Loire-Authion;49140;49;16765;Saint-Mathurin-sur-Loire;5;60;65;direct;2;La Ménitré (10 min), Les Rosiers-sur-Loire (15 min);2386;807;2084;9;12;0;2;4;9;14;5;4;250;103;883;167;8;12;12;45;;85;
+Longué-Jumelles;49160;49;6564;Les Rosiers-sur-Loire;15;50;65;direct;2;;1552;350;;0;4;2;2;3;6;7;3;1;145;94;1296;;7;28;12;0;;65;
+Pray;41190;41;278;Saint-Amand-Longpré;15;50;65;direct;3;;1465;19;;0;0;0;0;0;0;0;0;0;137;100;2150;;12;19;15;3;;50;
+Sainte-Anne;41100;41;476;Saint-Amand-Longpré;15;50;65;direct;3;;1765;17;;0;0;0;0;0;0;0;0;0;210;121;1010;;6;16;7;22;;50;
+Sasnières;41310;41;88;Saint-Amand-Longpré;15;50;65;direct;3;;1616;7;;0;0;0;0;0;0;0;0;0;118;90;1602;;12;55;9;63;;50;
+Villerable;41100;41;485;Saint-Amand-Longpré;15;50;65;direct;3;;1421;28;;0;1;0;0;0;0;0;0;0;148;100;1161;;5;3;4;25;;50;
+Villiersfaux;41100;41;246;Saint-Amand-Longpré;15;50;65;direct;3;;1474;11;;0;1;0;0;0;0;0;0;0;176;126;881;;7;6;4;41;;50;
+Cour-sur-Loire;41500;41;259;Mer;15;52;67;direct;4;;1812;20;;0;0;0;0;0;0;0;0;0;218;114;965;;5;48;13;77;;50;
+La Chapelle-Saint-Martin-en-Plaine;41500;41;687;Mer;15;52;67;direct;4;;1356;45;;0;1;0;0;0;1;0;0;0;141;92;815;;10;1;12;0;;55;
+Lestiou;41500;41;291;Mer;15;52;67;direct;4;Beaugency (15 min);1724;17;;0;0;0;0;0;0;0;0;0;222;122;1088;;9;2;2;38;;55;
+Mulsans;41500;41;508;Mer;15;52;67;direct;4;;1597;23;;0;0;0;0;0;0;0;0;0;176;106;1601;;11;2;15;0;;50;
+Séris;41500;41;388;Mer;15;52;67;direct;4;Beaugency (20 min);1477;29;;0;0;0;0;0;0;0;0;0;160;112;1000;;11;2;7;0;;55;
+Talcy;41370;41;279;Mer;15;52;67;direct;4;;1196;16;;0;1;0;0;0;0;0;0;0;133;102;783;;11;2;12;0;;55;
+Villexanton;41500;41;198;Mer;15;52;67;direct;4;;1200;15;;0;0;0;0;0;0;0;0;0;137;119;1062;;12;0;12;0;;55;
+Choussy;41700;41;351;Saint-Aignan - Noyers;20;48;68;direct;3;;1400;23;;0;1;0;0;0;0;0;0;0;154;90;4300;;8;56;5;39;;60;
+Château-l'Hermitage;72510;72;256;Écommoy;15;53;68;direct;2;;1286;9;;0;0;0;0;0;0;0;0;0;136;140;2816;;11;80;3;21;;55;
+Châteauvieux;41110;41;514;Saint-Aignan - Noyers;20;48;68;direct;3;;1102;31;;0;1;0;0;0;1;0;0;0;98;77;1390;;17;37;9;73;;65;
+Couffy;41110;41;506;Saint-Aignan - Noyers;20;48;68;direct;3;Selles-sur-Cher (20 min);1077;34;;0;1;0;0;0;0;0;0;0;98;86;1900;;19;19;5;82;;65;
+Laigné-Saint-Gervais;72220;72;4252;Écommoy;15;53;68;direct;2;;1853;213;;0;4;0;1;0;4;4;1;1;186;98;1191;;7;6;6;31;;60;
+Le Controis-en-Sologne;41120;41;6860;Saint-Aignan - Noyers;20;48;68;direct;3;;1579;412;2502;6;7;1;2;6;5;5;3;1;147;90;1062;102;10;28;6;40;;65;
+Marigné-Laillé;72220;72;1653;Écommoy;15;53;68;direct;2;;1328;107;;0;1;0;0;0;0;0;0;0;132;91;2086;;2;50;10;47;;45;
+Mayet;72360;72;3187;Écommoy;15;53;68;direct;2;;1358;244;;1;3;1;1;1;2;3;1;0;123;89;1255;;3;39;9;75;;50;
+Moncé-en-Belin;72230;72;3697;Écommoy;15;53;68;direct;2;;1930;195;;0;2;0;0;0;2;1;1;1;195;101;860;;6;33;5;35;;60;
+Mulsanne;72230;72;5244;Écommoy;15;53;68;direct;2;;1951;237;5470;5;2;1;2;0;5;2;1;1;180;92;470;117;4;44;6;45;;60;
+Oisly;41700;41;392;Saint-Aignan - Noyers;20;48;68;direct;3;;1446;27;;0;1;0;0;0;0;0;0;0;160;99;1670;;9;11;5;30;;60;
+Requeil;72510;72;1108;Écommoy;15;53;68;direct;2;;1276;72;;0;1;0;0;1;2;0;0;0;124;103;1530;;12;24;5;11;;60;
+Saint-Mars-d'Outillé;72220;72;2483;Écommoy;15;53;68;direct;2;;1465;127;;0;2;0;0;1;1;1;1;0;136;94;1161;;4;51;11;42;;55;
+Sassay;41700;41;1142;Saint-Aignan - Noyers;20;48;68;direct;3;;1670;87;;0;1;0;0;0;0;0;0;0;160;95;1918;;12;19;3;20;;65;
+Teloché;72220;72;3067;Écommoy;15;53;68;direct;2;;1857;178;;0;3;1;0;2;2;1;1;1;190;97;1147;;5;9;9;40;;55;
+Yvré-le-Pôlin;72330;72;1717;Écommoy;15;53;68;direct;2;;1523;123;;0;2;0;0;0;1;2;1;0;135;86;942;;14;48;3;18;;60;
+Chabris;36210;36;2740;Selles-sur-Cher;15;54;69;direct;2;;1059;221;;2;3;1;1;2;2;2;1;0;80;80;989;;11;21;12;16;;75;
+Chémery;41700;41;925;Selles-sur-Cher;15;54;69;direct;2;Saint-Aignan - Noyers (20 min);1327;58;;0;1;0;0;1;1;1;0;0;122;101;1617;;18;25;2;32;;55;
+Fontguenand;36600;36;248;Selles-sur-Cher;15;54;69;direct;2;;988;20;;0;0;0;0;0;0;0;0;0;61;80;2063;;14;48;10;8;;70;
+Gy-en-Sologne;41230;41;475;Selles-sur-Cher;15;54;69;direct;2;;1304;43;;0;1;0;0;0;2;0;0;0;101;80;3435;;14;68;5;17;;65;
+Meusnes;41130;41;1013;Selles-sur-Cher;15;54;69;direct;2;Saint-Aignan - Noyers (20 min);1214;95;;0;1;0;0;1;1;3;1;0;100;83;1465;;19;37;6;49;;65;
+Pruniers-en-Sologne;41200;41;2245;Selles-sur-Cher;15;54;69;direct;2;;1456;155;;0;2;0;1;1;1;3;1;1;145;100;1762;;7;60;4;0;;70;
+Rougeou;41230;41;150;Selles-sur-Cher;15;54;69;direct;2;;;;;;0;0;0;0;0;0;0;0;201;160;1753;;18;47;3;20;;60;
+Baule;45130;45;1985;Beaugency;10;60;70;direct;4;;1841;103;;0;2;0;1;1;2;0;1;1;181;92;702;;14;7;11;45;;60;
+Herbault;41190;41;1133;Saint-Amand-Longpré;20;50;70;direct;3;;1451;69;;1;2;0;1;1;1;2;1;0;135;96;789;;6;11;13;12;;40;
+Houssay;41800;41;365;Saint-Amand-Longpré;20;50;70;direct;3;;1269;25;;0;1;0;0;0;2;0;0;0;114;98;1370;;10;13;6;67;;55;
+Lailly-en-Val;45740;45;3101;Beaugency;10;60;70;direct;4;;1897;179;1741;7;2;0;0;2;1;2;1;0;185;99;904;99;16;54;7;56;;65;
+Lavardin;41800;41;179;Saint-Amand-Longpré;20;50;70;direct;3;;1215;27;;1;0;0;0;0;0;0;0;0;124;76;1040;;13;16;9;75;;55;
+Les Bois d'Anjou;49250;49;2525;Les Rosiers-sur-Loire;20;50;70;direct;2;;1589;147;;0;4;0;0;1;0;0;0;1;161;102;1722;;10;31;22;3;;65;
+Marcilly-en-Beauce;41100;41;319;Saint-Amand-Longpré;20;50;70;direct;3;;1140;15;;0;1;0;0;0;0;0;0;0;132;104;1322;;5;6;3;40;;55;
+Naveil;41100;41;2442;Saint-Amand-Longpré;20;50;70;direct;3;;1694;133;4857;9;2;0;0;2;1;3;1;0;160;91;772;102;1;7;2;50;;55;
+Périgny;41100;41;166;Saint-Amand-Longpré;20;50;70;direct;3;;1376;19;;0;1;0;0;0;0;0;0;0;140;96;1514;;11;19;12;22;;60;
+Saint-Rimay;41800;41;294;Saint-Amand-Longpré;20;50;70;direct;3;;1217;23;;0;0;0;0;0;0;0;0;0;111;87;1803;;9;11;6;65;;55;
+Tavers;45190;45;1334;Beaugency;10;60;70;direct;4;Mer (20 min);1855;86;;0;1;0;2;0;2;6;0;1;193;100;1100;;12;5;5;46;;55;
+Thoré-la-Rochette;41100;41;810;Saint-Amand-Longpré;20;50;70;direct;3;;1491;50;;0;2;0;0;1;1;0;0;0;140;90;716;;5;17;2;55;;55;
+Tourailles;41190;41;129;Saint-Amand-Longpré;20;50;70;direct;3;;1418;8;;0;0;0;0;0;0;0;0;0;134;88;1394;;11;1;16;6;;55;
+Vendôme;41100;41;15758;Saint-Amand-Longpré;20;50;70;direct;3;;1803;664;1782;438;12;3;5;9;13;12;7;3;148;84;557;90;3;32;5;31;;55;
+Villavard;41800;41;122;Saint-Amand-Longpré;20;50;70;direct;3;;1287;10;;0;0;0;0;0;0;0;0;0;100;65;2278;;11;12;7;61;;55;
+Villeromain;41100;41;216;Saint-Amand-Longpré;20;50;70;direct;3;;976;11;;0;1;0;0;0;0;0;0;0;130;120;873;;12;5;12;15;;60;
+Villiers-sur-Loir;41100;41;1105;Saint-Amand-Longpré;20;50;70;direct;3;;1724;73;;0;1;0;0;1;2;0;0;0;146;83;800;;2;14;0;49;;60;
+Villorceau;45190;45;1084;Beaugency;10;60;70;direct;4;;1750;45;;0;1;0;0;0;0;0;0;0;180;106;782;;16;1;10;27;;65;
+Blaison-Saint-Sulpice;49320;49;1337;La Ménitré;15;56;71;direct;2;Saint-Mathurin-sur-Loire (15 min);2349;68;;0;1;0;0;0;1;0;0;0;279;107;1684;;10;23;8;87;;100;
+Mazé-Milon;49140;49;5761;La Ménitré;15;56;71;direct;2;Les Rosiers-sur-Loire (20 min), Saint-Mathurin-sur-Loire (15 min);2000;289;3444;7;3;0;1;0;4;6;1;2;213;105;1262;106;11;15;15;5;;75;
+Chambord;41250;41;102;Mer;20;52;72;direct;4;;;;;;0;0;0;0;0;0;0;1;;;;;0;88;10;71;;60;
+Concriers;41370;41;184;Mer;20;52;72;direct;4;Beaugency (20 min);1684;10;;0;0;0;0;0;0;0;0;0;173;99;1829;;12;1;10;0;;60;
+Crouy-sur-Cosson;41220;41;507;Mer;20;52;72;direct;4;;1488;35;;0;1;0;0;0;0;0;0;0;135;78;982;;2;67;5;46;;65;
+Josnes;41370;41;878;Mer;20;52;72;direct;4;Beaugency (15 min);1450;73;;0;1;0;0;1;1;1;0;0;155;110;963;;12;1;10;0;;60;
+La Madeleine-Villefrouin;41370;41;33;Mer;20;52;72;direct;4;;;;;;0;0;0;0;0;0;0;0;;;;;9;0;15;0;;60;
+Maslives;41250;41;649;Mer;20;52;72;direct;4;;1854;40;;0;1;0;0;0;1;0;0;0;209;104;1020;;1;23;11;114;;60;
+Maves;41500;41;671;Mer;20;52;72;direct;4;;1374;36;;0;2;0;0;1;0;0;0;0;140;113;1291;;13;3;16;0;;55;
+Menars;41500;41;609;Mer;20;52;72;direct;4;;1615;37;;2;2;0;0;1;1;1;0;0;178;100;778;;6;40;15;89;;45;
+Roches;41370;41;63;Mer;20;52;72;direct;4;Beaugency (20 min);1021;5;;0;0;0;0;0;0;0;0;0;;;;;9;1;13;0;;60;
+Saint-Dyé-sur-Loire;41500;41;1153;Mer;20;52;72;direct;4;;1753;53;;0;1;0;0;1;1;0;0;0;167;98;1078;;2;10;9;81;;55;
+Thoury;41220;41;430;Mer;20;52;72;direct;4;;1549;22;;0;1;0;0;0;0;0;0;0;135;88;2316;;0;75;7;44;;65;
+Brette-les-Pins;72250;72;2131;Écommoy;20;53;73;direct;2;;1721;100;;0;1;0;0;1;1;0;0;0;176;108;962;;0;48;11;42;;60;
+Oizé;72330;72;1322;Écommoy;20;53;73;direct;2;;1516;70;;0;1;0;0;0;1;0;0;0;158;96;1287;;17;35;7;14;;65;
+Pontvallain;72510;72;1607;Écommoy;20;53;73;direct;2;;1337;114;;0;1;1;0;0;2;0;1;1;135;98;1814;;9;56;8;13;;55;
+Gièvres;41130;41;2268;Selles-sur-Cher;20;54;74;direct;2;;1182;173;;0;2;0;0;1;2;0;1;0;92;82;1568;;8;61;9;17;;70;
+Lassay-sur-Croisne;41230;41;241;Selles-sur-Cher;20;54;74;direct;2;;1840;12;;0;0;0;0;0;0;0;0;0;267;151;6071;;12;70;0;10;;70;
+Lye;36600;36;758;Selles-sur-Cher;20;54;74;direct;2;;1054;62;;0;1;0;0;1;1;0;0;0;100;92;1669;;19;16;7;42;;70;
+Menetou-sur-Nahon;36210;36;132;Selles-sur-Cher;20;54;74;direct;2;;1179;7;;0;0;0;0;0;0;0;0;0;135;82;3402;;7;22;14;3;;80;
+Sembleçay;36210;36;100;Selles-sur-Cher;20;54;74;direct;2;;1207;7;;0;0;0;0;0;0;0;0;0;115;110;5000;;7;22;12;3;;80;
+Soings-en-Sologne;41230;41;1546;Selles-sur-Cher;20;54;74;direct;2;;1581;83;;0;1;0;0;0;1;1;1;0;145;89;1627;;16;29;0;12;;65;
+Val-Fouzon;36210;36;968;Selles-sur-Cher;20;54;74;direct;2;;868;84;;0;1;0;0;0;1;0;0;0;75;85;1984;;9;11;14;0;;75;
+Cravant;45190;45;946;Beaugency;15;60;75;direct;4;;1517;55;;1;1;0;0;0;0;0;0;0;140;92;1048;;13;0;12;2;;65;
+Dry;45370;45;1408;Beaugency;15;60;75;direct;4;;2118;51;;0;2;0;0;1;1;0;0;1;197;100;1184;;14;40;8;52;;65;
+Messas;45190;45;1003;Beaugency;15;60;75;direct;4;;1871;48;;1;1;0;0;1;0;0;0;0;194;96;690;;15;0;11;32;;65;
+Saint-Laurent-Nouan;41220;41;4236;Beaugency;15;60;75;direct;4;;1611;232;1187;10;4;1;1;2;2;3;1;1;150;95;724;82;8;42;2;37;;70;
+Briou;41370;41;143;Beaugency;20;60;80;direct;4;;1077;10;;0;0;0;0;0;0;0;0;0;143;122;1128;;8;42;13;0;;65;
+Cléry-Saint-André;45370;45;3596;Beaugency;20;60;80;direct;4;;2143;188;;1;3;1;1;3;1;5;1;1;204;94;664;;11;37;8;60;;65;
+Cornillé-les-Caves;49140;49;484;Saint-Mathurin-sur-Loire;20;60;80;direct;2;;1872;33;;0;1;0;0;0;0;0;0;0;242;124;2380;;11;24;15;31;;80;
+Jouy-le-Potier;45370;45;1643;Beaugency;20;60;80;direct;4;;2168;76;;0;1;0;1;0;1;4;1;1;225;111;911;;17;72;0;12;;75;
+La Ferté-Saint-Cyr;41220;41;1093;Beaugency;20;60;80;direct;4;;1750;89;;0;1;0;0;1;1;0;0;0;150;91;1324;;3;74;0;59;;70;
+Le Bardon;45130;45;984;Beaugency;20;60;80;direct;4;;1823;49;;0;1;0;0;0;0;0;0;0;186;99;875;;11;2;15;13;;60;
+Lorges;41370;41;359;Beaugency;20;60;80;direct;4;;1574;27;;0;1;0;0;0;0;0;0;0;127;93;908;;8;23;14;0;;65;
+Meung-sur-Loire;45130;45;6670;Beaugency;20;60;80;direct;4;;2000;321;1757;57;5;2;0;2;5;8;2;3;180;90;514;91;11;10;11;38;;60;

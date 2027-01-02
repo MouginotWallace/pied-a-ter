@@ -20,6 +20,8 @@ Pied-à-TER y répond en trois étapes :
 
 La question se pose partout de la même façon : la carte couvre maintenant les 22 métropoles françaises.
 
+Le trajet ne dit pas tout. Chaque commune a donc aussi ses prix, ses écoles et ses commerces, sa distance à la forêt, aux lacs et aux sentiers, et son temps de route jusqu'à l'aéroport et aux pistes de ski.
+
 ## Les villes
 
 | Ville | Gare d'arrivée | Gares | Communes | Tableau |
@@ -60,11 +62,24 @@ Les tableaux utilisent le point-virgule comme séparateur. Une commune entre deu
 
 ## Comment s'en servir
 
-1. Choisissez en haut votre métropole et votre gare d'arrivée.
-2. Fixez votre temps total maximum, par exemple 50 minutes.
-3. Ouvrez « Affiner » pour fixer un prix au m², demander une école ou un supermarché, limiter le temps de voiture ou garder seulement les trains directs. « Enlever tous les critères » remet ce panneau à zéro, sans toucher à votre temps total.
-4. Touchez une commune pour voir ses gares, le temps de train, le nombre de départs le matin, les prix au m², les écoles et les commerces.
-5. Copiez la liste des communes et utilisez-la sur votre site d'annonces.
+1. Choisissez en haut votre métropole, votre gare d'arrivée et votre temps total maximum.
+2. Réglez les filtres :
+
+| Groupe | Ce que vous pouvez demander |
+|---|---|
+| **Le bien et le budget** | Maison ou appartement, nombre de pièces, budget minimum et maximum, prix au m², surface habitable, terrain. Un calcul de prêt donne un budget à partir des revenus et de l'apport |
+| **Nature** | Forêt publique à moins de 1, 2, 5 ou 10 km, part boisée de la commune, lac ou étang, kilomètres de sentiers balisés, mer |
+| **Aéroport et ski** | Temps de route maximum jusqu'à un aéroport, ou à un grand aéroport, et jusqu'à une station de ski |
+| **La commune** | Nombre d'habitants, département, écoles, commerces et santé |
+| **Gare et trains** | Temps de voiture, gare de départ, trains directs, nombre de départs le matin |
+
+3. Triez la liste, ou changez les couleurs de la carte : temps, prix, aéroport ou ski.
+4. Touchez une commune pour ouvrir sa fiche : trajet, prix réels par nombre de pièces, nature, aéroport, ski, écoles et commerces.
+5. Gardez les communes qui vous plaisent avec le signet. « Ma sélection » les compare dans un tableau, à imprimer en dossier, à télécharger ou à envoyer par un lien.
+
+L'adresse de la page suit vos réglages : copiez-la pour retrouver une recherche ou pour la partager. La sélection reste dans votre navigateur, et vos revenus ne sont ni enregistrés ni envoyés.
+
+Sur ordinateur, les filtres, la liste et la carte sont côte à côte. Sur tablette, les filtres s'ouvrent dans un volet. Sur téléphone, des onglets en bas de l'écran passent de la liste à la carte et à la sélection.
 
 ## Accessibilité
 
@@ -97,15 +112,38 @@ Les polices [Outfit](https://github.com/Outfitio/Outfit-Fonts) et [Hanken Grotes
 
 Les horaires ne se mettent pas à jour seuls : vérifiez-les avant de décider.
 
-## Les prix au m²
+## Les prix
 
-Le prix affiché est la médiane des ventes de maisons, ou d'appartements, enregistrées par l'État dans la commune de juillet 2021 à juin 2026. Il vient des [Statistiques DVF](https://www.data.gouv.fr/datasets/statistiques-dvf) de data.gouv.fr.
+| | Prix habituel d'un bien | Prix au m² |
+|---|---|---|
+| **Ce que c'est** | Prix médian des maisons ou des appartements vendus, par nombre de pièces, avec la surface et le terrain | Prix médian au m² |
+| **Période** | De 2021 à 2025 | De juillet 2021 à juin 2026 |
+| **Source** | [Demandes de valeurs foncières géolocalisées](https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres-geolocalisees) : 1,8 million de ventes d'un seul logement | [Statistiques DVF](https://www.data.gouv.fr/datasets/statistiques-dvf) |
 
+- **Le filtre de budget** garde les communes où le prix habituel entre dans votre budget. Ailleurs, des biens moins chers existent aussi, mais ils sont plus rares.
 - **Cinq ans de ventes** : le prix d'aujourd'hui peut être différent.
-- **Cinq ventes au moins** : en dessous, aucun prix n'est affiché. Dans les petites communes, quelques ventes suffisent à faire bouger le chiffre ; la fiche indique leur nombre.
-- **Alsace et Moselle** : ces ventes ne sont pas publiées. Le critère est donc désactivé à Strasbourg, et partiel à Metz et à Nancy.
-- **Appartements** : beaucoup de villages n'en ont pas assez de vendus pour donner un prix.
-- **Avec un prix maximum**, les communes sans prix connu sont masquées, et la page dit combien.
+- **Cinq ventes au moins** : en dessous, aucun prix n'est affiché. Dans les petites communes, quelques ventes suffisent à faire bouger le chiffre ; la fiche indique leur nombre. Aucune vente n'est montrée seule.
+- **Alsace et Moselle** : ces ventes ne sont pas publiées. Ces critères sont donc désactivés à Strasbourg, et partiels à Metz et à Nancy.
+- **Avec un critère de prix**, les communes sans prix connu sont masquées, et la page dit combien.
+- **Contrôle** : les prix au m² recalculés à partir des ventes diffèrent de 1,2 % en général des Statistiques DVF pour les maisons, et de 1,9 % pour les appartements.
+
+**Calcul du prêt.** Il retient 35 % des revenus au plus pour l'ensemble des crédits et 8 % de frais de notaire. C'est une estimation : ni une offre, ni un conseil. Le taux est à vérifier auprès d'une banque ou d'un courtier.
+
+## La nature, l'aéroport et le ski
+
+| | Méthode |
+|---|---|
+| **Forêt** | Distance à vol d'oiseau entre la mairie et la forêt publique la plus proche, à partir de 25 hectares |
+| **Part boisée** | Part de la commune couverte de bois, publics ou privés |
+| **Lac ou étang** | Distance à vol d'oiseau jusqu'au plan d'eau nommé le plus proche, à partir de 10 hectares |
+| **Sentiers** | Kilomètres d'itinéraires de randonnée à 5 km ou moins de la mairie. Un chemin partagé par deux itinéraires compte une fois |
+| **Mer** | Distance à vol d'oiseau, jusqu'à 40 km |
+| **Aéroport** | Temps de voiture maximum jusqu'à l'aérogare : 34 aéroports français de 90 000 passagers ou plus en 2025, et Genève. « Grand » : un million de passagers ou plus |
+| **Ski** | Temps de voiture maximum jusqu'au pied de la remontée la plus basse : 135 stations françaises de 10 km de pistes ou plus |
+
+Les distances sont à 200 mètres près. Les temps de route vont par paliers de 5 ou 10 minutes, jusqu'à 2 heures, sans bouchons ni neige. Certaines rives et certains bois sont privés ou fermés au public. Les stations et les lacs des pays voisins ne sont pas comptés.
+
+**Précision des temps de route.** Sur 45 trajets vers un aéroport ou une station, recalculés avec un autre moteur, 41 respectent leur palier à 1,5 minute près et 44 à 5 minutes près. L'écart le plus fort est de 7 minutes.
 
 ## Les écoles, les commerces et la santé
 
@@ -132,7 +170,21 @@ python -m http.server 8000 --directory docs
 
 Puis ouvrir http://localhost:8000. Chaque ville a son adresse, par exemple http://localhost:8000/#lille, et chaque gare d'arrivée aussi : http://localhost:8000/#lyon-perrache.
 
-La page tient en trois fichiers : `docs/index.html`, `docs/style.css` et `docs/app.js`. Après avoir changé une couleur, lancez `python scripts/verif_contrastes.py`.
+La page n'a ni compilation ni dépendance à installer : `docs/index.html`, `docs/style.css` et les modules de `docs/js`.
+
+| Module | Rôle |
+|---|---|
+| `app.js` | Démarrage, liste, vues, adresse de la page |
+| `etat.js` | Réglages et lecture des données d'une commune |
+| `criteres.js` | La table des filtres : une ligne par critère |
+| `panneau.js` | Panneau des filtres et curseurs |
+| `carte.js` | Carte Leaflet |
+| `fiche.js` | Bulles, aperçu et fiche d'une commune |
+| `selection.js` | Sélection, comparateur, dossier et export |
+| `pret.js` | Calcul du prêt |
+| `outils.js` | Petites fonctions communes |
+
+Pour ajouter un filtre, ajoutez une ligne dans `CRIT` (`criteres.js`), sa valeur par défaut dans `DEFAUTS` (`etat.js`) et son champ `data-k` dans `index.html`. Après avoir modifié la page, changez le numéro `?v=` partout, et après avoir changé une couleur, lancez `python scripts/verif_contrastes.py`.
 
 ### Recalculer une ville
 
@@ -155,8 +207,11 @@ python scripts/prep.py lille
 - Pour Lyon Part-Dieu, `trains.py` remplace `arrivees.py` : environ 230 requêtes et une dizaine de minutes.
 - `prix.py` récupère en une minute les prix de toutes les communes. Lancez-le avant `prep.py`, sinon la ville n'aura pas de prix.
 - `equipements.py` compte les écoles et les commerces. Téléchargez [le fichier de l'Insee](https://api.insee.fr/melodi/file/DS_BPE/DS_BPE_2025_CSV_FR) (11 Mo) dans `data/insee/bpe.zip`, puis lancez-le après `croise.py` et avant `prep.py`.
+- `ventes.py` calcule les prix par nombre de pièces. Téléchargez les ventes de chaque année, de 2021 à 2025 (538 Mo, par exemple [2025](https://files.data.gouv.fr/geo-dvf/latest/csv/2025/full.csv.gz)), dans `data/dvf/<année>.csv.gz`.
+- `nature.py` relève les forêts, les lacs et les sentiers de toute la France, puis mesure les distances : environ 10 minutes la première fois.
+- `acces.py` mesure les temps de route vers les aéroports et le ski. Téléchargez [les stations d'OpenSkiMap](https://tiles.openskimap.org/csv/ski_areas.csv) (13 Mo) dans `data/ski/ski_areas.csv`. L'IGN accepte une demande par seconde : comptez 35 minutes, et relancez le script s'il s'arrête, il reprend où il en était.
 - `prep.py` appelle `traces.py`, qui dessine la carte : contours des communes et voies utiles, sans les lignes à grande vitesse. Il se lance aussi seul.
-- `verif_train.py` et `verif_route.py` contrôlent un échantillon des résultats.
+- `verif_train.py` et `verif_route.py` contrôlent un échantillon des résultats ; `verif_route.py acces` fait de même pour les aéroports et le ski.
 
 ### Ajouter une ville ou une gare d'arrivée
 
@@ -180,7 +235,7 @@ Tout est ouvert : vous pouvez utiliser, copier, modifier et republier ce projet 
 
 Pour citer les données, vous pouvez recopier cette ligne :
 
-> Pied-à-TER par SooMzt, d'après SNCF Open Data, Transitous, IGN, geo.api.gouv.fr, Statistiques DVF (data.gouv.fr, DGFiP), Insee et © les contributeurs OpenStreetMap. Données sous licence ODbL.
+> Pied-à-TER par SooMzt, d'après SNCF Open Data, Transitous, IGN, geo.api.gouv.fr, Demandes de valeurs foncières (data.gouv.fr, DGFiP), Insee, OpenSkiMap et © les contributeurs OpenStreetMap. Données sous licence ODbL.
 
 Si vous relancez les scripts, les services interrogés ont leurs propres règles. Transitous, par exemple, interdit l'usage commercial de son API.
 
@@ -190,10 +245,12 @@ Le projet est fourni tel quel, sans garantie. Vérifiez les horaires et les temp
 
 - [SNCF Open Data](https://data.sncf.com/) pour les gares, les voies et les horaires ;
 - [Transitous](https://transitous.org/), service tenu par des bénévoles, et les réseaux de transport [dont il réunit les horaires](https://transitous.org/sources/) ;
-- [IGN Géoplateforme](https://geoservices.ign.fr/) pour les zones et les temps de route ;
+- [IGN Géoplateforme](https://geoservices.ign.fr/) pour les zones et les temps de route, les forêts, les plans d'eau et les sentiers ;
 - [geo.api.gouv.fr](https://geo.api.gouv.fr/) pour les communes ;
-- [Statistiques DVF](https://www.data.gouv.fr/datasets/statistiques-dvf), de data.gouv.fr et de la DGFiP, pour les prix ;
+- [Statistiques DVF](https://www.data.gouv.fr/datasets/statistiques-dvf) et [ventes géolocalisées](https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres-geolocalisees), de data.gouv.fr et de la DGFiP, pour les prix ;
 - [Insee](https://www.insee.fr/fr/metadonnees/source/serie/s1161) pour les écoles, les commerces et la santé ;
+- [OpenSkiMap](https://openskimap.org/) pour les stations de ski, et [magOSM](https://magosm.magellium.com/) pour les itinéraires de randonnée d'OpenStreetMap ;
+- la [DGAC](https://www.ecologie.gouv.fr/politiques-publiques/statistiques-du-trafic-aerien) pour le trafic des aéroports ;
 - les [contributeurs OpenStreetMap](https://www.openstreetmap.org/copyright) ;
 - [Leaflet](https://leafletjs.com/) pour l'affichage de la carte.
 

@@ -1,699 +1,699 @@
-﻿Commune;Code postal;Département;Habitants;Gare conseillée;Voiture (min max);Gare vers Metz (min);Voiture + train (min max);Trajet;Départs utiles le matin;Autres gares à 20 min ou moins;Prix médian maison (€/m²);Ventes de maisons;Prix médian appartement (€/m²);Ventes d'appartements;Écoles;Collèges;Supermarchés;Épiceries et supérettes;Boulangeries;Médecins généralistes;Pharmacies;Crèches
-Peltre;57245;57;1790;Peltre;5;6;11;direct;2;Courcelles-sur-Nied (20 min), Novéant-sur-Moselle (20 min), Sanry-sur-Nied (20 min);;;;;3;1;0;0;1;3;0;3
-Ars-sur-Moselle;57130;57;4616;Ars-sur-Moselle;5;7;12;direct;5;Novéant-sur-Moselle (15 min);;;;;1;1;1;2;2;4;2;1
-Woippy;57140;57;14967;Woippy;5;8;13;direct;4;Maizières-lès-Metz (20 min);;;;;11;2;6;9;9;15;4;1
-Chesny;57245;57;553;Peltre;10;6;16;direct;2;Courcelles-sur-Nied (15 min), Sanry-sur-Nied (20 min);;;;;1;0;0;0;0;0;0;1
-Coin-lès-Cuvry;57420;57;824;Peltre;10;6;16;direct;2;Courcelles-sur-Nied (20 min), Novéant-sur-Moselle (20 min);;;;;1;0;0;0;0;0;0;0
-Courcelles-sur-Nied;57530;57;1194;Courcelles-sur-Nied;5;11;16;direct;2;Sanry-sur-Nied (10 min), Rémilly (15 min), Peltre (20 min);;;;;1;0;0;1;0;2;1;0
-Cuvry;57420;57;1096;Peltre;10;6;16;direct;2;Courcelles-sur-Nied (20 min), Novéant-sur-Moselle (20 min);;;;;1;0;0;0;1;2;0;1
-Fleury;57420;57;1276;Peltre;10;6;16;direct;2;Courcelles-sur-Nied (20 min);;;;;2;0;0;0;1;0;0;1
-Jury;57245;57;1408;Peltre;10;6;16;direct;2;Courcelles-sur-Nied (15 min), Sanry-sur-Nied (20 min);;;;;2;0;1;0;0;0;0;0
-Laquenexy;57530;57;1255;Courcelles-sur-Nied;5;11;16;direct;2;Sanry-sur-Nied (10 min), Peltre (20 min), Rémilly (20 min);;;;;1;0;0;0;1;0;0;0
-Pouilly;57420;57;963;Peltre;10;6;16;direct;2;Courcelles-sur-Nied (20 min), Novéant-sur-Moselle (20 min), Sanry-sur-Nied (20 min);;;;;0;0;0;0;0;0;0;0
-Pournoy-la-Chétive;57420;57;610;Peltre;10;6;16;direct;2;Courcelles-sur-Nied (20 min), Novéant-sur-Moselle (20 min);;;;;1;0;0;0;0;0;0;0
-Sorbey;57580;57;387;Courcelles-sur-Nied;5;11;16;direct;2;Sanry-sur-Nied (5 min), Rémilly (15 min), Peltre (20 min);;;;;1;0;0;0;0;0;0;0
-Ancy-Dornot;57130;57;1490;Ars-sur-Moselle;10;7;17;direct;5;Novéant-sur-Moselle (10 min), Pagny-sur-Moselle (20 min), Onville (20 min);;;;;1;0;0;0;0;1;0;0
-Hagondange;57300;57;9278;Hagondange;5;12;17;direct;9;Maizières-lès-Metz (15 min), Woippy (20 min), Uckange (15 min), Gandrange - Amnéville (15 min), Thionville (20 min), Rombas - Clouange (20 min);;;;;6;1;2;4;6;11;2;1
-Jouy-aux-Arches;57130;57;1430;Ars-sur-Moselle;10;7;17;direct;5;Novéant-sur-Moselle (10 min), Pagny-sur-Moselle (20 min);;;;;1;0;3;0;1;2;0;0
-Jussy;57130;57;466;Ars-sur-Moselle;10;7;17;direct;5;Peltre (20 min), Novéant-sur-Moselle (20 min);;;;;1;0;0;0;0;0;0;0
-Vaux;57130;57;792;Ars-sur-Moselle;10;7;17;direct;5;Peltre (20 min), Novéant-sur-Moselle (20 min);;;;;2;0;0;0;0;0;0;0
-Lorry-lès-Metz;57050;57;1720;Woippy;10;8;18;direct;4;;;;;;1;0;0;0;1;0;0;0
-Pagny-sur-Moselle;54530;54;3919;Pagny-sur-Moselle;5;13;18;direct;12;Novéant-sur-Moselle (15 min), Onville (15 min), Vandières (10 min);2057;139;1538;38;2;1;2;0;4;3;2;1
-Rémilly;57580;57;2070;Rémilly;5;13;18;direct;8;Courcelles-sur-Nied (15 min), Sanry-sur-Nied (15 min), Herny (15 min);;;;;1;1;1;1;2;9;1;1
-Voimhaut;57580;57;247;Rémilly;5;13;18;direct;8;Sanry-sur-Nied (15 min), Courcelles-sur-Nied (20 min), Herny (15 min);;;;;0;0;0;0;0;0;0;0
-Aube;57580;57;268;Sanry-sur-Nied;5;14;19;direct;2;Courcelles-sur-Nied (10 min), Rémilly (15 min);;;;;1;0;0;0;0;0;0;0
-Bayonville-sur-Mad;54890;54;331;Onville;5;14;19;direct;3;Pagny-sur-Moselle (15 min), Novéant-sur-Moselle (15 min);1132;18;;0;0;0;0;0;1;0;0;1
-Bazoncourt;57530;57;526;Sanry-sur-Nied;5;14;19;direct;2;Courcelles-sur-Nied (10 min), Rémilly (15 min), Herny (20 min);;;;;1;0;0;0;0;0;0;0
-Corny-sur-Moselle;57680;57;2168;Novéant-sur-Moselle;5;14;19;direct;5;Ars-sur-Moselle (15 min), Pagny-sur-Moselle (15 min), Peltre (20 min), Onville (20 min);;;;;2;0;0;0;3;1;0;1
-Lemud;57580;57;516;Sanry-sur-Nied;5;14;19;direct;2;Courcelles-sur-Nied (10 min), Rémilly (10 min), Herny (20 min);;;;;1;0;1;0;0;0;0;0
-Maizières-lès-Metz;57280;57;11580;Maizières-lès-Metz;5;14;19;direct;5;Hagondange (15 min), Woippy (20 min), Uckange (20 min), Gandrange - Amnéville (20 min), Rombas - Clouange (20 min);;;;;8;1;2;2;5;7;3;1
-Novéant-sur-Moselle;57680;57;1844;Novéant-sur-Moselle;5;14;19;direct;5;Ars-sur-Moselle (15 min), Pagny-sur-Moselle (15 min), Onville (15 min), Vandières (20 min);;;;;2;0;1;0;1;3;1;1
-Onville;54890;54;501;Onville;5;14;19;direct;3;Pagny-sur-Moselle (20 min), Novéant-sur-Moselle (20 min);1346;22;;0;0;0;0;0;2;0;0;0
-Sanry-sur-Nied;57530;57;426;Sanry-sur-Nied;5;14;19;direct;2;Courcelles-sur-Nied (10 min), Rémilly (15 min), Herny (20 min);;;;;1;0;0;0;1;0;0;0
-Vandelainville;54890;54;144;Onville;5;14;19;direct;3;Pagny-sur-Moselle (15 min), Novéant-sur-Moselle (15 min);2026;12;;0;1;0;0;0;0;0;0;0
-Ars-Laquenexy;57530;57;934;Courcelles-sur-Nied;10;11;21;direct;2;Peltre (15 min), Sanry-sur-Nied (15 min);;;;;1;0;0;0;1;0;0;1
-Augny;57685;57;2207;Peltre;15;6;21;direct;2;Novéant-sur-Moselle (15 min), Ars-sur-Moselle (20 min);;;;;1;0;0;1;4;4;1;3
-Chérisey;57420;57;280;Peltre;15;6;21;direct;2;Courcelles-sur-Nied (20 min), Rémilly (20 min), Sanry-sur-Nied (20 min);;;;;0;0;0;0;0;0;0;0
-Coin-sur-Seille;57420;57;338;Peltre;15;6;21;direct;2;Novéant-sur-Moselle (20 min);;;;;1;0;0;0;0;0;0;0
-Féy;57420;57;754;Peltre;15;6;21;direct;2;Novéant-sur-Moselle (15 min), Ars-sur-Moselle (20 min);;;;;0;0;0;0;0;0;0;1
-Liéhon;57420;57;130;Peltre;15;6;21;direct;2;Sanry-sur-Nied (15 min), Courcelles-sur-Nied (20 min), Rémilly (20 min);;;;;0;0;0;0;0;0;0;0
-Marieulles;57420;57;700;Peltre;15;6;21;direct;2;Novéant-sur-Moselle (15 min);;;;;1;0;0;0;0;0;0;0
-Marly;57155;57;10286;Peltre;15;6;21;direct;2;Novéant-sur-Moselle (20 min);;;;;4;2;6;3;6;15;2;5
-Mécleuves;57245;57;1196;Courcelles-sur-Nied;10;11;21;direct;2;Peltre (15 min), Sanry-sur-Nied (15 min);;;;;2;0;0;0;0;0;0;0
-Orny;57420;57;448;Peltre;15;6;21;direct;2;Courcelles-sur-Nied (15 min), Sanry-sur-Nied (20 min);;;;;1;0;0;0;0;0;0;0
-Pontoy;57420;57;613;Courcelles-sur-Nied;10;11;21;direct;2;Peltre (15 min), Sanry-sur-Nied (10 min), Rémilly (20 min);;;;;0;0;0;0;0;0;0;0
-Pournoy-la-Grasse;57420;57;767;Peltre;15;6;21;direct;2;Courcelles-sur-Nied (20 min), Sanry-sur-Nied (20 min);;;;;1;0;0;0;0;0;0;1
-Silly-en-Saulnois;57420;57;35;Peltre;15;6;21;direct;2;Rémilly (15 min), Sanry-sur-Nied (15 min), Courcelles-sur-Nied (20 min), Herny (20 min);;;;;0;0;0;0;0;0;0;0
-Verny;57420;57;2056;Peltre;15;6;21;direct;2;;;;;;1;1;1;1;3;5;1;2
-Amnéville;57360;57;10875;Hagondange;10;12;22;direct;9;Gandrange - Amnéville (5 min), Rombas - Clouange (10 min), Maizières-lès-Metz (20 min), Uckange (20 min);;;;;7;1;3;1;6;12;2;1
-Ay-sur-Moselle;57300;57;1601;Hagondange;10;12;22;direct;9;Maizières-lès-Metz (15 min), Woippy (20 min), Uckange (15 min), Thionville (20 min), Gandrange - Amnéville (20 min);;;;;1;0;0;0;2;1;0;0
-Gravelotte;57130;57;817;Ars-sur-Moselle;15;7;22;direct;5;Novéant-sur-Moselle (20 min), Auboué (20 min);;;;;1;0;0;0;2;0;0;0
-Mondelange;57300;57;5699;Hagondange;10;12;22;direct;9;Maizières-lès-Metz (15 min), Woippy (20 min), Uckange (15 min), Gandrange - Amnéville (10 min), Thionville (15 min), Rombas - Clouange (15 min);;;;;2;0;3;0;3;3;2;1
-Moulins-lès-Metz;57160;57;5265;Ars-sur-Moselle;15;7;22;direct;5;Peltre (20 min), Woippy (20 min), Maizières-lès-Metz (20 min), Novéant-sur-Moselle (20 min);;;;;5;2;3;4;7;12;1;3
-Rozérieulles;57160;57;1334;Ars-sur-Moselle;15;7;22;direct;5;;;;;;1;0;0;0;3;3;1;0
-Sainte-Ruffine;57130;57;623;Ars-sur-Moselle;15;7;22;direct;5;Peltre (20 min), Woippy (20 min), Maizières-lès-Metz (20 min);;;;;2;0;1;0;0;1;0;0
-Scy-Chazelles;57160;57;2753;Ars-sur-Moselle;15;7;22;direct;5;Peltre (20 min), Woippy (20 min);;;;;1;0;0;1;2;2;0;1
-Talange;57525;57;8120;Hagondange;10;12;22;direct;9;Maizières-lès-Metz (10 min), Woippy (20 min), Uckange (15 min), Thionville (20 min), Gandrange - Amnéville (20 min), Rombas - Clouange (20 min);;;;;6;1;4;3;9;12;2;3
-Uckange;57270;57;7021;Uckange;5;17;22;direct;9;Hagondange (15 min), Maizières-lès-Metz (15 min), Thionville (15 min), Gandrange - Amnéville (20 min), Rombas - Clouange (20 min);;;;;5;1;1;4;2;6;2;1
-Adaincourt;57580;57;135;Rémilly;10;13;23;direct;8;Sanry-sur-Nied (20 min), Herny (15 min);;;;;0;0;0;0;0;0;0;0
-Ancerville;57580;57;300;Rémilly;10;13;23;direct;8;Sanry-sur-Nied (10 min), Courcelles-sur-Nied (15 min), Herny (15 min);;;;;1;0;0;0;1;0;0;0
-Arnaville;54530;54;556;Pagny-sur-Moselle;10;13;23;direct;12;Novéant-sur-Moselle (10 min), Onville (10 min), Ars-sur-Moselle (20 min), Vandières (20 min);1538;44;;0;1;0;0;0;0;0;0;0
-Béchy;57580;57;615;Rémilly;10;13;23;direct;8;Courcelles-sur-Nied (20 min), Sanry-sur-Nied (20 min), Herny (15 min);;;;;1;0;0;0;0;0;0;0
-Chanville;57580;57;147;Rémilly;10;13;23;direct;8;Courcelles-sur-Nied (15 min), Sanry-sur-Nied (15 min), Herny (15 min);;;;;0;0;0;0;0;0;0;0
-Han-sur-Nied;57580;57;249;Rémilly;10;13;23;direct;8;Courcelles-sur-Nied (20 min), Sanry-sur-Nied (20 min), Herny (10 min);;;;;1;0;0;0;0;0;0;0
-La Maxe;57140;57;1056;Woippy;15;8;23;direct;4;Peltre (20 min), Maizières-lès-Metz (15 min), Hagondange (20 min), Uckange (20 min);;;;;1;0;0;0;0;0;0;0
-Le Ban-Saint-Martin;57050;57;4684;Woippy;15;8;23;direct;4;Ars-sur-Moselle (20 min), Hagondange (20 min), Maizières-lès-Metz (20 min);;;;;2;1;0;3;3;7;1;0
-Lessy;57160;57;794;Woippy;15;8;23;direct;4;Ars-sur-Moselle (20 min);;;;;1;0;0;0;0;1;0;0
-Norroy-le-Veneur;57140;57;993;Woippy;15;8;23;direct;4;Maizières-lès-Metz (20 min), Homécourt (20 min), Auboué (20 min), Hatrize (20 min);;;;;2;0;0;0;0;0;0;1
-Plappeville;57050;57;2027;Woippy;15;8;23;direct;4;;;;;;2;0;0;0;0;0;0;1
-Plesnois;57140;57;772;Woippy;15;8;23;direct;4;Maizières-lès-Metz (20 min), Hatrize (20 min);;;;;2;0;0;0;0;0;0;0
-Prény;54530;54;374;Pagny-sur-Moselle;10;13;23;direct;12;Novéant-sur-Moselle (20 min), Onville (20 min), Vandières (15 min);1487;24;;3;0;0;0;0;0;0;0;0
-Saint-Epvre;57580;57;177;Rémilly;10;13;23;direct;8;Sanry-sur-Nied (20 min), Herny (15 min);;;;;0;0;0;0;0;0;0;0
-Saulny;57140;57;1590;Woippy;15;8;23;direct;4;Maizières-lès-Metz (20 min), Homécourt (20 min), Auboué (20 min), Hatrize (20 min);;;;;2;0;0;0;0;0;0;0
-Vandières;54121;54;934;Pagny-sur-Moselle;10;13;23;direct;12;Vandières (5 min), Pont-à-Mousson (15 min), Novéant-sur-Moselle (20 min);1873;53;1092;11;1;0;0;0;0;0;0;0
-Vittoncourt;57580;57;390;Rémilly;10;13;23;direct;8;Courcelles-sur-Nied (20 min), Sanry-sur-Nied (20 min), Herny (15 min);;;;;1;0;0;0;0;0;0;0
-Argancy;57640;57;1381;Maizières-lès-Metz;10;14;24;direct;5;Woippy (15 min), Hagondange (15 min), Peltre (20 min), Uckange (20 min), Gandrange - Amnéville (20 min), Rombas - Clouange (20 min), Hatrize (20 min);;;;;3;0;0;0;1;2;0;0
-Arry;57680;57;517;Novéant-sur-Moselle;10;14;24;direct;5;Ars-sur-Moselle (20 min), Pagny-sur-Moselle (20 min), Onville (20 min), Pont-à-Mousson (20 min);;;;;0;0;0;0;0;0;0;0
-Beux;57580;57;296;Sanry-sur-Nied;10;14;24;direct;2;Courcelles-sur-Nied (15 min), Rémilly (15 min), Peltre (20 min);;;;;0;0;0;0;0;0;0;0
-Champey-sur-Moselle;54700;54;315;Novéant-sur-Moselle;10;14;24;direct;5;Ars-sur-Moselle (20 min), Pont-à-Mousson (15 min), Vandières (20 min);1707;19;;2;1;0;0;0;0;0;0;0
-Gorze;57680;57;1120;Onville;10;14;24;direct;3;Ars-sur-Moselle (15 min), Novéant-sur-Moselle (15 min), Pagny-sur-Moselle (20 min);;;;;1;0;0;1;3;1;0;1
-Hauconcourt;57280;57;579;Maizières-lès-Metz;10;14;24;direct;5;Woippy (15 min), Hagondange (15 min), Uckange (15 min), Thionville (20 min), Gandrange - Amnéville (20 min);;;;;1;0;1;1;3;0;0;1
-Maizeroy;57530;57;410;Sanry-sur-Nied;10;14;24;direct;2;Courcelles-sur-Nied (15 min), Rémilly (20 min), Herny (20 min);;;;;0;0;0;0;0;0;0;0
-Pange;57530;57;869;Sanry-sur-Nied;10;14;24;direct;2;Courcelles-sur-Nied (15 min), Rémilly (20 min);;;;;2;0;0;0;0;0;0;0
-Rembercourt-sur-Mad;54470;54;164;Onville;10;14;24;direct;3;;907;15;;0;0;0;0;0;0;0;0;0
-Villecey-sur-Mad;54890;54;344;Onville;10;14;24;direct;3;Pagny-sur-Moselle (20 min), Novéant-sur-Moselle (20 min);1070;27;;0;0;0;0;0;0;0;0;0
-Vittonville;54700;54;126;Novéant-sur-Moselle;10;14;24;direct;5;Ars-sur-Moselle (20 min), Pont-à-Mousson (20 min), Vandières (20 min);1345;5;;0;0;0;0;0;0;0;0;0
-Waville;54890;54;433;Onville;10;14;24;direct;3;Novéant-sur-Moselle (20 min);1848;25;;4;1;0;0;0;0;0;0;0
-Maidières;54700;54;1492;Pont-à-Mousson;5;20;25;direct;12;Vandières (15 min), Dieulouard (20 min), Belleville (20 min), Marbache (20 min);1816;83;1713;49;2;0;0;0;0;1;1;0
-Pont-à-Mousson;54700;54;14190;Pont-à-Mousson;5;20;25;direct;12;Vandières (15 min), Belleville (15 min), Dieulouard (20 min), Marbache (15 min), Pompey (20 min);1918;433;1352;460;11;2;6;10;11;22;6;4
-Bouxières-sous-Froidmont;54700;54;430;Peltre;20;6;26;direct;2;Pont-à-Mousson (15 min), Novéant-sur-Moselle (20 min), Vandières (20 min), Dieulouard (20 min), Belleville (20 min), Marbache (20 min);2242;22;;0;1;0;0;0;0;0;0;0
-Charly-Oradour;57640;57;810;Peltre;20;6;26;direct;2;Woippy (20 min), Hagondange (20 min), Maizières-lès-Metz (20 min);;;;;1;0;0;0;0;0;0;0
-Cheminot;57420;57;833;Peltre;20;6;26;direct;2;Pont-à-Mousson (20 min), Dieulouard (20 min), Belleville (20 min), Marbache (20 min);;;;;1;0;0;0;0;2;0;0
-Chieulles;57070;57;408;Peltre;20;6;26;direct;2;Maizières-lès-Metz (15 min), Woippy (20 min), Hagondange (20 min);;;;;0;0;0;0;0;0;0;0
-Coincy;57530;57;334;Courcelles-sur-Nied;15;11;26;direct;2;Peltre (20 min), Sanry-sur-Nied (20 min);;;;;0;0;0;1;0;0;0;0
-Colligny-Maizery;57530;57;564;Courcelles-sur-Nied;15;11;26;direct;2;Sanry-sur-Nied (15 min);;;;;0;0;0;0;0;0;0;0
-Goin;57420;57;356;Peltre;20;6;26;direct;2;;;;;;2;0;0;0;0;0;0;0
-Lesménils;54700;54;506;Peltre;20;6;26;direct;2;Pont-à-Mousson (15 min), Vandières (20 min), Belleville (15 min), Dieulouard (20 min), Marbache (15 min), Pompey (20 min);1955;16;;0;1;0;0;0;0;0;0;1
-Lorry-Mardigny;57420;57;683;Peltre;20;6;26;direct;2;Novéant-sur-Moselle (15 min);;;;;0;0;0;0;1;0;0;0
-Malroy;57640;57;353;Peltre;20;6;26;direct;2;Maizières-lès-Metz (15 min), Woippy (20 min), Hagondange (20 min), Uckange (20 min), Rombas - Clouange (20 min);;;;;0;0;0;0;0;0;0;0
-Marsilly;57530;57;582;Courcelles-sur-Nied;15;11;26;direct;2;Peltre (20 min), Sanry-sur-Nied (15 min);;;;;0;0;0;0;0;0;0;0
-Mey;57070;57;309;Peltre;20;6;26;direct;2;Woippy (20 min), Maizières-lès-Metz (20 min);;;;;0;0;0;0;0;0;0;0
-Montigny-lès-Metz;57950;57;21718;Peltre;20;6;26;direct;2;Ars-sur-Moselle (20 min);;;;;9;1;3;8;9;23;6;6
-Noisseville;57645;57;1109;Peltre;20;6;26;direct;2;Courcelles-sur-Nied (20 min), Maizières-lès-Metz (20 min);;;;;2;0;0;0;1;3;1;0
-Nouilly;57645;57;719;Peltre;20;6;26;direct;2;Maizières-lès-Metz (20 min);;;;;0;0;0;0;0;0;0;0
-Ogy-Montoy-Flanville;57530;57;1806;Peltre;20;6;26;direct;2;Courcelles-sur-Nied (20 min), Maizières-lès-Metz (20 min), Sanry-sur-Nied (20 min);;;;;1;0;0;0;1;2;0;1
-Pommérieux;57420;57;755;Peltre;20;6;26;direct;2;;;;;;1;0;0;0;0;0;0;0
-Saint-Julien-lès-Metz;57070;57;3554;Peltre;20;6;26;direct;2;Woippy (20 min), Hagondange (20 min), Maizières-lès-Metz (20 min);;;;;1;0;2;1;2;3;1;0
-Secourt;57420;57;201;Peltre;20;6;26;direct;2;Rémilly (20 min), Sanry-sur-Nied (20 min);;;;;1;0;0;0;0;0;0;0
-Sillegny;57420;57;657;Peltre;20;6;26;direct;2;Novéant-sur-Moselle (20 min);;;;;2;0;0;0;0;0;0;0
-Solgne;57420;57;1133;Peltre;20;6;26;direct;2;Courcelles-sur-Nied (20 min), Rémilly (20 min), Sanry-sur-Nied (20 min);;;;;1;0;0;0;1;2;1;0
-Vantoux;57070;57;823;Peltre;20;6;26;direct;2;Woippy (20 min), Maizières-lès-Metz (20 min);;;;;1;0;0;0;1;0;0;0
-Vany;57070;57;478;Peltre;20;6;26;direct;2;Woippy (20 min), Maizières-lès-Metz (20 min);;;;;1;0;0;0;0;0;0;1
-Vigny;57420;57;389;Peltre;20;6;26;direct;2;Rémilly (20 min), Sanry-sur-Nied (20 min);;;;;1;0;0;0;1;0;0;0
-Villers-Stoncourt;57530;57;225;Courcelles-sur-Nied;15;11;26;direct;2;Rémilly (15 min), Sanry-sur-Nied (15 min), Herny (20 min);;;;;1;0;0;0;0;0;0;0
-Bertrange;57310;57;2941;Uckange;10;17;27;direct;9;Hagondange (20 min), Maizières-lès-Metz (20 min), Thionville (15 min), Gandrange - Amnéville (20 min), Rombas - Clouange (20 min);;;;;1;0;1;0;1;2;0;1
-Bousse;57310;57;3236;Hagondange;15;12;27;direct;9;Maizières-lès-Metz (15 min), Woippy (20 min), Uckange (15 min), Thionville (15 min), Gandrange - Amnéville (15 min), Rombas - Clouange (20 min);;;;;1;0;1;0;2;4;1;2
-Châtel-Saint-Germain;57160;57;1880;Ars-sur-Moselle;20;7;27;direct;5;Woippy (20 min);;;;;2;0;0;0;1;1;0;1
-Doncourt-lès-Conflans;54800;54;1110;Ars-sur-Moselle;20;7;27;direct;5;Conflans - Jarny (15 min), Homécourt (20 min), Auboué (15 min), Hatrize (15 min), Valleroy - Moineville (20 min);2141;41;;4;2;0;0;0;1;0;0;0
-Ennery;57365;57;2322;Hagondange;15;12;27;direct;9;Maizières-lès-Metz (15 min), Woippy (20 min), Uckange (20 min);;;;;1;0;2;0;4;3;1;2
-Guénange;57310;57;8083;Uckange;10;17;27;direct;9;Hagondange (20 min), Maizières-lès-Metz (20 min), Thionville (15 min), Gandrange - Amnéville (20 min), Rombas - Clouange (20 min);;;;;3;1;3;0;3;4;2;2
-Longeville-lès-Metz;57050;57;4102;Ars-sur-Moselle;20;7;27;direct;5;Woippy (20 min), Maizières-lès-Metz (20 min);;;;;2;0;1;2;3;4;1;0
-Rezonville-Vionville;57130;57;517;Ars-sur-Moselle;20;7;27;direct;5;Novéant-sur-Moselle (20 min), Onville (20 min);;;;;1;0;0;0;0;0;0;0
-Richemont;57270;57;2175;Uckange;10;17;27;direct;9;Hagondange (15 min), Maizières-lès-Metz (15 min), Rombas - Clouange (15 min), Thionville (20 min), Gandrange - Amnéville (20 min);;;;;2;0;0;0;0;0;1;1
-Saint-Ail;54580;54;465;Ars-sur-Moselle;20;7;27;direct;5;Homécourt (15 min), Jœuf (20 min), Auboué (15 min), Valleroy - Moineville (15 min), Hatrize (15 min);2395;16;;0;0;0;0;0;0;0;0;0
-Saint-Marcel;54800;54;150;Ars-sur-Moselle;20;7;27;direct;5;Conflans - Jarny (20 min), Auboué (20 min), Hatrize (20 min);2280;5;;4;0;0;0;0;0;0;0;0
-Trémery;57300;57;965;Hagondange;15;12;27;direct;9;Maizières-lès-Metz (15 min), Uckange (15 min), Thionville (20 min), Gandrange - Amnéville (20 min);;;;;2;0;0;0;3;0;0;1
-Vernéville;57130;57;715;Ars-sur-Moselle;20;7;27;direct;5;Homécourt (20 min), Conflans - Jarny (20 min), Auboué (20 min), Valleroy - Moineville (20 min), Hatrize (20 min);;;;;1;0;0;0;0;0;0;0
-Amanvillers;57865;57;2188;Woippy;20;8;28;direct;4;Auboué (20 min);;;;;1;0;2;0;1;2;1;1
-Arriance;57580;57;213;Rémilly;15;13;28;direct;8;Courcelles-sur-Nied (20 min), Sanry-sur-Nied (20 min), Herny (5 min), Faulquemont (20 min), Teting-sur-Nied (20 min);;;;;1;0;0;0;0;0;0;0
-Baudrecourt;57580;57;173;Rémilly;15;13;28;direct;8;Herny (15 min);;;;;0;0;0;0;0;0;0;0
-Bronvaux;57535;57;503;Woippy;20;8;28;direct;4;Maizières-lès-Metz (20 min), Rombas - Clouange (20 min), Jœuf (20 min), Homécourt (20 min), Auboué (20 min), Hatrize (20 min);;;;;2;0;0;0;0;0;0;0
-Buchy;57420;57;101;Rémilly;15;13;28;direct;8;Peltre (20 min), Sanry-sur-Nied (15 min), Courcelles-sur-Nied (20 min), Herny (20 min);;;;;1;0;0;0;0;0;0;0
-Flocourt;57580;57;135;Rémilly;15;13;28;direct;8;Sanry-sur-Nied (20 min), Herny (15 min);;;;;0;0;0;0;0;0;0;0
-Fèves;57280;57;1193;Woippy;20;8;28;direct;4;Maizières-lès-Metz (20 min), Rombas - Clouange (20 min), Homécourt (20 min), Auboué (20 min), Hatrize (20 min);;;;;2;0;0;0;1;0;0;0
-Herny;57580;57;515;Rémilly;15;13;28;direct;8;Sanry-sur-Nied (20 min), Herny (5 min), Faulquemont (20 min), Teting-sur-Nied (20 min);;;;;2;0;0;0;0;0;0;0
-Lucy;57590;57;224;Rémilly;15;13;28;direct;8;Herny (20 min);;;;;0;0;0;0;0;0;0;0
-Luppy;57580;57;595;Rémilly;15;13;28;direct;8;Peltre (20 min), Sanry-sur-Nied (15 min), Courcelles-sur-Nied (20 min), Herny (20 min);;;;;1;0;0;0;0;0;0;0
-Morville-sur-Nied;57590;57;121;Rémilly;15;13;28;direct;8;Herny (20 min);;;;;0;0;0;0;0;0;0;0
-Norroy-lès-Pont-à-Mousson;54700;54;1149;Pagny-sur-Moselle;15;13;28;direct;12;Vandières (10 min), Pont-à-Mousson (15 min);2044;54;1383;10;1;0;0;0;1;0;0;0
-Saint-Privat-la-Montagne;57855;57;1878;Woippy;20;8;28;direct;4;Maizières-lès-Metz (20 min), Rombas - Clouange (20 min), Jœuf (20 min), Homécourt (20 min), Auboué (20 min), Valleroy - Moineville (20 min), Hatrize (20 min);;;;;1;0;0;1;1;4;0;0
-Thimonville;57580;57;133;Rémilly;15;13;28;direct;8;;;;;;0;0;0;0;0;0;0;0
-Thionville;57100;57;42658;Thionville;5;23;28;direct;9;Uckange (15 min), Hagondange (20 min), Maizières-lès-Metz (20 min), Hettange-Grande (20 min);;;;;21;5;14;12;29;43;12;16
-Tragny;57580;57;87;Rémilly;15;13;28;direct;8;Herny (20 min);;;;;0;0;0;0;1;0;0;0
-Vatimont;57580;57;306;Rémilly;15;13;28;direct;8;Sanry-sur-Nied (20 min), Herny (10 min);;;;;0;0;0;0;0;0;0;0
-Villers-sous-Prény;54700;54;332;Pagny-sur-Moselle;15;13;28;direct;12;Vandières (10 min), Pont-à-Mousson (20 min);1280;19;;2;0;0;0;0;0;0;0;0
-Antilly;57640;57;198;Maizières-lès-Metz;15;14;29;direct;5;Woippy (20 min), Hagondange (20 min), Uckange (20 min);;;;;0;0;0;0;0;0;0;0
-Chailly-lès-Ennery;57365;57;394;Maizières-lès-Metz;15;14;29;direct;5;Woippy (20 min), Hagondange (20 min), Uckange (20 min);;;;;1;0;0;0;0;0;0;0
-Chambley-Bussières;54890;54;729;Onville;15;14;29;direct;3;;1700;47;;1;1;0;0;0;2;0;0;0
-Charey;54470;54;88;Onville;15;14;29;direct;3;;1381;6;;0;0;0;0;0;0;0;0;0
-Faulquemont;57380;57;5109;Faulquemont;5;24;29;direct;7;Teting-sur-Nied (15 min), Herny (20 min);;;;;4;2;3;1;4;3;2;1
-Jaulny;54470;54;220;Onville;15;14;29;direct;3;Pagny-sur-Moselle (20 min);937;16;;0;0;0;0;0;0;0;0;0
-Marange-Silvange;57535;57;6539;Maizières-lès-Metz;15;14;29;direct;5;Woippy (20 min), Hagondange (20 min), Uckange (20 min), Rombas - Clouange (15 min), Gandrange - Amnéville (20 min), Jœuf (20 min), Homécourt (20 min), Auboué (20 min), Hatrize (20 min);;;;;4;1;1;1;4;6;1;4
-Mars-la-Tour;54800;54;875;Onville;15;14;29;direct;3;Conflans - Jarny (20 min);1633;42;;1;1;0;0;0;1;1;1;0
-Morhange;57340;57;3308;Morhange;5;24;29;direct;4;Bénestroff (20 min);;;;;3;1;3;0;3;5;2;1
-Pierrevillers;57120;57;1443;Maizières-lès-Metz;15;14;29;direct;5;Woippy (20 min), Hagondange (20 min), Rombas - Clouange (15 min), Gandrange - Amnéville (20 min), Jœuf (20 min), Homécourt (20 min), Auboué (20 min), Valleroy - Moineville (20 min), Hatrize (20 min);;;;;2;0;0;0;1;4;0;0
-Puxieux;54800;54;221;Onville;15;14;29;direct;3;;1697;12;;0;1;0;0;0;0;0;0;0
-Racrange;57340;57;621;Morhange;5;24;29;direct;4;Bénestroff (20 min);;;;;0;0;0;0;0;0;0;0
-Saint-Julien-lès-Gorze;54470;54;162;Onville;15;14;29;direct;3;;969;14;;0;1;0;0;0;0;0;0;0
-Semécourt;57280;57;1024;Maizières-lès-Metz;15;14;29;direct;5;Woippy (20 min), Hagondange (20 min), Uckange (20 min), Rombas - Clouange (15 min), Homécourt (20 min), Auboué (20 min), Hatrize (20 min);;;;;1;0;2;0;1;0;1;0
-Servigny-lès-Raville;57530;57;476;Sanry-sur-Nied;15;14;29;direct;2;Courcelles-sur-Nied (20 min), Rémilly (20 min), Herny (20 min);;;;;0;0;0;0;0;0;0;0
-Tronville;54800;54;200;Onville;15;14;29;direct;3;;1572;10;;0;1;0;0;0;0;0;0;0
-Atton;54700;54;897;Pont-à-Mousson;10;20;30;direct;12;Peltre (20 min), Dieulouard (10 min), Vandières (20 min), Belleville (15 min), Marbache (15 min), Pompey (20 min), Frouard (20 min), Champigneulles (20 min);1831;32;;2;1;0;0;0;0;1;0;1
-Blénod-lès-Pont-à-Mousson;54700;54;4659;Pont-à-Mousson;10;20;30;direct;12;Dieulouard (10 min), Vandières (20 min), Belleville (20 min);1930;164;1134;34;2;1;1;1;4;6;2;1
-Jezainville;54700;54;1051;Pont-à-Mousson;10;20;30;direct;12;Dieulouard (15 min);1958;55;1520;7;1;0;0;0;0;0;0;0
-Montauville;54700;54;1097;Pont-à-Mousson;10;20;30;direct;12;Vandières (20 min);1693;56;;3;1;0;0;0;1;0;0;0
-Clouange;57185;57;3824;Rombas - Clouange;5;26;31;direct;5;Gandrange - Amnéville (10 min), Hagondange (20 min), Maizières-lès-Metz (20 min), Uckange (20 min), Moyeuvre-Grande (15 min), Jœuf (20 min);;;;;4;0;3;1;10;3;1;1
-Courcelles-Chaussy;57530;57;3006;Courcelles-sur-Nied;20;11;31;direct;2;Sanry-sur-Nied (20 min);;;;;2;0;2;0;3;6;1;1
-Glatigny;57530;57;256;Courcelles-sur-Nied;20;11;31;direct;2;;;;;;0;0;0;0;0;0;0;0
-Hayes;57530;57;251;Courcelles-sur-Nied;20;11;31;direct;2;;;;;;0;0;0;0;0;0;0;0
-Les Étangs;57530;57;421;Courcelles-sur-Nied;20;11;31;direct;2;;;;;;0;0;0;0;0;0;0;0
-Raville;57530;57;330;Courcelles-sur-Nied;20;11;31;direct;2;Sanry-sur-Nied (20 min), Faulquemont (20 min);;;;;1;0;0;0;0;0;0;1
-Retonfey;57645;57;1327;Courcelles-sur-Nied;20;11;31;direct;2;Sanry-sur-Nied (20 min);;;;;2;0;0;0;0;1;0;0
-Rombas;57120;57;9371;Rombas - Clouange;5;26;31;direct;5;Gandrange - Amnéville (10 min), Hagondange (20 min), Maizières-lès-Metz (20 min), Uckange (20 min), Moyeuvre-Grande (20 min), Jœuf (20 min), Homécourt (20 min), Auboué (20 min);;;;;7;1;2;2;5;6;3;1
-Sainte-Barbe;57640;57;786;Courcelles-sur-Nied;20;11;31;direct;2;;;;;;2;0;0;0;0;0;0;0
-Silly-sur-Nied;57530;57;719;Courcelles-sur-Nied;20;11;31;direct;2;Sanry-sur-Nied (20 min);;;;;1;0;0;0;0;0;0;1
-Fameck;57290;57;14788;Uckange;15;17;32;direct;9;Hagondange (20 min), Maizières-lès-Metz (20 min), Rombas - Clouange (15 min), Thionville (20 min), Gandrange - Amnéville (20 min);;;;;12;1;4;2;7;10;3;3
-Florange;57190;57;12035;Uckange;15;17;32;direct;9;Thionville (20 min), Hettange-Grande (20 min);;;;;5;1;1;3;6;7;3;3
-Flévy;57365;57;602;Hagondange;20;12;32;direct;9;Maizières-lès-Metz (20 min), Uckange (20 min);;;;;1;0;0;0;0;0;0;0
-Gandrange;57175;57;3031;Uckange;15;17;32;direct;9;Rombas - Clouange (10 min), Hagondange (20 min), Maizières-lès-Metz (20 min), Gandrange - Amnéville (15 min);;;;;2;0;0;0;2;2;0;0
-Rurange-lès-Thionville;57310;57;2327;Hagondange;20;12;32;direct;9;Maizières-lès-Metz (20 min), Uckange (20 min), Thionville (20 min), Gandrange - Amnéville (20 min);;;;;2;0;0;0;1;0;0;0
-Serémange-Erzange;57290;57;4251;Uckange;15;17;32;direct;9;Hagondange (20 min), Maizières-lès-Metz (20 min), Thionville (20 min), Rombas - Clouange (20 min);;;;;1;0;1;0;2;3;1;1
-Stuckange;57970;57;1515;Uckange;15;17;32;direct;9;Hagondange (20 min), Maizières-lès-Metz (20 min), Thionville (15 min);;;;;1;0;0;0;1;1;0;2
-Terville;57180;57;7801;Uckange;15;17;32;direct;9;Thionville (15 min), Hettange-Grande (20 min);;;;;2;0;5;1;5;4;2;4
-Arraincourt;57380;57;126;Rémilly;20;13;33;direct;8;Faulquemont (20 min), Morhange (20 min), Herny (15 min), Teting-sur-Nied (20 min);;;;;0;0;0;0;0;0;0;0
-Bacourt;57590;57;114;Rémilly;20;13;33;direct;8;Herny (20 min);;;;;0;0;0;0;0;0;0;0
-Brulange;57340;57;99;Rémilly;20;13;33;direct;8;Faulquemont (20 min), Morhange (20 min), Herny (15 min), Teting-sur-Nied (20 min);;;;;0;0;0;0;0;0;0;0
-Chenois;57580;57;79;Rémilly;20;13;33;direct;8;Herny (15 min);;;;;0;0;0;0;0;0;0;0
-Frémery;57590;57;87;Rémilly;20;13;33;direct;8;;;;;;0;0;0;0;0;0;0;0
-Guinglange;57690;57;322;Rémilly;20;13;33;direct;8;Faulquemont (15 min), Herny (15 min), Teting-sur-Nied (20 min);;;;;1;0;0;0;0;0;0;0
-Hannocourt;57590;57;15;Rémilly;20;13;33;direct;8;;;;;;0;0;0;0;0;0;0;0
-Holacourt;57380;57;87;Rémilly;20;13;33;direct;8;Faulquemont (20 min), Herny (10 min);;;;;0;0;0;0;1;0;0;0
-Hémilly;57690;57;136;Rémilly;20;13;33;direct;8;Sanry-sur-Nied (20 min), Faulquemont (20 min), Herny (15 min);;;;;1;0;0;0;0;0;0;0
-Illange;57970;57;1770;Thionville;10;23;33;direct;9;Uckange (15 min), Hagondange (20 min), Maizières-lès-Metz (20 min), Gandrange - Amnéville (20 min);;;;;1;0;0;0;1;0;1;0
-Juville;57590;57;146;Rémilly;20;13;33;direct;8;;;;;;0;0;0;0;0;0;0;0
-Lesse;57580;57;206;Rémilly;20;13;33;direct;8;Faulquemont (20 min), Herny (15 min);;;;;1;0;0;0;0;0;0;0
-Manom;57100;57;3137;Thionville;10;23;33;direct;9;Hettange-Grande (15 min);;;;;1;0;1;0;2;2;1;1
-Many;57380;57;257;Rémilly;20;13;33;direct;8;Sanry-sur-Nied (20 min), Faulquemont (15 min), Herny (10 min), Teting-sur-Nied (15 min);;;;;1;0;0;0;0;0;0;0
-Moncheux;57420;57;146;Rémilly;20;13;33;direct;8;;;;;;0;0;0;0;0;0;0;0
-Sailly-Achâtel;57420;57;324;Rémilly;20;13;33;direct;8;Sanry-sur-Nied (20 min);;;;;0;0;0;0;0;0;0;0
-Thiaucourt-Regniéville;54470;54;1120;Pagny-sur-Moselle;20;13;33;direct;12;Onville (20 min);1142;79;814;7;1;1;1;0;1;4;1;0
-Vilcey-sur-Trey;54700;54;145;Pagny-sur-Moselle;20;13;33;direct;12;Vandières (15 min);635;8;;1;0;0;0;0;0;0;0;0
-Viéville-en-Haye;54470;54;141;Pagny-sur-Moselle;20;13;33;direct;12;Vandières (20 min);1209;8;;0;0;0;0;0;1;0;0;0
-Yutz;57970;57;17391;Thionville;10;23;33;direct;9;Uckange (20 min);;;;;11;1;6;6;11;26;4;8
-Adelange;57380;57;222;Faulquemont;10;24;34;direct;7;Teting-sur-Nied (10 min), Morhange (20 min), Herny (20 min);;;;;1;0;0;0;0;0;0;0
-Baronville;57340;57;369;Morhange;10;24;34;direct;4;Faulquemont (20 min), Teting-sur-Nied (20 min), Herny (20 min);;;;;2;0;1;0;0;0;0;0
-Bermering;57340;57;199;Morhange;10;24;34;direct;4;Bénestroff (10 min);;;;;1;0;0;0;0;0;0;0
-Bettelainville;57640;57;626;Maizières-lès-Metz;20;14;34;direct;5;;;;;;1;0;0;0;0;0;0;0
-Bionville-sur-Nied;57220;57;393;Sanry-sur-Nied;20;14;34;direct;2;Faulquemont (20 min);;;;;0;0;0;0;0;0;0;0
-Bérig-Vintrange;57660;57;210;Morhange;10;24;34;direct;4;Bénestroff (20 min);;;;;0;0;0;0;0;0;0;0
-Créhange;57690;57;3691;Faulquemont;10;24;34;direct;7;Teting-sur-Nied (20 min);;;;;5;0;1;1;2;3;1;0
-Dampvitoux;54470;54;55;Onville;20;14;34;direct;3;;;;;;0;0;0;0;0;0;0;0
-Dommartin-la-Chaussée;54470;54;29;Onville;20;14;34;direct;3;;;;;;0;0;0;0;0;0;0;0
-Elvange;57690;57;419;Faulquemont;10;24;34;direct;7;Teting-sur-Nied (20 min), Herny (20 min);;;;;0;0;0;0;0;0;0;0
-Flétrange;57690;57;875;Faulquemont;10;24;34;direct;7;Teting-sur-Nied (20 min);;;;;0;0;0;0;0;0;0;0
-Fouligny;57220;57;192;Sanry-sur-Nied;20;14;34;direct;2;Faulquemont (15 min), Herny (20 min);;;;;0;0;0;0;1;0;0;0
-Hagéville;54470;54;111;Onville;20;14;34;direct;3;;;;;;0;0;0;0;1;0;0;0
-Harprich;57340;57;183;Morhange;10;24;34;direct;4;Faulquemont (20 min), Bénestroff (20 min), Teting-sur-Nied (20 min);;;;;0;0;0;0;0;0;0;0
-Mainvillers;57380;57;318;Faulquemont;10;24;34;direct;7;Rémilly (20 min), Teting-sur-Nied (15 min), Herny (15 min);;;;;1;0;0;0;0;0;0;0
-Pontpierre;57380;57;735;Faulquemont;10;24;34;direct;7;Teting-sur-Nied (10 min), Morhange (20 min), Saint-Avold (20 min), Herny (20 min);;;;;1;0;0;0;0;0;0;0
-Sanry-lès-Vigy;57640;57;507;Maizières-lès-Metz;20;14;34;direct;5;;;;;;1;0;0;0;0;0;0;0
-Sponville;54800;54;108;Onville;20;14;34;direct;3;;1176;10;;0;0;0;0;0;0;0;0;0
-Teting-sur-Nied;57385;57;1258;Faulquemont;10;24;34;direct;7;Teting-sur-Nied (5 min), Saint-Avold (15 min);;;;;2;0;0;1;2;0;0;0
-Tritteling-Redlach;57385;57;509;Faulquemont;10;24;34;direct;7;Teting-sur-Nied (15 min), Saint-Avold (20 min);;;;;0;0;0;1;0;0;0;0
-Vahl-lès-Faulquemont;57380;57;244;Faulquemont;10;24;34;direct;7;Teting-sur-Nied (10 min), Morhange (20 min), Herny (20 min);;;;;1;0;0;0;0;0;0;0
-Vallerange;57340;57;211;Morhange;10;24;34;direct;4;;;;;;1;0;0;0;0;0;0;0
-Vigy;57640;57;1522;Maizières-lès-Metz;20;14;34;direct;5;;;;;;2;1;0;1;1;3;1;0
-Virming;57340;57;297;Morhange;10;24;34;direct;4;Bénestroff (15 min);;;;;1;0;0;0;0;0;0;0
-Xammes;54470;54;174;Onville;20;14;34;direct;3;;1188;6;;0;0;0;0;0;0;0;0;0
-Xonville;54800;54;108;Onville;20;14;34;direct;3;;980;9;;0;0;0;0;0;0;0;0;0
-Fey-en-Haye;54470;54;57;Pont-à-Mousson;15;20;35;direct;12;;;;;;0;0;0;0;0;0;0;0
-Loisy;54700;54;322;Pont-à-Mousson;15;20;35;direct;12;Dieulouard (10 min), Belleville (15 min), Pompey (20 min), Marbache (20 min);1560;10;;0;1;0;0;0;0;0;0;0
-Mamey;54470;54;333;Pont-à-Mousson;15;20;35;direct;12;;1595;8;;0;0;0;0;0;0;0;0;0
-Mousson;54700;54;101;Pont-à-Mousson;15;20;35;direct;12;Vandières (20 min), Dieulouard (15 min), Belleville (15 min), Marbache (15 min), Pompey (20 min);1695;7;;0;0;0;0;0;0;0;0;0
-Sainte-Geneviève;54700;54;184;Pont-à-Mousson;15;20;35;direct;12;Dieulouard (10 min), Belleville (20 min), Marbache (20 min);1290;6;;0;0;0;0;1;1;0;0;0
-Moyeuvre-Grande;57250;57;7311;Rombas - Clouange;10;26;36;direct;5;Moyeuvre-Grande (10 min), Gandrange - Amnéville (20 min), Jœuf (15 min), Homécourt (20 min);;;;;7;2;2;2;3;5;2;0
-Rosselange;57780;57;2384;Rombas - Clouange;10;26;36;direct;5;Gandrange - Amnéville (15 min), Moyeuvre-Grande (15 min), Jœuf (20 min), Homécourt (20 min);;;;;2;0;0;0;0;2;1;0
-Vitry-sur-Orne;57185;57;2884;Rombas - Clouange;10;26;36;direct;5;Uckange (20 min), Gandrange - Amnéville (15 min), Moyeuvre-Grande (20 min);;;;;1;1;1;0;1;3;1;0
-Basse-Ham;57970;57;2349;Uckange;20;17;37;direct;9;Thionville (20 min);;;;;2;0;2;0;2;2;0;1
-Hayange;57700;57;15806;Uckange;20;17;37;direct;9;Thionville (20 min), Rombas - Clouange (20 min);;;;;8;2;6;5;9;11;5;1
-Knutange;57240;57;3199;Uckange;20;17;37;direct;9;Rombas - Clouange (20 min);;;;;4;0;1;0;2;0;2;1
-Metzervisse;57940;57;2277;Uckange;20;17;37;direct;9;Thionville (20 min);;;;;1;0;2;0;2;6;1;1
-Nilvange;57240;57;4341;Uckange;20;17;37;direct;9;Rombas - Clouange (20 min);;;;;1;0;0;0;2;3;1;2
-Ranguevaux;57700;57;907;Uckange;20;17;37;direct;9;;;;;;1;0;0;0;0;0;0;0
-Volstroff;57940;57;2044;Uckange;20;17;37;direct;9;Thionville (20 min);;;;;1;0;0;2;3;0;0;0
-Bezaumont;54380;54;258;Dieulouard;5;33;38;direct;5;Pont-à-Mousson (20 min), Belleville (15 min), Marbache (15 min);1595;9;;0;1;0;0;0;0;0;0;0
-Dieulouard;54380;54;4581;Dieulouard;5;33;38;direct;5;Pont-à-Mousson (15 min), Belleville (10 min), Marbache (15 min), Pompey (20 min);1687;278;1211;33;2;1;3;0;3;4;2;2
-Distroff;57925;57;1828;Thionville;15;23;38;direct;9;Uckange (20 min);;;;;1;0;0;0;1;0;0;0
-Kuntzig;57970;57;1359;Thionville;15;23;38;direct;9;Uckange (20 min);;;;;2;0;0;0;1;0;0;0
-Achain;57340;57;76;Morhange;15;24;39;direct;4;;;;;;0;0;0;0;0;0;0;0
-Bambiderstroff;57690;57;1016;Faulquemont;15;24;39;direct;7;Teting-sur-Nied (15 min);;;;;1;0;0;0;1;1;0;0
-Bellange;57340;57;58;Morhange;15;24;39;direct;4;;;;;;0;0;0;0;0;0;0;0
-Bistroff;57660;57;319;Morhange;15;24;39;direct;4;Teting-sur-Nied (20 min);;;;;1;0;0;0;0;0;0;0
-Boustroff;57380;57;152;Faulquemont;15;24;39;direct;7;Morhange (15 min), Teting-sur-Nied (15 min);;;;;0;0;0;0;0;0;0;0
-Conthil;57340;57;148;Morhange;15;24;39;direct;4;Bénestroff (20 min);;;;;0;0;0;0;0;0;0;0
-Destry;57340;57;115;Morhange;15;24;39;direct;4;Herny (20 min);;;;;0;0;0;0;0;0;0;0
-Eincheville;57340;57;216;Faulquemont;15;24;39;direct;7;Morhange (15 min), Teting-sur-Nied (15 min);;;;;1;0;0;0;0;0;0;0
-Grostenquin;57660;57;604;Morhange;15;24;39;direct;4;Bénestroff (20 min);;;;;1;0;0;0;1;3;1;1
-Guessling-Hémering;57380;57;925;Faulquemont;15;24;39;direct;7;Teting-sur-Nied (10 min), Morhange (20 min);;;;;1;0;0;0;1;0;0;0
-Haboudange;57340;57;225;Morhange;15;24;39;direct;4;;;;;;1;0;0;0;0;0;0;0
-Landroff;57340;57;259;Faulquemont;15;24;39;direct;7;Morhange (15 min), Teting-sur-Nied (15 min), Herny (20 min);;;;;1;0;0;0;0;0;0;0
-Laudrefang;57385;57;335;Faulquemont;15;24;39;direct;7;Teting-sur-Nied (10 min), Saint-Avold (20 min);;;;;1;0;0;0;0;0;0;0
-Marthille;57340;57;167;Morhange;15;24;39;direct;4;Herny (20 min);;;;;1;0;0;0;0;0;0;0
-Neufvillage;57670;57;49;Morhange;15;24;39;direct;4;Bénestroff (10 min);;;;;0;0;0;0;0;0;0;0
-Pévange;57340;57;40;Morhange;15;24;39;direct;4;;;;;;0;0;0;0;0;0;0;0
-Riche;57340;57;180;Morhange;15;24;39;direct;4;;;;;;1;0;0;0;1;0;0;0
-Rodalbe;57340;57;246;Morhange;15;24;39;direct;4;Bénestroff (15 min);;;;;1;0;0;0;0;0;0;0
-Suisse;57340;57;94;Morhange;15;24;39;direct;4;Faulquemont (20 min), Teting-sur-Nied (20 min), Herny (20 min);;;;;0;0;0;0;0;0;0;0
-Thicourt;57380;57;132;Faulquemont;15;24;39;direct;7;Morhange (20 min), Herny (15 min), Teting-sur-Nied (20 min);;;;;0;0;0;0;0;0;0;0
-Thonville;57380;57;52;Faulquemont;15;24;39;direct;7;Morhange (20 min), Teting-sur-Nied (15 min), Herny (15 min);;;;;0;0;0;0;0;0;0;0
-Viller;57340;57;176;Faulquemont;15;24;39;direct;7;Morhange (15 min), Teting-sur-Nied (15 min);;;;;0;0;0;0;0;0;0;0
-Bouxières-aux-Dames;54136;54;4106;Pont-à-Mousson;20;20;40;direct;12;Pompey (10 min), Frouard (10 min), Belleville (15 min), Champigneulles (10 min), Marbache (15 min), Nancy (20 min), Houdemont (20 min);2158;200;1720;45;3;0;1;0;1;6;2;1
-Clémery;54610;54;491;Pont-à-Mousson;20;20;40;direct;12;Dieulouard (20 min), Belleville (20 min), Marbache (20 min);1281;19;;0;1;0;0;0;0;0;0;0
-Custines;54670;54;3089;Pont-à-Mousson;20;20;40;direct;12;Belleville (10 min), Pompey (10 min), Marbache (10 min), Dieulouard (20 min), Frouard (15 min), Champigneulles (15 min);1932;130;1925;32;3;1;1;0;3;4;2;1
-Limey-Remenauville;54470;54;317;Pont-à-Mousson;20;20;40;direct;12;;1588;13;;0;0;0;0;0;0;2;0;0
-Marbache;54820;54;1665;Pont-à-Mousson;20;20;40;direct;12;Marbache (5 min), Belleville (10 min), Dieulouard (20 min), Pompey (15 min), Frouard (20 min), Champigneulles (20 min);1773;92;1321;24;2;0;0;0;1;3;1;0
-Martincourt;54380;54;89;Pont-à-Mousson;20;20;40;direct;12;Dieulouard (20 min);;;;;0;0;0;0;0;0;0;0
-Morville-sur-Seille;54700;54;169;Pont-à-Mousson;20;20;40;direct;12;Dieulouard (20 min), Belleville (20 min), Marbache (20 min);1340;6;;3;0;0;0;0;0;0;0;0
-Port-sur-Seille;54700;54;232;Pont-à-Mousson;20;20;40;direct;12;Dieulouard (20 min), Belleville (20 min), Marbache (20 min);1804;13;;0;0;0;0;0;0;0;0;0
-Altviller;57730;57;524;Saint-Avold;10;31;41;direct;7;Hombourg-Haut (20 min), Teting-sur-Nied (20 min);;;;;1;0;0;0;0;0;0;0
-Folschviller;57730;57;3916;Saint-Avold;10;31;41;direct;7;Faulquemont (15 min), Teting-sur-Nied (10 min);;;;;4;1;0;1;7;5;2;0
-Lachambre;57730;57;906;Saint-Avold;10;31;41;direct;7;Hombourg-Haut (15 min), Teting-sur-Nied (20 min);;;;;1;0;0;0;0;0;0;0
-Macheren;57730;57;2814;Saint-Avold;10;31;41;direct;7;Hombourg-Haut (10 min), Béning-lès-Saint-Avold (20 min);;;;;2;0;0;1;1;0;0;0
-Moyeuvre-Petite;57250;57;442;Rombas - Clouange;15;26;41;direct;5;Moyeuvre-Grande (15 min), Jœuf (20 min);;;;;1;0;0;0;0;0;0;0
-Saint-Avold;57500;57;14755;Saint-Avold;10;31;41;direct;7;Hombourg-Haut (15 min), Teting-sur-Nied (20 min), Béning-lès-Saint-Avold (20 min);;;;;16;3;6;7;18;20;6;3
-Vahl-Ebersing;57660;57;487;Saint-Avold;10;31;41;direct;7;Teting-sur-Nied (20 min);;;;;1;0;0;0;0;0;0;0
-Valmont;57730;57;3041;Saint-Avold;10;31;41;direct;7;Faulquemont (20 min), Teting-sur-Nied (15 min), Hombourg-Haut (20 min);;;;;2;0;3;0;1;6;1;0
-Belleville;54940;54;1512;Belleville;5;37;42;direct;3;Dieulouard (10 min), Pont-à-Mousson (20 min), Marbache (10 min), Pompey (15 min), Frouard (15 min), Champigneulles (15 min);1833;85;;4;1;0;0;0;1;0;0;0
-Angevillers;57440;57;1404;Thionville;20;23;43;direct;9;Hettange-Grande (15 min);;;;;2;0;0;1;0;2;0;0
-Autreville-sur-Moselle;54380;54;264;Dieulouard;10;33;43;direct;5;Pont-à-Mousson (20 min), Belleville (10 min), Marbache (10 min), Pompey (15 min);1100;12;;1;1;0;0;0;0;0;0;0
-Bénestroff;57670;57;516;Bénestroff;5;38;43;direct;2;Morhange (15 min);;;;;1;0;0;1;0;0;0;0
-Griscourt;54380;54;137;Dieulouard;10;33;43;direct;5;Pont-à-Mousson (20 min), Belleville (20 min), Marbache (20 min);1174;8;;0;0;0;0;0;0;0;0;0
-Hettange-Grande;57330;57;7772;Hettange-Grande;5;38;43;direct;8;Thionville (20 min);;;;;5;1;3;1;4;7;2;5
-Hombourg-Haut;57470;57;5976;Hombourg-Haut;5;38;43;direct;3;Saint-Avold (15 min), Béning-lès-Saint-Avold (15 min), Farschviller (20 min);;;;;5;1;1;0;6;2;2;0
-Inglange;57970;57;386;Thionville;20;23;43;direct;9;;;;;;0;0;0;0;0;0;0;0
-Kanfen;57330;57;1235;Thionville;20;23;43;direct;9;Hettange-Grande (15 min);;;;;1;0;0;0;2;0;0;2
-Landremont;54380;54;134;Dieulouard;10;33;43;direct;5;Pont-à-Mousson (20 min), Marbache (15 min), Belleville (20 min), Pompey (20 min);1524;6;;0;0;0;0;0;0;0;0;0
-Metzeresche;57920;57;1020;Thionville;20;23;43;direct;9;;;;;;1;0;0;0;1;1;0;0
-Millery;54670;54;599;Dieulouard;10;33;43;direct;5;Pont-à-Mousson (20 min), Belleville (10 min), Marbache (10 min), Pompey (15 min), Frouard (20 min), Champigneulles (20 min);1588;44;;4;1;0;0;0;0;0;0;0
-Valmestroff;57970;57;364;Thionville;20;23;43;direct;9;;;;;;0;0;0;0;0;0;0;0
-Ville-au-Val;54380;54;177;Dieulouard;10;33;43;direct;5;Pont-à-Mousson (20 min), Belleville (15 min), Marbache (20 min);1739;5;;0;0;0;0;0;0;0;0;0
-Villers-en-Haye;54380;54;157;Dieulouard;10;33;43;direct;5;Belleville (20 min), Marbache (20 min);1094;6;;0;0;0;0;0;0;0;0;0
-Volmerange-les-Mines;57330;57;2289;Thionville;20;23;43;direct;9;Hettange-Grande (15 min);;;;;1;0;0;0;1;4;1;1
-Bréhain;57340;57;97;Morhange;20;24;44;direct;4;;;;;;0;0;0;0;0;0;0;0
-Chicourt;57590;57;88;Morhange;20;24;44;direct;4;;;;;;0;0;0;0;0;0;0;0
-Château-Bréhain;57340;57;69;Morhange;20;24;44;direct;4;;;;;;0;0;0;0;0;0;0;0
-Dalhain;57340;57;97;Morhange;20;24;44;direct;4;;;;;;0;0;0;0;0;0;0;0
-Erstroff;57660;57;187;Morhange;20;24;44;direct;4;Bénestroff (20 min);;;;;1;0;0;0;0;0;0;0
-Francaltroff;57670;57;750;Morhange;20;24;44;direct;4;Bénestroff (15 min);;;;;1;0;0;0;1;0;0;1
-Freybouse;57660;57;422;Morhange;20;24;44;direct;4;Saint-Avold (20 min), Teting-sur-Nied (20 min);;;;;1;0;0;0;0;0;0;0
-Gerbécourt;57170;57;85;Morhange;20;24;44;direct;4;;;;;;0;0;0;0;0;0;0;0
-Haute-Vigneulles;57690;57;438;Faulquemont;20;24;44;direct;7;Teting-sur-Nied (20 min);;;;;2;0;0;0;0;0;0;0
-Lidrezing;57340;57;80;Morhange;20;24;44;direct;4;Bénestroff (20 min);;;;;0;0;0;1;0;0;0;0
-Longeville-lès-Saint-Avold;57740;57;3572;Faulquemont;20;24;44;direct;7;Saint-Avold (20 min), Teting-sur-Nied (20 min);;;;;1;1;2;0;2;1;1;1
-Léning;57670;57;321;Morhange;20;24;44;direct;4;Bénestroff (15 min);;;;;0;0;0;0;0;0;0;0
-Marange-Zondrange;57690;57;372;Faulquemont;20;24;44;direct;7;;;;;;1;0;0;0;0;0;0;0
-Oron;57590;57;111;Morhange;20;24;44;direct;4;;;;;;0;0;0;0;0;0;0;0
-Vannecourt;57340;57;67;Morhange;20;24;44;direct;4;;;;;;0;0;0;0;0;0;0;0
-Vaxy;57170;57;169;Morhange;20;24;44;direct;4;;;;;;0;0;0;0;0;0;0;0
-Villers-sur-Nied;57340;57;81;Morhange;20;24;44;direct;4;Herny (20 min);;;;;0;0;0;0;0;0;0;0
-Wuisse;57170;57;62;Morhange;20;24;44;direct;4;;;;;;0;0;0;0;0;0;0;0
-Zarbeling;57340;57;68;Morhange;20;24;44;direct;4;Bénestroff (20 min);;;;;0;0;0;0;0;0;0;0
-Zimming;57690;57;710;Faulquemont;20;24;44;direct;7;Teting-sur-Nied (20 min);;;;;1;0;0;0;0;0;0;0
-Béning-lès-Saint-Avold;57800;57;1095;Béning-lès-Saint-Avold;5;40;45;direct;7;Hombourg-Haut (20 min), Farschviller (20 min);;;;;2;0;0;0;0;0;0;0
-Homécourt;54310;54;6254;Homécourt;5;40;45;direct;6;Jœuf (10 min), Moyeuvre-Grande (20 min), Auboué (10 min), Valleroy - Moineville (15 min), Hatrize (20 min);1574;356;938;97;6;1;2;1;4;1;2;1
-Biding;57660;57;338;Saint-Avold;15;31;46;direct;7;Farschviller (20 min);;;;;0;0;0;0;0;0;0;0
-Conflans-en-Jarnisy;54800;54;2389;Conflans - Jarny;5;41;46;direct;6;Valleroy - Moineville (15 min), Hatrize (15 min);1781;149;1400;23;2;0;3;0;1;2;1;0
-Jarny;54800;54;8050;Conflans - Jarny;5;41;46;direct;6;Hatrize (15 min), Valleroy - Moineville (20 min);1709;375;1253;142;7;2;3;1;9;5;4;1
-Laning;57660;57;579;Saint-Avold;15;31;46;direct;7;Teting-sur-Nied (20 min);;;;;0;0;0;0;1;0;0;0
-Lelling;57660;57;458;Saint-Avold;15;31;46;direct;7;Faulquemont (20 min), Teting-sur-Nied (15 min);;;;;1;0;0;0;0;0;0;0
-Lixing-lès-Saint-Avold;57660;57;673;Saint-Avold;15;31;46;direct;7;Teting-sur-Nied (15 min);;;;;0;0;0;0;1;0;0;1
-Pompey;54340;54;4780;Pompey;5;41;46;direct;5;Frouard (10 min), Marbache (15 min), Belleville (20 min), Champigneulles (15 min);1754;212;1379;67;4;0;1;1;2;4;2;1
-Roncourt;57860;57;1058;Rombas - Clouange;20;26;46;direct;5;Jœuf (15 min), Moyeuvre-Grande (20 min), Homécourt (15 min), Auboué (15 min), Valleroy - Moineville (15 min), Hatrize (20 min);;;;;1;0;0;0;0;0;0;0
-Jœuf;54240;54;6392;Jœuf;10;37;47;direct;5;Moyeuvre-Grande (15 min), Homécourt (10 min), Rombas - Clouange (20 min), Auboué (15 min), Valleroy - Moineville (20 min), Hatrize (20 min);1310;333;840;214;6;0;2;0;3;8;3;1
-Laxou;54520;54;14771;Nancy;10;37;47;direct;10;Frouard (20 min), Champigneulles (20 min), Jarville-la-Malgrange (20 min), Houdemont (20 min);2656;257;2000;702;9;3;5;4;13;42;6;9
-Malzéville;54220;54;7820;Nancy;10;37;47;direct;10;Champigneulles (15 min), Frouard (20 min), Jarville-la-Malgrange (20 min);2306;254;1863;343;6;1;1;0;4;3;3;3
-Montois-la-Montagne;57860;57;2711;Jœuf;10;37;47;direct;5;Moyeuvre-Grande (15 min), Homécourt (10 min), Auboué (15 min), Valleroy - Moineville (15 min), Hatrize (15 min);;;;;1;0;0;0;1;2;1;0
-Nancy;54000;54;103671;Nancy;10;37;47;direct;10;Jarville-la-Malgrange (15 min), Champigneulles (20 min), Houdemont (20 min);2711;964;2328;9193;52;13;32;56;83;115;42;28
-Bassing;57260;57;106;Bénestroff;10;38;48;direct;2;;;;;;0;0;0;0;0;0;0;0
-Belleau;54610;54;766;Dieulouard;15;33;48;direct;5;Belleville (20 min), Pompey (20 min), Marbache (20 min);1499;46;;1;1;0;0;0;0;0;0;0
-Bourgaltroff;57260;57;221;Bénestroff;10;38;48;direct;2;;;;;;0;0;0;0;1;0;0;0
-Boust;57570;57;1157;Hettange-Grande;10;38;48;direct;8;;;;;;1;0;0;0;0;0;0;0
-Entrange;57330;57;1218;Hettange-Grande;10;38;48;direct;8;Thionville (20 min);;;;;2;0;0;0;0;0;0;0
-Guenviller;57470;57;680;Hombourg-Haut;10;38;48;direct;3;Béning-lès-Saint-Avold (10 min), Saint-Avold (20 min), Farschviller (20 min);;;;;1;0;0;1;0;0;0;0
-Gézoncourt;54380;54;185;Dieulouard;15;33;48;direct;5;Belleville (20 min);1164;7;;0;0;0;0;0;0;0;0;0
-Marimont-lès-Bénestroff;57670;57;56;Bénestroff;10;38;48;direct;2;Morhange (20 min);;;;;0;0;0;0;0;0;0;0
-Nébing;57670;57;328;Bénestroff;10;38;48;direct;2;;;;;;0;0;0;0;0;0;0;0
-Rogéville;54380;54;157;Dieulouard;15;33;48;direct;5;Belleville (20 min), Marbache (20 min);915;5;;0;1;0;0;0;0;0;0;0
-Rosières-en-Haye;54385;54;258;Dieulouard;15;33;48;direct;5;Belleville (15 min), Marbache (15 min), Pompey (20 min);1909;10;;0;0;0;0;0;0;0;0;0
-Saizerais;54380;54;1453;Dieulouard;15;33;48;direct;5;Marbache (10 min), Belleville (15 min), Pompey (20 min);1699;56;1538;9;1;0;0;0;2;2;0;0
-Sivry;54610;54;235;Dieulouard;15;33;48;direct;5;Belleville (20 min), Marbache (20 min);1914;6;;0;0;0;0;0;0;0;0;0
-Vahl-lès-Bénestroff;57670;57;140;Bénestroff;10;38;48;direct;2;Morhange (20 min);;;;;0;0;0;0;0;0;0;0
-Frouard;54390;54;6444;Frouard;5;44;49;direct;6;Pompey (10 min), Marbache (15 min), Belleville (20 min), Champigneulles (15 min);1904;289;1405;148;5;1;3;1;8;5;3;1
-Auboué;54580;54;2650;Homécourt;10;40;50;direct;6;Auboué (5 min), Jœuf (15 min), Valleroy - Moineville (10 min), Conflans - Jarny (20 min), Hatrize (15 min);1569;116;1001;92;2;0;0;2;0;2;1;0
-Betting;57800;57;858;Béning-lès-Saint-Avold;10;40;50;direct;7;Hombourg-Haut (15 min), Forbach (20 min), Farschviller (20 min);;;;;2;0;1;0;0;0;0;0
-Cocheren;57800;57;3358;Béning-lès-Saint-Avold;10;40;50;direct;7;Forbach (20 min), Farschviller (20 min);;;;;1;1;0;0;2;0;1;1
-Freyming-Merlebach;57800;57;13266;Béning-lès-Saint-Avold;10;40;50;direct;7;Hombourg-Haut (15 min), Forbach (20 min), Farschviller (20 min);;;;;9;1;5;1;8;5;4;0
-Seingbouse;57455;57;1722;Béning-lès-Saint-Avold;10;40;50;direct;7;Hombourg-Haut (15 min), Saint-Avold (20 min), Farschviller (20 min);;;;;2;0;0;0;2;2;1;0
-Abbéville-lès-Conflans;54800;54;240;Conflans - Jarny;10;41;51;direct;6;Hatrize (15 min), Valleroy - Moineville (20 min);1404;17;1213;5;0;0;0;0;0;0;0;0
-Altrippe;57660;57;365;Saint-Avold;20;31;51;direct;7;;;;;;0;0;0;0;0;0;0;0
-Avril;54150;54;1225;Moyeuvre-Grande;20;31;51;direct;5;Jœuf (20 min), Homécourt (20 min), Auboué (20 min), Valleroy - Moineville (20 min), Hatrize (20 min);2618;34;;0;1;0;0;0;1;0;0;0
-Barst;57450;57;570;Saint-Avold;20;31;51;direct;7;Hombourg-Haut (20 min), Béning-lès-Saint-Avold (20 min), Farschviller (15 min);;;;;1;0;0;0;0;0;0;0
-Boncourt;54800;54;179;Conflans - Jarny;10;41;51;direct;6;Hatrize (20 min);1809;7;;0;0;0;0;0;0;0;0;0
-Cappel;57450;57;676;Saint-Avold;20;31;51;direct;7;Hombourg-Haut (20 min), Béning-lès-Saint-Avold (20 min), Farschviller (15 min);;;;;1;0;0;1;1;0;0;0
-Friauville;54800;54;364;Conflans - Jarny;10;41;51;direct;6;Hatrize (15 min), Valleroy - Moineville (20 min);1382;17;;3;0;0;0;0;1;0;0;0
-Frémestroff;57660;57;304;Saint-Avold;20;31;51;direct;7;;;;;;1;0;0;0;0;0;0;0
-Labry;54800;54;1554;Conflans - Jarny;10;41;51;direct;6;Valleroy - Moineville (10 min), Homécourt (20 min), Hatrize (10 min), Auboué (20 min);1931;73;1250;10;1;0;0;0;4;0;0;0
-Maxstadt;57660;57;297;Saint-Avold;20;31;51;direct;7;;;;;;0;0;0;0;0;0;0;0
-Moutiers;54660;54;1602;Moyeuvre-Grande;20;31;51;direct;5;Homécourt (15 min), Auboué (10 min), Jœuf (20 min), Valleroy - Moineville (15 min), Hatrize (15 min);1507;104;998;6;2;0;0;0;1;0;1;0
-Neufchef;57700;57;2650;Moyeuvre-Grande;20;31;51;direct;5;;;;;;2;0;2;0;1;1;1;1
-Val de Briey;54150;54;8130;Moyeuvre-Grande;20;31;51;direct;5;Jœuf (20 min), Homécourt (20 min), Conflans - Jarny (20 min), Auboué (15 min), Valleroy - Moineville (15 min), Hatrize (15 min);1876;371;1325;330;6;3;3;1;5;8;4;2
-Jarville-la-Malgrange;54140;54;9356;Nancy;15;37;52;direct;10;Jarville-la-Malgrange (5 min), Houdemont (15 min);2357;212;1614;361;6;2;2;1;4;7;5;2
-Malleloy;54670;54;1007;Belleville;15;37;52;direct;3;Dieulouard (20 min), Pompey (15 min), Marbache (15 min), Frouard (20 min), Champigneulles (20 min);2058;44;;1;1;0;0;0;0;0;0;0
-Maxéville;54320;54;10090;Nancy;15;37;52;direct;10;Champigneulles (10 min), Frouard (15 min), Belleville (20 min), Pompey (20 min), Marbache (20 min), Jarville-la-Malgrange (20 min);2222;159;1766;332;7;0;3;1;4;14;3;4
-Saint-Max;54130;54;9913;Nancy;15;37;52;direct;10;Jarville-la-Malgrange (15 min), Champigneulles (20 min), Houdemont (20 min);2413;251;1737;600;6;0;3;2;6;13;4;3
-Sainte-Marie-aux-Chênes;57255;57;4519;Jœuf;15;37;52;direct;5;Moyeuvre-Grande (20 min), Homécourt (15 min), Auboué (15 min), Valleroy - Moineville (15 min), Hatrize (15 min);;;;;2;1;2;1;6;3;1;1
-Tomblaine;54510;54;9117;Nancy;15;37;52;direct;10;Jarville-la-Malgrange (10 min), Houdemont (15 min), Varangéville - Saint-Nicolas (20 min);2402;369;1933;249;7;1;3;2;4;6;3;4
-Vandœuvre-lès-Nancy;54500;54;29942;Nancy;15;37;52;direct;10;Jarville-la-Malgrange (10 min), Houdemont (10 min);2346;415;1773;1448;18;2;9;11;15;47;9;7
-Villers-lès-Nancy;54600;54;14718;Nancy;15;37;52;direct;10;Frouard (20 min), Jarville-la-Malgrange (15 min), Champigneulles (20 min), Houdemont (15 min);2378;474;2162;599;9;1;2;2;5;13;6;7
-Avrainville;54385;54;215;Dieulouard;20;33;53;direct;5;;1059;8;;1;0;0;0;0;0;0;0;0
-Basse-Rentgen;57570;57;524;Hettange-Grande;15;38;53;direct;8;;;;;;1;0;0;0;0;0;0;0
-Bidestroff;57260;57;115;Bénestroff;15;38;53;direct;2;;;;;;0;0;0;0;0;0;0;0
-Bratte;54610;54;46;Dieulouard;20;33;53;direct;5;;;;;;0;0;0;0;0;0;0;0
-Breistroff-la-Grande;57570;57;876;Hettange-Grande;15;38;53;direct;8;;;;;;1;0;0;0;0;0;0;0
-Champigneulles;54250;54;6551;Champigneulles;5;48;53;direct;4;Frouard (10 min), Pompey (15 min), Marbache (15 min), Belleville (20 min), Nancy (20 min);2162;212;1462;173;4;1;1;1;4;8;3;2
-Cutting;57260;57;96;Bénestroff;15;38;53;direct;2;;;;;;0;0;0;0;0;0;0;0
-Domnom-lès-Dieuze;57260;57;100;Bénestroff;15;38;53;direct;2;;;;;;0;0;0;0;0;0;0;0
-Domèvre-en-Haye;54385;54;410;Dieulouard;20;33;53;direct;5;;1101;22;;0;1;0;0;0;0;1;1;0
-Forbach;57600;57;20493;Forbach;5;48;53;direct;5;Béning-lès-Saint-Avold (20 min);;;;;9;3;6;17;23;15;7;2
-Francheville;54200;54;297;Dieulouard;20;33;53;direct;5;;1145;21;;1;0;0;0;0;0;0;0;0
-Guinzeling;57670;57;61;Bénestroff;15;38;53;direct;2;;;;;;1;0;0;0;0;0;0;0
-Guébling;57260;57;125;Bénestroff;15;38;53;direct;2;;;;;;0;0;0;0;0;0;0;0
-Hagen;57570;57;387;Hettange-Grande;15;38;53;direct;8;;;;;;0;0;0;0;0;0;0;0
-Jaillon;54200;54;469;Dieulouard;20;33;53;direct;5;Marbache (20 min);2128;14;;0;0;0;0;0;0;0;0;0
-Jeandelaincourt;54114;54;785;Dieulouard;20;33;53;direct;5;;1677;34;;2;1;0;0;1;0;0;0;0
-Manoncourt-en-Woëvre;54385;54;256;Dieulouard;20;33;53;direct;5;;1599;10;;0;0;0;0;0;0;0;0;0
-Molring;57670;57;12;Bénestroff;15;38;53;direct;2;;;;;;0;0;0;0;0;0;0;0
-Montdidier;57670;57;81;Bénestroff;15;38;53;direct;2;;;;;;0;0;0;0;0;0;0;0
-Nomeny;54610;54;1142;Dieulouard;20;33;53;direct;5;;1800;44;;2;2;1;0;1;2;1;1;0
-Rorbach-lès-Dieuze;57260;57;48;Bénestroff;15;38;53;direct;2;;;;;;0;0;0;0;0;0;0;0
-Roussy-le-Village;57330;57;1592;Hettange-Grande;15;38;53;direct;8;;;;;;2;0;0;0;0;0;0;0
-Réding;57445;57;2280;Réding;5;48;53;direct;2;Sarrebourg (15 min);;;;;2;0;0;0;3;2;1;1
-Tremblecourt;54385;54;155;Dieulouard;20;33;53;direct;5;Marbache (20 min);1412;10;;0;1;0;0;0;0;0;0;0
-Vergaville;57260;57;529;Bénestroff;15;38;53;direct;2;;;;;;1;0;0;0;0;0;0;0
-Zoufftgen;57330;57;1264;Hettange-Grande;15;38;53;direct;8;;;;;;1;0;0;0;0;0;0;0
-Évrange;57570;57;246;Hettange-Grande;15;38;53;direct;8;;;;;;0;0;0;0;0;0;0;0
-Batilly;54980;54;1313;Homécourt;15;40;55;direct;6;Jœuf (20 min), Conflans - Jarny (20 min), Auboué (15 min), Valleroy - Moineville (15 min), Hatrize (15 min);2288;65;;4;2;0;0;0;1;0;0;0
-Berthelming;57930;57;509;Berthelming;5;50;55;direct;2;Sarrebourg (20 min);;;;;1;0;0;0;1;0;0;0
-Bettborn;57930;57;406;Berthelming;5;50;55;direct;2;Réding (20 min), Sarrebourg (20 min);;;;;1;0;0;0;0;1;0;0
-Farschviller;57450;57;1318;Farschviller;5;50;55;direct;2;Béning-lès-Saint-Avold (20 min);;;;;1;0;0;0;1;0;0;0
-Farébersviller;57450;57;5224;Béning-lès-Saint-Avold;15;40;55;direct;7;Hombourg-Haut (20 min), Farschviller (15 min);;;;;4;1;2;1;6;2;2;1
-Jouaville;54800;54;274;Homécourt;15;40;55;direct;6;Conflans - Jarny (15 min), Jœuf (20 min), Auboué (15 min), Valleroy - Moineville (15 min), Hatrize (20 min);1519;12;;1;0;0;0;0;0;0;0;0
-Loupershouse;57510;57;904;Farschviller;5;50;55;direct;2;Hombourg-Haut (20 min), Béning-lès-Saint-Avold (20 min);;;;;2;0;0;0;0;0;0;0
-Morsbach;57600;57;2635;Béning-lès-Saint-Avold;15;40;55;direct;7;Hombourg-Haut (20 min), Forbach (15 min);;;;;2;0;1;1;1;2;1;0
-Rosbruck;57800;57;740;Béning-lès-Saint-Avold;15;40;55;direct;7;Hombourg-Haut (20 min), Forbach (15 min), Farschviller (20 min);;;;;1;0;0;0;1;0;0;0
-Théding;57450;57;2408;Béning-lès-Saint-Avold;15;40;55;direct;7;Farschviller (10 min);;;;;1;0;1;0;1;0;1;0
-Brainville;54800;54;167;Conflans - Jarny;15;41;56;direct;6;Hatrize (20 min);727;10;;0;0;0;0;0;0;0;0;0
-Giraumont;54780;54;1380;Conflans - Jarny;15;41;56;direct;6;Homécourt (20 min), Hatrize (10 min), Valleroy - Moineville (15 min), Auboué (20 min);1644;100;;3;2;0;0;0;1;0;0;1
-Hatrize;54800;54;838;Conflans - Jarny;15;41;56;direct;6;Hatrize (5 min), Valleroy - Moineville (10 min), Homécourt (20 min), Auboué (15 min);1502;52;1246;10;2;0;0;0;0;0;0;1
-Jeandelize;54800;54;375;Conflans - Jarny;15;41;56;direct;6;Hatrize (20 min), Étain (20 min);1256;27;;0;1;0;0;0;0;0;0;0
-Liverdun;54460;54;5580;Pompey;15;41;56;direct;5;Frouard (20 min);1943;285;1268;42;4;1;2;0;3;4;3;1
-Ozerailles;54150;54;145;Conflans - Jarny;15;41;56;direct;6;Valleroy - Moineville (20 min), Hatrize (20 min);1303;6;;0;0;0;0;0;0;0;0;0
-Puxe;54800;54;107;Conflans - Jarny;15;41;56;direct;6;Hatrize (20 min), Étain (20 min);598;5;;0;0;0;0;0;0;0;0;0
-Ville-sur-Yron;54800;54;293;Conflans - Jarny;15;41;56;direct;6;Hatrize (20 min);1468;13;;0;0;0;0;0;0;0;0;0
-Dommartemont;54130;54;566;Nancy;20;37;57;direct;10;Frouard (20 min), Champigneulles (20 min), Jarville-la-Malgrange (20 min);3239;36;;2;0;1;0;0;0;0;0;0
-Essey-lès-Nancy;54270;54;8670;Nancy;20;37;57;direct;10;Champigneulles (20 min), Jarville-la-Malgrange (20 min);2389;238;1962;373;5;1;4;4;9;28;3;2
-Faulx;54760;54;1370;Belleville;20;37;57;direct;3;Pompey (20 min), Marbache (20 min);1897;50;;3;1;0;0;1;0;3;0;0
-Fléville-devant-Nancy;54710;54;2171;Nancy;20;37;57;direct;10;Houdemont (10 min), Jarville-la-Malgrange (15 min), Varangéville - Saint-Nicolas (20 min);2476;102;2988;13;2;0;0;1;1;1;1;1
-Laneuveville-devant-Nancy;54410;54;6630;Nancy;20;37;57;direct;10;Jarville-la-Malgrange (15 min), Varangéville - Saint-Nicolas (15 min), Houdemont (20 min);2322;225;1433;98;5;0;1;1;5;6;2;2
-Louvigny;57420;57;880;Belleville;20;37;57;direct;3;;;;;;1;0;0;0;0;1;0;0
-Richardménil;54630;54;2389;Nancy;20;37;57;direct;10;Jarville-la-Malgrange (15 min), Houdemont (15 min);2198;117;1970;12;1;0;1;0;1;3;1;0
-Saulxures-lès-Nancy;54420;54;4344;Nancy;20;37;57;direct;10;Jarville-la-Malgrange (15 min), Champigneulles (20 min), Varangéville - Saint-Nicolas (20 min), Houdemont (20 min);2391;205;2224;40;3;0;0;0;1;3;2;2
-Éply;54610;54;291;Belleville;20;37;57;direct;3;Marbache (20 min);1430;6;;0;0;0;0;0;0;0;0;0
-Albestroff;57670;57;606;Bénestroff;20;38;58;direct;2;;;;;;1;1;0;2;1;0;0;0
-Algrange;57440;57;5802;Hettange-Grande;20;38;58;direct;8;;;;;;5;1;2;0;2;1;2;1
-Brouviller;57635;57;412;Réding;10;48;58;direct;2;Sarrebourg (15 min);;;;;1;0;0;0;1;0;0;0
-Cattenom;57570;57;2580;Hettange-Grande;20;38;58;direct;8;;;;;;5;1;0;1;3;2;1;1
-Dieuze;57260;57;2770;Bénestroff;20;38;58;direct;2;;;;;;1;1;3;0;4;7;2;1
-Escherange;57330;57;693;Hettange-Grande;20;38;58;direct;8;;;;;;1;0;0;0;0;0;0;0
-Fixem;57570;57;397;Hettange-Grande;20;38;58;direct;8;;;;;;1;0;0;0;0;0;0;0
-Fontoy;57650;57;3184;Hettange-Grande;20;38;58;direct;8;;;;;;1;1;1;0;4;3;1;1
-Guébestroff;57260;57;58;Bénestroff;20;38;58;direct;2;;;;;;0;0;0;0;0;0;0;0
-Havange;57650;57;456;Hettange-Grande;20;38;58;direct;8;;;;;;0;0;0;0;0;0;0;0
-Hilbesheim;57400;57;617;Réding;10;48;58;direct;2;Berthelming (20 min), Sarrebourg (15 min);;;;;1;0;0;2;0;0;0;0
-Hommarting;57405;57;847;Réding;10;48;58;direct;2;Sarrebourg (15 min);;;;;1;0;0;0;1;0;0;0
-L'Hôpital;57490;57;5183;Hombourg-Haut;20;38;58;direct;3;Béning-lès-Saint-Avold (20 min);;;;;3;1;1;1;4;2;1;1
-Lay-Saint-Christophe;54690;54;2355;Champigneulles;10;48;58;direct;4;Pompey (15 min), Frouard (15 min), Belleville (20 min), Marbache (20 min);2409;117;3921;22;2;0;0;0;2;2;1;0
-Lhor;57670;57;138;Bénestroff;20;38;58;direct;2;;;;;;0;0;0;0;0;0;0;0
-Lindre-Basse;57260;57;234;Bénestroff;20;38;58;direct;2;;;;;;0;0;0;0;0;0;0;0
-Lindre-Haute;57260;57;47;Bénestroff;20;38;58;direct;2;;;;;;0;0;0;0;0;0;0;0
-Lixheim;57635;57;552;Réding;10;48;58;direct;2;Sarrebourg (15 min);;;;;1;0;0;0;1;0;0;0
-Lostroff;57670;57;71;Bénestroff;20;38;58;direct;2;;;;;;0;0;0;0;0;0;0;0
-Loudrefing;57670;57;290;Bénestroff;20;38;58;direct;2;;;;;;1;0;0;0;0;0;0;0
-Moineville;54580;54;1114;Valleroy - Moineville;5;53;58;1 correspondance;3;Homécourt (15 min), Auboué (10 min), Jœuf (20 min), Conflans - Jarny (20 min), Hatrize (10 min);2112;56;;1;1;0;0;0;0;0;0;0
-Ottange;57840;57;2960;Hettange-Grande;20;38;58;direct;8;;;;;;2;0;2;1;3;1;1;1
-Rochonvillers;57840;57;215;Hettange-Grande;20;38;58;direct;8;;;;;;0;0;0;0;0;0;0;0
-Rodemack;57570;57;1277;Hettange-Grande;20;38;58;direct;8;;;;;;2;0;0;1;2;2;1;1
-Réning;57670;57;127;Bénestroff;20;38;58;direct;2;;;;;;0;0;0;0;0;0;0;0
-Saint-Jean-Kourtzerode;57370;57;647;Réding;10;48;58;direct;2;Sarrebourg (20 min);;;;;0;0;0;0;0;0;0;0
-Sarrebourg;57400;57;12170;Réding;10;48;58;direct;2;Sarrebourg (5 min);;;;;9;3;8;7;14;15;5;2
-Stiring-Wendel;57350;57;10956;Forbach;10;48;58;direct;5;Béning-lès-Saint-Avold (20 min);;;;;4;1;1;0;9;6;3;1
-Torcheville;57670;57;119;Bénestroff;20;38;58;direct;2;;;;;;0;0;0;0;0;0;0;0
-Val-de-Bride;57260;57;511;Bénestroff;20;38;58;direct;2;;;;;;1;0;0;0;0;0;0;0
-Valleroy;54910;54;2375;Valleroy - Moineville;5;53;58;1 correspondance;3;Homécourt (15 min), Jœuf (20 min), Conflans - Jarny (20 min), Auboué (15 min), Hatrize (10 min);1846;120;1518;19;2;0;0;0;1;2;1;1
-Vieux-Lixheim;57635;57;249;Réding;10;48;58;direct;2;Sarrebourg (20 min);;;;;1;0;0;0;0;0;0;0
-Waltembourg;57370;57;227;Réding;10;48;58;direct;2;Sarrebourg (20 min);;;;;0;0;0;0;0;0;0;0
-Zommange;57260;57;43;Bénestroff;20;38;58;direct;2;;;;;;0;0;0;0;0;0;0;0
-Eulmont;54690;54;1120;Frouard;15;44;59;direct;6;Champigneulles (15 min), Pompey (20 min), Marbache (20 min);2155;63;;1;1;0;0;0;0;1;0;1
-Diebling;57980;57;1658;Béning-lès-Saint-Avold;20;40;60;direct;7;Farschviller (15 min), Forbach (20 min);;;;;2;0;1;0;2;1;0;0
-Folkling;57600;57;1411;Béning-lès-Saint-Avold;20;40;60;direct;7;Farschviller (15 min), Forbach (20 min);;;;;1;0;0;1;1;0;0;0
-Fénétrange;57930;57;639;Berthelming;10;50;60;direct;2;;;;;;1;0;0;1;1;2;1;0
-Gosselming;57930;57;572;Berthelming;10;50;60;direct;2;Sarrebourg (20 min);;;;;1;0;0;0;0;0;0;0
-Guebenhouse;57510;57;417;Farschviller;10;50;60;direct;2;Hombourg-Haut (20 min), Béning-lès-Saint-Avold (20 min);;;;;1;0;0;0;0;0;0;0
-Henriville;57450;57;742;Farschviller;10;50;60;direct;2;Hombourg-Haut (20 min), Béning-lès-Saint-Avold (20 min);;;;;1;0;0;0;0;1;0;0
-Hoste;57510;57;562;Farschviller;10;50;60;direct;2;;;;;;1;0;0;0;0;0;0;0
-Oberstinzel;57930;57;316;Berthelming;10;50;60;direct;2;Réding (20 min), Sarrebourg (15 min);;;;;1;0;0;0;0;0;0;0
-Puttelange-aux-Lacs;57510;57;3016;Farschviller;10;50;60;direct;2;Béning-lès-Saint-Avold (20 min);;;;;2;1;3;1;3;7;2;0
-Romelfing;57930;57;328;Berthelming;10;50;60;direct;2;;;;;;1;0;0;0;0;0;0;0
-Saint-Jean-de-Bassel;57930;57;322;Berthelming;10;50;60;direct;2;Sarrebourg (20 min);;;;;0;0;0;0;0;0;0;0
-Saint-Nicolas-de-Port;54210;54;7359;Varangéville - Saint-Nicolas;5;55;60;direct;5;Dombasle-sur-Meurthe (15 min), Jarville-la-Malgrange (20 min), Houdemont (20 min);1939;318;1187;159;4;1;3;3;4;6;2;2
-Tenteling;57980;57;1043;Béning-lès-Saint-Avold;20;40;60;direct;7;Farschviller (15 min), Forbach (20 min);;;;;2;0;0;0;0;0;0;0
-Varangéville;54110;54;3536;Varangéville - Saint-Nicolas;5;55;60;direct;5;Dombasle-sur-Meurthe (10 min), Houdemont (20 min);1775;207;1239;70;2;0;0;1;2;9;2;1
-Œting;57600;57;2599;Béning-lès-Saint-Avold;20;40;60;direct;7;Forbach (15 min);;;;;2;0;1;0;1;0;0;0
-Allamont;54800;54;156;Conflans - Jarny;20;41;61;direct;6;;714;9;;0;0;0;0;0;0;0;0;0
-Bruville;54800;54;217;Conflans - Jarny;20;41;61;direct;6;Auboué (20 min), Valleroy - Moineville (20 min), Hatrize (20 min);1454;14;;0;0;0;0;0;0;0;0;0
-Buzy-Darmont;55400;55;520;Conflans - Jarny;20;41;61;direct;6;Étain (15 min);1249;42;;4;1;0;0;0;0;0;0;0
-Fléville-Lixières;54150;54;299;Conflans - Jarny;20;41;61;direct;6;Valleroy - Moineville (20 min), Hatrize (20 min);1729;12;;1;0;0;0;0;0;0;0;0
-Hannonville-Suzémont;54800;54;262;Conflans - Jarny;20;41;61;direct;6;;1091;16;;0;0;0;0;0;0;0;0;0
-Lubey;54150;54;215;Conflans - Jarny;20;41;61;direct;6;Valleroy - Moineville (15 min), Hatrize (15 min);1857;11;;0;0;0;0;0;0;0;0;0
-Mouaville;54800;54;106;Conflans - Jarny;20;41;61;direct;6;;1262;6;;0;0;0;0;0;0;0;0;0
-Moulotte;55160;55;87;Conflans - Jarny;20;41;61;direct;6;;;;;;0;0;0;0;0;0;0;0
-Norroy-le-Sec;54150;54;431;Conflans - Jarny;20;41;61;direct;6;Hatrize (20 min);1820;20;;0;1;0;0;0;0;0;0;0
-Olley;54800;54;220;Conflans - Jarny;20;41;61;direct;6;Étain (20 min);1331;12;;0;0;0;0;0;0;0;0;0
-Parfondrupt;55400;55;40;Conflans - Jarny;20;41;61;direct;6;Étain (20 min);;;;;0;0;0;0;0;0;0;0
-Saint-Jean-lès-Buzy;55400;55;368;Conflans - Jarny;20;41;61;direct;6;Étain (15 min);1108;23;;1;0;0;0;0;0;0;0;0
-Thumeréville;54800;54;103;Conflans - Jarny;20;41;61;direct;6;;698;9;;0;0;0;0;0;0;0;0;0
-Villers-sous-Pareid;55160;55;77;Conflans - Jarny;20;41;61;direct;6;;1317;7;;0;0;0;0;0;0;0;0;0
-Agincourt;54770;54;424;Champigneulles;15;48;63;direct;4;Pompey (20 min), Frouard (20 min), Jarville-la-Malgrange (20 min);2115;12;;2;1;0;0;0;0;0;0;0
-Arzviller;57405;57;516;Réding;15;48;63;direct;2;Sarrebourg (20 min);;;;;1;0;0;0;1;4;0;0
-Behren-lès-Forbach;57460;57;6166;Forbach;15;48;63;direct;5;;;;;;3;1;0;2;4;2;2;1
-Bickenholtz;57635;57;86;Réding;15;48;63;direct;2;;;;;;0;0;0;0;0;0;0;0
-Bourscheid;57370;57;173;Réding;15;48;63;direct;2;Sarrebourg (20 min);;;;;0;0;0;0;0;0;0;0
-Bouxières-aux-Chênes;54770;54;1415;Champigneulles;15;48;63;direct;4;Pompey (20 min), Frouard (20 min);2246;73;;4;1;0;0;1;1;1;0;0
-Buhl-Lorraine;57400;57;1204;Réding;15;48;63;direct;2;Sarrebourg (10 min);;;;;1;0;0;0;1;0;0;0
-Dannelbourg;57820;57;505;Réding;15;48;63;direct;2;Sarrebourg (20 min);;;;;1;0;0;0;0;0;0;0
-Dombasle-sur-Meurthe;54110;54;9424;Dombasle-sur-Meurthe;5;58;63;direct;6;Varangéville - Saint-Nicolas (10 min);1815;482;1155;72;6;2;4;2;10;9;3;1
-Dommartin-sous-Amance;54770;54;319;Champigneulles;15;48;63;direct;4;Pompey (20 min), Frouard (20 min), Marbache (20 min);2464;9;;0;0;0;0;0;0;0;0;0
-Fleisheim;57635;57;135;Réding;15;48;63;direct;2;;;;;;0;0;0;0;0;0;0;0
-Guntzviller;57405;57;353;Réding;15;48;63;direct;2;;;;;;0;0;0;0;0;0;0;0
-Gœrlingen;67320;67;210;Réding;15;48;63;direct;2;Berthelming (15 min), Sarrebourg (20 min);;;;;1;0;0;0;0;0;0;0
-Henridorff;57820;57;706;Réding;15;48;63;direct;2;Sarrebourg (20 min);;;;;2;0;0;0;0;0;0;0
-Hesse;57400;57;549;Réding;15;48;63;direct;2;Sarrebourg (15 min);;;;;1;0;0;0;0;0;0;0
-Hérange;57635;57;104;Réding;15;48;63;direct;2;Sarrebourg (20 min);;;;;0;0;0;0;0;0;0;0
-Kerbach;57460;57;1224;Forbach;15;48;63;direct;5;Sarreguemines (20 min);;;;;1;0;0;0;2;0;1;0
-Laître-sous-Amance;54770;54;361;Champigneulles;15;48;63;direct;4;Frouard (20 min);1526;18;1365;5;0;0;0;0;0;0;0;0
-Les Baroches;54150;54;325;Valleroy - Moineville;10;53;63;1 correspondance;3;Conflans - Jarny (20 min), Hatrize (10 min);1773;13;;1;0;0;0;0;0;0;0;0
-Mittelbronn;57370;57;636;Réding;15;48;63;direct;2;Sarrebourg (20 min);;;;;1;0;0;2;1;0;0;0
-Niderviller;57565;57;1138;Réding;15;48;63;direct;2;Sarrebourg (15 min);;;;;1;0;0;2;2;0;1;0
-Petite-Rosselle;57540;57;6171;Forbach;15;48;63;direct;5;;;;;;5;1;0;1;2;1;1;1
-Phalsbourg;57370;57;4688;Réding;15;48;63;direct;2;;;;;;5;3;2;1;7;7;2;2
-Rauwiller;67320;67;232;Réding;15;48;63;direct;2;Berthelming (20 min), Sarrebourg (20 min);;;;;1;0;0;0;0;0;0;1
-Sarraltroff;57400;57;789;Réding;15;48;63;direct;2;Berthelming (15 min), Sarrebourg (10 min);;;;;1;0;0;0;1;0;0;0
-Schneckenbusch;57400;57;314;Réding;15;48;63;direct;2;Sarrebourg (15 min);;;;;1;0;0;0;0;0;0;0
-Schœneck;57350;57;2435;Forbach;15;48;63;direct;5;;;;;;1;0;0;0;1;2;0;0
-Zilling;57370;57;279;Réding;15;48;63;direct;2;;;;;;0;0;0;0;0;0;0;0
-Étain;55400;55;3375;Étain;5;58;63;direct;2;;1230;204;904;16;2;1;3;1;2;5;2;1
-Amance;54770;54;365;Frouard;20;44;64;direct;6;Champigneulles (20 min);1689;26;;3;0;0;0;0;0;2;0;0
-Chavigny;54230;54;1686;Frouard;20;44;64;direct;6;Champigneulles (20 min), Houdemont (15 min), Jarville-la-Malgrange (20 min);1946;94;1847;13;2;0;0;0;0;2;0;0
-Heillecourt;54180;54;5414;Houdemont;5;59;64;1 correspondance;4;Nancy (20 min), Jarville-la-Malgrange (10 min);2613;192;2525;28;4;1;2;4;6;7;2;3
-Houdemont;54180;54;2066;Houdemont;5;59;64;1 correspondance;4;Nancy (20 min), Jarville-la-Malgrange (15 min);2625;71;1789;27;1;0;2;1;5;2;1;0
-Seichamps;54280;54;5165;Frouard;20;44;64;direct;6;Champigneulles (20 min), Jarville-la-Malgrange (20 min);2343;264;2106;30;3;0;2;1;2;6;2;1
-Art-sur-Meurthe;54510;54;1700;Varangéville - Saint-Nicolas;10;55;65;direct;5;Jarville-la-Malgrange (15 min), Dombasle-sur-Meurthe (20 min), Houdemont (20 min);2333;78;2570;18;1;1;0;0;0;1;0;1
-Baerendorf;67320;67;304;Berthelming;15;50;65;direct;2;Réding (20 min);;;;;1;0;0;0;0;0;0;0
-Dolving;57400;57;344;Berthelming;15;50;65;direct;2;Réding (20 min), Sarrebourg (15 min);;;;;1;0;0;0;0;0;0;0
-Ernestviller;57510;57;503;Farschviller;15;50;65;direct;2;;;;;;0;0;0;0;0;0;0;0
-Haut-Clocher;57400;57;340;Berthelming;15;50;65;direct;2;Sarrebourg (15 min);;;;;1;0;0;0;0;0;0;0
-Hellering-lès-Fénétrange;57930;57;186;Berthelming;15;50;65;direct;2;Réding (20 min), Sarrebourg (20 min);;;;;1;0;0;0;0;0;0;0
-Kirrberg;67320;67;167;Berthelming;15;50;65;direct;2;Réding (20 min);;;;;1;0;0;0;0;0;0;0
-Langatte;57400;57;627;Berthelming;15;50;65;direct;2;Sarrebourg (15 min);;;;;1;0;0;0;1;0;0;0
-Lenoncourt;54110;54;593;Varangéville - Saint-Nicolas;10;55;65;direct;5;Jarville-la-Malgrange (20 min), Dombasle-sur-Meurthe (20 min);1538;17;;1;1;0;0;0;1;0;0;0
-Metzing;57980;57;702;Farschviller;15;50;65;direct;2;Sarreguemines (20 min);;;;;1;0;0;0;0;0;0;0
-Niederstinzel;57930;57;235;Berthelming;15;50;65;direct;2;;;;;;0;0;0;0;0;0;0;0
-Postroff;57930;57;196;Berthelming;15;50;65;direct;2;;;;;;1;0;0;0;1;0;0;0
-Richeling;57510;57;347;Farschviller;15;50;65;direct;2;;;;;;0;0;0;0;0;0;0;0
-Rosières-aux-Salines;54110;54;2810;Varangéville - Saint-Nicolas;10;55;65;direct;5;Dombasle-sur-Meurthe (15 min), Houdemont (20 min);1848;143;1256;21;2;0;0;1;2;7;1;1
-Rémering-lès-Puttelange;57510;57;1050;Farschviller;15;50;65;direct;2;;;;;;1;0;0;0;1;0;0;0
-Sarreguemines;57200;57;20143;Sarreguemines;5;60;65;direct;2;;;;;;18;4;7;8;25;19;8;4
-Barchain;57830;57;94;Réding;20;48;68;direct;2;Sarrebourg (20 min);;;;;0;0;0;0;0;0;0;0
-Berling;57370;57;313;Réding;20;48;68;direct;2;;;;;;1;0;0;0;0;0;0;0
-Boinville-en-Woëvre;55400;55;75;Étain;10;58;68;direct;2;;;;;;0;0;0;0;0;0;0;0
-Bousbach;57460;57;1179;Forbach;20;48;68;direct;5;Farschviller (20 min);;;;;1;0;0;0;0;0;0;0
-Braquis;55400;55;105;Étain;10;58;68;direct;2;Hatrize (20 min);;;;;0;0;0;0;0;0;0;0
-Brouderdorff;57565;57;987;Réding;20;48;68;direct;2;Sarrebourg (15 min);;;;;2;0;0;0;0;0;0;0
-Bébing;57830;57;189;Réding;20;48;68;direct;2;Sarrebourg (15 min);;;;;0;0;0;0;0;0;0;0
-Etzling;57460;57;1136;Forbach;20;48;68;direct;5;;;;;;1;0;0;0;0;0;0;0
-Flainval;54110;54;159;Dombasle-sur-Meurthe;10;58;68;direct;6;Varangéville - Saint-Nicolas (20 min);1940;6;;0;1;0;0;0;0;0;0;0
-Fromezey;55400;55;64;Étain;10;58;68;direct;2;;;;;;0;0;0;0;0;0;0;0
-Grosbliederstroff;57520;57;3346;Forbach;20;48;68;direct;5;Sarreguemines (20 min);;;;;2;1;3;0;2;4;1;0
-Gussainville;55400;55;35;Étain;10;58;68;direct;2;;;;;;0;0;0;0;0;0;0;0
-Hermelange;57790;57;227;Réding;20;48;68;direct;2;Sarrebourg (20 min);;;;;1;0;0;0;0;0;0;0
-Hertzing;57830;57;173;Réding;20;48;68;direct;2;Sarrebourg (20 min);;;;;0;0;0;0;0;0;0;0
-Hirschland;67320;67;303;Réding;20;48;68;direct;2;Berthelming (20 min);;;;;1;0;0;0;0;0;0;0
-Héming;57830;57;490;Réding;20;48;68;direct;2;Sarrebourg (15 min);;;;;1;0;0;0;0;3;0;0
-Laneuvelotte;54280;54;430;Champigneulles;20;48;68;direct;4;;2250;15;;1;0;0;0;0;0;0;0;0
-Lantéfontaine;54150;54;730;Valleroy - Moineville;15;53;68;1 correspondance;3;Auboué (20 min), Hatrize (15 min);1753;31;;1;1;0;0;0;0;0;0;0
-Leyr;54760;54;906;Champigneulles;20;48;68;direct;4;;1682;39;;3;1;0;0;0;1;2;1;1
-Lixing-lès-Rouhling;57520;57;799;Forbach;20;48;68;direct;5;Sarreguemines (20 min);;;;;2;0;0;0;0;0;0;0
-Lutzelbourg;57820;57;551;Réding;20;48;68;direct;2;;;;;;1;0;0;1;2;0;1;0
-Morgemoulin;55400;55;109;Étain;10;58;68;direct;2;;1100;7;;0;0;0;0;0;0;0;0;0
-Nitting;57790;57;529;Réding;20;48;68;direct;2;Sarrebourg (20 min);;;;;1;0;0;0;0;1;0;0
-Nousseviller-Saint-Nabor;57990;57;1182;Forbach;20;48;68;direct;5;Farschviller (20 min), Sarreguemines (20 min);;;;;2;0;0;0;1;0;0;0
-Pulnoy;54425;54;5099;Champigneulles;20;48;68;direct;4;Jarville-la-Malgrange (20 min), Houdemont (20 min);2537;212;1802;75;3;1;0;0;2;5;2;3
-Rouhling;57520;57;1981;Forbach;20;48;68;direct;5;Sarreguemines (20 min);;;;;2;0;0;0;4;2;0;0
-Saint-Louis;57820;57;617;Réding;20;48;68;direct;2;;;;;;1;0;0;1;0;0;0;0
-Schalbach;57370;57;372;Réding;20;48;68;direct;2;;;;;;1;0;0;0;0;0;0;0
-Sommerviller;54110;54;1010;Dombasle-sur-Meurthe;10;58;68;direct;6;Varangéville - Saint-Nicolas (15 min);1559;64;;4;1;0;0;0;1;3;0;0
-Spicheren;57350;57;3143;Forbach;20;48;68;direct;5;;;;;;1;0;2;0;2;2;1;0
-Vescheim;57370;57;305;Réding;20;48;68;direct;2;;;;;;1;0;0;0;1;0;0;0
-Vilsberg;57370;57;348;Réding;20;48;68;direct;2;;;;;;0;0;0;0;1;0;0;0
-Warcq;55400;55;181;Étain;10;58;68;direct;2;;1162;9;;0;0;0;0;0;0;0;0;0
-Wintersbourg;57635;57;262;Réding;20;48;68;direct;2;;;;;;0;0;0;0;0;0;0;0
-Ludres;54710;54;5843;Houdemont;10;59;69;1 correspondance;4;Jarville-la-Malgrange (15 min);2533;216;1876;70;3;1;2;1;7;9;2;3
-Messein;54850;54;1981;Jarville-la-Malgrange;15;54;69;1 correspondance;7;Houdemont (15 min);2156;74;;4;1;0;0;0;1;0;0;0
-Belles-Forêts;57930;57;224;Berthelming;20;50;70;direct;2;;;;;;1;0;0;0;0;0;0;0
-Buissoncourt;54110;54;262;Varangéville - Saint-Nicolas;15;55;70;direct;5;Dombasle-sur-Meurthe (20 min);1679;16;;0;0;0;0;0;0;0;0;0
-Coyviller;54210;54;157;Varangéville - Saint-Nicolas;15;55;70;direct;5;Dombasle-sur-Meurthe (20 min);2126;12;;0;0;0;0;1;0;0;0;0
-Diedendorf;67260;67;314;Berthelming;20;50;70;direct;2;;;;;;1;0;0;0;0;0;0;0
-Grundviller;57510;57;674;Farschviller;20;50;70;direct;2;;;;;;1;0;0;0;1;0;0;0
-Haraucourt;54110;54;729;Varangéville - Saint-Nicolas;15;55;70;direct;5;Dombasle-sur-Meurthe (15 min);1943;38;;2;1;0;0;0;1;0;0;1
-Holving;57510;57;1268;Farschviller;20;50;70;direct;2;;;;;;1;0;0;0;0;0;0;0
-Hundling;57990;57;1339;Farschviller;20;50;70;direct;2;Sarreguemines (20 min);;;;;2;0;0;1;1;4;1;0
-Imling;57400;57;685;Sarrebourg;10;60;70;direct;6;Réding (20 min);;;;;2;0;3;0;0;0;0;0
-Ippling;57990;57;787;Farschviller;20;50;70;direct;2;Sarreguemines (15 min);;;;;2;0;0;0;1;0;0;0
-Kerprich-aux-Bois;57830;57;197;Berthelming;20;50;70;direct;2;Sarrebourg (20 min);;;;;0;0;0;0;0;0;0;0
-Leyviller;57660;57;502;Farschviller;20;50;70;direct;2;;;;;;1;0;0;0;1;0;0;0
-Manoncourt-en-Vermois;54210;54;345;Varangéville - Saint-Nicolas;15;55;70;direct;5;Jarville-la-Malgrange (20 min), Dombasle-sur-Meurthe (20 min), Houdemont (20 min);1887;15;;0;0;0;0;0;0;0;0;0
-Mittersheim;57930;57;583;Berthelming;20;50;70;direct;2;;;;;;3;0;0;0;1;1;0;0
-Munster;57670;57;237;Berthelming;20;50;70;direct;2;;;;;;1;0;0;0;0;0;0;0
-Rhodes;57810;57;126;Berthelming;20;50;70;direct;2;;;;;;0;0;0;0;0;0;0;0
-Rémelfing;57200;57;1305;Sarreguemines;10;60;70;direct;2;;;;;;2;0;1;0;0;0;1;0
-Saint-Jean-Rohrbach;57510;57;960;Farschviller;20;50;70;direct;2;;;;;;2;0;0;0;0;0;0;0
-Vibersviller;57670;57;381;Berthelming;20;50;70;direct;2;;;;;;0;0;0;0;0;0;0;0
-Ville-en-Vermois;54210;54;599;Varangéville - Saint-Nicolas;15;55;70;direct;5;Houdemont (15 min), Jarville-la-Malgrange (20 min), Dombasle-sur-Meurthe (20 min);1978;30;;0;1;0;0;0;0;0;0;1
-Wolfskirchen;67260;67;332;Berthelming;20;50;70;direct;2;;;;;;1;0;0;0;0;0;0;0
-Woustviller;57915;57;2786;Farschviller;20;50;70;direct;2;Sarreguemines (15 min);;;;;2;0;0;0;3;2;1;0
-Abaucourt-Hautecourt;55400;55;101;Étain;15;58;73;direct;2;;1197;6;;0;0;0;0;0;0;0;0;0
-Amel-sur-l'Étang;55230;55;153;Étain;15;58;73;direct;2;;872;9;;0;0;0;0;0;1;0;0;0
-Anoux;54150;54;270;Valleroy - Moineville;20;53;73;1 correspondance;3;Hatrize (20 min);1390;11;;0;0;0;0;0;0;0;0;0
-Anthelupt;54110;54;440;Dombasle-sur-Meurthe;15;58;73;direct;6;Varangéville - Saint-Nicolas (20 min);1645;20;;2;1;0;0;0;0;0;0;0
-Barbonville;54360;54;434;Dombasle-sur-Meurthe;15;58;73;direct;6;Varangéville - Saint-Nicolas (20 min);1770;22;1175;6;0;0;0;0;1;0;0;0
-Crévic;54110;54;935;Dombasle-sur-Meurthe;15;58;73;direct;6;Varangéville - Saint-Nicolas (20 min);1391;57;;1;1;0;0;0;1;0;0;0
-Foameix-Ornel;55400;55;229;Étain;15;58;73;direct;2;;1423;14;;0;0;0;0;0;0;0;0;0
-Gincrey;55400;55;61;Étain;15;58;73;direct;2;;833;5;;0;0;0;0;0;0;0;0;0
-Herméville-en-Woëvre;55400;55;218;Étain;15;58;73;direct;2;;1400;14;;0;0;0;0;0;0;0;0;0
-Hudiviller;54110;54;313;Dombasle-sur-Meurthe;15;58;73;direct;6;Varangéville - Saint-Nicolas (20 min), Houdemont (20 min);1451;7;;1;1;0;0;0;0;0;0;0
-Lanhères;55400;55;54;Étain;15;58;73;direct;2;;;;;;0;0;0;0;0;0;0;0
-Maixe;54370;54;409;Dombasle-sur-Meurthe;15;58;73;direct;6;Varangéville - Saint-Nicolas (20 min);1670;24;;1;1;0;0;0;0;0;0;0
-Moranville;55400;55;103;Étain;15;58;73;direct;2;;;;;;0;0;0;0;0;0;0;0
-Rouvres-en-Woëvre;55400;55;598;Étain;15;58;73;direct;2;;1100;14;;0;0;0;0;0;0;0;0;0
-Senon;55230;55;300;Étain;15;58;73;direct;2;;641;15;;0;0;0;0;0;0;0;0;0
-Ville-en-Woëvre;55160;55;131;Étain;15;58;73;direct;2;Hatrize (20 min);818;11;;0;0;0;0;0;0;0;0;0
-Vitrimont;54300;54;384;Dombasle-sur-Meurthe;15;58;73;direct;6;;1666;16;1305;6;1;0;0;0;0;0;0;0
-Éton;55240;55;195;Étain;15;58;73;direct;2;;1003;16;;1;0;0;0;0;0;0;0;0
-Azelot;54210;54;411;Houdemont;15;59;74;1 correspondance;4;Jarville-la-Malgrange (20 min), Varangéville - Saint-Nicolas (20 min);2440;21;;0;0;0;0;0;0;0;0;0
-Ceintrey;54134;54;889;Jarville-la-Malgrange;20;54;74;1 correspondance;7;Houdemont (20 min);1805;61;;1;1;0;0;0;1;0;0;1
-Flavigny-sur-Moselle;54630;54;1661;Houdemont;15;59;74;1 correspondance;4;Jarville-la-Malgrange (20 min);1905;53;1666;11;1;0;0;0;2;3;1;1
-Lupcourt;54210;54;428;Jarville-la-Malgrange;20;54;74;1 correspondance;7;Varangéville - Saint-Nicolas (20 min), Houdemont (20 min);1665;23;;0;0;0;0;0;0;0;0;0
-Méréville;54850;54;1288;Houdemont;15;59;74;1 correspondance;4;Jarville-la-Malgrange (20 min);2432;47;;1;1;0;0;0;2;0;0;0
-Pont-Saint-Vincent;54550;54;1775;Jarville-la-Malgrange;20;54;74;1 correspondance;7;Houdemont (20 min);1622;100;1182;37;2;0;1;0;1;1;1;0
-Pulligny;54160;54;1155;Jarville-la-Malgrange;20;54;74;1 correspondance;7;Houdemont (20 min);1554;54;;2;2;0;0;1;1;2;1;0
-Blies-Guersviller;57200;57;651;Sarreguemines;15;60;75;direct;2;;;;;;2;0;0;0;0;0;0;0
-Burthecourt-aux-Chênes;54210;54;151;Varangéville - Saint-Nicolas;20;55;75;direct;5;Houdemont (20 min);1700;9;;0;0;0;0;0;0;0;0;0
-Cerville;54420;54;531;Varangéville - Saint-Nicolas;20;55;75;direct;5;;2241;16;;2;0;0;0;0;1;0;0;0
-Courbesseaux;54110;54;397;Varangéville - Saint-Nicolas;20;55;75;direct;5;;1443;9;;1;0;0;0;0;0;0;0;0
-Damelevières;54360;54;3080;Varangéville - Saint-Nicolas;20;55;75;direct;5;Dombasle-sur-Meurthe (20 min);1778;116;1043;11;4;0;1;0;3;1;1;1
-Drouville;54370;54;191;Varangéville - Saint-Nicolas;20;55;75;direct;5;Dombasle-sur-Meurthe (20 min);1280;10;;0;0;0;0;0;0;0;0;0
-Ferrières;54210;54;361;Varangéville - Saint-Nicolas;20;55;75;direct;5;;1781;25;;0;0;0;0;0;0;0;0;0
-Frauenberg;57200;57;603;Sarreguemines;15;60;75;direct;2;;;;;;2;0;0;0;0;0;0;0
-Gellenoncourt;54110;54;81;Varangéville - Saint-Nicolas;20;55;75;direct;5;Dombasle-sur-Meurthe (20 min);;;;;0;0;0;0;0;0;0;0
-Neufgrange;57910;57;1364;Sarreguemines;15;60;75;direct;2;;;;;;2;0;0;0;1;0;0;0
-Réméréville;54110;54;648;Varangéville - Saint-Nicolas;20;55;75;direct;5;;1800;33;;2;1;0;0;0;0;0;0;0
-Saffais;54210;54;104;Varangéville - Saint-Nicolas;20;55;75;direct;5;Dombasle-sur-Meurthe (20 min);;;;;0;0;0;0;0;0;0;0
-Sarreinsming;57905;57;1178;Sarreguemines;15;60;75;direct;2;;;;;;2;0;0;0;2;0;0;0
-Siltzheim;67260;67;614;Sarreguemines;15;60;75;direct;2;;;;;;1;0;0;0;0;0;0;0
-Tonnoy;54210;54;645;Varangéville - Saint-Nicolas;20;55;75;direct;5;;1775;27;;0;1;0;0;1;0;1;0;0
-Velaine-sous-Amance;54280;54;286;Varangéville - Saint-Nicolas;20;55;75;direct;5;;1826;17;;0;0;0;0;0;0;0;0;0
-Vigneulles;54360;54;235;Varangéville - Saint-Nicolas;20;55;75;direct;5;Dombasle-sur-Meurthe (20 min);;;;;0;0;0;0;0;0;0;0
-Zetting;57905;57;875;Sarreguemines;15;60;75;direct;2;;;;;;2;0;0;1;0;0;0;0
-Blanzée;55400;55;12;Étain;20;58;78;direct;2;;;;;;0;0;0;0;0;0;0;0
-Béchamps;54800;54;80;Étain;20;58;78;direct;2;;;;;;0;0;0;0;0;0;0;0
-Damloup;55400;55;129;Étain;20;58;78;direct;2;;;;;;0;0;0;0;0;0;0;0
-Deuxville;54370;54;400;Dombasle-sur-Meurthe;20;58;78;direct;6;;1146;18;;0;1;0;0;0;0;0;0;0
-Dieppe-sous-Douaumont;55400;55;187;Étain;20;58;78;direct;2;;1071;13;;0;0;0;0;0;0;0;0;0
-Dommary-Baroncourt;55240;55;753;Étain;20;58;78;direct;2;;1276;42;;1;1;0;0;1;2;0;0;0
-Domremy-la-Canne;55240;55;27;Étain;20;58;78;direct;2;;;;;;0;0;0;0;0;0;0;0
-Douaumont-Vaux;55100;55;81;Étain;20;58;78;direct;2;;;;;;0;0;0;0;0;0;0;0
-Eix;55400;55;270;Étain;20;58;78;direct;2;;1257;17;;0;1;0;0;0;1;0;0;0
-Fresnes-en-Woëvre;55160;55;668;Étain;20;58;78;direct;2;;1319;34;;1;2;1;1;1;1;4;1;1
-Gondrecourt-Aix;54800;54;183;Étain;20;58;78;direct;2;;1183;13;;0;0;0;0;0;0;0;0;0
-Gouraincourt;55230;55;73;Étain;20;58;78;direct;2;;;;;;0;0;0;0;0;0;0;0
-Grimaucourt-en-Woëvre;55400;55;94;Étain;20;58;78;direct;2;;965;13;;0;0;0;0;0;0;0;0;0
-Haussonville;54290;54;324;Dombasle-sur-Meurthe;20;58;78;direct;6;;1395;19;;0;0;0;0;0;0;0;0;0
-Hennemont;55160;55;111;Étain;20;58;78;direct;2;;1283;11;;0;0;0;0;0;0;0;0;0
-Hériménil;54300;54;894;Dombasle-sur-Meurthe;20;58;78;direct;6;;1764;35;;0;1;0;0;0;0;0;0;0
-Loison;55230;55;116;Étain;20;58;78;direct;2;;;;;;0;0;0;0;0;0;0;0
-Lunéville;54300;54;18262;Dombasle-sur-Meurthe;20;58;78;direct;6;;1566;480;1037;517;11;3;6;12;17;24;10;3
-Manheulles;55160;55;156;Étain;20;58;78;direct;2;;1469;6;;0;0;0;0;0;0;0;0;0
-Maucourt-sur-Orne;55400;55;51;Étain;20;58;78;direct;2;;;;;;0;0;0;0;0;0;0;0
-Mogeville;55400;55;73;Étain;20;58;78;direct;2;;;;;;0;0;0;0;0;0;0;0
-Moncel-lès-Lunéville;54300;54;612;Dombasle-sur-Meurthe;20;58;78;direct;6;;1724;21;;0;1;0;2;0;3;1;0;0
-Moulainville;55400;55;139;Étain;20;58;78;direct;2;;1235;9;;0;0;0;0;0;0;0;0;0
-Pareid;55160;55;110;Étain;20;58;78;direct;2;;;;;;0;0;0;0;0;0;0;0
-Pintheville;55160;55;101;Étain;20;58;78;direct;2;;;;;;0;0;0;0;0;0;0;0
-Rehainviller;54300;54;1057;Dombasle-sur-Meurthe;20;58;78;direct;6;;1772;41;;2;1;0;0;0;0;0;0;0
-Riaville;55160;55;51;Étain;20;58;78;direct;2;;;;;;0;0;0;0;0;0;0;0
-Spincourt;55230;55;823;Étain;20;58;78;direct;2;;1167;46;;0;1;0;0;0;1;4;1;1
-Vaudoncourt;55230;55;79;Étain;20;58;78;direct;2;;815;6;;0;0;0;0;0;0;0;0;0
-Autrey;54160;54;192;Houdemont;20;59;79;1 correspondance;4;;2024;14;;1;0;0;0;0;2;0;0;0
-Bainville-sur-Madon;54550;54;1441;Houdemont;20;59;79;1 correspondance;4;;1799;49;1316;24;1;0;0;0;1;0;0;0
-Benney;54740;54;637;Houdemont;20;59;79;1 correspondance;4;;1736;18;;0;1;0;0;0;0;0;0;1
-Frolois;54160;54;717;Houdemont;20;59;79;1 correspondance;4;;1556;45;;1;1;0;0;0;0;0;0;0
-Laneuveville-devant-Bayon;54740;54;231;Houdemont;20;59;79;1 correspondance;4;;1098;16;;0;0;0;0;0;0;0;0;0
-Lemainville;54740;54;407;Houdemont;20;59;79;1 correspondance;4;;1798;26;;0;0;0;0;0;0;0;0;0
-Maizières;54550;54;932;Houdemont;20;59;79;1 correspondance;4;;2158;32;;2;1;0;0;0;0;1;0;0
-Neuves-Maisons;54230;54;6524;Houdemont;20;59;79;1 correspondance;4;;1876;335;1473;119;5;2;3;2;5;13;3;2
-Voinémont;54134;54;334;Houdemont;20;59;79;1 correspondance;4;;1473;21;;0;1;0;0;0;0;1;0;0
-Xeuilley;54990;54;959;Houdemont;20;59;79;1 correspondance;4;;1931;57;;3;1;0;0;0;0;0;0;0
-Blies-Ébersing;57200;57;617;Sarreguemines;20;60;80;direct;2;;;;;;1;0;0;0;0;1;0;0
-Bliesbruck;57200;57;961;Sarreguemines;20;60;80;direct;2;;;;;;2;0;0;0;1;0;0;0
-Diane-Capelle;57830;57;253;Sarrebourg;20;60;80;direct;6;;;;;;1;0;0;0;0;0;0;0
-Hambach;57910;57;2766;Sarreguemines;20;60;80;direct;2;;;;;;3;0;2;0;1;2;1;1
-Herbitzheim;67260;67;1829;Sarreguemines;20;60;80;direct;2;;;;;;1;0;1;0;2;6;1;0
-Ibigny;57830;57;90;Sarrebourg;20;60;80;direct;6;;;;;;0;0;0;0;0;0;0;0
-Neufmoulins;57830;57;34;Sarrebourg;20;60;80;direct;6;;;;;;0;0;0;0;0;0;0;0
-Plaine-de-Walsch;57870;57;601;Sarrebourg;20;60;80;direct;6;;;;;;1;0;0;0;0;0;0;0
-Richeval;57830;57;111;Sarrebourg;20;60;80;direct;6;;;;;;0;0;0;0;0;0;0;0
-Saint-Georges;57830;57;196;Sarrebourg;20;60;80;direct;6;;;;;;0;0;0;0;0;0;0;0
-Wiesviller;57200;57;914;Sarreguemines;20;60;80;direct;2;;;;;;2;0;0;0;2;4;0;0
-Wittring;57905;57;736;Sarreguemines;20;60;80;direct;2;;;;;;1;0;0;0;0;0;0;0
-Wœlfling-lès-Sarreguemines;57200;57;700;Sarreguemines;20;60;80;direct;2;;;;;;1;0;0;1;0;0;0;0
-Xouaxange;57830;57;325;Sarrebourg;20;60;80;direct;6;;;;;;1;0;0;0;0;0;0;0
+﻿Commune;Code postal;Département;Habitants;Gare conseillée;Voiture (min max);Gare vers Metz (min);Voiture + train (min max);Trajet;Départs utiles le matin;Autres gares à 20 min ou moins;Prix médian maison (€/m²);Ventes de maisons;Prix médian appartement (€/m²);Ventes d'appartements;Écoles;Collèges;Supermarchés;Épiceries et supérettes;Boulangeries;Médecins généralistes;Pharmacies;Crèches;Prix médian d'une maison (k€);Surface médiane d'une maison (m²);Terrain médian (m²);Prix médian d'un appartement (k€);Forêt publique (km);Part boisée (%);Lac ou étang (km);Sentiers balisés à 5 km ou moins (km);Mer (km);Aéroport (min max);Station de ski (min max)
+Peltre;57245;57;1790;Peltre;5;6;11;direct;2;Courcelles-sur-Nied (20 min), Novéant-sur-Moselle (20 min), Sanry-sur-Nied (20 min);;;;;3;1;0;0;1;3;0;3;;;;;3;22;6;29;;25;
+Ars-sur-Moselle;57130;57;4616;Ars-sur-Moselle;5;7;12;direct;5;Novéant-sur-Moselle (15 min);;;;;1;1;1;2;2;4;2;1;;;;;0;65;2;70;;35;
+Woippy;57140;57;14967;Woippy;5;8;13;direct;4;Maizières-lès-Metz (20 min);;;;;11;2;6;9;9;15;4;1;;;;;3;24;2;68;;40;
+Chesny;57245;57;553;Peltre;10;6;16;direct;2;Courcelles-sur-Nied (15 min), Sanry-sur-Nied (20 min);;;;;1;0;0;0;0;0;0;1;;;;;2;29;9;30;;25;
+Coin-lès-Cuvry;57420;57;824;Peltre;10;6;16;direct;2;Courcelles-sur-Nied (20 min), Novéant-sur-Moselle (20 min);;;;;1;0;0;0;0;0;0;0;;;;;3;19;7;25;;25;
+Courcelles-sur-Nied;57530;57;1194;Courcelles-sur-Nied;5;11;16;direct;2;Sanry-sur-Nied (10 min), Rémilly (15 min), Peltre (20 min);;;;;1;0;0;1;0;2;1;0;;;;;1;28;11;35;;30;
+Cuvry;57420;57;1096;Peltre;10;6;16;direct;2;Courcelles-sur-Nied (20 min), Novéant-sur-Moselle (20 min);;;;;1;0;0;0;1;2;0;1;;;;;3;3;6;21;;25;
+Fleury;57420;57;1276;Peltre;10;6;16;direct;2;Courcelles-sur-Nied (20 min);;;;;2;0;0;0;1;0;0;1;;;;;2;37;8;26;;20;
+Jury;57245;57;1408;Peltre;10;6;16;direct;2;Courcelles-sur-Nied (15 min), Sanry-sur-Nied (20 min);;;;;2;0;1;0;0;0;0;0;;;;;1;31;8;41;;25;
+Laquenexy;57530;57;1255;Courcelles-sur-Nied;5;11;16;direct;2;Sanry-sur-Nied (10 min), Peltre (20 min), Rémilly (20 min);;;;;1;0;0;0;1;0;0;0;;;;;1;9;11;36;;35;
+Pouilly;57420;57;963;Peltre;10;6;16;direct;2;Courcelles-sur-Nied (20 min), Novéant-sur-Moselle (20 min), Sanry-sur-Nied (20 min);;;;;0;0;0;0;0;0;0;0;;;;;3;10;7;25;;25;
+Pournoy-la-Chétive;57420;57;610;Peltre;10;6;16;direct;2;Courcelles-sur-Nied (20 min), Novéant-sur-Moselle (20 min);;;;;1;0;0;0;0;0;0;0;;;;;3;2;8;27;;20;
+Sorbey;57580;57;387;Courcelles-sur-Nied;5;11;16;direct;2;Sanry-sur-Nied (5 min), Rémilly (15 min), Peltre (20 min);;;;;1;0;0;0;0;0;0;0;;;;;0;7;8;42;;25;
+Ancy-Dornot;57130;57;1490;Ars-sur-Moselle;10;7;17;direct;5;Novéant-sur-Moselle (10 min), Pagny-sur-Moselle (20 min), Onville (20 min);;;;;1;0;0;0;0;1;0;0;;;;;0;81;5;94;;40;
+Hagondange;57300;57;9278;Hagondange;5;12;17;direct;9;Maizières-lès-Metz (15 min), Woippy (20 min), Uckange (15 min), Gandrange - Amnéville (15 min), Thionville (20 min), Rombas - Clouange (20 min);;;;;6;1;2;4;6;11;2;1;;;;;2;18;7;23;;45;
+Jouy-aux-Arches;57130;57;1430;Ars-sur-Moselle;10;7;17;direct;5;Novéant-sur-Moselle (10 min), Pagny-sur-Moselle (20 min);;;;;1;0;3;0;1;2;0;0;;;;;0;51;3;74;;35;
+Jussy;57130;57;466;Ars-sur-Moselle;10;7;17;direct;5;Peltre (20 min), Novéant-sur-Moselle (20 min);;;;;1;0;0;0;0;0;0;0;;;;;1;45;1;84;;35;
+Vaux;57130;57;792;Ars-sur-Moselle;10;7;17;direct;5;Peltre (20 min), Novéant-sur-Moselle (20 min);;;;;2;0;0;0;0;0;0;0;;;;;1;75;1;80;;35;
+Lorry-lès-Metz;57050;57;1720;Woippy;10;8;18;direct;4;;;;;;1;0;0;0;1;0;0;0;;;;;1;46;4;95;;45;
+Pagny-sur-Moselle;54530;54;3919;Pagny-sur-Moselle;5;13;18;direct;12;Novéant-sur-Moselle (15 min), Onville (15 min), Vandières (10 min);2057;139;1538;38;2;1;2;0;4;3;2;1;192;95;516;104;1;47;3;101;;45;
+Rémilly;57580;57;2070;Rémilly;5;13;18;direct;8;Courcelles-sur-Nied (15 min), Sanry-sur-Nied (15 min), Herny (15 min);;;;;1;1;1;1;2;9;1;1;;;;;1;27;6;35;;25;
+Voimhaut;57580;57;247;Rémilly;5;13;18;direct;8;Sanry-sur-Nied (15 min), Courcelles-sur-Nied (20 min), Herny (15 min);;;;;0;0;0;0;0;0;0;0;;;;;2;7;8;50;;30;
+Aube;57580;57;268;Sanry-sur-Nied;5;14;19;direct;2;Courcelles-sur-Nied (10 min), Rémilly (15 min);;;;;1;0;0;0;0;0;0;0;;;;;1;5;6;42;;25;
+Bayonville-sur-Mad;54890;54;331;Onville;5;14;19;direct;3;Pagny-sur-Moselle (15 min), Novéant-sur-Moselle (15 min);1132;18;;0;0;0;0;0;1;0;0;1;172;113;910;;0;72;0;95;;45;
+Bazoncourt;57530;57;526;Sanry-sur-Nied;5;14;19;direct;2;Courcelles-sur-Nied (10 min), Rémilly (15 min), Herny (20 min);;;;;1;0;0;0;0;0;0;0;;;;;3;9;9;48;;30;
+Corny-sur-Moselle;57680;57;2168;Novéant-sur-Moselle;5;14;19;direct;5;Ars-sur-Moselle (15 min), Pagny-sur-Moselle (15 min), Peltre (20 min), Onville (20 min);;;;;2;0;0;0;3;1;0;1;;;;;0;28;3;91;;35;
+Lemud;57580;57;516;Sanry-sur-Nied;5;14;19;direct;2;Courcelles-sur-Nied (10 min), Rémilly (10 min), Herny (20 min);;;;;1;0;1;0;0;0;0;0;;;;;1;2;7;38;;30;
+Maizières-lès-Metz;57280;57;11580;Maizières-lès-Metz;5;14;19;direct;5;Hagondange (15 min), Woippy (20 min), Uckange (20 min), Gandrange - Amnéville (20 min), Rombas - Clouange (20 min);;;;;8;1;2;2;5;7;3;1;;;;;1;23;4;9;;45;
+Novéant-sur-Moselle;57680;57;1844;Novéant-sur-Moselle;5;14;19;direct;5;Ars-sur-Moselle (15 min), Pagny-sur-Moselle (15 min), Onville (15 min), Vandières (20 min);;;;;2;0;1;0;1;3;1;1;;;;;0;62;2;106;;40;
+Onville;54890;54;501;Onville;5;14;19;direct;3;Pagny-sur-Moselle (20 min), Novéant-sur-Moselle (20 min);1346;22;;0;0;0;0;0;2;0;0;0;170;120;450;;0;64;2;79;;50;
+Sanry-sur-Nied;57530;57;426;Sanry-sur-Nied;5;14;19;direct;2;Courcelles-sur-Nied (10 min), Rémilly (15 min), Herny (20 min);;;;;1;0;0;0;1;0;0;0;;;;;2;4;9;47;;30;
+Vandelainville;54890;54;144;Onville;5;14;19;direct;3;Pagny-sur-Moselle (15 min), Novéant-sur-Moselle (15 min);2026;12;;0;1;0;0;0;0;0;0;0;191;96;450;;0;52;2;87;;50;
+Ars-Laquenexy;57530;57;934;Courcelles-sur-Nied;10;11;21;direct;2;Peltre (15 min), Sanry-sur-Nied (15 min);;;;;1;0;0;0;1;0;0;1;;;;;1;30;8;44;;30;
+Augny;57685;57;2207;Peltre;15;6;21;direct;2;Novéant-sur-Moselle (15 min), Ars-sur-Moselle (20 min);;;;;1;0;0;1;4;4;1;3;;;;;0;20;3;37;;30;
+Chérisey;57420;57;280;Peltre;15;6;21;direct;2;Courcelles-sur-Nied (20 min), Rémilly (20 min), Sanry-sur-Nied (20 min);;;;;0;0;0;0;0;0;0;0;;;;;3;6;8;36;;20;
+Coin-sur-Seille;57420;57;338;Peltre;15;6;21;direct;2;Novéant-sur-Moselle (20 min);;;;;1;0;0;0;0;0;0;0;;;;;3;13;10;33;;20;
+Féy;57420;57;754;Peltre;15;6;21;direct;2;Novéant-sur-Moselle (15 min), Ars-sur-Moselle (20 min);;;;;0;0;0;0;0;0;0;1;;;;;1;23;6;59;;30;
+Liéhon;57420;57;130;Peltre;15;6;21;direct;2;Sanry-sur-Nied (15 min), Courcelles-sur-Nied (20 min), Rémilly (20 min);;;;;0;0;0;0;0;0;0;0;;;;;4;0;6;39;;15;
+Marieulles;57420;57;700;Peltre;15;6;21;direct;2;Novéant-sur-Moselle (15 min);;;;;1;0;0;0;0;0;0;0;;;;;2;22;6;46;;25;
+Marly;57155;57;10286;Peltre;15;6;21;direct;2;Novéant-sur-Moselle (20 min);;;;;4;2;6;3;6;15;2;5;;;;;3;6;5;21;;30;
+Mécleuves;57245;57;1196;Courcelles-sur-Nied;10;11;21;direct;2;Peltre (15 min), Sanry-sur-Nied (15 min);;;;;2;0;0;0;0;0;0;0;;;;;0;18;9;33;;25;
+Orny;57420;57;448;Peltre;15;6;21;direct;2;Courcelles-sur-Nied (15 min), Sanry-sur-Nied (20 min);;;;;1;0;0;0;0;0;0;0;;;;;3;26;9;33;;20;
+Pontoy;57420;57;613;Courcelles-sur-Nied;10;11;21;direct;2;Peltre (15 min), Sanry-sur-Nied (10 min), Rémilly (20 min);;;;;0;0;0;0;0;0;0;0;;;;;1;14;6;36;;20;
+Pournoy-la-Grasse;57420;57;767;Peltre;15;6;21;direct;2;Courcelles-sur-Nied (20 min), Sanry-sur-Nied (20 min);;;;;1;0;0;0;0;0;0;1;;;;;1;27;10;30;;20;
+Silly-en-Saulnois;57420;57;35;Peltre;15;6;21;direct;2;Rémilly (15 min), Sanry-sur-Nied (15 min), Courcelles-sur-Nied (20 min), Herny (20 min);;;;;0;0;0;0;0;0;0;0;;;;;2;0;5;39;;15;
+Verny;57420;57;2056;Peltre;15;6;21;direct;2;;;;;;1;1;1;1;3;5;1;2;;;;;1;24;10;33;;15;
+Amnéville;57360;57;10875;Hagondange;10;12;22;direct;9;Gandrange - Amnéville (5 min), Rombas - Clouange (10 min), Maizières-lès-Metz (20 min), Uckange (20 min);;;;;7;1;3;1;6;12;2;1;;;;;1;21;7;34;;50;
+Ay-sur-Moselle;57300;57;1601;Hagondange;10;12;22;direct;9;Maizières-lès-Metz (15 min), Woippy (20 min), Uckange (15 min), Thionville (20 min), Gandrange - Amnéville (20 min);;;;;1;0;0;0;2;1;0;0;;;;;3;5;8;17;;45;
+Gravelotte;57130;57;817;Ars-sur-Moselle;15;7;22;direct;5;Novéant-sur-Moselle (20 min), Auboué (20 min);;;;;1;0;0;0;2;0;0;0;;;;;0;14;5;60;;40;
+Mondelange;57300;57;5699;Hagondange;10;12;22;direct;9;Maizières-lès-Metz (15 min), Woippy (20 min), Uckange (15 min), Gandrange - Amnéville (10 min), Thionville (15 min), Rombas - Clouange (15 min);;;;;2;0;3;0;3;3;2;1;;;;;2;10;6;30;;45;
+Moulins-lès-Metz;57160;57;5265;Ars-sur-Moselle;15;7;22;direct;5;Peltre (20 min), Woippy (20 min), Maizières-lès-Metz (20 min), Novéant-sur-Moselle (20 min);;;;;5;2;3;4;7;12;1;3;;;;;2;27;1;77;;30;
+Rozérieulles;57160;57;1334;Ars-sur-Moselle;15;7;22;direct;5;;;;;;1;0;0;0;3;3;1;0;;;;;0;48;2;87;;35;
+Sainte-Ruffine;57130;57;623;Ars-sur-Moselle;15;7;22;direct;5;Peltre (20 min), Woippy (20 min), Maizières-lès-Metz (20 min);;;;;2;0;1;0;0;1;0;0;;;;;2;51;1;85;;35;
+Scy-Chazelles;57160;57;2753;Ars-sur-Moselle;15;7;22;direct;5;Peltre (20 min), Woippy (20 min);;;;;1;0;0;1;2;2;0;1;;;;;1;40;2;79;;35;
+Talange;57525;57;8120;Hagondange;10;12;22;direct;9;Maizières-lès-Metz (10 min), Woippy (20 min), Uckange (15 min), Thionville (20 min), Gandrange - Amnéville (20 min), Rombas - Clouange (20 min);;;;;6;1;4;3;9;12;2;3;;;;;2;13;7;9;;45;
+Uckange;57270;57;7021;Uckange;5;17;22;direct;9;Hagondange (15 min), Maizières-lès-Metz (15 min), Thionville (15 min), Gandrange - Amnéville (20 min), Rombas - Clouange (20 min);;;;;5;1;1;4;2;6;2;1;;;;;1;22;2;59;;50;
+Adaincourt;57580;57;135;Rémilly;10;13;23;direct;8;Sanry-sur-Nied (20 min), Herny (15 min);;;;;0;0;0;0;0;0;0;0;;;;;0;26;6;47;;30;
+Ancerville;57580;57;300;Rémilly;10;13;23;direct;8;Sanry-sur-Nied (10 min), Courcelles-sur-Nied (15 min), Herny (15 min);;;;;1;0;0;0;1;0;0;0;;;;;1;5;7;38;;30;
+Arnaville;54530;54;556;Pagny-sur-Moselle;10;13;23;direct;12;Novéant-sur-Moselle (10 min), Onville (10 min), Ars-sur-Moselle (20 min), Vandières (20 min);1538;44;;0;1;0;0;0;0;0;0;0;168;106;436;;0;59;0;105;;40;
+Béchy;57580;57;615;Rémilly;10;13;23;direct;8;Courcelles-sur-Nied (20 min), Sanry-sur-Nied (20 min), Herny (15 min);;;;;1;0;0;0;0;0;0;0;;;;;0;21;3;30;;20;
+Chanville;57580;57;147;Rémilly;10;13;23;direct;8;Courcelles-sur-Nied (15 min), Sanry-sur-Nied (15 min), Herny (15 min);;;;;0;0;0;0;0;0;0;0;;;;;0;13;8;55;;35;
+Han-sur-Nied;57580;57;249;Rémilly;10;13;23;direct;8;Courcelles-sur-Nied (20 min), Sanry-sur-Nied (20 min), Herny (10 min);;;;;1;0;0;0;0;0;0;0;;;;;0;4;5;28;;25;
+La Maxe;57140;57;1056;Woippy;15;8;23;direct;4;Peltre (20 min), Maizières-lès-Metz (15 min), Hagondange (20 min), Uckange (20 min);;;;;1;0;0;0;0;0;0;0;;;;;5;8;1;15;;35;
+Le Ban-Saint-Martin;57050;57;4684;Woippy;15;8;23;direct;4;Ars-sur-Moselle (20 min), Hagondange (20 min), Maizières-lès-Metz (20 min);;;;;2;1;0;3;3;7;1;0;;;;;3;33;0;67;;40;
+Lessy;57160;57;794;Woippy;15;8;23;direct;4;Ars-sur-Moselle (20 min);;;;;1;0;0;0;0;1;0;0;;;;;0;49;3;95;;35;
+Norroy-le-Veneur;57140;57;993;Woippy;15;8;23;direct;4;Maizières-lès-Metz (20 min), Homécourt (20 min), Auboué (20 min), Hatrize (20 min);;;;;2;0;0;0;0;0;0;1;;;;;0;38;4;66;;50;
+Plappeville;57050;57;2027;Woippy;15;8;23;direct;4;;;;;;2;0;0;0;0;0;0;1;;;;;1;55;2;93;;40;
+Plesnois;57140;57;772;Woippy;15;8;23;direct;4;Maizières-lès-Metz (20 min), Hatrize (20 min);;;;;2;0;0;0;0;0;0;0;;;;;0;43;4;72;;50;
+Prény;54530;54;374;Pagny-sur-Moselle;10;13;23;direct;12;Novéant-sur-Moselle (20 min), Onville (20 min), Vandières (15 min);1487;24;;3;0;0;0;0;0;0;0;0;148;105;580;;0;47;4;100;;50;
+Saint-Epvre;57580;57;177;Rémilly;10;13;23;direct;8;Sanry-sur-Nied (20 min), Herny (15 min);;;;;0;0;0;0;0;0;0;0;;;;;2;3;5;21;;25;
+Saulny;57140;57;1590;Woippy;15;8;23;direct;4;Maizières-lès-Metz (20 min), Homécourt (20 min), Auboué (20 min), Hatrize (20 min);;;;;2;0;0;0;0;0;0;0;;;;;0;55;4;87;;50;
+Vandières;54121;54;934;Pagny-sur-Moselle;10;13;23;direct;12;Vandières (5 min), Pont-à-Mousson (15 min), Novéant-sur-Moselle (20 min);1873;53;1092;11;1;0;0;0;0;0;0;0;180;100;544;109;2;35;7;89;;35;
+Vittoncourt;57580;57;390;Rémilly;10;13;23;direct;8;Courcelles-sur-Nied (20 min), Sanry-sur-Nied (20 min), Herny (15 min);;;;;1;0;0;0;0;0;0;0;;;;;2;41;7;55;;30;
+Argancy;57640;57;1381;Maizières-lès-Metz;10;14;24;direct;5;Woippy (15 min), Hagondange (15 min), Peltre (20 min), Uckange (20 min), Gandrange - Amnéville (20 min), Rombas - Clouange (20 min), Hatrize (20 min);;;;;3;0;0;0;1;2;0;0;;;;;5;10;3;0;;35;
+Arry;57680;57;517;Novéant-sur-Moselle;10;14;24;direct;5;Ars-sur-Moselle (20 min), Pagny-sur-Moselle (20 min), Onville (20 min), Pont-à-Mousson (20 min);;;;;0;0;0;0;0;0;0;0;;;;;0;41;3;82;;30;
+Beux;57580;57;296;Sanry-sur-Nied;10;14;24;direct;2;Courcelles-sur-Nied (15 min), Rémilly (15 min), Peltre (20 min);;;;;0;0;0;0;0;0;0;0;;;;;0;14;3;38;;20;
+Champey-sur-Moselle;54700;54;315;Novéant-sur-Moselle;10;14;24;direct;5;Ars-sur-Moselle (20 min), Pont-à-Mousson (15 min), Vandières (20 min);1707;19;;2;1;0;0;0;0;0;0;0;165;99;551;;1;35;6;73;;30;
+Gorze;57680;57;1120;Onville;10;14;24;direct;3;Ars-sur-Moselle (15 min), Novéant-sur-Moselle (15 min), Pagny-sur-Moselle (20 min);;;;;1;0;0;1;3;1;0;1;;;;;0;59;4;85;;45;
+Hauconcourt;57280;57;579;Maizières-lès-Metz;10;14;24;direct;5;Woippy (15 min), Hagondange (15 min), Uckange (15 min), Thionville (20 min), Gandrange - Amnéville (20 min);;;;;1;0;1;1;3;0;0;1;;;;;3;11;5;1;;45;
+Maizeroy;57530;57;410;Sanry-sur-Nied;10;14;24;direct;2;Courcelles-sur-Nied (15 min), Rémilly (20 min), Herny (20 min);;;;;0;0;0;0;0;0;0;0;;;;;2;14;13;43;;35;
+Pange;57530;57;869;Sanry-sur-Nied;10;14;24;direct;2;Courcelles-sur-Nied (15 min), Rémilly (20 min);;;;;2;0;0;0;0;0;0;0;;;;;1;32;12;36;;35;
+Rembercourt-sur-Mad;54470;54;164;Onville;10;14;24;direct;3;;907;15;;0;0;0;0;0;0;0;0;0;110;120;918;;0;56;8;38;;55;
+Villecey-sur-Mad;54890;54;344;Onville;10;14;24;direct;3;Pagny-sur-Moselle (20 min), Novéant-sur-Moselle (20 min);1070;27;;0;0;0;0;0;0;0;0;0;115;88;601;;0;48;3;67;;55;
+Vittonville;54700;54;126;Novéant-sur-Moselle;10;14;24;direct;5;Ars-sur-Moselle (20 min), Pont-à-Mousson (20 min), Vandières (20 min);1345;5;;0;0;0;0;0;0;0;0;0;180;160;306;;1;35;6;76;;30;
+Waville;54890;54;433;Onville;10;14;24;direct;3;Novéant-sur-Moselle (20 min);1848;25;;4;1;0;0;0;0;0;0;0;166;97;729;;0;57;4;59;;55;
+Maidières;54700;54;1492;Pont-à-Mousson;5;20;25;direct;12;Vandières (15 min), Dieulouard (20 min), Belleville (20 min), Marbache (20 min);1816;83;1713;49;2;0;0;0;0;1;1;0;174;98;456;118;0;36;12;86;;35;
+Pont-à-Mousson;54700;54;14190;Pont-à-Mousson;5;20;25;direct;12;Vandières (15 min), Belleville (15 min), Dieulouard (20 min), Marbache (15 min), Pompey (20 min);1918;433;1352;460;11;2;6;10;11;22;6;4;180;96;450;87;2;29;12;79;;30;120
+Bouxières-sous-Froidmont;54700;54;430;Peltre;20;6;26;direct;2;Pont-à-Mousson (15 min), Novéant-sur-Moselle (20 min), Vandières (20 min), Dieulouard (20 min), Belleville (20 min), Marbache (20 min);2242;22;;0;1;0;0;0;0;0;0;0;235;106;620;;0;19;8;41;;25;
+Charly-Oradour;57640;57;810;Peltre;20;6;26;direct;2;Woippy (20 min), Hagondange (20 min), Maizières-lès-Metz (20 min);;;;;1;0;0;0;0;0;0;0;;;;;3;15;5;26;;35;
+Cheminot;57420;57;833;Peltre;20;6;26;direct;2;Pont-à-Mousson (20 min), Dieulouard (20 min), Belleville (20 min), Marbache (20 min);;;;;1;0;0;0;0;2;0;0;;;;;2;8;11;33;;15;
+Chieulles;57070;57;408;Peltre;20;6;26;direct;2;Maizières-lès-Metz (15 min), Woippy (20 min), Hagondange (20 min);;;;;0;0;0;0;0;0;0;0;;;;;4;12;4;28;;35;
+Coincy;57530;57;334;Courcelles-sur-Nied;15;11;26;direct;2;Peltre (20 min), Sanry-sur-Nied (20 min);;;;;0;0;0;1;0;0;0;0;;;;;2;21;8;44;;35;
+Colligny-Maizery;57530;57;564;Courcelles-sur-Nied;15;11;26;direct;2;Sanry-sur-Nied (15 min);;;;;0;0;0;0;0;0;0;0;;;;;2;15;12;40;;40;
+Goin;57420;57;356;Peltre;20;6;26;direct;2;;;;;;2;0;0;0;0;0;0;0;;;;;1;4;8;44;;15;
+Lesménils;54700;54;506;Peltre;20;6;26;direct;2;Pont-à-Mousson (15 min), Vandières (20 min), Belleville (15 min), Dieulouard (20 min), Marbache (15 min), Pompey (20 min);1955;16;;0;1;0;0;0;0;0;0;1;238;114;1202;;0;23;11;32;;20;120
+Lorry-Mardigny;57420;57;683;Peltre;20;6;26;direct;2;Novéant-sur-Moselle (15 min);;;;;0;0;0;0;1;0;0;0;;;;;1;37;5;58;;25;
+Malroy;57640;57;353;Peltre;20;6;26;direct;2;Maizières-lès-Metz (15 min), Woippy (20 min), Hagondange (20 min), Uckange (20 min), Rombas - Clouange (20 min);;;;;0;0;0;0;0;0;0;0;;;;;5;8;3;14;;35;
+Marsilly;57530;57;582;Courcelles-sur-Nied;15;11;26;direct;2;Peltre (20 min), Sanry-sur-Nied (15 min);;;;;0;0;0;0;0;0;0;0;;;;;1;1;10;42;;35;
+Mey;57070;57;309;Peltre;20;6;26;direct;2;Woippy (20 min), Maizières-lès-Metz (20 min);;;;;0;0;0;0;0;0;0;0;;;;;5;16;5;47;;35;
+Montigny-lès-Metz;57950;57;21718;Peltre;20;6;26;direct;2;Ars-sur-Moselle (20 min);;;;;9;1;3;8;9;23;6;6;;;;;4;6;1;52;;35;
+Noisseville;57645;57;1109;Peltre;20;6;26;direct;2;Courcelles-sur-Nied (20 min), Maizières-lès-Metz (20 min);;;;;2;0;0;0;1;3;1;0;;;;;4;6;8;48;;40;
+Nouilly;57645;57;719;Peltre;20;6;26;direct;2;Maizières-lès-Metz (20 min);;;;;0;0;0;0;0;0;0;0;;;;;4;17;7;47;;40;
+Ogy-Montoy-Flanville;57530;57;1806;Peltre;20;6;26;direct;2;Courcelles-sur-Nied (20 min), Maizières-lès-Metz (20 min), Sanry-sur-Nied (20 min);;;;;1;0;0;0;1;2;0;1;;;;;4;4;8;47;;35;
+Pommérieux;57420;57;755;Peltre;20;6;26;direct;2;;;;;;1;0;0;0;0;0;0;0;;;;;2;2;11;38;;15;
+Saint-Julien-lès-Metz;57070;57;3554;Peltre;20;6;26;direct;2;Woippy (20 min), Hagondange (20 min), Maizières-lès-Metz (20 min);;;;;1;0;2;1;2;3;1;0;;;;;7;39;3;39;;35;
+Secourt;57420;57;201;Peltre;20;6;26;direct;2;Rémilly (20 min), Sanry-sur-Nied (20 min);;;;;1;0;0;0;0;0;0;0;;;;;0;22;1;56;;20;
+Sillegny;57420;57;657;Peltre;20;6;26;direct;2;Novéant-sur-Moselle (20 min);;;;;2;0;0;0;0;0;0;0;;;;;1;31;11;30;;15;
+Solgne;57420;57;1133;Peltre;20;6;26;direct;2;Courcelles-sur-Nied (20 min), Rémilly (20 min), Sanry-sur-Nied (20 min);;;;;1;0;0;0;1;2;1;0;;;;;2;5;3;47;;20;
+Vantoux;57070;57;823;Peltre;20;6;26;direct;2;Woippy (20 min), Maizières-lès-Metz (20 min);;;;;1;0;0;0;1;0;0;0;;;;;6;18;5;51;;35;
+Vany;57070;57;478;Peltre;20;6;26;direct;2;Woippy (20 min), Maizières-lès-Metz (20 min);;;;;1;0;0;0;0;0;0;1;;;;;3;6;5;35;;35;
+Vigny;57420;57;389;Peltre;20;6;26;direct;2;Rémilly (20 min), Sanry-sur-Nied (20 min);;;;;1;0;0;0;1;0;0;0;;;;;3;5;5;38;;10;
+Villers-Stoncourt;57530;57;225;Courcelles-sur-Nied;15;11;26;direct;2;Rémilly (15 min), Sanry-sur-Nied (15 min), Herny (20 min);;;;;1;0;0;0;0;0;0;0;;;;;2;16;9;47;;35;
+Bertrange;57310;57;2941;Uckange;10;17;27;direct;9;Hagondange (20 min), Maizières-lès-Metz (20 min), Thionville (15 min), Gandrange - Amnéville (20 min), Rombas - Clouange (20 min);;;;;1;0;1;0;1;2;0;1;;;;;0;22;2;62;;55;
+Bousse;57310;57;3236;Hagondange;15;12;27;direct;9;Maizières-lès-Metz (15 min), Woippy (20 min), Uckange (15 min), Thionville (15 min), Gandrange - Amnéville (15 min), Rombas - Clouange (20 min);;;;;1;0;1;0;2;4;1;2;;;;;0;34;5;45;;45;
+Châtel-Saint-Germain;57160;57;1880;Ars-sur-Moselle;20;7;27;direct;5;Woippy (20 min);;;;;2;0;0;0;1;1;0;1;;;;;0;43;3;98;;40;
+Doncourt-lès-Conflans;54800;54;1110;Ars-sur-Moselle;20;7;27;direct;5;Conflans - Jarny (15 min), Homécourt (20 min), Auboué (15 min), Hatrize (15 min), Valleroy - Moineville (20 min);2141;41;;4;2;0;0;0;1;0;0;0;216;96;610;;2;3;13;27;;50;
+Ennery;57365;57;2322;Hagondange;15;12;27;direct;9;Maizières-lès-Metz (15 min), Woippy (20 min), Uckange (20 min);;;;;1;0;2;0;4;3;1;2;;;;;2;19;6;6;;40;
+Guénange;57310;57;8083;Uckange;10;17;27;direct;9;Hagondange (20 min), Maizières-lès-Metz (20 min), Thionville (15 min), Gandrange - Amnéville (20 min), Rombas - Clouange (20 min);;;;;3;1;3;0;3;4;2;2;;;;;0;24;4;54;;55;
+Longeville-lès-Metz;57050;57;4102;Ars-sur-Moselle;20;7;27;direct;5;Woippy (20 min), Maizières-lès-Metz (20 min);;;;;2;0;1;2;3;4;1;0;;;;;2;17;0;70;;35;
+Rezonville-Vionville;57130;57;517;Ars-sur-Moselle;20;7;27;direct;5;Novéant-sur-Moselle (20 min), Onville (20 min);;;;;1;0;0;0;0;0;0;0;;;;;2;10;8;44;;45;
+Richemont;57270;57;2175;Uckange;10;17;27;direct;9;Hagondange (15 min), Maizières-lès-Metz (15 min), Rombas - Clouange (15 min), Thionville (20 min), Gandrange - Amnéville (20 min);;;;;2;0;0;0;0;0;1;1;;;;;1;27;4;44;;50;
+Saint-Ail;54580;54;465;Ars-sur-Moselle;20;7;27;direct;5;Homécourt (15 min), Jœuf (20 min), Auboué (15 min), Valleroy - Moineville (15 min), Hatrize (15 min);2395;16;;0;0;0;0;0;0;0;0;0;281;114;1058;;3;9;12;12;;50;
+Saint-Marcel;54800;54;150;Ars-sur-Moselle;20;7;27;direct;5;Conflans - Jarny (20 min), Auboué (20 min), Hatrize (20 min);2280;5;;4;0;0;0;0;0;0;0;0;;;;;0;18;11;26;;45;
+Trémery;57300;57;965;Hagondange;15;12;27;direct;9;Maizières-lès-Metz (15 min), Uckange (15 min), Thionville (20 min), Gandrange - Amnéville (20 min);;;;;2;0;0;0;3;0;0;1;;;;;2;33;9;17;;50;
+Vernéville;57130;57;715;Ars-sur-Moselle;20;7;27;direct;5;Homécourt (20 min), Conflans - Jarny (20 min), Auboué (20 min), Valleroy - Moineville (20 min), Hatrize (20 min);;;;;1;0;0;0;0;0;0;0;;;;;0;11;9;26;;45;
+Amanvillers;57865;57;2188;Woippy;20;8;28;direct;4;Auboué (20 min);;;;;1;0;2;0;1;2;1;1;;;;;3;22;9;57;;45;
+Arriance;57580;57;213;Rémilly;15;13;28;direct;8;Courcelles-sur-Nied (20 min), Sanry-sur-Nied (20 min), Herny (5 min), Faulquemont (20 min), Teting-sur-Nied (20 min);;;;;1;0;0;0;0;0;0;0;;;;;0;17;3;67;;30;
+Baudrecourt;57580;57;173;Rémilly;15;13;28;direct;8;Herny (15 min);;;;;0;0;0;0;0;0;0;0;;;;;3;1;5;13;;30;
+Bronvaux;57535;57;503;Woippy;20;8;28;direct;4;Maizières-lès-Metz (20 min), Rombas - Clouange (20 min), Jœuf (20 min), Homécourt (20 min), Auboué (20 min), Hatrize (20 min);;;;;2;0;0;0;0;0;0;0;;;;;1;53;6;54;;50;
+Buchy;57420;57;101;Rémilly;15;13;28;direct;8;Peltre (20 min), Sanry-sur-Nied (15 min), Courcelles-sur-Nied (20 min), Herny (20 min);;;;;1;0;0;0;0;0;0;0;;;;;2;3;4;45;;15;
+Flocourt;57580;57;135;Rémilly;15;13;28;direct;8;Sanry-sur-Nied (20 min), Herny (15 min);;;;;0;0;0;0;0;0;0;0;;;;;1;5;5;18;;25;
+Fèves;57280;57;1193;Woippy;20;8;28;direct;4;Maizières-lès-Metz (20 min), Rombas - Clouange (20 min), Homécourt (20 min), Auboué (20 min), Hatrize (20 min);;;;;2;0;0;0;1;0;0;0;;;;;2;51;4;48;;45;
+Herny;57580;57;515;Rémilly;15;13;28;direct;8;Sanry-sur-Nied (20 min), Herny (5 min), Faulquemont (20 min), Teting-sur-Nied (20 min);;;;;2;0;0;0;0;0;0;0;;;;;1;29;2;54;;30;
+Lucy;57590;57;224;Rémilly;15;13;28;direct;8;Herny (20 min);;;;;0;0;0;0;0;0;0;0;;;;;0;18;5;4;;30;
+Luppy;57580;57;595;Rémilly;15;13;28;direct;8;Peltre (20 min), Sanry-sur-Nied (15 min), Courcelles-sur-Nied (20 min), Herny (20 min);;;;;1;0;0;0;0;0;0;0;;;;;0;28;0;39;;20;
+Morville-sur-Nied;57590;57;121;Rémilly;15;13;28;direct;8;Herny (20 min);;;;;0;0;0;0;0;0;0;0;;;;;2;10;6;10;;30;
+Norroy-lès-Pont-à-Mousson;54700;54;1149;Pagny-sur-Moselle;15;13;28;direct;12;Vandières (10 min), Pont-à-Mousson (15 min);2044;54;1383;10;1;0;0;0;1;0;0;0;214;102;600;122;0;65;9;87;;35;
+Saint-Privat-la-Montagne;57855;57;1878;Woippy;20;8;28;direct;4;Maizières-lès-Metz (20 min), Rombas - Clouange (20 min), Jœuf (20 min), Homécourt (20 min), Auboué (20 min), Valleroy - Moineville (20 min), Hatrize (20 min);;;;;1;0;0;1;1;4;0;0;;;;;2;2;9;29;;50;
+Thimonville;57580;57;133;Rémilly;15;13;28;direct;8;;;;;;0;0;0;0;0;0;0;0;;;;;1;13;4;17;;30;
+Thionville;57100;57;42658;Thionville;5;23;28;direct;9;Uckange (15 min), Hagondange (20 min), Maizières-lès-Metz (20 min), Hettange-Grande (20 min);;;;;21;5;14;12;29;43;12;16;;;;;2;35;3;92;;55;
+Tragny;57580;57;87;Rémilly;15;13;28;direct;8;Herny (20 min);;;;;0;0;0;0;1;0;0;0;;;;;0;7;3;23;;25;
+Vatimont;57580;57;306;Rémilly;15;13;28;direct;8;Sanry-sur-Nied (20 min), Herny (10 min);;;;;0;0;0;0;0;0;0;0;;;;;2;4;3;26;;30;
+Villers-sous-Prény;54700;54;332;Pagny-sur-Moselle;15;13;28;direct;12;Vandières (10 min), Pont-à-Mousson (20 min);1280;19;;2;0;0;0;0;0;0;0;0;153;100;621;;0;49;8;89;;40;
+Antilly;57640;57;198;Maizières-lès-Metz;15;14;29;direct;5;Woippy (20 min), Hagondange (20 min), Uckange (20 min);;;;;0;0;0;0;0;0;0;0;;;;;3;2;6;19;;40;
+Chailly-lès-Ennery;57365;57;394;Maizières-lès-Metz;15;14;29;direct;5;Woippy (20 min), Hagondange (20 min), Uckange (20 min);;;;;1;0;0;0;0;0;0;0;;;;;3;26;6;10;;40;
+Chambley-Bussières;54890;54;729;Onville;15;14;29;direct;3;;1700;47;;1;1;0;0;0;2;0;0;0;156;108;749;;1;16;6;5;;55;
+Charey;54470;54;88;Onville;15;14;29;direct;3;;1381;6;;0;0;0;0;0;0;0;0;0;104;112;720;;1;25;5;27;;60;
+Faulquemont;57380;57;5109;Faulquemont;5;24;29;direct;7;Teting-sur-Nied (15 min), Herny (20 min);;;;;4;2;3;1;4;3;2;1;;;;;0;24;8;33;;45;
+Jaulny;54470;54;220;Onville;15;14;29;direct;3;Pagny-sur-Moselle (20 min);937;16;;0;0;0;0;0;0;0;0;0;80;99;885;;0;45;7;35;;55;
+Marange-Silvange;57535;57;6539;Maizières-lès-Metz;15;14;29;direct;5;Woippy (20 min), Hagondange (20 min), Uckange (20 min), Rombas - Clouange (15 min), Gandrange - Amnéville (20 min), Jœuf (20 min), Homécourt (20 min), Auboué (20 min), Hatrize (20 min);;;;;4;1;1;1;4;6;1;4;;;;;0;58;6;40;;45;
+Mars-la-Tour;54800;54;875;Onville;15;14;29;direct;3;Conflans - Jarny (20 min);1633;42;;1;1;0;0;0;1;1;1;0;179;99;668;;2;9;9;25;;55;
+Morhange;57340;57;3308;Morhange;5;24;29;direct;4;Bénestroff (20 min);;;;;3;1;3;0;3;5;2;1;;;;;2;11;1;8;;50;
+Pierrevillers;57120;57;1443;Maizières-lès-Metz;15;14;29;direct;5;Woippy (20 min), Hagondange (20 min), Rombas - Clouange (15 min), Gandrange - Amnéville (20 min), Jœuf (20 min), Homécourt (20 min), Auboué (20 min), Valleroy - Moineville (20 min), Hatrize (20 min);;;;;2;0;0;0;1;4;0;0;;;;;0;65;7;39;;45;
+Puxieux;54800;54;221;Onville;15;14;29;direct;3;;1697;12;;0;1;0;0;0;0;0;0;0;208;100;848;;1;13;7;11;;55;
+Racrange;57340;57;621;Morhange;5;24;29;direct;4;Bénestroff (20 min);;;;;0;0;0;0;0;0;0;0;;;;;0;10;0;8;;55;
+Saint-Julien-lès-Gorze;54470;54;162;Onville;15;14;29;direct;3;;969;14;;0;1;0;0;0;0;0;0;0;145;130;1202;;1;29;6;30;;60;
+Semécourt;57280;57;1024;Maizières-lès-Metz;15;14;29;direct;5;Woippy (20 min), Hagondange (20 min), Uckange (20 min), Rombas - Clouange (15 min), Homécourt (20 min), Auboué (20 min), Hatrize (20 min);;;;;1;0;2;0;1;0;1;0;;;;;2;16;3;38;;45;
+Servigny-lès-Raville;57530;57;476;Sanry-sur-Nied;15;14;29;direct;2;Courcelles-sur-Nied (20 min), Rémilly (20 min), Herny (20 min);;;;;0;0;0;0;0;0;0;0;;;;;2;1;10;47;;40;
+Tronville;54800;54;200;Onville;15;14;29;direct;3;;1572;10;;0;1;0;0;0;0;0;0;0;161;108;1314;;1;4;9;12;;55;
+Atton;54700;54;897;Pont-à-Mousson;10;20;30;direct;12;Peltre (20 min), Dieulouard (10 min), Vandières (20 min), Belleville (15 min), Marbache (15 min), Pompey (20 min), Frouard (20 min), Champigneulles (20 min);1831;32;;2;1;0;0;0;0;1;0;1;205;109;686;;2;57;14;58;;25;120
+Blénod-lès-Pont-à-Mousson;54700;54;4659;Pont-à-Mousson;10;20;30;direct;12;Dieulouard (10 min), Vandières (20 min), Belleville (20 min);1930;164;1134;34;2;1;1;1;4;6;2;1;180;92;507;89;1;23;15;91;;35;
+Jezainville;54700;54;1051;Pont-à-Mousson;10;20;30;direct;12;Dieulouard (15 min);1958;55;1520;7;1;0;0;0;0;0;0;0;173;96;462;138;0;81;16;94;;40;
+Montauville;54700;54;1097;Pont-à-Mousson;10;20;30;direct;12;Vandières (20 min);1693;56;;3;1;0;0;0;1;0;0;0;176;100;664;;0;70;12;91;;35;
+Clouange;57185;57;3824;Rombas - Clouange;5;26;31;direct;5;Gandrange - Amnéville (10 min), Hagondange (20 min), Maizières-lès-Metz (20 min), Uckange (20 min), Moyeuvre-Grande (15 min), Jœuf (20 min);;;;;4;0;3;1;10;3;1;1;;;;;0;57;8;46;;50;
+Courcelles-Chaussy;57530;57;3006;Courcelles-sur-Nied;20;11;31;direct;2;Sanry-sur-Nied (20 min);;;;;2;0;2;0;3;6;1;1;;;;;0;40;15;41;;45;
+Glatigny;57530;57;256;Courcelles-sur-Nied;20;11;31;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;2;23;12;37;;40;
+Hayes;57530;57;251;Courcelles-sur-Nied;20;11;31;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;1;41;14;37;;45;
+Les Étangs;57530;57;421;Courcelles-sur-Nied;20;11;31;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;0;61;15;35;;45;
+Raville;57530;57;330;Courcelles-sur-Nied;20;11;31;direct;2;Sanry-sur-Nied (20 min), Faulquemont (20 min);;;;;1;0;0;0;0;0;0;1;;;;;2;4;11;30;;40;
+Retonfey;57645;57;1327;Courcelles-sur-Nied;20;11;31;direct;2;Sanry-sur-Nied (20 min);;;;;2;0;0;0;0;1;0;0;;;;;4;13;10;45;;40;
+Rombas;57120;57;9371;Rombas - Clouange;5;26;31;direct;5;Gandrange - Amnéville (10 min), Hagondange (20 min), Maizières-lès-Metz (20 min), Uckange (20 min), Moyeuvre-Grande (20 min), Jœuf (20 min), Homécourt (20 min), Auboué (20 min);;;;;7;1;2;2;5;6;3;1;;;;;1;60;9;45;;50;
+Sainte-Barbe;57640;57;786;Courcelles-sur-Nied;20;11;31;direct;2;;;;;;2;0;0;0;0;0;0;0;;;;;2;27;10;45;;40;
+Silly-sur-Nied;57530;57;719;Courcelles-sur-Nied;20;11;31;direct;2;Sanry-sur-Nied (20 min);;;;;1;0;0;0;0;0;0;1;;;;;0;30;14;43;;45;
+Fameck;57290;57;14788;Uckange;15;17;32;direct;9;Hagondange (20 min), Maizières-lès-Metz (20 min), Rombas - Clouange (15 min), Thionville (20 min), Gandrange - Amnéville (20 min);;;;;12;1;4;2;7;10;3;3;;;;;0;37;4;67;;55;
+Florange;57190;57;12035;Uckange;15;17;32;direct;9;Thionville (20 min), Hettange-Grande (20 min);;;;;5;1;1;3;6;7;3;3;;;;;1;28;2;71;;60;
+Flévy;57365;57;602;Hagondange;20;12;32;direct;9;Maizières-lès-Metz (20 min), Uckange (20 min);;;;;1;0;0;0;0;0;0;0;;;;;0;26;9;14;;50;
+Gandrange;57175;57;3031;Uckange;15;17;32;direct;9;Rombas - Clouange (10 min), Hagondange (20 min), Maizières-lès-Metz (20 min), Gandrange - Amnéville (15 min);;;;;2;0;0;0;2;2;0;0;;;;;1;19;6;43;;55;
+Rurange-lès-Thionville;57310;57;2327;Hagondange;20;12;32;direct;9;Maizières-lès-Metz (20 min), Uckange (20 min), Thionville (20 min), Gandrange - Amnéville (20 min);;;;;2;0;0;0;1;0;0;0;;;;;0;22;7;44;;55;
+Serémange-Erzange;57290;57;4251;Uckange;15;17;32;direct;9;Hagondange (20 min), Maizières-lès-Metz (20 min), Thionville (20 min), Rombas - Clouange (20 min);;;;;1;0;1;0;2;3;1;1;;;;;2;22;5;76;;55;
+Stuckange;57970;57;1515;Uckange;15;17;32;direct;9;Hagondange (20 min), Maizières-lès-Metz (20 min), Thionville (15 min);;;;;1;0;0;0;1;1;0;2;;;;;0;38;5;59;;55;
+Terville;57180;57;7801;Uckange;15;17;32;direct;9;Thionville (15 min), Hettange-Grande (20 min);;;;;2;0;5;1;5;4;2;4;;;;;0;24;2;88;;55;
+Arraincourt;57380;57;126;Rémilly;20;13;33;direct;8;Faulquemont (20 min), Morhange (20 min), Herny (15 min), Teting-sur-Nied (20 min);;;;;0;0;0;0;0;0;0;0;;;;;2;3;1;34;;35;
+Bacourt;57590;57;114;Rémilly;20;13;33;direct;8;Herny (20 min);;;;;0;0;0;0;0;0;0;0;;;;;0;19;7;23;;35;
+Brulange;57340;57;99;Rémilly;20;13;33;direct;8;Faulquemont (20 min), Morhange (20 min), Herny (15 min), Teting-sur-Nied (20 min);;;;;0;0;0;0;0;0;0;0;;;;;1;14;3;28;;35;
+Chenois;57580;57;79;Rémilly;20;13;33;direct;8;Herny (15 min);;;;;0;0;0;0;0;0;0;0;;;;;0;5;2;14;;35;
+Frémery;57590;57;87;Rémilly;20;13;33;direct;8;;;;;;0;0;0;0;0;0;0;0;;;;;0;3;7;0;;35;
+Guinglange;57690;57;322;Rémilly;20;13;33;direct;8;Faulquemont (15 min), Herny (15 min), Teting-sur-Nied (20 min);;;;;1;0;0;0;0;0;0;0;;;;;2;18;8;28;;45;
+Hannocourt;57590;57;15;Rémilly;20;13;33;direct;8;;;;;;0;0;0;0;0;0;0;0;;;;;0;0;9;3;;35;
+Holacourt;57380;57;87;Rémilly;20;13;33;direct;8;Faulquemont (20 min), Herny (10 min);;;;;0;0;0;0;1;0;0;0;;;;;2;8;0;34;;35;
+Hémilly;57690;57;136;Rémilly;20;13;33;direct;8;Sanry-sur-Nied (20 min), Faulquemont (20 min), Herny (15 min);;;;;1;0;0;0;0;0;0;0;;;;;0;78;7;47;;40;
+Illange;57970;57;1770;Thionville;10;23;33;direct;9;Uckange (15 min), Hagondange (20 min), Maizières-lès-Metz (20 min), Gandrange - Amnéville (20 min);;;;;1;0;0;0;1;0;1;0;;;;;0;32;1;79;;50;
+Juville;57590;57;146;Rémilly;20;13;33;direct;8;;;;;;0;0;0;0;0;0;0;0;;;;;2;14;4;43;;25;
+Lesse;57580;57;206;Rémilly;20;13;33;direct;8;Faulquemont (20 min), Herny (15 min);;;;;1;0;0;0;0;0;0;0;;;;;0;38;2;20;;35;
+Manom;57100;57;3137;Thionville;10;23;33;direct;9;Hettange-Grande (15 min);;;;;1;0;1;0;2;2;1;1;;;;;2;36;5;104;;60;
+Many;57380;57;257;Rémilly;20;13;33;direct;8;Sanry-sur-Nied (20 min), Faulquemont (15 min), Herny (10 min), Teting-sur-Nied (15 min);;;;;1;0;0;0;0;0;0;0;;;;;2;8;0;68;;35;
+Moncheux;57420;57;146;Rémilly;20;13;33;direct;8;;;;;;0;0;0;0;0;0;0;0;;;;;3;30;3;48;;25;
+Sailly-Achâtel;57420;57;324;Rémilly;20;13;33;direct;8;Sanry-sur-Nied (20 min);;;;;0;0;0;0;0;0;0;0;;;;;2;13;0;55;;20;
+Thiaucourt-Regniéville;54470;54;1120;Pagny-sur-Moselle;20;13;33;direct;12;Onville (20 min);1142;79;814;7;1;1;1;0;1;4;1;0;142;100;639;79;0;57;7;34;;50;
+Vilcey-sur-Trey;54700;54;145;Pagny-sur-Moselle;20;13;33;direct;12;Vandières (15 min);635;8;;1;0;0;0;0;0;0;0;0;164;142;792;;0;69;9;81;;45;
+Viéville-en-Haye;54470;54;141;Pagny-sur-Moselle;20;13;33;direct;12;Vandières (20 min);1209;8;;0;0;0;0;0;1;0;0;0;154;134;1237;;0;27;10;58;;50;
+Yutz;57970;57;17391;Thionville;10;23;33;direct;9;Uckange (20 min);;;;;11;1;6;6;11;26;4;8;;;;;2;20;4;99;;60;
+Adelange;57380;57;222;Faulquemont;10;24;34;direct;7;Teting-sur-Nied (10 min), Morhange (20 min), Herny (20 min);;;;;1;0;0;0;0;0;0;0;;;;;1;16;5;26;;45;
+Baronville;57340;57;369;Morhange;10;24;34;direct;4;Faulquemont (20 min), Teting-sur-Nied (20 min), Herny (20 min);;;;;2;0;1;0;0;0;0;0;;;;;1;13;2;8;;45;
+Bermering;57340;57;199;Morhange;10;24;34;direct;4;Bénestroff (10 min);;;;;1;0;0;0;0;0;0;0;;;;;0;20;1;4;;55;
+Bettelainville;57640;57;626;Maizières-lès-Metz;20;14;34;direct;5;;;;;;1;0;0;0;0;0;0;0;;;;;0;29;11;39;;45;
+Bionville-sur-Nied;57220;57;393;Sanry-sur-Nied;20;14;34;direct;2;Faulquemont (20 min);;;;;0;0;0;0;0;0;0;0;;;;;1;13;12;27;;45;
+Bérig-Vintrange;57660;57;210;Morhange;10;24;34;direct;4;Bénestroff (20 min);;;;;0;0;0;0;0;0;0;0;;;;;3;2;2;7;;55;
+Créhange;57690;57;3691;Faulquemont;10;24;34;direct;7;Teting-sur-Nied (20 min);;;;;5;0;1;1;2;3;1;0;;;;;1;9;8;34;;45;
+Dampvitoux;54470;54;55;Onville;20;14;34;direct;3;;;;;;0;0;0;0;0;0;0;0;;;;;0;26;2;18;;60;
+Dommartin-la-Chaussée;54470;54;29;Onville;20;14;34;direct;3;;;;;;0;0;0;0;0;0;0;0;;;;;2;4;4;19;;60;
+Elvange;57690;57;419;Faulquemont;10;24;34;direct;7;Teting-sur-Nied (20 min), Herny (20 min);;;;;0;0;0;0;0;0;0;0;;;;;1;26;7;35;;45;
+Flétrange;57690;57;875;Faulquemont;10;24;34;direct;7;Teting-sur-Nied (20 min);;;;;0;0;0;0;0;0;0;0;;;;;0;12;8;33;;45;
+Fouligny;57220;57;192;Sanry-sur-Nied;20;14;34;direct;2;Faulquemont (15 min), Herny (20 min);;;;;0;0;0;0;1;0;0;0;;;;;2;4;11;25;;45;
+Hagéville;54470;54;111;Onville;20;14;34;direct;3;;;;;;0;0;0;0;1;0;0;0;;;;;2;7;3;12;;55;
+Harprich;57340;57;183;Morhange;10;24;34;direct;4;Faulquemont (20 min), Bénestroff (20 min), Teting-sur-Nied (20 min);;;;;0;0;0;0;0;0;0;0;;;;;0;15;0;8;;50;
+Mainvillers;57380;57;318;Faulquemont;10;24;34;direct;7;Rémilly (20 min), Teting-sur-Nied (15 min), Herny (15 min);;;;;1;0;0;0;0;0;0;0;;;;;0;29;3;61;;35;
+Pontpierre;57380;57;735;Faulquemont;10;24;34;direct;7;Teting-sur-Nied (10 min), Morhange (20 min), Saint-Avold (20 min), Herny (20 min);;;;;1;0;0;0;0;0;0;0;;;;;2;14;6;26;;45;
+Sanry-lès-Vigy;57640;57;507;Maizières-lès-Metz;20;14;34;direct;5;;;;;;1;0;0;0;0;0;0;0;;;;;0;15;8;34;;45;
+Sponville;54800;54;108;Onville;20;14;34;direct;3;;1176;10;;0;0;0;0;0;0;0;0;0;176;148;2119;;1;4;4;16;;60;
+Teting-sur-Nied;57385;57;1258;Faulquemont;10;24;34;direct;7;Teting-sur-Nied (5 min), Saint-Avold (15 min);;;;;2;0;0;1;2;0;0;0;;;;;0;15;6;44;;45;
+Tritteling-Redlach;57385;57;509;Faulquemont;10;24;34;direct;7;Teting-sur-Nied (15 min), Saint-Avold (20 min);;;;;0;0;0;1;0;0;0;0;;;;;0;4;10;56;;45;
+Vahl-lès-Faulquemont;57380;57;244;Faulquemont;10;24;34;direct;7;Teting-sur-Nied (10 min), Morhange (20 min), Herny (20 min);;;;;1;0;0;0;0;0;0;0;;;;;1;1;5;22;;45;
+Vallerange;57340;57;211;Morhange;10;24;34;direct;4;;;;;;1;0;0;0;0;0;0;0;;;;;0;10;0;8;;55;
+Vigy;57640;57;1522;Maizières-lès-Metz;20;14;34;direct;5;;;;;;2;1;0;1;1;3;1;0;;;;;1;32;9;30;;45;
+Virming;57340;57;297;Morhange;10;24;34;direct;4;Bénestroff (15 min);;;;;1;0;0;0;0;0;0;0;;;;;1;27;2;4;;60;
+Xammes;54470;54;174;Onville;20;14;34;direct;3;;1188;6;;0;0;0;0;0;0;0;0;0;163;138;874;;0;23;5;26;;55;
+Xonville;54800;54;108;Onville;20;14;34;direct;3;;980;9;;0;0;0;0;0;0;0;0;0;158;132;979;;2;4;3;14;;60;
+Fey-en-Haye;54470;54;57;Pont-à-Mousson;15;20;35;direct;12;;;;;;0;0;0;0;0;0;0;0;;;;;0;40;13;86;;40;
+Loisy;54700;54;322;Pont-à-Mousson;15;20;35;direct;12;Dieulouard (10 min), Belleville (15 min), Pompey (20 min), Marbache (20 min);1560;10;;0;1;0;0;0;0;0;0;0;212;124;561;;1;8;16;55;;25;120
+Mamey;54470;54;333;Pont-à-Mousson;15;20;35;direct;12;;1595;8;;0;0;0;0;0;0;0;0;0;182;128;572;;0;31;12;74;;40;
+Mousson;54700;54;101;Pont-à-Mousson;15;20;35;direct;12;Vandières (20 min), Dieulouard (15 min), Belleville (15 min), Marbache (15 min), Pompey (20 min);1695;7;;0;0;0;0;0;0;0;0;0;158;96;400;;0;59;13;56;;25;
+Sainte-Geneviève;54700;54;184;Pont-à-Mousson;15;20;35;direct;12;Dieulouard (10 min), Belleville (20 min), Marbache (20 min);1290;6;;0;0;0;0;1;1;0;0;0;184;132;1440;;0;27;14;39;;30;
+Moyeuvre-Grande;57250;57;7311;Rombas - Clouange;10;26;36;direct;5;Moyeuvre-Grande (10 min), Gandrange - Amnéville (20 min), Jœuf (15 min), Homécourt (20 min);;;;;7;2;2;2;3;5;2;0;;;;;0;55;11;33;;60;
+Rosselange;57780;57;2384;Rombas - Clouange;10;26;36;direct;5;Gandrange - Amnéville (15 min), Moyeuvre-Grande (15 min), Jœuf (20 min), Homécourt (20 min);;;;;2;0;0;0;0;2;1;0;;;;;0;80;9;44;;55;
+Vitry-sur-Orne;57185;57;2884;Rombas - Clouange;10;26;36;direct;5;Uckange (20 min), Gandrange - Amnéville (15 min), Moyeuvre-Grande (20 min);;;;;1;1;1;0;1;3;1;0;;;;;0;72;7;49;;55;
+Basse-Ham;57970;57;2349;Uckange;20;17;37;direct;9;Thionville (20 min);;;;;2;0;2;0;2;2;0;1;;;;;2;27;3;76;;60;
+Hayange;57700;57;15806;Uckange;20;17;37;direct;9;Thionville (20 min), Rombas - Clouange (20 min);;;;;8;2;6;5;9;11;5;1;;;;;0;42;7;98;;55;
+Knutange;57240;57;3199;Uckange;20;17;37;direct;9;Rombas - Clouange (20 min);;;;;4;0;1;0;2;0;2;1;;;;;0;67;9;114;;55;
+Metzervisse;57940;57;2277;Uckange;20;17;37;direct;9;Thionville (20 min);;;;;1;0;2;0;2;6;1;1;;;;;0;16;9;32;;60;
+Nilvange;57240;57;4341;Uckange;20;17;37;direct;9;Rombas - Clouange (20 min);;;;;1;0;0;0;2;3;1;2;;;;;0;35;8;110;;55;
+Ranguevaux;57700;57;907;Uckange;20;17;37;direct;9;;;;;;1;0;0;0;0;0;0;0;;;;;0;76;8;58;;60;
+Volstroff;57940;57;2044;Uckange;20;17;37;direct;9;Thionville (20 min);;;;;1;0;0;2;3;0;0;0;;;;;0;22;7;35;;60;
+Bezaumont;54380;54;258;Dieulouard;5;33;38;direct;5;Pont-à-Mousson (20 min), Belleville (15 min), Marbache (15 min);1595;9;;0;1;0;0;0;0;0;0;0;196;123;1270;;0;15;16;41;;30;
+Dieulouard;54380;54;4581;Dieulouard;5;33;38;direct;5;Pont-à-Mousson (15 min), Belleville (10 min), Marbache (15 min), Pompey (20 min);1687;278;1211;33;2;1;3;0;3;4;2;2;155;91;421;80;2;23;19;81;;30;120
+Distroff;57925;57;1828;Thionville;15;23;38;direct;9;Uckange (20 min);;;;;1;0;0;0;1;0;0;0;;;;;1;26;7;38;;55;
+Kuntzig;57970;57;1359;Thionville;15;23;38;direct;9;Uckange (20 min);;;;;2;0;0;0;1;0;0;0;;;;;0;26;6;65;;55;
+Achain;57340;57;76;Morhange;15;24;39;direct;4;;;;;;0;0;0;0;0;0;0;0;;;;;4;3;4;0;;45;
+Bambiderstroff;57690;57;1016;Faulquemont;15;24;39;direct;7;Teting-sur-Nied (15 min);;;;;1;0;0;0;1;1;0;0;;;;;0;37;8;46;;50;
+Bellange;57340;57;58;Morhange;15;24;39;direct;4;;;;;;0;0;0;0;0;0;0;0;;;;;3;3;5;0;;50;
+Bistroff;57660;57;319;Morhange;15;24;39;direct;4;Teting-sur-Nied (20 min);;;;;1;0;0;0;0;0;0;0;;;;;3;14;0;0;;60;
+Boustroff;57380;57;152;Faulquemont;15;24;39;direct;7;Morhange (15 min), Teting-sur-Nied (15 min);;;;;0;0;0;0;0;0;0;0;;;;;0;9;4;20;;50;
+Conthil;57340;57;148;Morhange;15;24;39;direct;4;Bénestroff (20 min);;;;;0;0;0;0;0;0;0;0;;;;;1;14;1;0;;55;
+Destry;57340;57;115;Morhange;15;24;39;direct;4;Herny (20 min);;;;;0;0;0;0;0;0;0;0;;;;;1;5;3;6;;40;
+Eincheville;57340;57;216;Faulquemont;15;24;39;direct;7;Morhange (15 min), Teting-sur-Nied (15 min);;;;;1;0;0;0;0;0;0;0;;;;;0;5;4;26;;45;
+Grostenquin;57660;57;604;Morhange;15;24;39;direct;4;Bénestroff (20 min);;;;;1;0;0;0;1;3;1;1;;;;;2;3;2;2;;60;
+Guessling-Hémering;57380;57;925;Faulquemont;15;24;39;direct;7;Teting-sur-Nied (10 min), Morhange (20 min);;;;;1;0;0;0;1;0;0;0;;;;;0;28;3;17;;50;
+Haboudange;57340;57;225;Morhange;15;24;39;direct;4;;;;;;1;0;0;0;0;0;0;0;;;;;2;11;3;0;;55;
+Landroff;57340;57;259;Faulquemont;15;24;39;direct;7;Morhange (15 min), Teting-sur-Nied (15 min), Herny (20 min);;;;;1;0;0;0;0;0;0;0;;;;;0;20;2;18;;45;
+Laudrefang;57385;57;335;Faulquemont;15;24;39;direct;7;Teting-sur-Nied (10 min), Saint-Avold (20 min);;;;;1;0;0;0;0;0;0;0;;;;;0;18;9;66;;50;
+Marthille;57340;57;167;Morhange;15;24;39;direct;4;Herny (20 min);;;;;1;0;0;0;0;0;0;0;;;;;2;11;6;0;;45;
+Neufvillage;57670;57;49;Morhange;15;24;39;direct;4;Bénestroff (10 min);;;;;0;0;0;0;0;0;0;0;;;;;0;0;1;4;;65;
+Pévange;57340;57;40;Morhange;15;24;39;direct;4;;;;;;0;0;0;0;0;0;0;0;;;;;4;0;2;3;;50;
+Riche;57340;57;180;Morhange;15;24;39;direct;4;;;;;;1;0;0;0;1;0;0;0;;;;;2;1;3;0;;55;
+Rodalbe;57340;57;246;Morhange;15;24;39;direct;4;Bénestroff (15 min);;;;;1;0;0;0;0;0;0;0;;;;;0;36;1;1;;60;
+Suisse;57340;57;94;Morhange;15;24;39;direct;4;Faulquemont (20 min), Teting-sur-Nied (20 min), Herny (20 min);;;;;0;0;0;0;0;0;0;0;;;;;1;10;4;24;;40;
+Thicourt;57380;57;132;Faulquemont;15;24;39;direct;7;Morhange (20 min), Herny (15 min), Teting-sur-Nied (20 min);;;;;0;0;0;0;0;0;0;0;;;;;2;7;2;41;;40;
+Thonville;57380;57;52;Faulquemont;15;24;39;direct;7;Morhange (20 min), Teting-sur-Nied (15 min), Herny (15 min);;;;;0;0;0;0;0;0;0;0;;;;;1;1;3;39;;40;
+Viller;57340;57;176;Faulquemont;15;24;39;direct;7;Morhange (15 min), Teting-sur-Nied (15 min);;;;;0;0;0;0;0;0;0;0;;;;;0;25;2;8;;50;
+Bouxières-aux-Dames;54136;54;4106;Pont-à-Mousson;20;20;40;direct;12;Pompey (10 min), Frouard (10 min), Belleville (15 min), Champigneulles (10 min), Marbache (15 min), Nancy (20 min), Houdemont (20 min);2158;200;1720;45;3;0;1;0;1;6;2;1;210;96;418;116;1;35;12;107;;35;110
+Clémery;54610;54;491;Pont-à-Mousson;20;20;40;direct;12;Dieulouard (20 min), Belleville (20 min), Marbache (20 min);1281;19;;0;1;0;0;0;0;0;0;0;170;154;725;;2;19;9;23;;25;
+Custines;54670;54;3089;Pont-à-Mousson;20;20;40;direct;12;Belleville (10 min), Pompey (10 min), Marbache (10 min), Dieulouard (20 min), Frouard (15 min), Champigneulles (15 min);1932;130;1925;32;3;1;1;0;3;4;2;1;165;88;395;141;1;39;14;82;;30;110
+Limey-Remenauville;54470;54;317;Pont-à-Mousson;20;20;40;direct;12;;1588;13;;0;0;0;0;0;0;2;0;0;231;116;1226;;1;32;9;33;;45;
+Marbache;54820;54;1665;Pont-à-Mousson;20;20;40;direct;12;Marbache (5 min), Belleville (10 min), Dieulouard (20 min), Pompey (15 min), Frouard (20 min), Champigneulles (20 min);1773;92;1321;24;2;0;0;0;1;3;1;0;170;90;632;103;0;83;17;80;;30;120
+Martincourt;54380;54;89;Pont-à-Mousson;20;20;40;direct;12;Dieulouard (20 min);;;;;0;0;0;0;0;0;0;0;;;;;0;40;10;65;;45;
+Morville-sur-Seille;54700;54;169;Pont-à-Mousson;20;20;40;direct;12;Dieulouard (20 min), Belleville (20 min), Marbache (20 min);1340;6;;3;0;0;0;0;0;0;0;0;215;84;863;;1;13;10;19;;25;
+Port-sur-Seille;54700;54;232;Pont-à-Mousson;20;20;40;direct;12;Dieulouard (20 min), Belleville (20 min), Marbache (20 min);1804;13;;0;0;0;0;0;0;0;0;0;182;115;938;;1;5;10;17;;25;
+Altviller;57730;57;524;Saint-Avold;10;31;41;direct;7;Hombourg-Haut (20 min), Teting-sur-Nied (20 min);;;;;1;0;0;0;0;0;0;0;;;;;0;19;7;53;;60;
+Folschviller;57730;57;3916;Saint-Avold;10;31;41;direct;7;Faulquemont (15 min), Teting-sur-Nied (10 min);;;;;4;1;0;1;7;5;2;0;;;;;0;23;8;63;;55;
+Lachambre;57730;57;906;Saint-Avold;10;31;41;direct;7;Hombourg-Haut (15 min), Teting-sur-Nied (20 min);;;;;1;0;0;0;0;0;0;0;;;;;0;12;9;63;;60;
+Macheren;57730;57;2814;Saint-Avold;10;31;41;direct;7;Hombourg-Haut (10 min), Béning-lès-Saint-Avold (20 min);;;;;2;0;0;1;1;0;0;0;;;;;0;43;9;71;;65;
+Moyeuvre-Petite;57250;57;442;Rombas - Clouange;15;26;41;direct;5;Moyeuvre-Grande (15 min), Jœuf (20 min);;;;;1;0;0;0;0;0;0;0;;;;;0;92;11;25;;65;
+Saint-Avold;57500;57;14755;Saint-Avold;10;31;41;direct;7;Hombourg-Haut (15 min), Teting-sur-Nied (20 min), Béning-lès-Saint-Avold (20 min);;;;;16;3;6;7;18;20;6;3;;;;;1;55;8;82;;55;
+Vahl-Ebersing;57660;57;487;Saint-Avold;10;31;41;direct;7;Teting-sur-Nied (20 min);;;;;1;0;0;0;0;0;0;0;;;;;0;30;6;30;;65;
+Valmont;57730;57;3041;Saint-Avold;10;31;41;direct;7;Faulquemont (20 min), Teting-sur-Nied (15 min), Hombourg-Haut (20 min);;;;;2;0;3;0;1;6;1;0;;;;;0;30;8;68;;55;
+Belleville;54940;54;1512;Belleville;5;37;42;direct;3;Dieulouard (10 min), Pont-à-Mousson (20 min), Marbache (10 min), Pompey (15 min), Frouard (15 min), Champigneulles (15 min);1833;85;;4;1;0;0;0;1;0;0;0;170;90;506;;0;50;18;74;;30;120
+Angevillers;57440;57;1404;Thionville;20;23;43;direct;9;Hettange-Grande (15 min);;;;;2;0;0;1;0;2;0;0;;;;;0;24;10;123;;60;
+Autreville-sur-Moselle;54380;54;264;Dieulouard;10;33;43;direct;5;Pont-à-Mousson (20 min), Belleville (10 min), Marbache (10 min), Pompey (15 min);1100;12;;1;1;0;0;0;0;0;0;0;152;87;806;;0;32;17;65;;30;120
+Bénestroff;57670;57;516;Bénestroff;5;38;43;direct;2;Morhange (15 min);;;;;1;0;0;1;0;0;0;0;;;;;0;31;0;0;;65;
+Griscourt;54380;54;137;Dieulouard;10;33;43;direct;5;Pont-à-Mousson (20 min), Belleville (20 min), Marbache (20 min);1174;8;;0;0;0;0;0;0;0;0;0;135;92;880;;0;32;15;88;;40;
+Hettange-Grande;57330;57;7772;Hettange-Grande;5;38;43;direct;8;Thionville (20 min);;;;;5;1;3;1;4;7;2;5;;;;;2;30;6;87;;65;
+Hombourg-Haut;57470;57;5976;Hombourg-Haut;5;38;43;direct;3;Saint-Avold (15 min), Béning-lès-Saint-Avold (15 min), Farschviller (20 min);;;;;5;1;1;0;6;2;2;0;;;;;0;50;9;68;;60;
+Inglange;57970;57;386;Thionville;20;23;43;direct;9;;;;;;0;0;0;0;0;0;0;0;;;;;0;31;9;41;;65;
+Kanfen;57330;57;1235;Thionville;20;23;43;direct;9;Hettange-Grande (15 min);;;;;1;0;0;0;2;0;0;2;;;;;0;26;9;56;;60;
+Landremont;54380;54;134;Dieulouard;10;33;43;direct;5;Pont-à-Mousson (20 min), Marbache (15 min), Belleville (20 min), Pompey (20 min);1524;6;;0;0;0;0;0;0;0;0;0;131;110;981;;0;23;14;33;;30;
+Metzeresche;57920;57;1020;Thionville;20;23;43;direct;9;;;;;;1;0;0;0;1;1;0;0;;;;;0;19;11;41;;60;
+Millery;54670;54;599;Dieulouard;10;33;43;direct;5;Pont-à-Mousson (20 min), Belleville (10 min), Marbache (10 min), Pompey (15 min), Frouard (20 min), Champigneulles (20 min);1588;44;;4;1;0;0;0;0;0;0;0;166;104;589;;0;42;16;58;;30;120
+Valmestroff;57970;57;364;Thionville;20;23;43;direct;9;;;;;;0;0;0;0;0;0;0;0;;;;;0;22;6;46;;65;
+Ville-au-Val;54380;54;177;Dieulouard;10;33;43;direct;5;Pont-à-Mousson (20 min), Belleville (15 min), Marbache (20 min);1739;5;;0;0;0;0;0;0;0;0;0;158;90;326;;0;11;15;40;;30;
+Villers-en-Haye;54380;54;157;Dieulouard;10;33;43;direct;5;Belleville (20 min), Marbache (20 min);1094;6;;0;0;0;0;0;0;0;0;0;78;96;646;;0;35;15;85;;40;
+Volmerange-les-Mines;57330;57;2289;Thionville;20;23;43;direct;9;Hettange-Grande (15 min);;;;;1;0;0;0;1;4;1;1;;;;;0;54;11;67;;65;
+Bréhain;57340;57;97;Morhange;20;24;44;direct;4;;;;;;0;0;0;0;0;0;0;0;;;;;1;0;8;0;;45;
+Chicourt;57590;57;88;Morhange;20;24;44;direct;4;;;;;;0;0;0;0;0;0;0;0;;;;;0;12;7;0;;40;
+Château-Bréhain;57340;57;69;Morhange;20;24;44;direct;4;;;;;;0;0;0;0;0;0;0;0;;;;;1;29;8;0;;45;
+Dalhain;57340;57;97;Morhange;20;24;44;direct;4;;;;;;0;0;0;0;0;0;0;0;;;;;2;5;7;0;;50;
+Erstroff;57660;57;187;Morhange;20;24;44;direct;4;Bénestroff (20 min);;;;;1;0;0;0;0;0;0;0;;;;;0;20;1;4;;65;
+Francaltroff;57670;57;750;Morhange;20;24;44;direct;4;Bénestroff (15 min);;;;;1;0;0;0;1;0;0;1;;;;;0;17;2;4;;65;
+Freybouse;57660;57;422;Morhange;20;24;44;direct;4;Saint-Avold (20 min), Teting-sur-Nied (20 min);;;;;1;0;0;0;0;0;0;0;;;;;0;20;4;2;;65;
+Gerbécourt;57170;57;85;Morhange;20;24;44;direct;4;;;;;;0;0;0;0;0;0;0;0;;;;;0;28;9;6;;45;
+Haute-Vigneulles;57690;57;438;Faulquemont;20;24;44;direct;7;Teting-sur-Nied (20 min);;;;;2;0;0;0;0;0;0;0;;;;;0;25;10;37;;50;
+Lidrezing;57340;57;80;Morhange;20;24;44;direct;4;Bénestroff (20 min);;;;;0;0;0;1;0;0;0;0;;;;;0;44;4;0;;60;
+Longeville-lès-Saint-Avold;57740;57;3572;Faulquemont;20;24;44;direct;7;Saint-Avold (20 min), Teting-sur-Nied (20 min);;;;;1;1;2;0;2;1;1;1;;;;;0;54;5;80;;55;
+Léning;57670;57;321;Morhange;20;24;44;direct;4;Bénestroff (15 min);;;;;0;0;0;0;0;0;0;0;;;;;0;10;3;4;;70;
+Marange-Zondrange;57690;57;372;Faulquemont;20;24;44;direct;7;;;;;;1;0;0;0;0;0;0;0;;;;;0;9;10;30;;50;
+Oron;57590;57;111;Morhange;20;24;44;direct;4;;;;;;0;0;0;0;0;0;0;0;;;;;0;7;8;0;;40;
+Vannecourt;57340;57;67;Morhange;20;24;44;direct;4;;;;;;0;0;0;0;0;0;0;0;;;;;0;36;7;0;;50;
+Vaxy;57170;57;169;Morhange;20;24;44;direct;4;;;;;;0;0;0;0;0;0;0;0;;;;;1;23;8;4;;45;
+Villers-sur-Nied;57340;57;81;Morhange;20;24;44;direct;4;Herny (20 min);;;;;0;0;0;0;0;0;0;0;;;;;1;33;6;0;;45;
+Wuisse;57170;57;62;Morhange;20;24;44;direct;4;;;;;;0;0;0;0;0;0;0;0;;;;;0;57;0;0;;60;
+Zarbeling;57340;57;68;Morhange;20;24;44;direct;4;Bénestroff (20 min);;;;;0;0;0;0;0;0;0;0;;;;;0;10;3;0;;60;
+Zimming;57690;57;710;Faulquemont;20;24;44;direct;7;Teting-sur-Nied (20 min);;;;;1;0;0;0;0;0;0;0;;;;;0;30;6;57;;55;
+Béning-lès-Saint-Avold;57800;57;1095;Béning-lès-Saint-Avold;5;40;45;direct;7;Hombourg-Haut (20 min), Farschviller (20 min);;;;;2;0;0;0;0;0;0;0;;;;;0;43;8;49;;65;
+Homécourt;54310;54;6254;Homécourt;5;40;45;direct;6;Jœuf (10 min), Moyeuvre-Grande (20 min), Auboué (10 min), Valleroy - Moineville (15 min), Hatrize (20 min);1574;356;938;97;6;1;2;1;4;1;2;1;126;80;444;61;0;44;14;1;;55;
+Biding;57660;57;338;Saint-Avold;15;31;46;direct;7;Farschviller (20 min);;;;;0;0;0;0;0;0;0;0;;;;;1;24;6;40;;70;
+Conflans-en-Jarnisy;54800;54;2389;Conflans - Jarny;5;41;46;direct;6;Valleroy - Moineville (15 min), Hatrize (15 min);1781;149;1400;23;2;0;3;0;1;2;1;0;151;88;602;75;1;5;15;73;;60;
+Jarny;54800;54;8050;Conflans - Jarny;5;41;46;direct;6;Hatrize (15 min), Valleroy - Moineville (20 min);1709;375;1253;142;7;2;3;1;9;5;4;1;146;89;480;85;1;15;14;66;;55;
+Laning;57660;57;579;Saint-Avold;15;31;46;direct;7;Teting-sur-Nied (20 min);;;;;0;0;0;0;1;0;0;0;;;;;0;17;5;15;;65;
+Lelling;57660;57;458;Saint-Avold;15;31;46;direct;7;Faulquemont (20 min), Teting-sur-Nied (15 min);;;;;1;0;0;0;0;0;0;0;;;;;0;13;4;31;;55;
+Lixing-lès-Saint-Avold;57660;57;673;Saint-Avold;15;31;46;direct;7;Teting-sur-Nied (15 min);;;;;0;0;0;0;1;0;0;1;;;;;0;29;4;22;;60;
+Pompey;54340;54;4780;Pompey;5;41;46;direct;5;Frouard (10 min), Marbache (15 min), Belleville (20 min), Champigneulles (15 min);1754;212;1379;67;4;0;1;1;2;4;2;1;152;83;330;110;0;69;15;101;;35;120
+Roncourt;57860;57;1058;Rombas - Clouange;20;26;46;direct;5;Jœuf (15 min), Moyeuvre-Grande (20 min), Homécourt (15 min), Auboué (15 min), Valleroy - Moineville (15 min), Hatrize (20 min);;;;;1;0;0;0;0;0;0;0;;;;;0;27;9;25;;50;
+Jœuf;54240;54;6392;Jœuf;10;37;47;direct;5;Moyeuvre-Grande (15 min), Homécourt (10 min), Rombas - Clouange (20 min), Auboué (15 min), Valleroy - Moineville (20 min), Hatrize (20 min);1310;333;840;214;6;0;2;0;3;8;3;1;100;80;307;57;0;36;13;8;;55;
+Laxou;54520;54;14771;Nancy;10;37;47;direct;10;Frouard (20 min), Champigneulles (20 min), Jarville-la-Malgrange (20 min), Houdemont (20 min);2656;257;2000;702;9;3;5;4;13;42;6;9;285;106;300;116;1;76;9;131;;45;110
+Malzéville;54220;54;7820;Nancy;10;37;47;direct;10;Champigneulles (15 min), Frouard (20 min), Jarville-la-Malgrange (20 min);2306;254;1863;343;6;1;1;0;4;3;3;3;223;98;346;111;1;31;8;114;;45;120
+Montois-la-Montagne;57860;57;2711;Jœuf;10;37;47;direct;5;Moyeuvre-Grande (15 min), Homécourt (10 min), Auboué (15 min), Valleroy - Moineville (15 min), Hatrize (15 min);;;;;1;0;0;0;1;2;1;0;;;;;0;30;11;14;;50;
+Nancy;54000;54;103671;Nancy;10;37;47;direct;10;Jarville-la-Malgrange (15 min), Champigneulles (20 min), Houdemont (20 min);2711;964;2328;9193;52;13;32;56;83;115;42;28;272;99;235;116;3;7;7;135;;45;110
+Bassing;57260;57;106;Bénestroff;10;38;48;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;1;10;5;0;;70;
+Belleau;54610;54;766;Dieulouard;15;33;48;direct;5;Belleville (20 min), Pompey (20 min), Marbache (20 min);1499;46;;1;1;0;0;0;0;0;0;0;169;115;936;;1;9;13;47;;30;120
+Bourgaltroff;57260;57;221;Bénestroff;10;38;48;direct;2;;;;;;0;0;0;0;1;0;0;0;;;;;0;26;3;0;;70;
+Boust;57570;57;1157;Hettange-Grande;10;38;48;direct;8;;;;;;1;0;0;0;0;0;0;0;;;;;0;33;3;71;;70;
+Entrange;57330;57;1218;Hettange-Grande;10;38;48;direct;8;Thionville (20 min);;;;;2;0;0;0;0;0;0;0;;;;;0;26;9;79;;65;
+Guenviller;57470;57;680;Hombourg-Haut;10;38;48;direct;3;Béning-lès-Saint-Avold (10 min), Saint-Avold (20 min), Farschviller (20 min);;;;;1;0;0;1;0;0;0;0;;;;;0;22;6;56;;65;
+Gézoncourt;54380;54;185;Dieulouard;15;33;48;direct;5;Belleville (20 min);1164;7;;0;0;0;0;0;0;0;0;0;183;116;807;;0;44;14;82;;45;
+Marimont-lès-Bénestroff;57670;57;56;Bénestroff;10;38;48;direct;2;Morhange (20 min);;;;;0;0;0;0;0;0;0;0;;;;;0;27;3;0;;70;
+Nébing;57670;57;328;Bénestroff;10;38;48;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;0;24;3;0;;70;
+Rogéville;54380;54;157;Dieulouard;15;33;48;direct;5;Belleville (20 min), Marbache (20 min);915;5;;0;1;0;0;0;0;0;0;0;128;125;688;;0;39;13;66;;40;
+Rosières-en-Haye;54385;54;258;Dieulouard;15;33;48;direct;5;Belleville (15 min), Marbache (15 min), Pompey (20 min);1909;10;;0;0;0;0;0;0;0;0;0;164;102;901;;1;12;13;76;;40;
+Saizerais;54380;54;1453;Dieulouard;15;33;48;direct;5;Marbache (10 min), Belleville (15 min), Pompey (20 min);1699;56;1538;9;1;0;0;0;2;2;0;0;189;106;609;148;1;27;17;97;;35;
+Sivry;54610;54;235;Dieulouard;15;33;48;direct;5;Belleville (20 min), Marbache (20 min);1914;6;;0;0;0;0;0;0;0;0;0;;;;;1;10;11;50;;30;
+Vahl-lès-Bénestroff;57670;57;140;Bénestroff;10;38;48;direct;2;Morhange (20 min);;;;;0;0;0;0;0;0;0;0;;;;;0;12;1;2;;70;
+Frouard;54390;54;6444;Frouard;5;44;49;direct;6;Pompey (10 min), Marbache (15 min), Belleville (20 min), Champigneulles (15 min);1904;289;1405;148;5;1;3;1;8;5;3;1;164;85;448;98;0;64;14;111;;35;110
+Auboué;54580;54;2650;Homécourt;10;40;50;direct;6;Auboué (5 min), Jœuf (15 min), Valleroy - Moineville (10 min), Conflans - Jarny (20 min), Hatrize (15 min);1569;116;1001;92;2;0;0;2;0;2;1;0;150;95;455;56;0;39;14;5;;55;
+Betting;57800;57;858;Béning-lès-Saint-Avold;10;40;50;direct;7;Hombourg-Haut (15 min), Forbach (20 min), Farschviller (20 min);;;;;2;0;1;0;0;0;0;0;;;;;0;19;7;56;;60;
+Cocheren;57800;57;3358;Béning-lès-Saint-Avold;10;40;50;direct;7;Forbach (20 min), Farschviller (20 min);;;;;1;1;0;0;2;0;1;1;;;;;0;43;9;53;;65;
+Freyming-Merlebach;57800;57;13266;Béning-lès-Saint-Avold;10;40;50;direct;7;Hombourg-Haut (15 min), Forbach (20 min), Farschviller (20 min);;;;;9;1;5;1;8;5;4;0;;;;;0;23;9;52;;55;
+Seingbouse;57455;57;1722;Béning-lès-Saint-Avold;10;40;50;direct;7;Hombourg-Haut (15 min), Saint-Avold (20 min), Farschviller (20 min);;;;;2;0;0;0;2;2;1;0;;;;;0;28;6;44;;65;
+Abbéville-lès-Conflans;54800;54;240;Conflans - Jarny;10;41;51;direct;6;Hatrize (15 min), Valleroy - Moineville (20 min);1404;17;1213;5;0;0;0;0;0;0;0;0;211;108;683;;0;25;18;51;;65;
+Altrippe;57660;57;365;Saint-Avold;20;31;51;direct;7;;;;;;0;0;0;0;0;0;0;0;;;;;0;16;4;17;;70;
+Avril;54150;54;1225;Moyeuvre-Grande;20;31;51;direct;5;Jœuf (20 min), Homécourt (20 min), Auboué (20 min), Valleroy - Moineville (20 min), Hatrize (20 min);2618;34;;0;1;0;0;0;1;0;0;0;276;110;678;;0;44;14;36;;65;
+Barst;57450;57;570;Saint-Avold;20;31;51;direct;7;Hombourg-Haut (20 min), Béning-lès-Saint-Avold (20 min), Farschviller (15 min);;;;;1;0;0;0;0;0;0;0;;;;;1;8;2;46;;70;
+Boncourt;54800;54;179;Conflans - Jarny;10;41;51;direct;6;Hatrize (20 min);1809;7;;0;0;0;0;0;0;0;0;0;174;96;634;;2;13;14;56;;65;
+Cappel;57450;57;676;Saint-Avold;20;31;51;direct;7;Hombourg-Haut (20 min), Béning-lès-Saint-Avold (20 min), Farschviller (15 min);;;;;1;0;0;1;1;0;0;0;;;;;0;19;1;43;;65;
+Friauville;54800;54;364;Conflans - Jarny;10;41;51;direct;6;Hatrize (15 min), Valleroy - Moineville (20 min);1382;17;;3;0;0;0;0;1;0;0;0;178;118;666;;1;16;12;70;;60;
+Frémestroff;57660;57;304;Saint-Avold;20;31;51;direct;7;;;;;;1;0;0;0;0;0;0;0;;;;;0;27;5;6;;65;
+Labry;54800;54;1554;Conflans - Jarny;10;41;51;direct;6;Valleroy - Moineville (10 min), Homécourt (20 min), Hatrize (10 min), Auboué (20 min);1931;73;1250;10;1;0;0;0;4;0;0;0;161;90;513;88;2;30;16;66;;55;
+Maxstadt;57660;57;297;Saint-Avold;20;31;51;direct;7;;;;;;0;0;0;0;0;0;0;0;;;;;1;10;5;20;;70;
+Moutiers;54660;54;1602;Moyeuvre-Grande;20;31;51;direct;5;Homécourt (15 min), Auboué (10 min), Jœuf (20 min), Valleroy - Moineville (15 min), Hatrize (15 min);1507;104;998;6;2;0;0;0;1;0;1;0;97;74;350;62;0;41;16;24;;60;
+Neufchef;57700;57;2650;Moyeuvre-Grande;20;31;51;direct;5;;;;;;2;0;2;0;1;1;1;1;;;;;0;73;10;76;;60;
+Val de Briey;54150;54;8130;Moyeuvre-Grande;20;31;51;direct;5;Jœuf (20 min), Homécourt (20 min), Conflans - Jarny (20 min), Auboué (15 min), Valleroy - Moineville (15 min), Hatrize (15 min);1876;371;1325;330;6;3;3;1;5;8;4;2;180;97;560;80;0;58;18;45;;60;
+Jarville-la-Malgrange;54140;54;9356;Nancy;15;37;52;direct;10;Jarville-la-Malgrange (5 min), Houdemont (15 min);2357;212;1614;361;6;2;2;1;4;7;5;2;196;83;342;94;2;11;6;117;;50;100
+Malleloy;54670;54;1007;Belleville;15;37;52;direct;3;Dieulouard (20 min), Pompey (15 min), Marbache (15 min), Frouard (20 min), Champigneulles (20 min);2058;44;;1;1;0;0;0;0;0;0;0;202;94;497;;0;42;12;76;;40;120
+Maxéville;54320;54;10090;Nancy;15;37;52;direct;10;Champigneulles (10 min), Frouard (15 min), Belleville (20 min), Pompey (20 min), Marbache (20 min), Jarville-la-Malgrange (20 min);2222;159;1766;332;7;0;3;1;4;14;3;4;192;83;231;93;0;30;10;119;;35;110
+Saint-Max;54130;54;9913;Nancy;15;37;52;direct;10;Jarville-la-Malgrange (15 min), Champigneulles (20 min), Houdemont (20 min);2413;251;1737;600;6;0;3;2;6;13;4;3;235;94;300;110;1;10;6;113;;50;110
+Sainte-Marie-aux-Chênes;57255;57;4519;Jœuf;15;37;52;direct;5;Moyeuvre-Grande (20 min), Homécourt (15 min), Auboué (15 min), Valleroy - Moineville (15 min), Hatrize (15 min);;;;;2;1;2;1;6;3;1;1;;;;;2;5;11;9;;50;
+Tomblaine;54510;54;9117;Nancy;15;37;52;direct;10;Jarville-la-Malgrange (10 min), Houdemont (15 min), Varangéville - Saint-Nicolas (20 min);2402;369;1933;249;7;1;3;2;4;6;3;4;208;89;322;112;2;5;5;104;;50;110
+Vandœuvre-lès-Nancy;54500;54;29942;Nancy;15;37;52;direct;10;Jarville-la-Malgrange (10 min), Houdemont (10 min);2346;415;1773;1448;18;2;9;11;15;47;9;7;220;93;264;85;2;24;6;132;;50;100
+Villers-lès-Nancy;54600;54;14718;Nancy;15;37;52;direct;10;Frouard (20 min), Jarville-la-Malgrange (15 min), Champigneulles (20 min), Houdemont (15 min);2378;474;2162;599;9;1;2;2;5;13;6;7;244;104;389;125;0;54;7;125;;45;110
+Avrainville;54385;54;215;Dieulouard;20;33;53;direct;5;;1059;8;;1;0;0;0;0;0;0;0;0;182;120;540;;0;30;9;32;;50;120
+Basse-Rentgen;57570;57;524;Hettange-Grande;15;38;53;direct;8;;;;;;1;0;0;0;0;0;0;0;;;;;1;15;6;74;;75;
+Bidestroff;57260;57;115;Bénestroff;15;38;53;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;2;1;3;0;;75;
+Bratte;54610;54;46;Dieulouard;20;33;53;direct;5;;;;;;0;0;0;0;0;0;0;0;;;;;0;21;10;63;;35;
+Breistroff-la-Grande;57570;57;876;Hettange-Grande;15;38;53;direct;8;;;;;;1;0;0;0;0;0;0;0;;;;;0;14;3;79;;75;
+Champigneulles;54250;54;6551;Champigneulles;5;48;53;direct;4;Frouard (10 min), Pompey (15 min), Marbache (15 min), Belleville (20 min), Nancy (20 min);2162;212;1462;173;4;1;1;1;4;8;3;2;195;93;406;86;0;82;11;117;;35;110
+Cutting;57260;57;96;Bénestroff;15;38;53;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;0;13;2;0;;75;
+Domnom-lès-Dieuze;57260;57;100;Bénestroff;15;38;53;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;2;3;3;0;;75;
+Domèvre-en-Haye;54385;54;410;Dieulouard;20;33;53;direct;5;;1101;22;;0;1;0;0;0;0;1;1;0;168;120;688;;0;51;9;35;;50;
+Forbach;57600;57;20493;Forbach;5;48;53;direct;5;Béning-lès-Saint-Avold (20 min);;;;;9;3;6;17;23;15;7;2;;;;;0;39;13;91;;65;
+Francheville;54200;54;297;Dieulouard;20;33;53;direct;5;;1145;21;;1;0;0;0;0;0;0;0;0;140;112;575;;1;11;9;49;;50;120
+Guinzeling;57670;57;61;Bénestroff;15;38;53;direct;2;;;;;;1;0;0;0;0;0;0;0;;;;;0;21;2;0;;75;
+Guébling;57260;57;125;Bénestroff;15;38;53;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;0;15;2;0;;70;
+Hagen;57570;57;387;Hettange-Grande;15;38;53;direct;8;;;;;;0;0;0;0;0;0;0;0;;;;;0;26;9;49;;75;
+Jaillon;54200;54;469;Dieulouard;20;33;53;direct;5;Marbache (20 min);2128;14;;0;0;0;0;0;0;0;0;0;215;103;874;;0;31;11;55;;50;120
+Jeandelaincourt;54114;54;785;Dieulouard;20;33;53;direct;5;;1677;34;;2;1;0;0;1;0;0;0;0;165;89;611;;0;23;10;42;;30;
+Manoncourt-en-Woëvre;54385;54;256;Dieulouard;20;33;53;direct;5;;1599;10;;0;0;0;0;0;0;0;0;0;170;106;1203;;0;21;8;25;;50;
+Molring;57670;57;12;Bénestroff;15;38;53;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;0;57;4;0;;75;
+Montdidier;57670;57;81;Bénestroff;15;38;53;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;0;45;3;4;;70;
+Nomeny;54610;54;1142;Dieulouard;20;33;53;direct;5;;1800;44;;2;2;1;0;1;2;1;1;0;194;111;646;;1;20;7;39;;20;
+Rorbach-lès-Dieuze;57260;57;48;Bénestroff;15;38;53;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;0;51;0;0;;75;
+Roussy-le-Village;57330;57;1592;Hettange-Grande;15;38;53;direct;8;;;;;;2;0;0;0;0;0;0;0;;;;;0;19;5;67;;70;
+Réding;57445;57;2280;Réding;5;48;53;direct;2;Sarrebourg (15 min);;;;;2;0;0;0;3;2;1;1;;;;;2;14;5;10;;65;120
+Tremblecourt;54385;54;155;Dieulouard;20;33;53;direct;5;Marbache (20 min);1412;10;;0;1;0;0;0;0;0;0;0;170;134;686;;0;18;9;31;;45;
+Vergaville;57260;57;529;Bénestroff;15;38;53;direct;2;;;;;;1;0;0;0;0;0;0;0;;;;;2;18;1;5;;70;
+Zoufftgen;57330;57;1264;Hettange-Grande;15;38;53;direct;8;;;;;;1;0;0;0;0;0;0;0;;;;;0;54;8;49;;70;
+Évrange;57570;57;246;Hettange-Grande;15;38;53;direct;8;;;;;;0;0;0;0;0;0;0;0;;;;;1;16;9;54;;75;
+Batilly;54980;54;1313;Homécourt;15;40;55;direct;6;Jœuf (20 min), Conflans - Jarny (20 min), Auboué (15 min), Valleroy - Moineville (15 min), Hatrize (15 min);2288;65;;4;2;0;0;0;1;0;0;0;210;95;623;;2;15;13;11;;50;
+Berthelming;57930;57;509;Berthelming;5;50;55;direct;2;Sarrebourg (20 min);;;;;1;0;0;0;1;0;0;0;;;;;2;46;4;13;;85;120
+Bettborn;57930;57;406;Berthelming;5;50;55;direct;2;Réding (20 min), Sarrebourg (20 min);;;;;1;0;0;0;0;1;0;0;;;;;2;2;5;10;;80;120
+Farschviller;57450;57;1318;Farschviller;5;50;55;direct;2;Béning-lès-Saint-Avold (20 min);;;;;1;0;0;0;1;0;0;0;;;;;0;51;3;38;;65;
+Farébersviller;57450;57;5224;Béning-lès-Saint-Avold;15;40;55;direct;7;Hombourg-Haut (20 min), Farschviller (15 min);;;;;4;1;2;1;6;2;2;1;;;;;0;9;6;49;;65;
+Jouaville;54800;54;274;Homécourt;15;40;55;direct;6;Conflans - Jarny (15 min), Jœuf (20 min), Auboué (15 min), Valleroy - Moineville (15 min), Hatrize (20 min);1519;12;;1;0;0;0;0;0;0;0;0;130;87;941;;2;13;13;19;;55;
+Loupershouse;57510;57;904;Farschviller;5;50;55;direct;2;Hombourg-Haut (20 min), Béning-lès-Saint-Avold (20 min);;;;;2;0;0;0;0;0;0;0;;;;;0;28;2;41;;65;
+Morsbach;57600;57;2635;Béning-lès-Saint-Avold;15;40;55;direct;7;Hombourg-Haut (20 min), Forbach (15 min);;;;;2;0;1;1;1;2;1;0;;;;;0;46;11;64;;65;
+Rosbruck;57800;57;740;Béning-lès-Saint-Avold;15;40;55;direct;7;Hombourg-Haut (20 min), Forbach (15 min), Farschviller (20 min);;;;;1;0;0;0;1;0;0;0;;;;;0;42;10;52;;60;
+Théding;57450;57;2408;Béning-lès-Saint-Avold;15;40;55;direct;7;Farschviller (10 min);;;;;1;0;1;0;1;0;1;0;;;;;0;36;7;52;;70;
+Brainville;54800;54;167;Conflans - Jarny;15;41;56;direct;6;Hatrize (20 min);727;10;;0;0;0;0;0;0;0;0;0;125;132;1254;;0;17;10;46;;70;
+Giraumont;54780;54;1380;Conflans - Jarny;15;41;56;direct;6;Homécourt (20 min), Hatrize (10 min), Valleroy - Moineville (15 min), Auboué (20 min);1644;100;;3;2;0;0;0;1;0;0;1;135;81;361;;2;6;16;48;;55;
+Hatrize;54800;54;838;Conflans - Jarny;15;41;56;direct;6;Hatrize (5 min), Valleroy - Moineville (10 min), Homécourt (20 min), Auboué (15 min);1502;52;1246;10;2;0;0;0;0;0;0;1;148;96;522;101;2;14;18;41;;55;
+Jeandelize;54800;54;375;Conflans - Jarny;15;41;56;direct;6;Hatrize (20 min), Étain (20 min);1256;27;;0;1;0;0;0;0;0;0;0;122;102;502;;0;18;13;42;;70;
+Liverdun;54460;54;5580;Pompey;15;41;56;direct;5;Frouard (20 min);1943;285;1268;42;4;1;2;0;3;4;3;1;195;97;492;87;0;73;17;97;;45;
+Ozerailles;54150;54;145;Conflans - Jarny;15;41;56;direct;6;Valleroy - Moineville (20 min), Hatrize (20 min);1303;6;;0;0;0;0;0;0;0;0;0;152;108;1234;;0;18;19;29;;70;
+Puxe;54800;54;107;Conflans - Jarny;15;41;56;direct;6;Hatrize (20 min), Étain (20 min);598;5;;0;0;0;0;0;0;0;0;0;;;;;0;17;12;44;;70;
+Ville-sur-Yron;54800;54;293;Conflans - Jarny;15;41;56;direct;6;Hatrize (20 min);1468;13;;0;0;0;0;0;0;0;0;0;164;107;1110;;1;10;10;48;;65;
+Dommartemont;54130;54;566;Nancy;20;37;57;direct;10;Frouard (20 min), Champigneulles (20 min), Jarville-la-Malgrange (20 min);3239;36;;2;0;1;0;0;0;0;0;0;447;120;1004;;0;28;6;107;;45;120
+Essey-lès-Nancy;54270;54;8670;Nancy;20;37;57;direct;10;Champigneulles (20 min), Jarville-la-Malgrange (20 min);2389;238;1962;373;5;1;4;4;9;28;3;2;236;97;357;113;2;13;5;100;;45;110
+Faulx;54760;54;1370;Belleville;20;37;57;direct;3;Pompey (20 min), Marbache (20 min);1897;50;;3;1;0;0;1;0;3;0;0;190;102;500;;0;50;10;80;;40;
+Fléville-devant-Nancy;54710;54;2171;Nancy;20;37;57;direct;10;Houdemont (10 min), Jarville-la-Malgrange (15 min), Varangéville - Saint-Nicolas (20 min);2476;102;2988;13;2;0;0;1;1;1;1;1;230;98;424;168;3;13;5;85;;50;100
+Laneuveville-devant-Nancy;54410;54;6630;Nancy;20;37;57;direct;10;Jarville-la-Malgrange (15 min), Varangéville - Saint-Nicolas (15 min), Houdemont (20 min);2322;225;1433;98;5;0;1;1;5;6;2;2;222;97;479;105;2;7;4;72;;55;100
+Louvigny;57420;57;880;Belleville;20;37;57;direct;3;;;;;;1;0;0;0;0;1;0;0;;;;;0;6;8;36;;15;
+Richardménil;54630;54;2389;Nancy;20;37;57;direct;10;Jarville-la-Malgrange (15 min), Houdemont (15 min);2198;117;1970;12;1;0;1;0;1;3;1;0;228;104;576;152;1;38;0;57;;50;100
+Saulxures-lès-Nancy;54420;54;4344;Nancy;20;37;57;direct;10;Jarville-la-Malgrange (15 min), Champigneulles (20 min), Varangéville - Saint-Nicolas (20 min), Houdemont (20 min);2391;205;2224;40;3;0;0;0;1;3;2;2;231;97;465;127;1;32;3;86;;50;110
+Éply;54610;54;291;Belleville;20;37;57;direct;3;Marbache (20 min);1430;6;;0;0;0;0;0;0;0;0;0;220;138;857;;3;5;8;22;;20;
+Albestroff;57670;57;606;Bénestroff;20;38;58;direct;2;;;;;;1;1;0;2;1;0;0;0;;;;;0;49;5;4;;75;
+Algrange;57440;57;5802;Hettange-Grande;20;38;58;direct;8;;;;;;5;1;2;0;2;1;2;1;;;;;0;56;9;118;;65;
+Brouviller;57635;57;412;Réding;10;48;58;direct;2;Sarrebourg (15 min);;;;;1;0;0;0;1;0;0;0;;;;;1;26;10;4;;65;120
+Cattenom;57570;57;2580;Hettange-Grande;20;38;58;direct;8;;;;;;5;1;0;1;3;2;1;1;;;;;2;38;1;71;;65;
+Dieuze;57260;57;2770;Bénestroff;20;38;58;direct;2;;;;;;1;1;3;0;4;7;2;1;;;;;1;26;2;13;;65;
+Escherange;57330;57;693;Hettange-Grande;20;38;58;direct;8;;;;;;1;0;0;0;0;0;0;0;;;;;0;44;11;98;;70;
+Fixem;57570;57;397;Hettange-Grande;20;38;58;direct;8;;;;;;1;0;0;0;0;0;0;0;;;;;0;11;3;65;;75;
+Fontoy;57650;57;3184;Hettange-Grande;20;38;58;direct;8;;;;;;1;1;1;0;4;3;1;1;;;;;0;52;12;102;;65;
+Guébestroff;57260;57;58;Bénestroff;20;38;58;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;2;24;1;9;;70;
+Havange;57650;57;456;Hettange-Grande;20;38;58;direct;8;;;;;;0;0;0;0;0;0;0;0;;;;;0;34;13;101;;65;
+Hilbesheim;57400;57;617;Réding;10;48;58;direct;2;Berthelming (20 min), Sarrebourg (15 min);;;;;1;0;0;2;0;0;0;0;;;;;0;13;7;8;;70;120
+Hommarting;57405;57;847;Réding;10;48;58;direct;2;Sarrebourg (15 min);;;;;1;0;0;0;1;0;0;0;;;;;0;24;8;11;;60;120
+L'Hôpital;57490;57;5183;Hombourg-Haut;20;38;58;direct;3;Béning-lès-Saint-Avold (20 min);;;;;3;1;1;1;4;2;1;1;;;;;0;20;5;55;;60;
+Lay-Saint-Christophe;54690;54;2355;Champigneulles;10;48;58;direct;4;Pompey (15 min), Frouard (15 min), Belleville (20 min), Marbache (20 min);2409;117;3921;22;2;0;0;0;2;2;1;0;270;118;730;223;0;55;10;113;;40;120
+Lhor;57670;57;138;Bénestroff;20;38;58;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;1;0;1;2;;80;
+Lindre-Basse;57260;57;234;Bénestroff;20;38;58;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;0;33;0;13;;70;
+Lindre-Haute;57260;57;47;Bénestroff;20;38;58;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;2;2;1;11;;70;
+Lixheim;57635;57;552;Réding;10;48;58;direct;2;Sarrebourg (15 min);;;;;1;0;0;0;1;0;0;0;;;;;0;27;9;0;;65;120
+Lostroff;57670;57;71;Bénestroff;20;38;58;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;0;33;2;0;;80;
+Loudrefing;57670;57;290;Bénestroff;20;38;58;direct;2;;;;;;1;0;0;0;0;0;0;0;;;;;0;64;1;6;;75;
+Moineville;54580;54;1114;Valleroy - Moineville;5;53;58;1 correspondance;3;Homécourt (15 min), Auboué (10 min), Jœuf (20 min), Conflans - Jarny (20 min), Hatrize (10 min);2112;56;;1;1;0;0;0;0;0;0;0;214;108;611;;0;11;16;23;;55;
+Ottange;57840;57;2960;Hettange-Grande;20;38;58;direct;8;;;;;;2;0;2;1;3;1;1;1;;;;;0;55;15;89;;70;
+Rochonvillers;57840;57;215;Hettange-Grande;20;38;58;direct;8;;;;;;0;0;0;0;0;0;0;0;;;;;0;17;13;102;;65;
+Rodemack;57570;57;1277;Hettange-Grande;20;38;58;direct;8;;;;;;2;0;0;1;2;2;1;1;;;;;1;12;4;83;;75;
+Réning;57670;57;127;Bénestroff;20;38;58;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;0;26;6;14;;75;
+Saint-Jean-Kourtzerode;57370;57;647;Réding;10;48;58;direct;2;Sarrebourg (20 min);;;;;0;0;0;0;0;0;0;0;;;;;0;5;12;29;;60;120
+Sarrebourg;57400;57;12170;Réding;10;48;58;direct;2;Sarrebourg (5 min);;;;;9;3;8;7;14;15;5;2;;;;;2;21;1;21;;70;110
+Stiring-Wendel;57350;57;10956;Forbach;10;48;58;direct;5;Béning-lès-Saint-Avold (20 min);;;;;4;1;1;0;9;6;3;1;;;;;0;7;15;68;;65;
+Torcheville;57670;57;119;Bénestroff;20;38;58;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;0;13;4;2;;80;
+Val-de-Bride;57260;57;511;Bénestroff;20;38;58;direct;2;;;;;;1;0;0;0;0;0;0;0;;;;;0;32;3;10;;65;
+Valleroy;54910;54;2375;Valleroy - Moineville;5;53;58;1 correspondance;3;Homécourt (15 min), Jœuf (20 min), Conflans - Jarny (20 min), Auboué (15 min), Hatrize (10 min);1846;120;1518;19;2;0;0;0;1;2;1;1;170;90;461;92;1;43;17;35;;55;
+Vieux-Lixheim;57635;57;249;Réding;10;48;58;direct;2;Sarrebourg (20 min);;;;;1;0;0;0;0;0;0;0;;;;;1;23;9;0;;65;120
+Waltembourg;57370;57;227;Réding;10;48;58;direct;2;Sarrebourg (20 min);;;;;0;0;0;0;0;0;0;0;;;;;0;7;12;49;;60;120
+Zommange;57260;57;43;Bénestroff;20;38;58;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;0;46;0;0;;70;
+Eulmont;54690;54;1120;Frouard;15;44;59;direct;6;Champigneulles (15 min), Pompey (20 min), Marbache (20 min);2155;63;;1;1;0;0;0;0;1;0;1;311;130;754;;0;42;8;102;;40;120
+Diebling;57980;57;1658;Béning-lès-Saint-Avold;20;40;60;direct;7;Farschviller (15 min), Forbach (20 min);;;;;2;0;1;0;2;1;0;0;;;;;0;25;5;27;;70;
+Folkling;57600;57;1411;Béning-lès-Saint-Avold;20;40;60;direct;7;Farschviller (15 min), Forbach (20 min);;;;;1;0;0;1;1;0;0;0;;;;;0;23;9;65;;70;
+Fénétrange;57930;57;639;Berthelming;10;50;60;direct;2;;;;;;1;0;0;1;1;2;1;0;;;;;1;39;5;19;;80;
+Gosselming;57930;57;572;Berthelming;10;50;60;direct;2;Sarrebourg (20 min);;;;;1;0;0;0;0;0;0;0;;;;;1;20;3;10;;85;120
+Guebenhouse;57510;57;417;Farschviller;10;50;60;direct;2;Hombourg-Haut (20 min), Béning-lès-Saint-Avold (20 min);;;;;1;0;0;0;0;0;0;0;;;;;0;36;2;36;;65;
+Henriville;57450;57;742;Farschviller;10;50;60;direct;2;Hombourg-Haut (20 min), Béning-lès-Saint-Avold (20 min);;;;;1;0;0;0;0;1;0;0;;;;;0;9;3;39;;65;
+Hoste;57510;57;562;Farschviller;10;50;60;direct;2;;;;;;1;0;0;0;0;0;0;0;;;;;0;19;0;50;;65;
+Oberstinzel;57930;57;316;Berthelming;10;50;60;direct;2;Réding (20 min), Sarrebourg (15 min);;;;;1;0;0;0;0;0;0;0;;;;;1;14;6;11;;75;120
+Puttelange-aux-Lacs;57510;57;3016;Farschviller;10;50;60;direct;2;Béning-lès-Saint-Avold (20 min);;;;;2;1;3;1;3;7;2;0;;;;;1;32;0;49;;65;
+Romelfing;57930;57;328;Berthelming;10;50;60;direct;2;;;;;;1;0;0;0;0;0;0;0;;;;;2;41;6;17;;80;
+Saint-Jean-de-Bassel;57930;57;322;Berthelming;10;50;60;direct;2;Sarrebourg (20 min);;;;;0;0;0;0;0;0;0;0;;;;;1;66;3;8;;85;120
+Saint-Nicolas-de-Port;54210;54;7359;Varangéville - Saint-Nicolas;5;55;60;direct;5;Dombasle-sur-Meurthe (15 min), Jarville-la-Malgrange (20 min), Houdemont (20 min);1939;318;1187;159;4;1;3;3;4;6;2;2;171;90;414;81;2;24;5;63;;55;100
+Tenteling;57980;57;1043;Béning-lès-Saint-Avold;20;40;60;direct;7;Farschviller (15 min), Forbach (20 min);;;;;2;0;0;0;0;0;0;0;;;;;0;17;7;35;;70;
+Varangéville;54110;54;3536;Varangéville - Saint-Nicolas;5;55;60;direct;5;Dombasle-sur-Meurthe (10 min), Houdemont (20 min);1775;207;1239;70;2;0;0;1;2;9;2;1;158;88;501;77;2;17;5;68;;60;100
+Œting;57600;57;2599;Béning-lès-Saint-Avold;20;40;60;direct;7;Forbach (15 min);;;;;2;0;1;0;1;0;0;0;;;;;0;34;12;87;;65;
+Allamont;54800;54;156;Conflans - Jarny;20;41;61;direct;6;;714;9;;0;0;0;0;0;0;0;0;0;100;104;2572;;0;16;8;18;;70;
+Bruville;54800;54;217;Conflans - Jarny;20;41;61;direct;6;Auboué (20 min), Valleroy - Moineville (20 min), Hatrize (20 min);1454;14;;0;0;0;0;0;0;0;0;0;160;107;1388;;0;3;13;32;;50;
+Buzy-Darmont;55400;55;520;Conflans - Jarny;20;41;61;direct;6;Étain (15 min);1249;42;;4;1;0;0;0;0;0;0;0;154;106;846;;2;6;9;0;;75;
+Fléville-Lixières;54150;54;299;Conflans - Jarny;20;41;61;direct;6;Valleroy - Moineville (20 min), Hatrize (20 min);1729;12;;1;0;0;0;0;0;0;0;0;178;112;1330;;1;14;18;11;;65;
+Hannonville-Suzémont;54800;54;262;Conflans - Jarny;20;41;61;direct;6;;1091;16;;0;0;0;0;0;0;0;0;0;113;95;1098;;0;16;7;27;;65;
+Lubey;54150;54;215;Conflans - Jarny;20;41;61;direct;6;Valleroy - Moineville (15 min), Hatrize (15 min);1857;11;;0;0;0;0;0;0;0;0;0;130;96;1469;;1;1;20;31;;65;
+Mouaville;54800;54;106;Conflans - Jarny;20;41;61;direct;6;;1262;6;;0;0;0;0;0;0;0;0;0;163;98;1763;;0;10;13;4;;75;
+Moulotte;55160;55;87;Conflans - Jarny;20;41;61;direct;6;;;;;;0;0;0;0;0;0;0;0;;;;;2;15;5;7;;70;
+Norroy-le-Sec;54150;54;431;Conflans - Jarny;20;41;61;direct;6;Hatrize (20 min);1820;20;;0;1;0;0;0;0;0;0;0;159;94;968;;0;24;19;7;;70;
+Olley;54800;54;220;Conflans - Jarny;20;41;61;direct;6;Étain (20 min);1331;12;;0;0;0;0;0;0;0;0;0;157;116;968;;0;8;12;18;;70;
+Parfondrupt;55400;55;40;Conflans - Jarny;20;41;61;direct;6;Étain (20 min);;;;;0;0;0;0;0;0;0;0;;;;;0;31;11;4;;70;
+Saint-Jean-lès-Buzy;55400;55;368;Conflans - Jarny;20;41;61;direct;6;Étain (15 min);1108;23;;1;0;0;0;0;0;0;0;0;146;107;1371;;1;18;11;2;;75;
+Thumeréville;54800;54;103;Conflans - Jarny;20;41;61;direct;6;;698;9;;0;0;0;0;0;0;0;0;0;75;86;1453;;0;8;15;16;;70;
+Villers-sous-Pareid;55160;55;77;Conflans - Jarny;20;41;61;direct;6;;1317;7;;0;0;0;0;0;0;0;0;0;150;92;1062;;0;18;7;8;;75;
+Agincourt;54770;54;424;Champigneulles;15;48;63;direct;4;Pompey (20 min), Frouard (20 min), Jarville-la-Malgrange (20 min);2115;12;;2;1;0;0;0;0;0;0;0;315;133;971;;1;3;7;101;;45;120
+Arzviller;57405;57;516;Réding;15;48;63;direct;2;Sarrebourg (20 min);;;;;1;0;0;0;1;4;0;0;;;;;0;24;9;38;;65;120
+Behren-lès-Forbach;57460;57;6166;Forbach;15;48;63;direct;5;;;;;;3;1;0;2;4;2;2;1;;;;;0;18;12;88;;70;
+Bickenholtz;57635;57;86;Réding;15;48;63;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;0;1;13;1;;70;120
+Bourscheid;57370;57;173;Réding;15;48;63;direct;2;Sarrebourg (20 min);;;;;0;0;0;0;0;0;0;0;;;;;2;0;12;11;;60;120
+Bouxières-aux-Chênes;54770;54;1415;Champigneulles;15;48;63;direct;4;Pompey (20 min), Frouard (20 min);2246;73;;4;1;0;0;1;1;1;0;0;241;115;751;;2;28;5;66;;40;120
+Buhl-Lorraine;57400;57;1204;Réding;15;48;63;direct;2;Sarrebourg (10 min);;;;;1;0;0;0;1;0;0;0;;;;;2;7;3;14;;65;110
+Dannelbourg;57820;57;505;Réding;15;48;63;direct;2;Sarrebourg (20 min);;;;;1;0;0;0;0;0;0;0;;;;;0;37;14;99;;60;120
+Dombasle-sur-Meurthe;54110;54;9424;Dombasle-sur-Meurthe;5;58;63;direct;6;Varangéville - Saint-Nicolas (10 min);1815;482;1155;72;6;2;4;2;10;9;3;1;161;92;446;78;2;22;7;82;;60;90
+Dommartin-sous-Amance;54770;54;319;Champigneulles;15;48;63;direct;4;Pompey (20 min), Frouard (20 min), Marbache (20 min);2464;9;;0;0;0;0;0;0;0;0;0;271;122;911;;3;3;6;80;;40;120
+Fleisheim;57635;57;135;Réding;15;48;63;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;0;1;11;0;;70;120
+Guntzviller;57405;57;353;Réding;15;48;63;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;0;30;9;50;;70;120
+Gœrlingen;67320;67;210;Réding;15;48;63;direct;2;Berthelming (15 min), Sarrebourg (20 min);;;;;1;0;0;0;0;0;0;0;;;;;0;11;8;8;;75;120
+Henridorff;57820;57;706;Réding;15;48;63;direct;2;Sarrebourg (20 min);;;;;2;0;0;0;0;0;0;0;;;;;0;43;13;79;;65;120
+Hesse;57400;57;549;Réding;15;48;63;direct;2;Sarrebourg (15 min);;;;;1;0;0;0;0;0;0;0;;;;;1;41;3;19;;70;110
+Hérange;57635;57;104;Réding;15;48;63;direct;2;Sarrebourg (20 min);;;;;0;0;0;0;0;0;0;0;;;;;2;0;11;2;;65;120
+Kerbach;57460;57;1224;Forbach;15;48;63;direct;5;Sarreguemines (20 min);;;;;1;0;0;0;2;0;1;0;;;;;1;15;12;88;;70;
+Laître-sous-Amance;54770;54;361;Champigneulles;15;48;63;direct;4;Frouard (20 min);1526;18;1365;5;0;0;0;0;0;0;0;0;209;134;844;115;2;1;5;76;;45;120
+Les Baroches;54150;54;325;Valleroy - Moineville;10;53;63;1 correspondance;3;Conflans - Jarny (20 min), Hatrize (10 min);1773;13;;1;0;0;0;0;0;0;0;0;202;108;719;;0;22;21;46;;60;
+Mittelbronn;57370;57;636;Réding;15;48;63;direct;2;Sarrebourg (20 min);;;;;1;0;0;2;1;0;0;0;;;;;0;28;15;64;;55;120
+Niderviller;57565;57;1138;Réding;15;48;63;direct;2;Sarrebourg (15 min);;;;;1;0;0;2;2;0;1;0;;;;;0;57;5;3;;70;120
+Petite-Rosselle;57540;57;6171;Forbach;15;48;63;direct;5;;;;;;5;1;0;1;2;1;1;1;;;;;0;43;13;24;;75;
+Phalsbourg;57370;57;4688;Réding;15;48;63;direct;2;;;;;;5;3;2;1;7;7;2;2;;;;;1;20;17;92;;60;120
+Rauwiller;67320;67;232;Réding;15;48;63;direct;2;Berthelming (20 min), Sarrebourg (20 min);;;;;1;0;0;0;0;0;0;1;;;;;0;14;11;6;;70;120
+Sarraltroff;57400;57;789;Réding;15;48;63;direct;2;Berthelming (15 min), Sarrebourg (10 min);;;;;1;0;0;0;1;0;0;0;;;;;0;30;5;16;;75;120
+Schneckenbusch;57400;57;314;Réding;15;48;63;direct;2;Sarrebourg (15 min);;;;;1;0;0;0;0;0;0;0;;;;;1;23;4;13;;70;120
+Schœneck;57350;57;2435;Forbach;15;48;63;direct;5;;;;;;1;0;0;0;1;2;0;0;;;;;0;51;17;54;;75;
+Zilling;57370;57;279;Réding;15;48;63;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;3;1;14;20;;60;120
+Étain;55400;55;3375;Étain;5;58;63;direct;2;;1230;204;904;16;2;1;3;1;2;5;2;1;110;99;330;50;1;19;4;4;;75;
+Amance;54770;54;365;Frouard;20;44;64;direct;6;Champigneulles (20 min);1689;26;;3;0;0;0;0;0;2;0;0;213;126;320;;1;52;4;73;;40;120
+Chavigny;54230;54;1686;Frouard;20;44;64;direct;6;Champigneulles (20 min), Houdemont (15 min), Jarville-la-Malgrange (20 min);1946;94;1847;13;2;0;0;0;0;2;0;0;184;92;535;185;0;73;3;127;;45;100
+Heillecourt;54180;54;5414;Houdemont;5;59;64;1 correspondance;4;Nancy (20 min), Jarville-la-Malgrange (10 min);2613;192;2525;28;4;1;2;4;6;7;2;3;259;96;458;134;3;10;6;110;;50;100
+Houdemont;54180;54;2066;Houdemont;5;59;64;1 correspondance;4;Nancy (20 min), Jarville-la-Malgrange (15 min);2625;71;1789;27;1;0;2;1;5;2;1;0;270;100;472;132;2;36;5;121;;50;100
+Seichamps;54280;54;5165;Frouard;20;44;64;direct;6;Champigneulles (20 min), Jarville-la-Malgrange (20 min);2343;264;2106;30;3;0;2;1;2;6;2;1;221;95;438;147;2;2;4;88;;45;120
+Art-sur-Meurthe;54510;54;1700;Varangéville - Saint-Nicolas;10;55;65;direct;5;Jarville-la-Malgrange (15 min), Dombasle-sur-Meurthe (20 min), Houdemont (20 min);2333;78;2570;18;1;1;0;0;0;1;0;1;248;103;612;124;2;16;2;60;;55;110
+Baerendorf;67320;67;304;Berthelming;15;50;65;direct;2;Réding (20 min);;;;;1;0;0;0;0;0;0;0;;;;;1;1;10;22;;75;
+Dolving;57400;57;344;Berthelming;15;50;65;direct;2;Réding (20 min), Sarrebourg (15 min);;;;;1;0;0;0;0;0;0;0;;;;;0;30;5;17;;80;120
+Ernestviller;57510;57;503;Farschviller;15;50;65;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;0;26;2;29;;70;
+Haut-Clocher;57400;57;340;Berthelming;15;50;65;direct;2;Sarrebourg (15 min);;;;;1;0;0;0;0;0;0;0;;;;;1;34;3;26;;80;120
+Hellering-lès-Fénétrange;57930;57;186;Berthelming;15;50;65;direct;2;Réding (20 min), Sarrebourg (20 min);;;;;1;0;0;0;0;0;0;0;;;;;0;2;8;11;;75;
+Kirrberg;67320;67;167;Berthelming;15;50;65;direct;2;Réding (20 min);;;;;1;0;0;0;0;0;0;0;;;;;0;6;8;17;;75;
+Langatte;57400;57;627;Berthelming;15;50;65;direct;2;Sarrebourg (15 min);;;;;1;0;0;0;1;0;0;0;;;;;2;22;2;20;;80;110
+Lenoncourt;54110;54;593;Varangéville - Saint-Nicolas;10;55;65;direct;5;Jarville-la-Malgrange (20 min), Dombasle-sur-Meurthe (20 min);1538;17;;1;1;0;0;0;1;0;0;0;195;122;378;;3;28;2;62;;60;110
+Metzing;57980;57;702;Farschviller;15;50;65;direct;2;Sarreguemines (20 min);;;;;1;0;0;0;0;0;0;0;;;;;0;16;5;33;;70;
+Niederstinzel;57930;57;235;Berthelming;15;50;65;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;0;53;6;23;;80;
+Postroff;57930;57;196;Berthelming;15;50;65;direct;2;;;;;;1;0;0;0;1;0;0;0;;;;;1;12;10;26;;80;
+Richeling;57510;57;347;Farschviller;15;50;65;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;1;17;2;43;;70;
+Rosières-aux-Salines;54110;54;2810;Varangéville - Saint-Nicolas;10;55;65;direct;5;Dombasle-sur-Meurthe (15 min), Houdemont (20 min);1848;143;1256;21;2;0;0;1;2;7;1;1;168;98;520;76;1;33;10;73;;55;90
+Rémering-lès-Puttelange;57510;57;1050;Farschviller;15;50;65;direct;2;;;;;;1;0;0;0;1;0;0;0;;;;;1;24;0;46;;70;
+Sarreguemines;57200;57;20143;Sarreguemines;5;60;65;direct;2;;;;;;18;4;7;8;25;19;8;4;;;;;1;37;7;101;;80;
+Barchain;57830;57;94;Réding;20;48;68;direct;2;Sarrebourg (20 min);;;;;0;0;0;0;0;0;0;0;;;;;0;14;3;21;;75;100
+Berling;57370;57;313;Réding;20;48;68;direct;2;;;;;;1;0;0;0;0;0;0;0;;;;;0;2;17;47;;65;
+Boinville-en-Woëvre;55400;55;75;Étain;10;58;68;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;2;0;7;1;;70;
+Bousbach;57460;57;1179;Forbach;20;48;68;direct;5;Farschviller (20 min);;;;;1;0;0;0;0;0;0;0;;;;;1;9;10;70;;70;
+Braquis;55400;55;105;Étain;10;58;68;direct;2;Hatrize (20 min);;;;;0;0;0;0;0;0;0;0;;;;;0;26;5;1;;65;
+Brouderdorff;57565;57;987;Réding;20;48;68;direct;2;Sarrebourg (15 min);;;;;2;0;0;0;0;0;0;0;;;;;0;19;5;8;;75;120
+Bébing;57830;57;189;Réding;20;48;68;direct;2;Sarrebourg (15 min);;;;;0;0;0;0;0;0;0;0;;;;;0;45;3;22;;75;110
+Etzling;57460;57;1136;Forbach;20;48;68;direct;5;;;;;;1;0;0;0;0;0;0;0;;;;;1;37;13;82;;75;
+Flainval;54110;54;159;Dombasle-sur-Meurthe;10;58;68;direct;6;Varangéville - Saint-Nicolas (20 min);1940;6;;0;1;0;0;0;0;0;0;0;185;98;848;;2;15;10;88;;60;90
+Fromezey;55400;55;64;Étain;10;58;68;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;0;17;1;1;;80;
+Grosbliederstroff;57520;57;3346;Forbach;20;48;68;direct;5;Sarreguemines (20 min);;;;;2;1;3;0;2;4;1;0;;;;;1;56;11;63;;70;
+Gussainville;55400;55;35;Étain;10;58;68;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;0;48;7;1;;75;
+Hermelange;57790;57;227;Réding;20;48;68;direct;2;Sarrebourg (20 min);;;;;1;0;0;0;0;0;0;0;;;;;2;41;5;31;;75;120
+Hertzing;57830;57;173;Réding;20;48;68;direct;2;Sarrebourg (20 min);;;;;0;0;0;0;0;0;0;0;;;;;2;2;2;17;;75;100
+Hirschland;67320;67;303;Réding;20;48;68;direct;2;Berthelming (20 min);;;;;1;0;0;0;0;0;0;0;;;;;0;19;12;14;;75;
+Héming;57830;57;490;Réding;20;48;68;direct;2;Sarrebourg (15 min);;;;;1;0;0;0;0;3;0;0;;;;;2;4;3;24;;70;100
+Laneuvelotte;54280;54;430;Champigneulles;20;48;68;direct;4;;2250;15;;1;0;0;0;0;0;0;0;0;217;104;1058;;2;11;5;85;;45;120
+Lantéfontaine;54150;54;730;Valleroy - Moineville;15;53;68;1 correspondance;3;Auboué (20 min), Hatrize (15 min);1753;31;;1;1;0;0;0;0;0;0;0;181;97;974;;0;8;20;52;;60;
+Leyr;54760;54;906;Champigneulles;20;48;68;direct;4;;1682;39;;3;1;0;0;0;1;2;1;1;165;105;742;113;1;20;6;46;;35;
+Lixing-lès-Rouhling;57520;57;799;Forbach;20;48;68;direct;5;Sarreguemines (20 min);;;;;2;0;0;0;0;0;0;0;;;;;0;29;11;55;;70;
+Lutzelbourg;57820;57;551;Réding;20;48;68;direct;2;;;;;;1;0;0;1;2;0;1;0;;;;;0;88;16;114;;60;120
+Morgemoulin;55400;55;109;Étain;10;58;68;direct;2;;1100;7;;0;0;0;0;0;0;0;0;0;98;100;734;;0;12;4;3;;80;
+Nitting;57790;57;529;Réding;20;48;68;direct;2;Sarrebourg (20 min);;;;;1;0;0;0;0;1;0;0;;;;;1;61;6;29;;75;120
+Nousseviller-Saint-Nabor;57990;57;1182;Forbach;20;48;68;direct;5;Farschviller (20 min), Sarreguemines (20 min);;;;;2;0;0;0;1;0;0;0;;;;;2;5;7;41;;75;
+Pulnoy;54425;54;5099;Champigneulles;20;48;68;direct;4;Jarville-la-Malgrange (20 min), Houdemont (20 min);2537;212;1802;75;3;1;0;0;2;5;2;3;247;100;424;120;0;26;3;88;;45;110
+Rouhling;57520;57;1981;Forbach;20;48;68;direct;5;Sarreguemines (20 min);;;;;2;0;0;0;4;2;0;0;;;;;0;10;9;54;;75;
+Saint-Louis;57820;57;617;Réding;20;48;68;direct;2;;;;;;1;0;0;1;0;0;0;0;;;;;0;56;11;66;;70;120
+Schalbach;57370;57;372;Réding;20;48;68;direct;2;;;;;;1;0;0;0;0;0;0;0;;;;;1;19;14;7;;70;
+Sommerviller;54110;54;1010;Dombasle-sur-Meurthe;10;58;68;direct;6;Varangéville - Saint-Nicolas (15 min);1559;64;;4;1;0;0;0;1;3;0;0;179;100;598;;1;31;8;80;;60;90
+Spicheren;57350;57;3143;Forbach;20;48;68;direct;5;;;;;;1;0;2;0;2;2;1;0;;;;;0;43;15;74;;70;
+Vescheim;57370;57;305;Réding;20;48;68;direct;2;;;;;;1;0;0;0;1;0;0;0;;;;;2;1;16;35;;60;
+Vilsberg;57370;57;348;Réding;20;48;68;direct;2;;;;;;0;0;0;0;1;0;0;0;;;;;0;45;17;76;;60;
+Warcq;55400;55;181;Étain;10;58;68;direct;2;;1162;9;;0;0;0;0;0;0;0;0;0;127;95;997;;2;1;5;4;;70;
+Wintersbourg;57635;57;262;Réding;20;48;68;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;3;2;13;4;;65;120
+Ludres;54710;54;5843;Houdemont;10;59;69;1 correspondance;4;Jarville-la-Malgrange (15 min);2533;216;1876;70;3;1;2;1;7;9;2;3;260;99;452;133;0;31;2;107;;50;100
+Messein;54850;54;1981;Jarville-la-Malgrange;15;54;69;1 correspondance;7;Houdemont (15 min);2156;74;;4;1;0;0;0;1;0;0;0;221;102;531;;0;35;0;95;;50;100
+Belles-Forêts;57930;57;224;Berthelming;20;50;70;direct;2;;;;;;1;0;0;0;0;0;0;0;;;;;0;55;2;2;;80;120
+Buissoncourt;54110;54;262;Varangéville - Saint-Nicolas;15;55;70;direct;5;Dombasle-sur-Meurthe (20 min);1679;16;;0;0;0;0;0;0;0;0;0;165;110;337;;1;22;4;66;;60;110
+Coyviller;54210;54;157;Varangéville - Saint-Nicolas;15;55;70;direct;5;Dombasle-sur-Meurthe (20 min);2126;12;;0;0;0;0;1;0;0;0;0;218;111;612;;1;15;7;34;;60;100
+Diedendorf;67260;67;314;Berthelming;20;50;70;direct;2;;;;;;1;0;0;0;0;0;0;0;;;;;0;52;8;29;;75;
+Grundviller;57510;57;674;Farschviller;20;50;70;direct;2;;;;;;1;0;0;0;1;0;0;0;;;;;0;34;1;38;;70;
+Haraucourt;54110;54;729;Varangéville - Saint-Nicolas;15;55;70;direct;5;Dombasle-sur-Meurthe (15 min);1943;38;;2;1;0;0;0;1;0;0;1;207;105;664;;1;7;6;64;;65;100
+Holving;57510;57;1268;Farschviller;20;50;70;direct;2;;;;;;1;0;0;0;0;0;0;0;;;;;1;21;0;45;;75;
+Hundling;57990;57;1339;Farschviller;20;50;70;direct;2;Sarreguemines (20 min);;;;;2;0;0;1;1;4;1;0;;;;;0;17;6;39;;75;
+Imling;57400;57;685;Sarrebourg;10;60;70;direct;6;Réding (20 min);;;;;2;0;3;0;0;0;0;0;;;;;0;11;0;23;;75;110
+Ippling;57990;57;787;Farschviller;20;50;70;direct;2;Sarreguemines (15 min);;;;;2;0;0;0;1;0;0;0;;;;;0;32;6;47;;75;
+Kerprich-aux-Bois;57830;57;197;Berthelming;20;50;70;direct;2;Sarrebourg (20 min);;;;;0;0;0;0;0;0;0;0;;;;;0;14;1;26;;75;110
+Leyviller;57660;57;502;Farschviller;20;50;70;direct;2;;;;;;1;0;0;0;1;0;0;0;;;;;0;30;3;24;;70;
+Manoncourt-en-Vermois;54210;54;345;Varangéville - Saint-Nicolas;15;55;70;direct;5;Jarville-la-Malgrange (20 min), Dombasle-sur-Meurthe (20 min), Houdemont (20 min);1887;15;;0;0;0;0;0;0;0;0;0;186;106;222;;2;1;6;33;;55;100
+Mittersheim;57930;57;583;Berthelming;20;50;70;direct;2;;;;;;3;0;0;0;1;1;0;0;;;;;0;47;0;9;;80;
+Munster;57670;57;237;Berthelming;20;50;70;direct;2;;;;;;1;0;0;0;0;0;0;0;;;;;0;18;0;2;;80;
+Rhodes;57810;57;126;Berthelming;20;50;70;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;0;40;0;25;;80;120
+Rémelfing;57200;57;1305;Sarreguemines;10;60;70;direct;2;;;;;;2;0;1;0;0;0;1;0;;;;;0;33;7;89;;85;
+Saint-Jean-Rohrbach;57510;57;960;Farschviller;20;50;70;direct;2;;;;;;2;0;0;0;0;0;0;0;;;;;1;19;2;50;;75;
+Vibersviller;57670;57;381;Berthelming;20;50;70;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;0;34;2;8;;85;
+Ville-en-Vermois;54210;54;599;Varangéville - Saint-Nicolas;15;55;70;direct;5;Houdemont (15 min), Jarville-la-Malgrange (20 min), Dombasle-sur-Meurthe (20 min);1978;30;;0;1;0;0;0;0;0;0;1;210;118;700;;3;2;6;42;;55;100
+Wolfskirchen;67260;67;332;Berthelming;20;50;70;direct;2;;;;;;1;0;0;0;0;0;0;0;;;;;0;23;10;34;;75;
+Woustviller;57915;57;2786;Farschviller;20;50;70;direct;2;Sarreguemines (15 min);;;;;2;0;0;0;3;2;1;0;;;;;0;27;2;37;;75;
+Abaucourt-Hautecourt;55400;55;101;Étain;15;58;73;direct;2;;1197;6;;0;0;0;0;0;0;0;0;0;105;92;700;;1;4;3;0;;80;
+Amel-sur-l'Étang;55230;55;153;Étain;15;58;73;direct;2;;872;9;;0;0;0;0;0;1;0;0;0;101;118;759;;2;16;8;4;;80;
+Anoux;54150;54;270;Valleroy - Moineville;20;53;73;1 correspondance;3;Hatrize (20 min);1390;11;;0;0;0;0;0;0;0;0;0;142;120;728;;1;19;22;28;;65;
+Anthelupt;54110;54;440;Dombasle-sur-Meurthe;15;58;73;direct;6;Varangéville - Saint-Nicolas (20 min);1645;20;;2;1;0;0;0;0;0;0;0;134;87;924;;2;32;12;84;;60;90
+Barbonville;54360;54;434;Dombasle-sur-Meurthe;15;58;73;direct;6;Varangéville - Saint-Nicolas (20 min);1770;22;1175;6;0;0;0;0;1;0;0;0;188;123;732;90;2;19;6;56;;60;100
+Crévic;54110;54;935;Dombasle-sur-Meurthe;15;58;73;direct;6;Varangéville - Saint-Nicolas (20 min);1391;57;;1;1;0;0;0;1;0;0;0;140;105;570;;0;30;9;76;;65;100
+Foameix-Ornel;55400;55;229;Étain;15;58;73;direct;2;;1423;14;;0;0;0;0;0;0;0;0;0;200;109;1900;;0;9;4;4;;80;
+Gincrey;55400;55;61;Étain;15;58;73;direct;2;;833;5;;0;0;0;0;0;0;0;0;0;;;;;0;24;4;0;;85;
+Herméville-en-Woëvre;55400;55;218;Étain;15;58;73;direct;2;;1400;14;;0;0;0;0;0;0;0;0;0;92;86;1557;;1;20;2;1;;70;
+Hudiviller;54110;54;313;Dombasle-sur-Meurthe;15;58;73;direct;6;Varangéville - Saint-Nicolas (20 min), Houdemont (20 min);1451;7;;1;1;0;0;0;0;0;0;0;118;102;937;;0;15;11;91;;55;90
+Lanhères;55400;55;54;Étain;15;58;73;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;1;0;9;0;;75;
+Maixe;54370;54;409;Dombasle-sur-Meurthe;15;58;73;direct;6;Varangéville - Saint-Nicolas (20 min);1670;24;;1;1;0;0;0;0;0;0;0;147;90;753;;0;24;11;71;;70;100
+Moranville;55400;55;103;Étain;15;58;73;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;0;27;3;3;;80;
+Rouvres-en-Woëvre;55400;55;598;Étain;15;58;73;direct;2;;1100;14;;0;0;0;0;0;0;0;0;0;153;116;1188;;2;32;8;4;;75;
+Senon;55230;55;300;Étain;15;58;73;direct;2;;641;15;;0;0;0;0;0;0;0;0;0;94;122;1122;;2;41;8;2;;80;
+Ville-en-Woëvre;55160;55;131;Étain;15;58;73;direct;2;Hatrize (20 min);818;11;;0;0;0;0;0;0;0;0;0;85;105;976;;1;47;8;6;;60;
+Vitrimont;54300;54;384;Dombasle-sur-Meurthe;15;58;73;direct;6;;1666;16;1305;6;1;0;0;0;0;0;0;0;193;105;925;109;1;52;12;70;;60;90
+Éton;55240;55;195;Étain;15;58;73;direct;2;;1003;16;;1;0;0;0;0;0;0;0;0;108;115;750;;0;45;11;2;;80;
+Azelot;54210;54;411;Houdemont;15;59;74;1 correspondance;4;Jarville-la-Malgrange (20 min), Varangéville - Saint-Nicolas (20 min);2440;21;;0;0;0;0;0;0;0;0;0;264;106;1080;;1;26;3;34;;55;100
+Ceintrey;54134;54;889;Jarville-la-Malgrange;20;54;74;1 correspondance;7;Houdemont (20 min);1805;61;;1;1;0;0;0;1;0;0;1;173;105;672;;2;28;5;29;;55;110
+Flavigny-sur-Moselle;54630;54;1661;Houdemont;15;59;74;1 correspondance;4;Jarville-la-Malgrange (20 min);1905;53;1666;11;1;0;0;0;2;3;1;1;200;90;734;135;0;52;0;29;;50;100
+Lupcourt;54210;54;428;Jarville-la-Malgrange;20;54;74;1 correspondance;7;Varangéville - Saint-Nicolas (20 min), Houdemont (20 min);1665;23;;0;0;0;0;0;0;0;0;0;229;120;615;;2;19;5;39;;55;100
+Méréville;54850;54;1288;Houdemont;15;59;74;1 correspondance;4;Jarville-la-Malgrange (20 min);2432;47;;1;1;0;0;0;2;0;0;0;243;98;680;;1;55;0;64;;50;100
+Pont-Saint-Vincent;54550;54;1775;Jarville-la-Malgrange;20;54;74;1 correspondance;7;Houdemont (20 min);1622;100;1182;37;2;0;1;0;1;1;1;0;140;85;315;85;1;58;3;101;;55;110
+Pulligny;54160;54;1155;Jarville-la-Malgrange;20;54;74;1 correspondance;7;Houdemont (20 min);1554;54;;2;2;0;0;1;1;2;1;0;167;95;629;;2;33;5;16;;55;110
+Blies-Guersviller;57200;57;651;Sarreguemines;15;60;75;direct;2;;;;;;2;0;0;0;0;0;0;0;;;;;0;32;12;59;;90;
+Burthecourt-aux-Chênes;54210;54;151;Varangéville - Saint-Nicolas;20;55;75;direct;5;Houdemont (20 min);1700;9;;0;0;0;0;0;0;0;0;0;162;76;636;;1;27;4;30;;60;100
+Cerville;54420;54;531;Varangéville - Saint-Nicolas;20;55;75;direct;5;;2241;16;;2;0;0;0;0;1;0;0;0;198;96;523;;2;8;2;70;;50;110
+Courbesseaux;54110;54;397;Varangéville - Saint-Nicolas;20;55;75;direct;5;;1443;9;;1;0;0;0;0;0;0;0;0;236;108;1002;;2;10;8;49;;65;110
+Damelevières;54360;54;3080;Varangéville - Saint-Nicolas;20;55;75;direct;5;Dombasle-sur-Meurthe (20 min);1778;116;1043;11;4;0;1;0;3;1;1;1;168;90;624;62;1;54;9;68;;60;100
+Drouville;54370;54;191;Varangéville - Saint-Nicolas;20;55;75;direct;5;Dombasle-sur-Meurthe (20 min);1280;10;;0;0;0;0;0;0;0;0;0;142;126;1238;;1;1;9;55;;70;100
+Ferrières;54210;54;361;Varangéville - Saint-Nicolas;20;55;75;direct;5;;1781;25;;0;0;0;0;0;0;0;0;0;210;105;893;;2;5;5;41;;60;100
+Frauenberg;57200;57;603;Sarreguemines;15;60;75;direct;2;;;;;;2;0;0;0;0;0;0;0;;;;;1;6;12;74;;100;
+Gellenoncourt;54110;54;81;Varangéville - Saint-Nicolas;20;55;75;direct;5;Dombasle-sur-Meurthe (20 min);;;;;0;0;0;0;0;0;0;0;;;;;2;3;7;48;;65;110
+Neufgrange;57910;57;1364;Sarreguemines;15;60;75;direct;2;;;;;;2;0;0;0;1;0;0;0;;;;;0;23;5;63;;80;
+Réméréville;54110;54;648;Varangéville - Saint-Nicolas;20;55;75;direct;5;;1800;33;;2;1;0;0;0;0;0;0;0;209;118;758;;0;37;8;60;;60;110
+Saffais;54210;54;104;Varangéville - Saint-Nicolas;20;55;75;direct;5;Dombasle-sur-Meurthe (20 min);;;;;0;0;0;0;0;0;0;0;;;;;2;6;5;45;;65;100
+Sarreinsming;57905;57;1178;Sarreguemines;15;60;75;direct;2;;;;;;2;0;0;0;2;0;0;0;;;;;0;48;8;91;;85;
+Siltzheim;67260;67;614;Sarreguemines;15;60;75;direct;2;;;;;;1;0;0;0;0;0;0;0;;;;;0;55;5;56;;85;
+Tonnoy;54210;54;645;Varangéville - Saint-Nicolas;20;55;75;direct;5;;1775;27;;0;1;0;0;1;0;1;0;0;170;100;701;;0;21;5;31;;60;100
+Velaine-sous-Amance;54280;54;286;Varangéville - Saint-Nicolas;20;55;75;direct;5;;1826;17;;0;0;0;0;0;0;0;0;0;206;96;537;;0;18;4;75;;55;110
+Vigneulles;54360;54;235;Varangéville - Saint-Nicolas;20;55;75;direct;5;Dombasle-sur-Meurthe (20 min);;;;;0;0;0;0;0;0;0;0;110;130;463;;2;11;6;55;;60;100
+Zetting;57905;57;875;Sarreguemines;15;60;75;direct;2;;;;;;2;0;0;1;0;0;0;0;;;;;0;32;9;77;;90;
+Blanzée;55400;55;12;Étain;20;58;78;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;1;10;5;7;;80;
+Béchamps;54800;54;80;Étain;20;58;78;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;0;5;11;0;;75;
+Damloup;55400;55;129;Étain;20;58;78;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;0;38;6;9;;85;
+Deuxville;54370;54;400;Dombasle-sur-Meurthe;20;58;78;direct;6;;1146;18;;0;1;0;0;0;0;0;0;0;131;116;575;;2;5;11;72;;65;90
+Dieppe-sous-Douaumont;55400;55;187;Étain;20;58;78;direct;2;;1071;13;;0;0;0;0;0;0;0;0;0;150;137;3985;;1;15;5;5;;85;
+Dommary-Baroncourt;55240;55;753;Étain;20;58;78;direct;2;;1276;42;;1;1;0;0;1;2;0;0;0;148;90;1118;;2;17;12;0;;85;
+Domremy-la-Canne;55240;55;27;Étain;20;58;78;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;2;5;12;0;;85;
+Douaumont-Vaux;55100;55;81;Étain;20;58;78;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;0;86;7;11;;85;
+Eix;55400;55;270;Étain;20;58;78;direct;2;;1257;17;;0;1;0;0;0;1;0;0;0;141;112;886;;0;53;6;8;;85;
+Fresnes-en-Woëvre;55160;55;668;Étain;20;58;78;direct;2;;1319;34;;1;2;1;1;1;1;4;1;1;131;110;871;;3;3;7;19;;70;
+Gondrecourt-Aix;54800;54;183;Étain;20;58;78;direct;2;;1183;13;;0;0;0;0;0;0;0;0;0;121;97;1230;;1;25;14;0;;70;
+Gouraincourt;55230;55;73;Étain;20;58;78;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;1;2;10;0;;85;
+Grimaucourt-en-Woëvre;55400;55;94;Étain;20;58;78;direct;2;;965;13;;0;0;0;0;0;0;0;0;0;121;101;1287;;1;24;3;5;;75;
+Haussonville;54290;54;324;Dombasle-sur-Meurthe;20;58;78;direct;6;;1395;19;;0;0;0;0;0;0;0;0;0;154;119;669;;3;17;3;48;;65;100
+Hennemont;55160;55;111;Étain;20;58;78;direct;2;;1283;11;;0;0;0;0;0;0;0;0;0;106;122;1068;;0;8;9;0;;65;
+Hériménil;54300;54;894;Dombasle-sur-Meurthe;20;58;78;direct;6;;1764;35;;0;1;0;0;0;0;0;0;0;188;103;646;;0;50;7;41;;65;80
+Loison;55230;55;116;Étain;20;58;78;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;0;48;6;0;;90;
+Lunéville;54300;54;18262;Dombasle-sur-Meurthe;20;58;78;direct;6;;1566;480;1037;517;11;3;6;12;17;24;10;3;140;92;401;74;2;15;10;50;;65;90
+Manheulles;55160;55;156;Étain;20;58;78;direct;2;;1469;6;;0;0;0;0;0;0;0;0;0;157;99;1193;;1;36;9;21;;70;
+Maucourt-sur-Orne;55400;55;51;Étain;20;58;78;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;0;14;3;0;;90;
+Mogeville;55400;55;73;Étain;20;58;78;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;1;23;3;0;;85;
+Moncel-lès-Lunéville;54300;54;612;Dombasle-sur-Meurthe;20;58;78;direct;6;;1724;21;;0;1;0;2;0;3;1;0;0;195;102;550;;0;56;7;31;;65;80
+Moulainville;55400;55;139;Étain;20;58;78;direct;2;;1235;9;;0;0;0;0;0;0;0;0;0;92;80;2760;;0;58;7;4;;85;
+Pareid;55160;55;110;Étain;20;58;78;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;1;14;6;5;;75;
+Pintheville;55160;55;101;Étain;20;58;78;direct;2;;;;;;0;0;0;0;0;0;0;0;140;151;1610;;0;25;6;0;;70;
+Rehainviller;54300;54;1057;Dombasle-sur-Meurthe;20;58;78;direct;6;;1772;41;;2;1;0;0;0;0;0;0;0;192;104;693;;0;22;8;57;;65;90
+Riaville;55160;55;51;Étain;20;58;78;direct;2;;;;;;0;0;0;0;0;0;0;0;;;;;1;0;5;1;;70;
+Spincourt;55230;55;823;Étain;20;58;78;direct;2;;1167;46;;0;1;0;0;0;1;4;1;1;135;112;568;;2;9;10;0;;85;
+Vaudoncourt;55230;55;79;Étain;20;58;78;direct;2;;815;6;;0;0;0;0;0;0;0;0;0;129;104;1872;;0;15;9;0;;85;
+Autrey;54160;54;192;Houdemont;20;59;79;1 correspondance;4;;2024;14;;1;0;0;0;0;2;0;0;0;242;114;1242;;1;9;6;24;;60;110
+Bainville-sur-Madon;54550;54;1441;Houdemont;20;59;79;1 correspondance;4;;1799;49;1316;24;1;0;0;0;1;0;0;0;182;106;520;109;2;11;4;70;;55;110
+Benney;54740;54;637;Houdemont;20;59;79;1 correspondance;4;;1736;18;;0;1;0;0;0;0;0;0;1;207;132;600;;2;37;5;45;;60;110
+Frolois;54160;54;717;Houdemont;20;59;79;1 correspondance;4;;1556;45;;1;1;0;0;0;0;0;0;0;209;114;590;;2;10;4;22;;55;110
+Laneuveville-devant-Bayon;54740;54;231;Houdemont;20;59;79;1 correspondance;4;;1098;16;;0;0;0;0;0;0;0;0;0;70;99;558;;0;16;3;63;;60;100
+Lemainville;54740;54;407;Houdemont;20;59;79;1 correspondance;4;;1798;26;;0;0;0;0;0;0;0;0;0;160;102;852;;3;8;6;40;;55;100
+Maizières;54550;54;932;Houdemont;20;59;79;1 correspondance;4;;2158;32;;2;1;0;0;0;0;1;0;0;230;109;892;;0;56;6;78;;60;110
+Neuves-Maisons;54230;54;6524;Houdemont;20;59;79;1 correspondance;4;;1876;335;1473;119;5;2;3;2;5;13;3;2;166;85;370;91;1;14;3;110;;50;110
+Voinémont;54134;54;334;Houdemont;20;59;79;1 correspondance;4;;1473;21;;0;1;0;0;0;0;1;0;0;156;94;702;;2;5;6;33;;55;110
+Xeuilley;54990;54;959;Houdemont;20;59;79;1 correspondance;4;;1931;57;;3;1;0;0;0;0;0;0;0;176;95;437;;2;9;5;28;;55;110
+Blies-Ébersing;57200;57;617;Sarreguemines;20;60;80;direct;2;;;;;;1;0;0;0;0;1;0;0;;;;;0;20;12;79;;100;
+Bliesbruck;57200;57;961;Sarreguemines;20;60;80;direct;2;;;;;;2;0;0;0;1;0;0;0;;;;;0;40;13;61;;100;
+Diane-Capelle;57830;57;253;Sarrebourg;20;60;80;direct;6;;;;;;1;0;0;0;0;0;0;0;;;;;0;22;0;26;;75;110
+Hambach;57910;57;2766;Sarreguemines;20;60;80;direct;2;;;;;;3;0;2;0;1;2;1;1;;;;;2;33;1;43;;70;
+Herbitzheim;67260;67;1829;Sarreguemines;20;60;80;direct;2;;;;;;1;0;1;0;2;6;1;0;;;;;0;52;3;17;;85;
+Ibigny;57830;57;90;Sarrebourg;20;60;80;direct;6;;;;;;0;0;0;0;0;0;0;0;;;;;0;4;2;7;;75;100
+Neufmoulins;57830;57;34;Sarrebourg;20;60;80;direct;6;;;;;;0;0;0;0;0;0;0;0;;;;;3;6;3;22;;75;110
+Plaine-de-Walsch;57870;57;601;Sarrebourg;20;60;80;direct;6;;;;;;1;0;0;0;0;0;0;0;;;;;0;54;7;16;;75;120
+Richeval;57830;57;111;Sarrebourg;20;60;80;direct;6;;;;;;0;0;0;0;0;0;0;0;;;;;0;18;3;8;;75;100
+Saint-Georges;57830;57;196;Sarrebourg;20;60;80;direct;6;;;;;;0;0;0;0;0;0;0;0;;;;;1;3;0;13;;75;100
+Wiesviller;57200;57;914;Sarreguemines;20;60;80;direct;2;;;;;;2;0;0;0;2;4;0;0;;;;;1;16;11;52;;100;
+Wittring;57905;57;736;Sarreguemines;20;60;80;direct;2;;;;;;1;0;0;0;0;0;0;0;;;;;0;27;9;40;;90;
+Wœlfling-lès-Sarreguemines;57200;57;700;Sarreguemines;20;60;80;direct;2;;;;;;1;0;0;1;0;0;0;0;;;;;1;21;12;53;;100;
+Xouaxange;57830;57;325;Sarrebourg;20;60;80;direct;6;;;;;;1;0;0;0;0;0;0;0;;;;;2;36;4;23;;75;110

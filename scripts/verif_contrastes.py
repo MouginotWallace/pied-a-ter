@@ -8,8 +8,8 @@ def lum(h):
     return .2126*r+.7152*g+.0722*b
 def ratio(a,b):
     a,b=sorted((lum(a),lum(b)),reverse=True);return (a+.05)/(b+.05)
-TEXTE=[(t,f) for t in ('encre','encre-douce','encre-tuile') for f in ('fond','surface','surface-douce')]+[('sur-tuile',f) for f in ('tuile','colza','t1','t2','t3','t4','#FF7653','#E95D3A')]+[('chaux','sapin'),('alerte','surface'),('alerte','fond')]
-FORME=[(t,f) for t in ('trait-fort','focus') for f in ('fond','surface')]+[('colza','sapin'),('colza','sur-tuile'),('encre','surface-douce'),('tuile','sapin')]
+TEXTE=[(t,f) for t in ('encre','encre-douce','encre-tuile') for f in ('fond','surface','surface-douce')]+[(t,'mieux') for t in ('encre','encre-douce')]+[('chaux','sapin-vif'),('sur-choisi','choisi')]+[('sur-tuile',f) for f in ('tuile','colza','t1','t2','t3','t4','#FF7653','#E95D3A')]+[('chaux','sapin'),('alerte','surface'),('alerte','fond')]
+FORME=[(t,f) for t in ('trait-fort','focus') for f in ('fond','surface')]+[('colza','sapin'),('colza','sur-tuile'),('encre','surface-douce'),('tuile','sapin'),('chaux','sapin'),('encre','fond'),('choisi','surface'),('choisi','fond')]
 bad=0
 for i,m in enumerate(('clair','sombre')):
     for L,mini in ((TEXTE,4.5),(FORME,3)):
