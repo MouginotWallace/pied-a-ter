@@ -1,7 +1,7 @@
 // Les critères : une ligne par filtre. Ajouter un filtre, c'est ajouter une ligne ici et un champ dans index.html (data-k).
 // k : réglage(s) remis à zéro quand on retire le critère ; g : groupe du panneau ; on : actif ? ; ok : la commune convient ? ; non : pourquoi elle ne convient pas ; mot : étiquette
-import {fr,euros,parM2,distance,duree,maj} from './outils.js?v=20';
-import {E,F,DEFAUTS,EQ,best,total,vente,prixM2,nomBien,ecart,foret,bois,lac,sentiers,mer,aeroport,ski} from './etat.js?v=20';
+import {fr,euros,parM2,distance,duree,maj} from './outils.js?v=21';
+import {E,F,DEFAUTS,EQ,best,total,vente,prixM2,nomBien,ecart,foret,bois,lac,sentiers,mer,aeroport,ski} from './etat.js?v=21';
 const m2=n=>fr(n)+'\u00a0m²';
 const entre=(v,[a,b])=>v!=null&&(a==null||v>=a)&&(b==null||v<=b);
 const pose=([a,b])=>a!=null||b!=null;

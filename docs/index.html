@@ -7,12 +7,12 @@
 <meta name="description" content="Où habiter près d'une gare, autour des 22 métropoles françaises : temps de trajet, prix des maisons, écoles, forêts, lacs, aéroport et ski, commune par commune.">
 <meta name="author" content="SooMzt">
 <meta name="theme-color" content="#123B36">
-<link rel="icon" href="icone.svg?v=20" type="image/svg+xml">
-<link rel="apple-touch-icon" href="icone-180.png?v=20">
+<link rel="icon" href="icone.svg?v=21" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icone-180.png?v=21">
 <link rel="preload" href="polices/outfit.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="polices/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" integrity="sha384-c6Rcwz4e4CITMbu/NBmnNS8yN2sC3cUElMEMfP3vqqKFp7GOYaaBBCqmaWBjmkjb" crossorigin="anonymous">
-<link rel="stylesheet" href="style.css?v=20">
+<link rel="stylesheet" href="style.css?v=21">
 </head>
 <body>
 <svg class="symboles" aria-hidden="true"><symbol id="i-train" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="14" rx="4"/><path d="M5 10h14M9 14h.01M15 14h.01M8 17l-2 4M16 17l2 4"/></symbol><symbol id="i-voiture" viewBox="0 0 24 24"><path d="M4 17v-4.5l2-5.5q.5-1.5 2-1.5h8q1.5 0 2 1.5l2 5.5V17zM4.5 12h15M7.5 14.6h.01M16.5 14.6h.01M6 17v2.5M18 17v2.5"/></symbol><symbol id="i-horloge" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol><symbol id="i-maison" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M6 9.5V20h12V9.5M10 20v-5h4v5"/></symbol><symbol id="i-immeuble" viewBox="0 0 24 24"><path d="M5 20V4h10v16M15 9h4v11M3 20h18M8.5 8h3M8.5 12h3M8.5 16h3"/></symbol><symbol id="i-prix" viewBox="0 0 24 24"><path d="M12 3H20V11L11 20L3 12ZM16 8h.01"/></symbol><symbol id="i-sac" viewBox="0 0 24 24"><path d="M5 8H19L18 20H6ZM9 11V7a3 3 0 0 1 6 0V11"/></symbol><symbol id="i-croix" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol><symbol id="i-retour" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol><symbol id="i-recherche" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol><symbol id="i-alerte" viewBox="0 0 24 24"><path d="M12 4l9 16H3zM12 10v4M12 17h.01"/></symbol><symbol id="i-filtre" viewBox="0 0 24 24"><path d="M4 7h16M7 12h10M10 17h4"/></symbol><symbol id="i-carte" viewBox="0 0 24 24"><path d="M9 4 3.5 6.5v13L9 17l6 3 5.5-2.5v-13L15 7zM9 4v13M15 7v13"/></symbol><symbol id="i-liste" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></symbol><symbol id="i-marque" viewBox="0 0 24 24"><path d="M6.5 4h11v16L12 15.5 6.5 20z"/></symbol><symbol id="i-arbre" viewBox="0 0 24 24"><path d="M12 3 6.5 10.5H9L5 17h14l-4-6.5h2.5zM12 17v4"/></symbol><symbol id="i-eau" viewBox="0 0 24 24"><path d="M3 8q3-3 6 0t6 0 6 0M3 13q3-3 6 0t6 0 6 0M3 18q3-3 6 0t6 0 6 0"/></symbol><symbol id="i-sentier" viewBox="0 0 24 24"><path d="M12 3v18M5 6h11l3 2.5-3 2.5H5zM8 21h8"/></symbol><symbol id="i-avion" viewBox="0 0 24 24"><path d="M3 20h18M4 11l4 3 11-5q2-1 1-2.5T17 6l-4 2-6-3-2 1 4 4-3 1.5-2-1z"/></symbol><symbol id="i-ski" viewBox="0 0 24 24"><path d="M3 19 9.5 6.5l4 7 2-3L21 19zM7.3 11l2.2 1.6 2.2-1.6"/></symbol><symbol id="i-commune" viewBox="0 0 24 24"><path d="M4 20v-9l5-5 5 5v9M14 12h6v8M3 20h18M8 20v-4h2v4"/></symbol><symbol id="i-lien" viewBox="0 0 24 24"><path d="M10 14l4-4M8.5 10.5 6 13a3.5 3.5 0 0 0 5 5l2.5-2.5M15.5 13.5 18 11a3.5 3.5 0 0 0-5-5l-2.5 2.5"/></symbol><symbol id="i-imprimer" viewBox="0 0 24 24"><path d="M7 9V4h10v5M7 17H4V9h16v8h-3M7 14h10v6H7z"/></symbol><symbol id="i-fichier" viewBox="0 0 24 24"><path d="M12 4v11M7.5 11l4.5 4.5 4.5-4.5M5 20h14"/></symbol><symbol id="i-calcul" viewBox="0 0 24 24"><path d="M6 3h12v18H6zM9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16.5h.01M12 16.5h.01M15 16.5h.01"/></symbol></svg>
@@ -20,12 +20,12 @@
 <li><a href="#f">Aller à la recherche</a></li>
 <li><a href="#filtres">Aller aux filtres</a></li>
 <li><a href="#resultats">Aller à la liste des villes et villages</a></li>
-<li><a href="#methode">Aller au mode d'emploi</a></li>
+<li><a href="#methode">Aller aux questions fréquentes</a></li>
 </ul></nav>
 
 <header class="bandeau">
 <p class="logo"><svg viewBox="0 12 867 138" aria-hidden="true" focusable="false"><path fill="#D9DDCB" d="M88 44h48v44H88z"/><path fill="#F6F5EC" d="M32 46L61 15L92 47V88H32z"/><path fill="#F2603C" d="M61 12h50l33 35H92z"/><path fill="#C6452A" d="M21 47L61 12l8 8.5L32 54z"/><rect x="50" y="48" width="18" height="22" rx="3" fill="#123B36"/><rect x="104" y="54" width="17" height="16" rx="3" fill="#123B36"/><path fill="#F2603C" d="M12 80H128q26 0 37 28l9 18q3 12-8 12H4V88q0-8 8-8z"/><path fill="#F6F5EC" d="M4 119H171l3.4 7H4z"/><rect x="16.0" y="92" width="31.3" height="19" rx="3" fill="#123B36"/><rect x="55.3" y="92" width="31.3" height="19" rx="3" fill="#123B36"/><rect x="94.7" y="92" width="31.3" height="19" rx="3" fill="#123B36"/><path fill="#123B36" d="M134 92h2q13 1 20 19h-22z"/><rect x="0" y="144" width="178" height="6" rx="3" fill="#F6F5EC"/><path fill="#F6F5EC" d="M222 104.6L222 90.4L242.9 90.4Q247 90.4 250.3 88.7Q253.6 87.1 255.6 83.9Q257.5 80.8 257.5 76.3Q257.5 72 255.6 68.8Q253.6 65.6 250.3 63.9Q247 62.2 242.9 62.2L222 62.2L222 48L244.7 48Q253.2 48 260.1 51.5Q266.9 54.9 270.9 61.3Q274.9 67.6 274.9 76.3Q274.9 85 270.9 91.3Q266.9 97.7 260.1 101.1Q253.2 104.6 244.7 104.6L222 104.6ZM209.2 138L209.2 48L226.6 48L226.6 138L209.2 138ZM285 138L285 76.2L301.9 76.2L301.9 138L285 138ZM293.4 66.2Q289.3 66.2 286.7 63.4Q284 60.7 284 56.6Q284 52.6 286.7 49.8Q289.3 47 293.4 47Q297.7 47 300.3 49.8Q302.9 52.6 302.9 56.6Q302.9 60.7 300.3 63.4Q297.7 66.2 293.4 66.2ZM345 139.3Q335.3 139.3 327.7 135.1Q320.2 131 315.8 123.7Q311.4 116.4 311.4 107Q311.4 97.8 315.6 90.6Q319.9 83.3 327.4 79.1Q334.8 74.8 343.9 74.8Q352.8 74.8 359.7 78.8Q366.5 82.8 370.4 89.8Q374.3 96.8 374.3 105.6Q374.3 107.3 374.1 109Q374 110.7 373.4 112.9L321.5 113L321.5 100.5L365.6 100.4L358.8 105.6Q358.6 100.1 356.9 96.4Q355.1 92.7 351.9 90.7Q348.6 88.7 343.9 88.7Q338.9 88.7 335.2 91Q331.5 93.2 329.5 97.2Q327.5 101.3 327.5 106.8Q327.5 112.4 329.6 116.6Q331.7 120.7 335.7 123Q339.6 125.2 344.9 125.2Q349.6 125.2 353.5 123.6Q357.3 122 360.1 118.8L370 128.7Q365.5 133.9 359 136.6Q352.6 139.3 345 139.3ZM409.5 139.3Q401 139.3 394.2 135.1Q387.4 130.8 383.5 123.5Q379.6 116.2 379.6 107.2Q379.6 97.9 383.5 90.6Q387.4 83.3 394.1 79.1Q400.8 74.9 409.5 74.9Q416.2 74.9 421.5 77.6Q426.8 80.3 430.1 85.1Q433.3 89.9 433.6 95.9L433.6 117.9Q433.3 123.9 430.1 128.8Q426.9 133.6 421.6 136.5Q416.2 139.3 409.5 139.3ZM412.4 123.8Q417.1 123.8 420.6 121.7Q424.1 119.6 426.1 115.8Q428.1 112 428.1 107Q428.1 102.2 426.1 98.4Q424.1 94.6 420.6 92.5Q417.1 90.4 412.5 90.4Q407.7 90.4 404.2 92.6Q400.7 94.7 398.7 98.4Q396.7 102.2 396.7 107Q396.7 112 398.7 115.8Q400.7 119.6 404.3 121.7Q407.9 123.8 412.4 123.8ZM443.8 138L427.2 138L427.2 121.4L429.9 106.3L427.1 91.4L427.1 45.5L443.8 45.5L443.8 138ZM457.4 112.9L457.4 97.7L501.7 97.7L501.7 112.9L457.4 112.9ZM543.7 139.3Q535.2 139.3 528.4 135.1Q521.7 130.8 517.8 123.5Q514 116.2 514 107.2Q514 97.9 517.8 90.6Q521.7 83.3 528.4 79.1Q535.2 74.9 543.7 74.9Q550.3 74.9 555.6 77.6Q560.8 80.3 564 85.1Q567.1 89.9 567.4 95.9L567.4 118.2Q567.1 124.3 564 129Q560.8 133.8 555.6 136.5Q550.3 139.3 543.7 139.3ZM546.8 123.8Q553.8 123.8 558.1 119.1Q562.5 114.4 562.5 107Q562.5 102.2 560.5 98.4Q558.5 94.6 555 92.5Q551.5 90.4 546.8 90.4Q542.1 90.4 538.6 92.5Q535.1 94.6 533.1 98.4Q531.1 102.2 531.1 107Q531.1 112 533.1 115.8Q535.1 119.6 538.6 121.7Q542.1 123.8 546.8 123.8ZM561.6 138L561.6 121.4L564.3 106.3L561.6 91.4L561.6 76.2L578.2 76.2L578.2 138L561.6 138ZM554.3 68.9L531.5 54L542.4 41L560.7 60.9L554.3 68.9ZM591.8 112.9L591.8 97.7L636.1 97.7L636.1 112.9L591.8 112.9Z"/><path fill="#F2603C" d="M665 138L665 49.9L682.6 49.9L682.6 138L665 138ZM636.4 63.5L636.4 48L711.2 48L711.2 63.5L636.4 63.5ZM722 138L722 48L739.4 48L739.4 138L722 138ZM734.8 138L734.8 122.6L784.6 122.6L784.6 138L734.8 138ZM734.8 99.5L734.8 84.6L780.1 84.6L780.1 99.5L734.8 99.5ZM734.8 63.4L734.8 48L783.9 48L783.9 63.4L734.8 63.4ZM810.6 100.4L810.6 86.8L831.4 86.8Q837.8 86.8 841.3 83.5Q844.9 80.3 844.9 74.5Q844.9 69.3 841.3 65.7Q837.8 62.2 831.4 62.2L810.6 62.2L810.6 48L833 48Q841.7 48 848.3 51.4Q854.8 54.8 858.5 60.7Q862.1 66.6 862.1 74.3Q862.1 82.2 858.5 88Q854.8 93.8 848.2 97.1Q841.5 100.4 832.7 100.4L810.6 100.4ZM797.8 138L797.8 48L815.2 48L815.2 138L797.8 138ZM846.9 138L817.2 99.1L833.2 94.1L868 138L846.9 138Z"/></svg><span class="sr">Pied-à-TER</span></p>
-<nav aria-label="Rubriques"><ul><li><button type="button" class="btn clair" data-vue="selection"><svg class="ico" aria-hidden="true"><use href="#i-marque"/></svg>Ma sélection <b class="nbsel"></b></button></li><li><a href="#methode">Mode d'emploi</a></li><li><a href="#accessibilite">Accessibilité</a></li></ul></nav>
+<nav aria-label="Rubriques"><ul><li><button type="button" class="btn clair" data-vue="selection"><svg class="ico" aria-hidden="true"><use href="#i-marque"/></svg>Ma sélection <b class="nbsel"></b></button></li><li><a href="#methode">Questions fréquentes</a></li><li><a href="#accessibilite">Accessibilité</a></li></ul></nav>
 </header>
 
 <main>
@@ -34,7 +34,7 @@
 <h1>À combien de minutes <span class="tenir">voulez-vous</span> vivre ?</h1>
 <p>Les villes et villages à portée de train, avec leurs prix, leurs commerces, leurs forêts, et la route vers l'aéroport ou les pistes.</p>
 </div>
-<img src="paysages/brume.svg?v=20" alt="" width="400" height="230">
+<img src="paysages/brume.svg?v=21" alt="" width="400" height="230">
 </div>
 
 <form id="f" tabindex="-1" aria-label="Recherche">
@@ -141,21 +141,37 @@
 <section id="selection" tabindex="-1" aria-labelledby="tselection" hidden></section>
 
 <section class="texte" id="methode" tabindex="-1" aria-labelledby="tmethode">
-<h2 id="tmethode">Mode d'emploi</h2>
-<dl>
-<div><dt>Que valent les minutes de voiture ?</dt><dd>C'est une durée maximale, par palier de 5 min, de la mairie à la gare et sans bouchons. Un second calcul donne parfois 2 à 4 min de plus, et jusqu'à 9 min dans l'arrière-pays niçois. Un hameau éloigné du bourg peut dépasser 20 min.</dd></div>
-<div><dt>Et les minutes de train ?</dt><dd id="mtrain"></dd></div>
-<div><dt>Que faut-il ajouter ?</dt><dd>Le stationnement, l'attente sur le quai et la marche jusqu'à votre travail.</dd></div>
-<div><dt>Pourquoi cette gare et pas une autre ?</dt><dd>C'est le meilleur compromis, avec la voiture comptée une fois et demie. Chaque fiche donne aussi les autres gares.</dd></div>
-<div><dt>Quelles gares sont retenues ?</dt><dd>Celles à 60 min de train ou moins de votre arrivée, avec au moins deux départs utiles le matin. <span id="mexcl"></span></dd></div>
-<div><dt>D'où viennent les prix ?</dt><dd>Des ventes enregistrées par l'État. Le prix habituel est le prix médian des maisons ou des appartements vendus de 2021 à 2025 : la moitié s'est vendue moins cher, l'autre moitié plus cher. Le prix au m² va de juillet 2021 à juin 2026. Il faut au moins 5 ventes. L'Alsace et la Moselle ne publient pas ces prix.</dd></div>
-<div><dt>Que fait le filtre de budget ?</dt><dd>Il garde les communes où le prix habituel entre dans votre budget. Avec un maximum de 300 000 €, au moins la moitié des biens vendus y ont donc coûté 300 000 € ou moins. Ailleurs, des biens moins chers existent aussi, mais ils sont plus rares. La surface et le terrain suivent la même règle.</dd></div>
-<div><dt>D'où viennent les forêts, les lacs et les sentiers ?</dt><dd>Des cartes de l'IGN et d'OpenStreetMap. Nous comptons les forêts publiques de 25 hectares ou plus, les plans d'eau nommés de 10 hectares ou plus, et les kilomètres de sentiers balisés à 5 km ou moins de la mairie. Les distances sont à vol d'oiseau. Certaines rives et certains bois sont privés ou fermés au public.</dd></div>
-<div><dt>Et la route vers l'aéroport ou le ski ?</dt><dd>Ce sont des durées maximales en voiture, depuis la mairie, sans bouchons ni neige. Nous comptons les aéroports français d'au moins 90 000 passagers par an, plus Genève, et les stations françaises d'au moins 10 km de pistes. Le ski est mesuré jusqu'au pied de la remontée la plus basse : vérifiez l'enneigement et l'ouverture.</dd></div>
-<div><dt>D'où viennent les écoles et les commerces ?</dt><dd>De l'Insee, qui compte les équipements de chaque commune. Les nombres datent du 1er janvier 2025 : un commerce a pu ouvrir ou fermer depuis. Quand une commune n'a pas un équipement, nous indiquons la commune la plus proche qui en a un, avec la distance à vol d'oiseau entre les deux mairies. Par la route, c'est plus long.</dd></div>
-<div><dt>Puis-je garder la liste ?</dt><dd>Oui : <a id="csv" href="villes/lyon/communes.csv" download>télécharger la liste</a>. Elle contient toutes les communes, sans vos critères. Pour n'avoir que vos résultats, utilisez le bouton sous la liste.</dd></div>
-<div><dt>Où va ma sélection ?</dt><dd>Nulle part : elle reste dans ce navigateur, sur cet appareil. Elle n'est transmise que si vous envoyez son lien. Vos revenus, eux, ne sont ni enregistrés ni mis dans le lien.</dd></div>
-</dl>
+<div class="tetefaq"><h2 id="tmethode">Questions fréquentes</h2><button type="button" class="btn texte" id="toutouvrir">Tout ouvrir</button></div>
+<div class="faq">
+<div>
+<h3><svg class="ico" aria-hidden="true"><use href="#i-train"/></svg>Le trajet</h3>
+<div class="questions">
+<details><summary>Comment est compté le temps de voiture ?</summary><div><p>De la mairie à la gare, sans bouchons. C'est une durée maximale, par palier de 5 min.</p><p>Un second calcul donne parfois 2 à 4 min de plus, et jusqu'à 9 min dans l'arrière-pays niçois. Un hameau éloigné du bourg peut dépasser 20 min.</p></div></details>
+<details><summary>Comment est compté le temps de train ?</summary><div><p id="mtrain"></p></div></details>
+<details><summary>Que faut-il ajouter au temps affiché ?</summary><div><p>Le stationnement, l'attente sur le quai et la marche jusqu'à votre travail.</p></div></details>
+<details><summary>Pourquoi cette gare et pas une autre ?</summary><div><p>C'est le meilleur compromis, avec la voiture comptée une fois et demie. Chaque fiche donne aussi les autres gares.</p></div></details>
+<details><summary>Quelles gares sont retenues ?</summary><div><p>Celles à 60 min de train ou moins de votre arrivée, avec au moins deux départs utiles le matin. <span id="mexcl"></span></p></div></details>
+</div>
+<h3><svg class="ico" aria-hidden="true"><use href="#i-prix"/></svg>Les prix</h3>
+<div class="questions">
+<details><summary>D'où viennent les prix ?</summary><div><p>Des ventes enregistrées par l'État. Le prix habituel est le prix médian des maisons ou des appartements vendus de 2021 à 2025 : la moitié s'est vendue moins cher, l'autre moitié plus cher.</p><p>Le prix au m² va de juillet 2021 à juin 2026. Il faut au moins 5 ventes. L'Alsace et la Moselle ne publient pas ces prix.</p></div></details>
+<details><summary>Que fait le filtre de budget ?</summary><div><p>Il garde les communes où le prix habituel entre dans votre budget. Avec un maximum de 300 000 €, au moins la moitié des biens vendus y ont donc coûté 300 000 € ou moins.</p><p>Ailleurs, des biens moins chers existent aussi, mais ils sont plus rares. La surface et le terrain suivent la même règle.</p></div></details>
+</div>
+</div>
+<div>
+<h3><svg class="ico" aria-hidden="true"><use href="#i-commune"/></svg>Autour de la commune</h3>
+<div class="questions">
+<details><summary>D'où viennent les forêts, les lacs et les sentiers ?</summary><div><p>Des cartes de l'IGN et d'OpenStreetMap. Nous comptons les forêts publiques de 25 hectares ou plus, les plans d'eau nommés de 10 hectares ou plus, et les kilomètres de sentiers balisés à 5 km ou moins de la mairie.</p><p>Les distances sont à vol d'oiseau. Certaines rives et certains bois sont privés ou fermés au public.</p></div></details>
+<details><summary>Comment est compté le temps jusqu'à l'aéroport ou au ski ?</summary><div><p>En voiture, depuis la mairie, sans bouchons ni neige. C'est une durée maximale.</p><p>Nous comptons les aéroports français d'au moins 90 000 passagers par an, plus Genève, et les stations françaises d'au moins 10 km de pistes. Le ski est mesuré jusqu'au pied de la remontée la plus basse : vérifiez l'enneigement et l'ouverture.</p></div></details>
+<details><summary>D'où viennent les écoles et les commerces ?</summary><div><p>De l'Insee, qui compte les équipements de chaque commune. Les nombres datent du 1er janvier 2025 : un commerce a pu ouvrir ou fermer depuis.</p><p>Quand une commune n'a pas un équipement, nous indiquons la commune la plus proche qui en a un, avec la distance à vol d'oiseau entre les deux mairies. Par la route, c'est plus long.</p></div></details>
+</div>
+<h3><svg class="ico" aria-hidden="true"><use href="#i-marque"/></svg>Votre liste et vos données</h3>
+<div class="questions">
+<details><summary>Puis-je garder la liste ?</summary><div><p>Oui : <a id="csv" href="villes/lyon/communes.csv" download>télécharger la liste</a>. Elle contient toutes les communes, sans vos critères. Pour n'avoir que vos résultats, utilisez le bouton sous la liste.</p></div></details>
+<details><summary>Où vont ma sélection et mes revenus ?</summary><div><p>Nulle part. Votre sélection reste dans ce navigateur, sur cet appareil. Elle n'est transmise que si vous envoyez son lien.</p><p>Vos revenus ne sont ni enregistrés ni mis dans le lien.</p></div></details>
+</div>
+</div>
+</div>
 </section>
 
 <section class="texte" id="accessibilite" tabindex="-1" aria-labelledby="tacc">
@@ -177,6 +193,6 @@
 </footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" integrity="sha384-NElt3Op+9NBMCYaef5HxeJmU4Xeard/Lku8ek6hoPTvYkQPh3zLIrJP7KiRocsxO" crossorigin="anonymous"></script>
 <nav class="onglets" aria-label="Vues"><button type="button" data-vue="liste" aria-current="true"><svg class="ico" aria-hidden="true"><use href="#i-liste"/></svg>Liste</button><button type="button" data-vue="carte"><svg class="ico" aria-hidden="true"><use href="#i-carte"/></svg>Carte</button><button type="button" data-vue="selection"><svg class="ico" aria-hidden="true"><use href="#i-marque"/></svg>Sélection <b class="nbsel"></b></button></nav>
-<script type="module" src="js/app.js?v=20"></script>
+<script type="module" src="js/app.js?v=21"></script>
 </body>
 </html>

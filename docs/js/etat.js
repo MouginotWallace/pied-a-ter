@@ -1,5 +1,5 @@
 // État de la page et lecture des données. F : réglages de la personne ; E : ville affichée, gares, communes, résultats.
-import {fr} from './outils.js?v=20';
+import {fr} from './outils.js?v=21';
 export const DEFAUTS={t:60,car:20,gare:'',dir:false,dep:0,bien:'m',pi:0,bud:[null,null],m2:[null,null],surf:[null,null],ter:[null,null],pop:[],dpt:'',eq:[],loin:0,foret:'',bois:0,lac:'',sen:0,mer:'',aero:'',grand:false,ski:''};
 export const F=structuredClone(DEFAUTS);
 export const E={IDX:[],V:null,ARR:[],A:0,G:[],C:null,rows:[],par:new Map(),sel:null,dernier:null,q:'',tri:'t',mode:'t',pret:null,noms:[],lieux:[],aeroports:[],stations:[]};

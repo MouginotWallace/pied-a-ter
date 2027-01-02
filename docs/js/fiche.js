@@ -1,9 +1,9 @@
 // Ce qu'on dit d'une commune : bulle au survol, faits en bref dans la liste, aperçu sur mobile, fiche complète
-import {$,el,ico,bouton,fr,maj,de,euros,parM2,distance,duree,lieux} from './outils.js?v=20';
-import {E,F,BIEN,EQ,best,classe,how,departs,plageMatin,prixM2,vente,nomBien,sansVentes,ecart,foret,bois,lac,sentiers,mer,aeroport,ski,habitants} from './etat.js?v=20';
-import {motif,actifs} from './criteres.js?v=20';
-import {mensualite} from './pret.js?v=20';
-import {boutonGarder} from './selection.js?v=20';
+import {$,el,ico,bouton,fr,maj,de,euros,parM2,distance,duree,lieux} from './outils.js?v=21';
+import {E,F,BIEN,EQ,best,classe,how,departs,plageMatin,prixM2,vente,nomBien,sansVentes,ecart,foret,bois,lac,sentiers,mer,aeroport,ski,habitants} from './etat.js?v=21';
+import {motif,actifs} from './criteres.js?v=21';
+import {mensualite} from './pret.js?v=21';
+import {boutonGarder} from './selection.js?v=21';
 const PAYSAGE=['pre','colza','soir','soir'];
 export const etiquette=t=>el('span',t+' min','etq c'+classe(t));
 const trop=c=>sansVentes(c)?'ventes non publiées ici':'trop peu de ventes';

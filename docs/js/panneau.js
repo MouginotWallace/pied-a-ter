@@ -1,7 +1,7 @@
 // Panneau des filtres : relie les champs de index.html (data-k) aux réglages F, dessine les curseurs à deux poignées, s'ouvre en plein écran sur mobile et en tiroir sur tablette
-import {$,el,fr,bouton,grand,lieux,ico,maj} from './outils.js?v=20';
-import {E,F,DEFAUTS,BIEN,avecPrix,sansVentes,nomBien,vente,mer,bois,ski} from './etat.js?v=20';
-import {PLAGES,trouver,actifs,retirer,toutRetirer,neuf} from './criteres.js?v=20';
+import {$,el,fr,bouton,grand,lieux,ico,maj} from './outils.js?v=21';
+import {E,F,DEFAUTS,BIEN,avecPrix,sansVentes,nomBien,vente,mer,bois,ski} from './etat.js?v=21';
+import {PLAGES,trouver,actifs,retirer,toutRetirer,neuf} from './criteres.js?v=21';
 let lancer=()=>{};
 
 // --- Curseur à deux poignées, avec deux champs pour saisir un montant exact
