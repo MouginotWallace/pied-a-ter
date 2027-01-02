@@ -1,7 +1,7 @@
 // Panneau des filtres : relie les champs de index.html (data-k) aux réglages F, dessine les curseurs à deux poignées, s'ouvre en plein écran sur mobile et en tiroir sur tablette
-import {$,el,fr,bouton,grand,lieux,ico,maj} from './outils.js?v=21';
-import {E,F,DEFAUTS,BIEN,avecPrix,sansVentes,nomBien,vente,mer,bois,ski} from './etat.js?v=21';
-import {PLAGES,trouver,actifs,retirer,toutRetirer,neuf} from './criteres.js?v=21';
+import {$,el,fr,bouton,grand,lieux,ico,maj} from './outils.js?v=22';
+import {E,F,DEFAUTS,PIECES,avecPrix,sansVentes,nomBien,vente,mer,bois,ski} from './etat.js?v=22';
+import {PLAGES,trouver,actifs,retirer,toutRetirer,neuf} from './criteres.js?v=22';
 let lancer=()=>{};
 
 // --- Curseur à deux poignées, avec deux champs pour saisir un montant exact
@@ -47,8 +47,8 @@ export function remplir(){
   else{if(x.tagName==='SELECT'&&![...x.options].some(o=>o.value===String(v)))F[k]=typeof v==='number'?+x.options[0].value:'';x.value=F[k]}
   if(jauges[k]&&x.type==='range'){$('v-'+k).textContent=jauges[k](+x.value);x.setAttribute('aria-valuetext',jauges[k](+x.value));x.style.setProperty('--p',(x.value-x.min)/(x.max-x.min)*100+'%')}
  });
- const ok=avecPrix(),B=BIEN[F.bien];
- document.querySelectorAll('input[name=pi]').forEach((x,i)=>{x.disabled=!ok;x.nextElementSibling.textContent=B.pieces[i]});
+ const ok=avecPrix();
+ document.querySelectorAll('input[name=pi]').forEach((x,i)=>{x.disabled=!ok;x.nextElementSibling.textContent=i?i===PIECES?i+'+':i:F.bien==='m'?'Toutes':'Tous'});
  Object.entries(curseurs).forEach(([,c])=>c.maj(ok));curseurs.ter.f.hidden=F.bien!=='m';
  // Communes masquées seulement parce que leur prix est inconnu
  let n=0;const P=['pi','bud','m2','surf','ter'];

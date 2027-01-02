@@ -1,9 +1,9 @@
 // Ce qu'on dit d'une commune : bulle au survol, faits en bref dans la liste, aperçu sur mobile, fiche complète
-import {$,el,ico,bouton,fr,maj,de,euros,parM2,distance,duree,lieux} from './outils.js?v=21';
-import {E,F,BIEN,EQ,best,classe,how,departs,plageMatin,prixM2,vente,nomBien,sansVentes,ecart,foret,bois,lac,sentiers,mer,aeroport,ski,habitants} from './etat.js?v=21';
-import {motif,actifs} from './criteres.js?v=21';
-import {mensualite} from './pret.js?v=21';
-import {boutonGarder} from './selection.js?v=21';
+import {$,el,ico,bouton,fr,maj,de,euros,parM2,distance,duree,lieux} from './outils.js?v=22';
+import {E,F,BIEN,PIECES,EQ,best,classe,how,departs,plageMatin,prixM2,vente,nomBien,sansVentes,ecart,foret,bois,lac,sentiers,mer,aeroport,ski,habitants} from './etat.js?v=22';
+import {motif,actifs} from './criteres.js?v=22';
+import {mensualite} from './pret.js?v=22';
+import {boutonGarder} from './selection.js?v=22';
 const PAYSAGE=['pre','colza','soir','soir'];
 export const etiquette=t=>el('span',t+' min','etq c'+classe(t));
 const trop=c=>sansVentes(c)?'ventes non publiées ici':'trop peu de ventes';
@@ -78,7 +78,7 @@ function parPieces(c,b){
  const D=el('details',null,'pieces'),t=el('table',null,'ventes'),h=el('tr'),hd=el('thead'),bd=el('tbody');D.open=b===F.bien||$('resultats').clientWidth>760;
  D.append(el('summary','Selon le nombre de pièces'),t);t.append(el('caption',`${maj(BIEN[b].pl)} : prix par nombre de pièces`,'sr'),hd,bd);hd.append(h);
  ['Pièces','Surface','Prix habituel'].forEach(x=>{const y=el('th',x);y.scope='col';h.append(y)});
- L.forEach(([v,i])=>{const r=el('tr',null,i===F.pi&&b===F.bien?'voulu':''),n=el('th',BIEN[b].pieces[i]),s=el('td',v[4]?fr(v[4])+'\u00a0m²':''),p=el('td',euros(v[2]*1000));n.scope='row';n.append(el('small',`${fr(v[0])} ventes`));
+ L.forEach(([v,i])=>{const r=el('tr',null,i===F.pi&&b===F.bien?'voulu':''),n=el('th',i===PIECES?i+' et plus':i),s=el('td',v[4]?fr(v[4])+'\u00a0m²':''),p=el('td',euros(v[2]*1000));n.scope='row';n.append(el('small',`${fr(v[0])} ventes`));
   if(v[5])s.append(el('small',`terrain ${fr(v[5])}\u00a0m²`));p.append(el('small',`${fr(v[1])} à ${fr(v[3])}\u00a0k€`));r.append(n,s,p);bd.append(r)});
  return D;
 }

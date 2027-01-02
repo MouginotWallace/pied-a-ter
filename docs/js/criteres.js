@@ -1,7 +1,7 @@
 // Les critères : une ligne par filtre. Ajouter un filtre, c'est ajouter une ligne ici et un champ dans index.html (data-k).
 // k : réglage(s) remis à zéro quand on retire le critère ; g : groupe du panneau ; on : actif ? ; ok : la commune convient ? ; non : pourquoi elle ne convient pas ; mot : étiquette
-import {fr,euros,parM2,distance,duree,maj} from './outils.js?v=21';
-import {E,F,DEFAUTS,EQ,best,total,vente,prixM2,nomBien,ecart,foret,bois,lac,sentiers,mer,aeroport,ski} from './etat.js?v=21';
+import {fr,euros,parM2,distance,duree,maj} from './outils.js?v=22';
+import {E,F,DEFAUTS,PIECES,EQ,best,total,vente,prixM2,nomBien,ecart,foret,bois,lac,sentiers,mer,aeroport,ski} from './etat.js?v=22';
 const m2=n=>fr(n)+'\u00a0m²';
 const entre=(v,[a,b])=>v!=null&&(a==null||v>=a)&&(b==null||v<=b);
 const pose=([a,b])=>a!=null||b!=null;
@@ -68,14 +68,17 @@ export function ecrireAdresse(){
  for(const [k,d] of Object.entries(DEFAUTS)){
   const v=F[k];if(JSON.stringify(v)===JSON.stringify(d))continue;
   if(k==='gare'){const g=E.G[+v];if(g)p.set(k,g.nom);continue}
-  p.set(k,Array.isArray(v)?(Array.isArray(d)&&d.length===2?v.map(x=>x??'').join('-'):v.join('.')):v===true?'1':v);
+  p.set(k==='pi'?'pieces':k,Array.isArray(v)?(Array.isArray(d)&&d.length===2?v.map(x=>x??'').join('-'):v.join('.')):v===true?'1':v);
  }
  return p;
 }
 export function lireAdresse(p){
  Object.assign(F,structuredClone(DEFAUTS));const n=(k,a,b)=>{const v=Number(p.get(k));return p.get(k)!==null&&Number.isFinite(v)&&v>=a&&v<=b?v:DEFAUTS[k]};
- F.t=Math.round(n('t',20,80)/5)*5;F.car=[5,10,15,20].includes(n('car',5,20))?n('car',5,20):20;F.dep=n('dep',0,99);F.pi=Math.trunc(n('pi',0,4));F.loin=n('loin',0,10);F.bois=n('bois',0,60);F.sen=n('sen',0,100);
- F.bien=p.get('bien')==='a'?'a':'m';F.dir=p.get('dir')==='1';F.grand=p.get('grand')==='1';
+ F.t=Math.round(n('t',20,80)/5)*5;F.car=[5,10,15,20].includes(n('car',5,20))?n('car',5,20):20;F.dep=n('dep',0,99);F.loin=n('loin',0,10);F.bois=n('bois',0,60);F.sen=n('sen',0,100);
+ F.bien=p.get('bien')==='a'?'a':'m';
+ // « pi » : liens d'avant la séparation des petites maisons, où 1 voulait dire « 3 pièces et moins »
+ const avant=Math.trunc(n('pi',0,4));F.pi=p.has('pieces')?Math.trunc(n('pieces',0,PIECES)||0):avant&&F.bien==='m'?avant+2:avant;
+ F.dir=p.get('dir')==='1';F.grand=p.get('grand')==='1';
  for(const k of ['bud','m2','surf','ter']){const m=/^(\d{0,8})-(\d{0,8})$/.exec(p.get(k)||'');if(m)F[k]=[m[1]?+m[1]:null,m[2]?+m[2]:null]}
  for(const [k,max] of [['eq',EQ.length],['pop',tailles.length]])F[k]=[...new Set((p.get(k)||'').split('.').filter(x=>/^\d$/.test(x)).map(Number))].filter(x=>x<max);
  for(const k of ['foret','lac','mer','aero','ski'])if(/^\d{1,3}$/.test(p.get(k)||''))F[k]=String(+p.get(k));
