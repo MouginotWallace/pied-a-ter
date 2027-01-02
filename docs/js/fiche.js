@@ -1,9 +1,9 @@
 // Ce qu'on dit d'une commune : bulle au survol, faits en bref dans la liste, aperçu sur mobile, fiche complète
-import {$,el,ico,bouton,fr,maj,de,euros,parM2,distance,duree,lieux} from './outils.js?v=21';
-import {E,F,BIEN,EQ,best,classe,how,departs,plageMatin,prixM2,vente,nomBien,sansVentes,ecart,foret,bois,lac,sentiers,mer,aeroport,ski,habitants} from './etat.js?v=21';
-import {motif,actifs} from './criteres.js?v=21';
-import {mensualite} from './pret.js?v=21';
-import {boutonGarder} from './selection.js?v=21';
+import {$,el,ico,bouton,fr,maj,de,euros,parM2,distance,duree,lieux} from './outils.js?v=22';
+import {E,F,BIEN,PIECES,EQ,best,classe,how,departs,plageMatin,prixM2,vente,nomBien,sansVentes,ecart,foret,bois,lac,sentiers,mer,aeroport,ski,habitants} from './etat.js?v=22';
+import {motif,actifs,quart} from './criteres.js?v=22';
+import {mensualite} from './pret.js?v=22';
+import {boutonGarder} from './selection.js?v=22';
 const PAYSAGE=['pre','colza','soir','soir'];
 export const etiquette=t=>el('span',t+' min','etq c'+classe(t));
 const trop=c=>sansVentes(c)?'ventes non publiées ici':'trop peu de ventes';
@@ -25,7 +25,7 @@ const FAITS={
 // Le prix, puis ce que la personne a demandé (critère ou tri), sinon la forêt
 export function faits(c){
  const d=el('div',null,'faits'),voulu=actifs().map(x=>x.k[0]),K=[...new Set(['prix',...voulu,E.tri,'foret','lac'])].filter(k=>FAITS[k]).slice(0,Math.max(2,Math.min(5,1+[...new Set([...voulu,E.tri])].filter(k=>FAITS[k]&&k!=='prix').length)));
- d.append(...K.map(k=>FAITS[k](c)).filter(Boolean));return d;
+ d.append(...K.map(k=>FAITS[k](c)).filter(Boolean));if(quart(c))d.firstChild.after(el('span',quart(c),'quart'));return d;
 }
 
 // --- Bulles
@@ -47,7 +47,7 @@ export function bulleCommune(c){
  if(!r)e.append(el('p','Hors de vos critères. '+motif(c),'motif'));
  e.append(info('voiture',d+' min de voiture','jusqu\'à la gare '+de(g.nom)),info('train',g.t+' min de train',`jusqu'à ${arr}, ${how(g)}, ${g.n} ${g.n>1?'départs':'départ'} le matin`));
  const v=vente(c),p=prixM2(c);
- e.append(v?info('prix',`${maj(nomBien())}\u00a0: ${euros(v[2]*1000)}`,[v[4]&&`${v[4]} m²`,v[5]&&`terrain de ${fr(v[5])} m²`,p&&parM2(p)].filter(Boolean).join(', ')):info('prix',p?parM2(p):'Prix inconnu',trop(c)));
+ e.append(v?info('prix',`${maj(nomBien())}\u00a0: ${euros(v[2]*1000)}`,[quart(c),v[4]&&`${v[4]} m²`,v[5]&&`terrain de ${fr(v[5])} m²`,p&&parM2(p)].filter(Boolean).join(', ')):info('prix',p?parM2(p):'Prix inconnu',trop(c)));
  if(c.e)e.append(surPlace(c));
  const n=[foret(c)&&'forêt à '+distance(foret(c).km),lac(c)&&'lac à '+distance(lac(c).km)].filter(Boolean);
  if(n.length)e.append(info('arbre',maj(n.join(', ')),sentiers(c)?sentiers(c)+' km de sentiers balisés autour':''));
@@ -78,7 +78,7 @@ function parPieces(c,b){
  const D=el('details',null,'pieces'),t=el('table',null,'ventes'),h=el('tr'),hd=el('thead'),bd=el('tbody');D.open=b===F.bien||$('resultats').clientWidth>760;
  D.append(el('summary','Selon le nombre de pièces'),t);t.append(el('caption',`${maj(BIEN[b].pl)} : prix par nombre de pièces`,'sr'),hd,bd);hd.append(h);
  ['Pièces','Surface','Prix habituel'].forEach(x=>{const y=el('th',x);y.scope='col';h.append(y)});
- L.forEach(([v,i])=>{const r=el('tr',null,i===F.pi&&b===F.bien?'voulu':''),n=el('th',BIEN[b].pieces[i]),s=el('td',v[4]?fr(v[4])+'\u00a0m²':''),p=el('td',euros(v[2]*1000));n.scope='row';n.append(el('small',`${fr(v[0])} ventes`));
+ L.forEach(([v,i])=>{const r=el('tr',null,i===F.pi&&b===F.bien?'voulu':''),n=el('th',i===PIECES?i+' et plus':i),s=el('td',v[4]?fr(v[4])+'\u00a0m²':''),p=el('td',euros(v[2]*1000));n.scope='row';n.append(el('small',`${fr(v[0])} ventes`));
   if(v[5])s.append(el('small',`terrain ${fr(v[5])}\u00a0m²`));p.append(el('small',`${fr(v[1])} à ${fr(v[3])}\u00a0k€`));r.append(n,s,p);bd.append(r)});
  return D;
 }
@@ -90,6 +90,7 @@ function bien(c,b){
  else h.append(el('p',parM2(p),'gros'),el('p','Prix médian au m². Trop peu de ventes pour en dire plus.'));
  if(b===F.bien){
   const x=vente(c),max=F.bud[1],L=[];
+  if(quart(c))L.push([quart(c),`, pour ${F.bien==='m'?'une':'un'} ${nomBien()}.`]);
   if(max&&p)L.push([`Environ ${fr(Math.round(max/p))}\u00a0m²`,` ici avec ${euros(max)}.`]);
   if(x&&E.pret)L.push([`Environ ${euros(mensualite(x[2]*1000))} par mois`,`, avec votre apport et votre prêt, pour ${F.bien==='m'?'une':'un'} ${nomBien()} au prix habituel.`]);
   if(L.length){const o=el('div',null,'pourvous'),t=el('div');L.forEach(([a,b])=>{const q=el('p');q.append(el('b',a),b);t.append(q)});o.append(ico('calcul'),t);d.append(o)}

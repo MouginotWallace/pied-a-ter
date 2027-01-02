@@ -6,8 +6,8 @@ import csv,gzip,glob,statistics
 from concurrent.futures import ProcessPoolExecutor
 from lib import *
 VENTES_MIN=5
-# Première classe : toutes les ventes. Maisons : 3 pièces et moins, 4, 5, 6 et plus. Appartements : 1, 2, 3, 4 et plus.
-CLASSES={'m':lambda p:min(max(p,3),6)-2,'a':lambda p:min(max(p,1),4)}
+# Première classe : toutes les ventes, puis 1, 2, 3, 4, 5, 6 pièces et plus
+CLASSES=6
 def codes(): return {c['code'] for v in VILLES if os.path.exists(f'data/{v}/result.json') for c in lire(f'data/{v}/result.json')}
 def vente(L):
     """Une vente = les lignes d'une même mutation. Rend (commune, type, pièces, prix, surface, terrain) ou None."""
@@ -46,7 +46,7 @@ if __name__=='__main__':
             for v in o: P.setdefault(v[0],{}).setdefault(v[1],[]).append(v)
     R={};M2={}
     for c,T in P.items():
-        R[c]={t:[classe(V,t)]+[classe([v for v in V if CLASSES[t](v[2])==i],t) for i in range(1,5)] for t,V in T.items() if len(V)>=VENTES_MIN}
+        R[c]={t:[classe(V,t)]+[classe([v for v in V if min(v[2],CLASSES)==i],t) for i in range(1,CLASSES+1)] for t,V in T.items() if len(V)>=VENTES_MIN}
         M2[c]={t:round(statistics.median(v[3]/v[4] for v in V)) for t,V in T.items() if len(V)>=VENTES_MIN}
     ecrire('data/ventes.json',{c:r for c,r in R.items() if r});print(len(K),'communes |',sum('m' in r for r in R.values()),'avec prix des maisons |',sum('a' in r for r in R.values()),'des appartements')
     # Contrôle : le prix au m² recalculé doit retrouver celui de prix.py

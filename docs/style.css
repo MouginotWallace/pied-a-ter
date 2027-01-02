@@ -108,7 +108,7 @@ summary::-webkit-details-marker{display:none}
 .segments label{position:relative;flex:1;display:flex}
 .segments input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
 .segments span{flex:1;display:grid;place-items:center;min-height:44px;padding:4px 6px;font-weight:700;line-height:1.2;text-align:center;border-left:1px solid var(--trait)}
-.segments label:first-child span{border-left:0}
+.segments label:first-child span{border-left:0}.nombres label:first-child{flex:none}.nombres label:first-child span{padding-inline:10px}
 .segments input:hover+span{background:var(--surface-douce)}
 .segments input:checked+span{background:var(--choisi);color:var(--sur-choisi)}
 .segments input:focus-visible+span{outline:3px solid var(--focus);outline-offset:-4px;border-radius:12px}
@@ -216,7 +216,7 @@ summary::-webkit-details-marker{display:none}
 
 .fin{display:flex;flex-direction:column;align-items:flex-end;gap:2px}.fin .rond{position:relative;z-index:1}
 .faits{display:flex;flex-wrap:wrap;gap:3px 14px;margin-top:5px;font-size:.9375rem;line-height:1.35;font-weight:700}
-.fait{display:inline-flex;align-items:center;gap:5px}.fait .ico{width:17px;height:17px;color:var(--encre-douce)}
+.quart{font-weight:400;color:var(--encre-douce)}.fait{display:inline-flex;align-items:center;gap:5px}.fait .ico{width:17px;height:17px;color:var(--encre-douce)}
 
 /* Fiche d'une ville ou d'un village */
 .vuehaut{position:relative}

@@ -1,5 +1,5 @@
 // État de la page et lecture des données. F : réglages de la personne ; E : ville affichée, gares, communes, résultats.
-import {fr} from './outils.js?v=21';
+import {fr} from './outils.js?v=22';
 export const DEFAUTS={t:60,car:20,gare:'',dir:false,dep:0,bien:'m',pi:0,bud:[null,null],m2:[null,null],surf:[null,null],ter:[null,null],pop:[],dpt:'',eq:[],loin:0,foret:'',bois:0,lac:'',sen:0,mer:'',aero:'',grand:false,ski:''};
 export const F=structuredClone(DEFAUTS);
 export const E={IDX:[],V:null,ARR:[],A:0,G:[],C:null,rows:[],par:new Map(),sel:null,dernier:null,q:'',tri:'t',mode:'t',pret:null,noms:[],lieux:[],aeroports:[],stations:[]};
@@ -14,9 +14,12 @@ export const departs=g=>`${g.n} ${g.n>1?'départs':'départ'} ${plageMatin()}`;
 export const best=c=>c.o.find(([i,d])=>d<=F.car&&(F.gare===''||i===+F.gare)&&(!F.dir||E.G[i].corr===0));
 
 // Biens. p : prix médian au m² [maison, ventes, appartement, ventes]. v : ventes par nombre de pièces, [ventes, 1er quart, médiane, 3e quart (k€), surface, terrain]
-export const BIEN={m:{nom:'maison',pl:'maisons',p:0,pieces:['Toutes','3 et moins','4','5','6 et plus'],long:['','de 3 pièces ou moins','de 4 pièces','de 5 pièces','de 6 pièces ou plus']},
- a:{nom:'appartement',pl:'appartements',p:2,pieces:['Tous','1','2','3','4 et plus'],long:['','d\'une pièce','de 2 pièces','de 3 pièces','de 4 pièces ou plus']}};
-export const nomBien=(n=1,b=F.bien,i=F.pi)=>`${n>1?BIEN[b].pl:BIEN[b].nom}${i?' '+BIEN[b].long[i]:''}`;
+export const BIEN={m:{nom:'maison',pl:'maisons',p:0},
+ a:{nom:'appartement',pl:'appartements',p:2}};
+// Nombre de pièces (F.pi) : 0 pour tout, puis 1 à 5, et 6 ou plus
+export const PIECES=6;
+const deTaille=i=>i===1?'d\'une pièce':`de ${i} pièces${i===PIECES?' ou plus':''}`;
+export const nomBien=(n=1,b=F.bien,i=F.pi)=>`${n>1?BIEN[b].pl:BIEN[b].nom}${i?' '+deTaille(i):''}`;
 export const prixM2=(c,b=F.bien)=>c.p?.[BIEN[b].p]||null;
 export const vente=(c,b=F.bien,i=F.pi)=>c.v?.[b]?.[i]||null;
 export const sansVentes=c=>/^(57|67|68)$/.test(c.dep);// Alsace et Moselle : ventes non publiées

@@ -1,7 +1,7 @@
 // Panneau des filtres : relie les champs de index.html (data-k) aux réglages F, dessine les curseurs à deux poignées, s'ouvre en plein écran sur mobile et en tiroir sur tablette
-import {$,el,fr,bouton,grand,lieux,ico,maj} from './outils.js?v=21';
-import {E,F,DEFAUTS,BIEN,avecPrix,sansVentes,nomBien,vente,mer,bois,ski} from './etat.js?v=21';
-import {PLAGES,trouver,actifs,retirer,toutRetirer,neuf} from './criteres.js?v=21';
+import {$,el,fr,bouton,grand,lieux,ico,maj} from './outils.js?v=22';
+import {E,F,DEFAUTS,PIECES,avecPrix,sansVentes,nomBien,vente,mer,bois,ski} from './etat.js?v=22';
+import {PLAGES,trouver,actifs,retirer,toutRetirer,neuf} from './criteres.js?v=22';
 let lancer=()=>{};
 
 // --- Curseur à deux poignées, avec deux champs pour saisir un montant exact
@@ -32,7 +32,7 @@ function creer(boite){
   dit.textContent=a==null&&b==null?'Sans limite':a!=null&&b!=null?`${P.f(a)} à ${P.f(b)}`:a!=null?`dès ${P.f(a)}`:`jusqu'à ${P.f(b)}`;
   [...C.map(c=>c.r),...C.map(c=>c.t)].forEach(x=>x.disabled=!ok);
   // Barres : combien de communes à chaque prix, une fois les autres critères appliqués
-  const T=Array(n).fill(0);if(ok)trouver({sauf:k}).forEach(r=>{const v=P.val(r.c);if(v!=null)T[P.pas.findLastIndex(x=>x<=v)]++});
+  const T=Array(n).fill(0);if(ok)trouver({sauf:k}).forEach(r=>{const v=P.val?.(r.c),e=P.etendue?P.etendue(r.c):v!=null&&[v,v];if(!e)return;const [x,y]=e.map(m=>P.pas.findLastIndex(p=>p<=m));for(let q=x;q<=y;q++)T[q]++});
   const max=Math.max(...T,1);[...barres.children].forEach((x,q)=>{x.style.height=T[q]?Math.max(6,T[q]/max*100)+'%':'0';x.className=q>=i&&q<j?'dans':''});
  }};
 }
@@ -47,13 +47,13 @@ export function remplir(){
   else{if(x.tagName==='SELECT'&&![...x.options].some(o=>o.value===String(v)))F[k]=typeof v==='number'?+x.options[0].value:'';x.value=F[k]}
   if(jauges[k]&&x.type==='range'){$('v-'+k).textContent=jauges[k](+x.value);x.setAttribute('aria-valuetext',jauges[k](+x.value));x.style.setProperty('--p',(x.value-x.min)/(x.max-x.min)*100+'%')}
  });
- const ok=avecPrix(),B=BIEN[F.bien];
- document.querySelectorAll('input[name=pi]').forEach((x,i)=>{x.disabled=!ok;x.nextElementSibling.textContent=B.pieces[i]});
+ const ok=avecPrix();
+ document.querySelectorAll('input[name=pi]').forEach((x,i)=>{x.disabled=!ok;x.nextElementSibling.textContent=i?i===PIECES?i+'+':i:F.bien==='m'?'Toutes':'Tous'});
  Object.entries(curseurs).forEach(([,c])=>c.maj(ok));curseurs.ter.f.hidden=F.bien!=='m';
  // Communes masquées seulement parce que leur prix est inconnu
  let n=0;const P=['pi','bud','m2','surf','ter'];
  if(ok&&actifs().some(x=>P.includes(x.k[0]))){const g=P.map(k=>F[k]),pi=F.pi;F.pi=0;P.slice(1).forEach(k=>F[k]=[null,null]);n=trouver().filter(r=>!vente(r.c,F.bien,pi)).length;P.forEach((k,i)=>F[k]=g[i])}
- $('noteprix').textContent=!ok?'Les prix des ventes ne sont pas publiés en Alsace ni en Moselle.':`Nous comparons votre recherche au prix médian des ventes de 2021 à 2025 pour ${F.bien==='m'?'une':'un'} ${nomBien()}.`+(E.C.some(sansVentes)?' Non publié en Alsace et en Moselle.':'')+(n?` Sans prix connu, donc masqués\u00a0: ${lieux(n)}.`:'');
+ $('noteprix').textContent=!ok?'Les prix des ventes ne sont pas publiés en Alsace ni en Moselle.':`D'après les ventes de 2021 à 2025 pour ${F.bien==='m'?'une':'un'} ${nomBien()}. Le budget garde les communes où au moins une vente sur quatre est ${F.bud[0]==null?'sous votre maximum':F.bud[1]==null?'au-dessus de votre minimum':'sous votre maximum, et une sur quatre au-dessus de votre minimum'}.`+(E.C.some(sansVentes)?' Non publié en Alsace et en Moselle.':'')+(n?` Sans prix connu, donc masqués\u00a0: ${lieux(n)}.`:'');
  const A=actifs();document.querySelectorAll('[data-g]').forEach(g=>{const n=A.filter(x=>x.g===g.dataset.g).length,b=g.querySelector('.compte');b.textContent=n||'';b.hidden=!n;b.setAttribute('aria-label',`${n} ${n>1?'critères actifs':'critère actif'}`)});
  document.querySelectorAll('.nbcriteres').forEach(b=>{b.textContent=A.length;b.hidden=!A.length});
  document.querySelectorAll('.sans').forEach(b=>b.hidden=neuf());

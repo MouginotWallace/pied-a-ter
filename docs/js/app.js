@@ -1,12 +1,12 @@
 // Point d'entrée : ville, liste, vues (liste, carte, sélection), adresse de la page
-import {$,el,plat,de,fr,lieux,bouton,lire,calme,moyen,dire,montrer,copier} from './outils.js?v=21';
-import {E,F,DEFAUTS,total,how,departs,plageMatin,vente,prixM2,foret,lac,sentiers,mer,aeroport,ski} from './etat.js?v=21';
-import {trouver,actifs,retirer,toutRetirer,neuf,ecrireAdresse,lireAdresse} from './criteres.js?v=21';
-import * as panneau from './panneau.js?v=21';
-import * as carte from './carte.js?v=21';
-import * as choix from './selection.js?v=21';
-import * as pret from './pret.js?v=21';
-import {etiquette,faits,fiche,apercu} from './fiche.js?v=21';
+import {$,el,plat,de,fr,lieux,bouton,lire,calme,moyen,dire,montrer,copier} from './outils.js?v=22';
+import {E,F,DEFAUTS,total,how,departs,plageMatin,vente,prixM2,foret,lac,sentiers,mer,aeroport,ski} from './etat.js?v=22';
+import {trouver,actifs,retirer,toutRetirer,neuf,ecrireAdresse,lireAdresse} from './criteres.js?v=22';
+import * as panneau from './panneau.js?v=22';
+import * as carte from './carte.js?v=22';
+import * as choix from './selection.js?v=22';
+import * as pret from './pret.js?v=22';
+import {etiquette,faits,fiche,apercu} from './fiche.js?v=22';
 const PREMIERES=10,PAGE=20;// communes montrées d'abord, puis à chaque « Voir plus »
 let shown=PREMIERES,retour=null,tour=0;
 
@@ -125,7 +125,7 @@ async function ville(id,arr,gare=''){
  const poser=()=>{const i=E.G.findIndex(g=>g.nom===gare&&g.a[Math.max(0,E.ARR.findIndex(a=>a.id===arr))]);F.gare=gare&&i>=0?String(i):''};
  if(E.V===v&&E.C){poser();arrivee(arr);return}
  $('resultats').setAttribute('aria-busy','true');if(E.C)fermer(false);$('res').textContent=`Chargement de ${v.nom}…`;dire(`Chargement de ${v.nom}`,0);
- const [d,geo]=await Promise.all(['data','geo'].map(f=>lire(`villes/${v.id}/${f}.json?v=21`)));
+ const [d,geo]=await Promise.all(['data','geo'].map(f=>lire(`villes/${v.id}/${f}.json?v=22`)));
  if(n!==tour)return;
  if(E.V){$('q').value='';fermerApercu()}
  E.V=v;E.sel=E.dernier=null;E.rows=[];E.par=new Map();
@@ -158,7 +158,7 @@ async function start(){
  // La page est vide tant que les données n'arrivent pas : sans cela, recharger mène en bas de page
  history.scrollRestoration='manual';
  document.body.dataset.vue='liste';
- E.IDX=await lire('villes/index.json?v=21');
+ E.IDX=await lire('villes/index.json?v=22');
  $('ville').append(...[...E.IDX].sort((a,b)=>a.nom.localeCompare(b.nom,'fr')).map(v=>{const o=el('option',v.nom);o.value=v.id;return o}));
  $('ville').addEventListener('change',()=>aller($('ville').value,''));
  $('arr').addEventListener('change',()=>aller(E.V.id,$('arr').selectedIndex?$('arr').value:''));

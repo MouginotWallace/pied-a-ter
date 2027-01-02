@@ -1,16 +1,25 @@
 // Les critères : une ligne par filtre. Ajouter un filtre, c'est ajouter une ligne ici et un champ dans index.html (data-k).
 // k : réglage(s) remis à zéro quand on retire le critère ; g : groupe du panneau ; on : actif ? ; ok : la commune convient ? ; non : pourquoi elle ne convient pas ; mot : étiquette
-import {fr,euros,parM2,distance,duree,maj} from './outils.js?v=21';
-import {E,F,DEFAUTS,EQ,best,total,vente,prixM2,nomBien,ecart,foret,bois,lac,sentiers,mer,aeroport,ski} from './etat.js?v=21';
+import {fr,euros,parM2,distance,duree,maj} from './outils.js?v=22';
+import {E,F,DEFAUTS,PIECES,EQ,best,total,vente,prixM2,nomBien,ecart,foret,bois,lac,sentiers,mer,aeroport,ski} from './etat.js?v=22';
 const m2=n=>fr(n)+'\u00a0m²';
 const entre=(v,[a,b])=>v!=null&&(a==null||v>=a)&&(b==null||v<=b);
 const pose=([a,b])=>a!=null||b!=null;
 export const borne=([a,b],f)=>a!=null&&b!=null?`${f(a)} à ${f(b)}`:a!=null?`${f(a)} ou plus`:`${f(b)} ou moins`;
 const tailles=[['Moins de 2 000 habitants',0,1999],['2 000 à 10 000 habitants',2000,10000],['Plus de 10 000 habitants',10001,1e9]];
 const connu=c=>vente(c)?'':`Moins de 5 ventes connues pour ${F.bien==='m'?'une':'un'} ${nomBien()}.`;
-// Curseurs à deux poignées : valeurs possibles et lecture de la commune
+// Budget : au moins une vente sur quatre sous le maximum, et une sur quatre au-dessus du minimum (1er et 3e quarts)
+const quarts=c=>{const v=vente(c);return v&&[v[1]*1000,v[3]*1000]};
+const sous=c=>F.bud[1]==null||quarts(c)[0]<=F.bud[1],dessus=c=>F.bud[0]==null||quarts(c)[1]>=F.bud[0];
+// Quand le prix habituel sort du budget, ce qui fait garder la commune
+export function quart(c){
+ const v=vente(c),[a,b]=F.bud;if(!v)return '';
+ if(b!=null&&v[2]*1000>b&&sous(c))return `1 vente sur 4 à ${euros(v[1]*1000)} ou moins`;
+ return a!=null&&v[2]*1000<a&&dessus(c)?`1 vente sur 4 à ${euros(v[3]*1000)} ou plus`:'';
+}
+// Curseurs à deux poignées : valeurs possibles et lecture de la commune. etendue : du premier au dernier prix, pour les barres
 export const PLAGES={
- bud:{nom:'Budget',unite:'€',val:c=>vente(c)?vente(c)[2]*1000:null,f:euros,pas:[0,50,75,100,125,150,175,200,225,250,275,300,325,350,375,400,450,500,550,600,700,800,1000,1200].map(x=>x*1000)},
+ bud:{nom:'Budget',unite:'€',etendue:quarts,f:euros,pas:[0,50,75,100,125,150,175,200,225,250,275,300,325,350,375,400,450,500,550,600,700,800,1000,1200].map(x=>x*1000)},
  m2:{nom:'Prix au m²',unite:'€/m²',val:c=>prixM2(c),f:parM2,pas:[0,750,1000,1250,1500,1750,2000,2250,2500,2750,3000,3250,3500,3750,4000,4500,5000,5500,6000,7000,8000,10000]},
  surf:{nom:'Surface habitable',unite:'m²',val:c=>vente(c)?.[4]??null,f:m2,pas:[0,20,30,40,50,60,70,80,90,100,110,120,130,140,150,160,180,200]},
  ter:{nom:'Surface du terrain',unite:'m²',val:c=>F.bien==='m'?vente(c)?.[5]??null:null,f:m2,pas:[0,100,200,300,400,500,600,700,800,900,1000,1250,1500,1750,2000,2500,3000,5000]},
@@ -23,7 +32,7 @@ export const CRIT=[
  {k:['dir'],g:'trajet',on:()=>F.dir,mot:()=>'Trains directs'},
  {k:['dep'],g:'trajet',on:()=>F.dep>0,ok:(c,i)=>E.G[i].n>=F.dep,non:(c,i)=>`${E.G[i].n} ${E.G[i].n>1?'départs':'départ'} le matin seulement.`,mot:()=>`${F.dep} départs le matin ou plus`},
  {k:['pi'],g:'bien',on:()=>F.pi>0,ok:c=>!!vente(c),non:connu,mot:()=>maj(nomBien(2))},
- plage('bud','bien','Prix habituel\u00a0:'),
+ {k:['bud'],g:'bien',on:()=>pose(F.bud),ok:c=>!!vente(c)&&sous(c)&&dessus(c),non:c=>!vente(c)?connu(c):`Moins d'un quart des ventes à ${sous(c)?`${euros(F.bud[0])} ou plus`:`${euros(F.bud[1])} ou moins`}.`,mot:()=>borne(F.bud,euros)},
  plage('m2','bien','Prix\u00a0:'),
  {...plage('surf','bien','Surface habituelle\u00a0:'),mot:()=>borne(F.surf,m2)},
  {...plage('ter','bien','Terrain habituel\u00a0:'),mot:()=>'Terrain\u00a0: '+borne(F.ter,m2)},
@@ -68,14 +77,17 @@ export function ecrireAdresse(){
  for(const [k,d] of Object.entries(DEFAUTS)){
   const v=F[k];if(JSON.stringify(v)===JSON.stringify(d))continue;
   if(k==='gare'){const g=E.G[+v];if(g)p.set(k,g.nom);continue}
-  p.set(k,Array.isArray(v)?(Array.isArray(d)&&d.length===2?v.map(x=>x??'').join('-'):v.join('.')):v===true?'1':v);
+  p.set(k==='pi'?'pieces':k,Array.isArray(v)?(Array.isArray(d)&&d.length===2?v.map(x=>x??'').join('-'):v.join('.')):v===true?'1':v);
  }
  return p;
 }
 export function lireAdresse(p){
  Object.assign(F,structuredClone(DEFAUTS));const n=(k,a,b)=>{const v=Number(p.get(k));return p.get(k)!==null&&Number.isFinite(v)&&v>=a&&v<=b?v:DEFAUTS[k]};
- F.t=Math.round(n('t',20,80)/5)*5;F.car=[5,10,15,20].includes(n('car',5,20))?n('car',5,20):20;F.dep=n('dep',0,99);F.pi=Math.trunc(n('pi',0,4));F.loin=n('loin',0,10);F.bois=n('bois',0,60);F.sen=n('sen',0,100);
- F.bien=p.get('bien')==='a'?'a':'m';F.dir=p.get('dir')==='1';F.grand=p.get('grand')==='1';
+ F.t=Math.round(n('t',20,80)/5)*5;F.car=[5,10,15,20].includes(n('car',5,20))?n('car',5,20):20;F.dep=n('dep',0,99);F.loin=n('loin',0,10);F.bois=n('bois',0,60);F.sen=n('sen',0,100);
+ F.bien=p.get('bien')==='a'?'a':'m';
+ // « pi » : liens d'avant la séparation des petites maisons, où 1 voulait dire « 3 pièces et moins »
+ const avant=Math.trunc(n('pi',0,4));F.pi=p.has('pieces')?Math.trunc(n('pieces',0,PIECES)||0):avant&&F.bien==='m'?avant+2:avant;
+ F.dir=p.get('dir')==='1';F.grand=p.get('grand')==='1';
  for(const k of ['bud','m2','surf','ter']){const m=/^(\d{0,8})-(\d{0,8})$/.exec(p.get(k)||'');if(m)F[k]=[m[1]?+m[1]:null,m[2]?+m[2]:null]}
  for(const [k,max] of [['eq',EQ.length],['pop',tailles.length]])F[k]=[...new Set((p.get(k)||'').split('.').filter(x=>/^\d$/.test(x)).map(Number))].filter(x=>x<max);
  for(const k of ['foret','lac','mer','aero','ski'])if(/^\d{1,3}$/.test(p.get(k)||''))F[k]=String(+p.get(k));

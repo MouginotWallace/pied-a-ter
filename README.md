@@ -67,7 +67,7 @@ Les tableaux utilisent le point-virgule comme séparateur. Une commune entre deu
 
 | Groupe | Ce que vous pouvez demander |
 |---|---|
-| **Le bien et le budget** | Maison ou appartement, nombre de pièces, budget minimum et maximum, prix au m², surface habitable, terrain. Un calcul de prêt donne un budget à partir des revenus et de l'apport |
+| **Le bien et le budget** | Maison ou appartement, nombre de pièces (1, 2, 3, 4, 5, 6 et plus), budget minimum et maximum, prix au m², surface habitable, terrain. Un calcul de prêt donne un budget à partir des revenus et de l'apport |
 | **Nature** | Forêt publique à moins de 1, 2, 5 ou 10 km, part boisée de la commune, lac ou étang, kilomètres de sentiers balisés, mer |
 | **Aéroport et ski** | Temps de route maximum jusqu'à un aéroport, ou à un grand aéroport, et jusqu'à une station de ski |
 | **La commune** | Nombre d'habitants, département, écoles, commerces et santé |
@@ -131,9 +131,10 @@ Les horaires ne se mettent pas à jour seuls : vérifiez-les avant de décider.
 | **Période** | De 2021 à 2025 | De juillet 2021 à juin 2026 |
 | **Source** | [Demandes de valeurs foncières géolocalisées](https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres-geolocalisees) : 1,8 million de ventes d'un seul logement | [Statistiques DVF](https://www.data.gouv.fr/datasets/statistiques-dvf) |
 
-- **Le filtre de budget** garde les communes où le prix habituel entre dans votre budget. Ailleurs, des biens moins chers existent aussi, mais ils sont plus rares.
+- **Le filtre de budget** garde les communes où au moins une vente sur quatre est sous votre maximum, et une sur quatre au-dessus de votre minimum. Le prix habituel peut donc sortir du budget : la liste le signale.
 - **Cinq ans de ventes** : le prix d'aujourd'hui peut être différent.
 - **Cinq ventes au moins** : en dessous, aucun prix n'est affiché. Dans les petites communes, quelques ventes suffisent à faire bouger le chiffre ; la fiche indique leur nombre. Aucune vente n'est montrée seule.
+- **Petites maisons** : celles d'une ou deux pièces se vendent rarement. Ces choix masquent donc beaucoup de communes, et la page dit combien.
 - **Alsace et Moselle** : ces ventes ne sont pas publiées. Ces critères sont donc désactivés à Strasbourg, et partiels à Metz et à Nancy.
 - **Avec un critère de prix**, les communes sans prix connu sont masquées, et la page dit combien.
 - **Contrôle** : les prix au m² recalculés à partir des ventes diffèrent de 1,2 % en général des Statistiques DVF pour les maisons, et de 1,9 % pour les appartements.
