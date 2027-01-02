@@ -50,7 +50,7 @@ function reperer(){
 let trait,vueAvant=null;// vueAvant : la carte y revient quand on ferme la fiche, sauf si la personne l'a bougée entre-temps
 export function tracer(c,cadre){
  trait?.remove();trait=null;
- if(!c){if(vueAvant){const v=vueAvant;vueAvant=null;auto=v.auto;if(auto)cadrer(null,true);else map.setView(v.centre,v.zoom,{animate:!calme.matches})}return}
+ if(!c){if(vueAvant){const v=vueAvant;vueAvant=null;auto=v.auto;if(auto)cadrer(null,true);else if(calme.matches)map.setView(v.centre,v.zoom,{animate:false});else map.flyTo(v.centre,v.zoom,{duration:.6})}return}// flyTo s'interrompt si un autre cadrage suit, pas setView
  if(cadre)vueAvant??={auto,centre:map.getCenter(),zoom:map.getZoom()};auto=false;
  const ll=p=>L.latLng(p[1],p[0]),a=ll(c.xy),b=ll(E.G[c.o[0][0]].xy),d=ll(E.ARR[E.A].xy),p=map.project(b,12),q=map.project(d,12),m=p.add(q).divideBy(2).add([(q.y-p.y)*.16,(p.x-q.x)*.16]);
  const arc=Array.from({length:33},(_,k)=>{const t=k/32,u=1-t;return map.unproject(p.multiplyBy(u*u).add(m.multiplyBy(2*u*t)).add(q.multiplyBy(t*t)),12)});
@@ -148,11 +148,11 @@ export function dessiner(geo){
  ZO=geo.zone.map(([x0,y0,x1,y1])=>L.latLngBounds([y0,x0],[y1,x1]));VOIES=geo.rail;
  tourC=add(L.polygon([],{renderer:R.zone,pane:'zone',fill:false,weight:3.5,lineJoin:'round',interactive:false}));
  hors=add(L.polygon(geo.hors.map(poly),{renderer:R.com,pane:'com',weight:.6,opacity:.11,fillOpacity:1,interactive:false}));
- C.forEach((c,i)=>{c.l=L.polygon(poly(geo.com[i]),{renderer:R.com,pane:'com'}).on('click',()=>{if(!c.o.length)return;surCommune(c);if(doigt.matches)setTimeout(()=>c.l.closeTooltip())}).bindTooltip(bulle(()=>bulleCommune(c),{sticky:true}))});
+ C.forEach((c,i)=>{c.l=L.polygon(poly(geo.com[i]),{renderer:R.com,pane:'com'}).on('click',e=>{if(!c.o.length)return;vise=e.originalEvent;surCommune(c);if(doigt.matches)setTimeout(()=>c.l.closeTooltip())}).bindTooltip(bulle(()=>bulleCommune(c),{sticky:true}))});
  add(L.featureGroup(C.map(c=>c.l)));
  // Voies ferrées : trait foncé bordé de clair, lisible sur toutes les couleurs de temps, en clair comme en sombre
  voies=['--chaux','--sur-tuile'].map(c=>add(L.polyline([],{renderer:R.rail,pane:'rail',color:css(c),opacity:1,smoothFactor:.5,interactive:false})));
- gm=G.map((x,i)=>L.circleMarker([x.xy[1],x.xy[0]],{renderer:R.gares,pane:'gares',fillOpacity:1}).bindTooltip(bulle(()=>bulleGare(i))).on('click',()=>{surGare(i);setTimeout(()=>gm[i]?.closeTooltip())}).on('mouseover',e=>e.target.setRadius(rayon(i)+3)).on('mouseout',e=>e.target.setRadius(rayon(i))));
+ gm=G.map((x,i)=>L.circleMarker([x.xy[1],x.xy[0]],{renderer:R.gares,pane:'gares',fillOpacity:1}).bindTooltip(bulle(()=>bulleGare(i))).on('click',e=>{vise=e.originalEvent;surGare(i);setTimeout(()=>gm[i]?.closeTooltip())}).on('mouseover',e=>e.target.setRadius(rayon(i)+3)).on('mouseout',e=>e.target.setRadius(rayon(i))));
  tourC.setLatLngs(C.flatMap(c=>c.l.getLatLngs()));auto=true;cadrer();
 }
 // Nouvelle gare d'arrivée : tour de l'ensemble, voies et gares utiles
@@ -164,14 +164,17 @@ export function arriver(){
 }
 export function apresArrivee(){reperer();ajuster();nommer();deployer()}
 export const fermerBulles=()=>{if(E.C)[...E.C.map(c=>c.l),...gm].forEach(l=>l.closeTooltip())};
-export function demarrer(f,g){
+// Clic sur le fond, là où il n'y a ni commune ni gare à ouvrir. Court délai : un double-clic zoome, sans rien fermer.
+let vise,fond,avantClic;
+export function demarrer(f,g,surFond){
  surCommune=f;surGare=g;const bouge=!calme.matches;
  map=L.map('map',{zoomSnap:.25,minZoom:6,maxZoom:14,attributionControl:false,zoomControl:false,zoomAnimation:bouge,fadeAnimation:bouge,inertia:bouge}).setView([45.76,4.86],8);
  L.control.zoom({zoomInTitle:'Zoomer',zoomOutTitle:'Dézoomer'}).addTo(map);
  map.getPane('mapPane').setAttribute('aria-hidden','true');
  ['zone','com','rail','gares','trajet','noms','arrivee'].forEach((n,i)=>{const p=map.createPane(n);p.style.zIndex=300+i*50;if(n!=='com'&&n!=='gares')p.style.pointerEvents='none'});
  R={zone:L.canvas({pane:'zone'}),com:L.canvas({pane:'com'}),rail:L.svg({pane:'rail'}),gares:L.svg({pane:'gares'}),trajet:L.svg({pane:'trajet',padding:1})};
- ['wheel','pointerdown','keydown'].forEach(t=>$('map').addEventListener(t,e=>{if(e.key!=='Tab'){auto=false;vueAvant=null}},{passive:true}));
+ ['wheel','pointerdown','keydown'].forEach(t=>$('map').addEventListener(t,e=>{if(e.key==='Tab'||e.key==='Escape')return;clearTimeout(fond);avantClic={auto,vueAvant};auto=false;vueAvant=null},{passive:true}));
+ map.on('click',e=>{if(e.originalEvent===vise)return;const v=avantClic;clearTimeout(fond);fond=setTimeout(()=>{if(v)({auto,vueAvant}=v);surFond()},250)}).on('dblclick',()=>clearTimeout(fond));
  map.on('zoomend',()=>{ajuster();nommer()}).on('moveend',()=>{if(E.C&&map.getZoom()===vuZ)montrerNoms()});document.fonts.ready.then(nommer);
  let pause;addEventListener('scroll',()=>{clearTimeout(pause);pause=setTimeout(()=>{if(auto&&moyen.matches&&E.C)cadrer()},120)},{passive:true});
  new ResizeObserver(()=>taille()).observe($('map'));

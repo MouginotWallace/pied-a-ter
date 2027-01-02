@@ -87,6 +87,15 @@ function voirApercu(c){
 }
 function fermerApercu(){if($('apercu').hidden)return;$('apercu').hidden=true;$('apercu').replaceChildren();E.sel=null;carte.tracer(null);carte.peindre()}
 
+// Clic sur le fond de la carte, ou Échap depuis la carte : plus de commune ni de gare choisie. Les critères restent.
+function deselectionner(){
+ if(!E.sel&&F.gare==='')return;
+ const ouverte=!$('fiche').hidden&&moyen.matches;E.dernier=null;
+ if(ouverte&&F.gare===''&&retour?.vue==='liste'){fermer(true);return}// comme « Retour » : chacun retrouve sa place dans la liste
+ if(F.gare!==''){F.gare='';lancer()}else{fermer(false);fermerApercu();liste()}
+ if(ouverte){$('res').focus({preventScroll:true});montrer($('resultats'))}
+}
+
 // --- Vues. Dès la tablette, la liste et la carte sont côte à côte.
 let hauteur=0;
 function vue(v){
@@ -154,7 +163,7 @@ async function start(){
  $('arr').addEventListener('change',()=>aller(E.V.id,$('arr').selectedIndex?$('arr').value:''));
  pret.demarrer(lancer);panneau.demarrer(lancer);
  choix.demarrer(()=>{vue('liste');$('res').focus({preventScroll:true})},c=>choisir(c,true));
- carte.demarrer(c=>choisir(c),i=>{F.gare=F.gare===String(i)?'':String(i);lancer()});
+ carte.demarrer(c=>choisir(c),i=>{F.gare=F.gare===String(i)?'':String(i);lancer()},deselectionner);
  $('q').addEventListener('input',lancer);$('tri').addEventListener('change',()=>{E.tri=$('tri').value;lancer()});
  $('mode').addEventListener('change',()=>{E.mode=$('mode').value;carte.peindre();carte.legende();dire(`Carte colorée selon\u00a0: ${carte.MODES[E.mode].nom}`)});
  addEventListener('hashchange',route);await route();
@@ -167,7 +176,7 @@ document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',
  if(a.hash==='#filtres'){panneau.ouvrir(a);return}
  c.focus({preventScroll:true});c.scrollIntoView({behavior:calme.matches?'auto':'smooth'});
 }));
-addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(!$('apercu').hidden)fermerApercu();else if($('fiche').contains(document.activeElement))fermer(true);else carte.fermerBulles()});
+addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(!$('apercu').hidden)fermerApercu();else if($('fiche').contains(document.activeElement))fermer(true);else{carte.fermerBulles();if($('map').contains(document.activeElement))deselectionner()}});
 $('f').addEventListener('submit',e=>e.preventDefault());
 $('ouvrirfiltres').addEventListener('click',()=>panneau.ouvrir($('ouvrirfiltres')));
 $('voir').addEventListener('click',()=>{panneau.fermer(false);if(document.body.dataset.vue==='carte'&&!moyen.matches)$('ouvrirfiltres').focus();else{$('res').focus({preventScroll:true});montrer($('resultats'))}});
