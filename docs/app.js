@@ -239,11 +239,13 @@ function run(){
  rows=trouver(total()).sort((x,y)=>(s==='nom'?0:s==='pop'?y.c.pop-x.c.pop:s==='prix'?(prixDe(x.c)||1e9)-(prixDe(y.c)||1e9):s==='d'?x.d-y.d||x.t-y.t:x.t-y.t)||nom(x,y));
  par=new Map(rows.map(r=>[r.c,r]));shown=PAGE;$('lc4').hidden=total()<999&&total()<=60;
  const n=[$('car').value!=='20',$('gare').value!=='',$('corr').checked,$('prix').value!=='',voulus().length].filter(Boolean).length;
- $('actifs').textContent=n?` (${n} réglage${n>1?'s':''})`:'';$('raz').hidden=!n&&!$('q').value&&$('tot').value===DEFAUT;
+ $('actifs').textContent=n?` (${n} réglage${n>1?'s':''})`:'';$('sans').hidden=!n&&$('bien').value==='maison'&&$('loin').value==='0';$('raz').hidden=!n&&!$('q').value&&$('tot').value===DEFAUT;
  fermer(false);liste();peindre();viser();dire(titre());
 }
 const DEFAUT='60';
-function effacer(){$('q').value='';$('car').value='20';$('gare').value='';$('corr').checked=false;$('prix').value='';$('bien').value='maison';document.querySelectorAll('[name=eq]').forEach(e=>e.checked=false);$('loin').value='0';$('tot').value=DEFAUT;run();$('res').focus({preventScroll:true});montrer($('resultats'))}
+// Critères du panneau « Affiner » ; le temps total, la recherche et le tri n'en font pas partie
+function sansCriteres(){$('car').value='20';$('gare').value='';$('corr').checked=false;$('prix').value='';$('bien').value='maison';document.querySelectorAll('[name=eq]').forEach(e=>e.checked=false);$('loin').value='0'}
+function effacer(){sansCriteres();$('q').value='';$('tot').value=DEFAUT;run();$('res').focus({preventScroll:true});montrer($('resultats'))}
 
 function theme(){
  P={c1:css('--t1'),c2:css('--t2'),c3:css('--t3'),c4:css('--t4'),zone:css('--surface'),encre:css('--encre'),bord:css('--trait-fort'),surface:css('--surface')};if(!C)return;
@@ -382,6 +384,8 @@ document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',
 addEventListener('keydown',e=>{if(e.key!=='Escape')return;if($('fiche').contains(document.activeElement))fermer(true);else if(C)[...C.map(c=>c.l),...gm].forEach(l=>l.closeTooltip())});
 $('f').addEventListener('submit',e=>{e.preventDefault();$('res').focus({preventScroll:true});montrer($('resultats'))});
 $('raz').addEventListener('click',effacer);
+// Le bouton disparaît : le focus revient sur « Affiner » ; la page n'y remonte que s'il est hors de l'écran
+$('sans').addEventListener('click',()=>{sansCriteres();run();$('plus').querySelector('summary').focus()});
 $('more').addEventListener('click',()=>{const k=shown;shown+=PAGE;liste();$('ligne').children[k+1]?.querySelector('button').focus()});
 $('copy').addEventListener('click',async()=>{const b=$('copy');let t;try{await navigator.clipboard.writeText(rows.map(r=>r.c.nom+' ('+r.c.cp+')').join('\n'));t=rows.length>1?fr(rows.length)+' noms copiés':'1 nom copié'}catch(e){t='Copie refusée par le navigateur'}b.textContent=t;dire(t,0);setTimeout(()=>b.textContent='Copier la liste',4000)});
 matchMedia('(prefers-color-scheme:dark)').addEventListener('change',theme);
